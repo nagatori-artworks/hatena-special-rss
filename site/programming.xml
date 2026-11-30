@@ -7,11 +7,38 @@
     <language>ja</language>
     <generator>PersonalHatenaRSS</generator>
     <item>
+      <title>カンファレンスに出てみたい気持ちも失せてきた｜syakushinineko</title>
+      <link>https://sizu.me/syakushinineko/posts/mrh17o7z82bd</link>
+      <guid isPermaLink="false">urn:sha256:1f44e178866e7f7f641e8cf4d4e8d92da132c5a0635c87eef5431cc6af365196</guid>
+      <pubDate>Mon, 30 Nov 2026 00:17:25 +0000</pubDate>
+      <description>49ブックマーク / 引用元にある情けないツイートを投稿する時点で、こういう反応が誰かしらから来るかもしれないとは思っていた。思ったより知り合いで、同世代で、しかもとても輝いている、尊敬している人間から来たので、ダメージが予想よりも大きかったのだが。 まずはプロポーザルを書いてみよう、挑戦してみよう、そういう声掛けは完璧に正しく、なんの瑕疵も無い。私自信もそう思っているしそうすべきであって、それができない自分が悪いと思っている、部分もある。だから世迷言を言っ</description>
+      <category>プログラミング</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/aa339db66ed2bc62622964490aecca7901971f36/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fsizu.me%2Fapi%2Fog-image%2F1321683585d4%3Ftheme%3Duser%26username%3Dsyakushinineko" />
+    </item>
+    <item>
+      <title>ソフトウェアファクトリーを構築する Mastra Factory を試してみた</title>
+      <link>https://azukiazusa.dev/blog/mastra-factory-software-factory/</link>
+      <guid isPermaLink="false">urn:sha256:589849f57a54c50783e1ecb617642516dc07f1ab259c53f6bf84f4bf19dc6438</guid>
+      <pubDate>Sun, 29 Nov 2026 16:56:56 +0000</pubDate>
+      <description>127ブックマーク / 単体のコーディングエージェントと、Issue から PR マージまでを継続的に回すソフトウェアファクトリーでは求められる基盤が異なります。この記事ではオープンソースの Mastra Factory を実際に構築し、GitHub Issue から PR 作成・レビュー・ハーネス改善までを紹介します。 AI エージェントとワークフローを組み合わせてソフトウェア開発ライフサイクル全体をパイプライン化する「ソフトウェアファクトリー」という考え方</description>
+      <category>プログラミング</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/b9926040c1cdefdc2ce668bf0676a0883deb6be1/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fogp.azukiazusa.dev%2Fblog%2Fogp%2Fmastra-factory-software-factory.png" />
+    </item>
+    <item>
+      <title>GitHub - dwmkerr/hacker-laws: 🧠 Laws, Theories, Principles and Patterns for developers and technologists.</title>
+      <link>https://github.com/dwmkerr/hacker-laws</link>
+      <guid isPermaLink="false">urn:sha256:1fc835a1c6507a66b32891380676f01ba6ed4d54a60d1738eebf8602d5adee1d</guid>
+      <pubDate>Mon, 30 Nov 2026 00:17:25 +0000</pubDate>
+      <description>25ブックマーク / You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your se</description>
+      <category>プログラミング</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/58c1af744a82c02adcdab75bc2c066bfee724894/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Frepository-images.githubusercontent.com%2F118858739%2Fdc0ee080-6ab8-11e9-8b5e-e448b8fe667c" />
+    </item>
+    <item>
       <title>ソフトウェアファクトリーと信頼 - every Tech Blog</title>
       <link>https://tech.every.tv/entry/2026/11/28/090000</link>
       <guid isPermaLink="false">urn:sha256:41eabae11c1049a0e410a05a6615c995254257e3b8f43365efc22765480a3063</guid>
       <pubDate>Sun, 29 Nov 2026 16:56:56 +0000</pubDate>
-      <description>78ブックマーク / はじめに エブリーでCTOをしている今井(@imakei_)です。 この記事は every Tech Blog Advent Calendar 2026 の 1 日目の記事です。 7月に、開発部長陣と続けてきたAIブログリレーの最終回として、エブリーがこれからどうAIファーストになっていくかを書きました。そこで挙げた方向の1つ目は、個人の「使ってみる」を組織の「運用する」へ引き上げることでした。 この記事ではそれから今までの取り組みと、</description>
+      <description>138ブックマーク / はじめに エブリーでCTOをしている今井(@imakei_)です。 この記事は every Tech Blog Advent Calendar 2026 の 1 日目の記事です。 7月に、開発部長陣と続けてきたAIブログリレーの最終回として、エブリーがこれからどうAIファーストになっていくかを書きました。そこで挙げた方向の1つ目は、個人の「使ってみる」を組織の「運用する」へ引き上げることでした。 この記事ではそれから今までの取り組みと、</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/2d8448950a34841f775e8577831f9c645d4182cf/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2Fc9d9b15ba359ea9356cc4f7f21348a8c3be2a9f8%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fi%252Fimakei385%252F20261128%252F20261128074806.jpg" />
     </item>
@@ -20,7 +47,7 @@
       <link>https://zenn.dev/karamage/articles/506ee10c5fdc59</link>
       <guid isPermaLink="false">urn:sha256:914004459b3f75c048b32cb9fb29765deeda0e1df08e80abb9e6c9d528ca99e2</guid>
       <pubDate>Sun, 29 Nov 2026 07:28:54 +0000</pubDate>
-      <description>430ブックマーク / CLAUDE.mdの一番目立つ場所に「xxx/api/drizzle/配下のSQLは絶対に編集しないこと」と書いた日の夜、私はClaude Codeに修正を頼んで、コーヒーを淹れに席を立ち、数分後に戻ると、画面には 「0001.sqlを直接書き換えて直しました」 という無邪気なAIからの報告が表示されていました。 それを見た瞬間カッとなりましたが、握ったこぶしの行き先がわからず、とりあえず深呼吸 スーハー、すぅーはぁ〜 あんなにハッキリ</description>
+      <description>456ブックマーク / CLAUDE.mdの一番目立つ場所に「xxx/api/drizzle/配下のSQLは絶対に編集しないこと」と書いた日の夜、私はClaude Codeに修正を頼んで、コーヒーを淹れに席を立ち、数分後に戻ると、画面には 「0001.sqlを直接書き換えて直しました」 という無邪気なAIからの報告が表示されていました。 それを見た瞬間カッとなりましたが、握ったこぶしの行き先がわからず、とりあえず深呼吸 スーハー、すぅーはぁ〜 あんなにハッキリ</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/8f338f77cbb6576477c24f4de3340111df34f2a0/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--aw3A2R8l--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3A%2525E3%252583%2525AB%2525E3%252583%2525BC%2525E3%252583%2525AB%2525E3%252582%252592%2525E5%2525A2%252597%2525E3%252582%252584%2525E3%252581%252599%2525E3%252581%2525AA%2525E3%252580%252581%2525E6%2525A4%25259C%2525E8%2525A8%2525BC%2525E3%252582%252592%2525E8%252587%2525AA%2525E5%25258B%252595%2525E5%25258C%252596%2525E3%252581%252597%2525E3%252582%25258D%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_37%3Akaramage%252Cx_203%252Cy_121%2Fg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzc0NTAwMmJiMzQuanBlZw%3D%3D%252Cr_max%252Cw_90%252Cx_87%252Cy_95%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
     </item>
@@ -34,11 +61,20 @@
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/2801f68630a4e510d6cd98a2bdffacdf34c00f4a/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--RthGyMeR--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3A%2525E3%252581%2525AA%2525E3%252581%25259C%2525E3%252580%252581Rust%2525E3%252581%2525AF%2525E6%25259C%2525AA%2525E6%25259D%2525A5%2525E6%2525B0%2525B8%2525E5%25258A%2525AB%2525E6%252599%2525AE%2525E5%25258F%25258A%2525E3%252581%252597%2525E3%252581%2525AA%2525E3%252581%252584%2525E3%252581%2525A8%2525E8%2525A8%252580%2525E3%252581%252588%2525E3%252582%25258B%2525E3%252581%2525AE%2525E3%252581%25258B%2525EF%2525BC%25259F%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_37%3Apdfractal%252Cx_203%252Cy_121%2Fg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzRlNDNiMmEyODIuanBlZw%3D%3D%252Cr_max%252Cw_90%252Cx_87%252Cy_95%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
     </item>
     <item>
+      <title>ISUCONの立ち上げから現在まで関わった15年、運営と引き継ぎの記録 - 941::blog</title>
+      <link>https://blog.kushii.net/archives/2026/11/28/194645</link>
+      <guid isPermaLink="false">urn:sha256:5a884f17df0b81d2ea108dd0d2f42ef9b63ae102c9a5423f65e41d78d0bc2083</guid>
+      <pubDate>Sat, 28 Nov 2026 16:53:40 +0000</pubDate>
+      <description>42ブックマーク / 2011年に始まったISUCON。わたしは立ち上げからISUCON13まで運営の主担当をやってきました。2026年の開催でその運営からも退くことになり、無事にイベントも終わったのでキリがよいところで色々書き残しておきます。 15年もやっていると忘れていることも結構あって、今のうちに成り立ちや各回の運営や、引き継ぎの経緯を書いておこうと思います。いくつかPodcastに招待いただいて話したりしているけど、こうして関係者がテキストで書いてお</description>
+      <category>プログラミング</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/56a710cbee63f691e48780c29dbf62dcc273cb65/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F68e1749a378442091b822ef031227079c0d0743e%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fk%252Fkushii%252F20261128%252F20261128153005.jpg" />
+    </item>
+    <item>
       <title>古い PHP / Laravel の脆弱性対応は、Rector と AI でだいたい簡単に終わる</title>
       <link>https://zenn.dev/miraizuk/articles/ae8db2bc3ff561</link>
       <guid isPermaLink="false">urn:sha256:12c9d232118c58d2137fae32b761bbc180742c93d63c8ab14491a48ec5b99db5</guid>
       <pubDate>Sat, 28 Nov 2026 16:53:40 +0000</pubDate>
-      <description>110ブックマーク / 「脆弱性対応をしてほしい」と頼まれたとき、古い PHP や Laravel のシステムでまずやるべきことは、個別のパッチ当てではありません。サポートが切れたバージョンには、もうセキュリティ修正が出ないからです。脆弱性対応の本体はサポートされているバージョンまで上げることです。 上げると聞くと大仕事に思えますが、今は Rector で機械的に書き換え、残りを AI に直させれば、たいていのシステムでは想像するほど大変ではありません。何から</description>
+      <description>113ブックマーク / 「脆弱性対応をしてほしい」と頼まれたとき、古い PHP や Laravel のシステムでまずやるべきことは、個別のパッチ当てではありません。サポートが切れたバージョンには、もうセキュリティ修正が出ないからです。脆弱性対応の本体はサポートされているバージョンまで上げることです。 上げると聞くと大仕事に思えますが、今は Rector で機械的に書き換え、残りを AI に直させれば、たいていのシステムでは想像するほど大変ではありません。何から</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/62c89f5fd282ea6aac4611697866f0bed15a9022/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--72Al507j--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3A%2525E5%25258F%2525A4%2525E3%252581%252584%252520PHP%252520%25252F%252520Laravel%252520%2525E3%252581%2525AE%2525E8%252584%252586%2525E5%2525BC%2525B1%2525E6%252580%2525A7%2525E5%2525AF%2525BE%2525E5%2525BF%25259C%2525E3%252581%2525AF%2525E3%252580%252581Rector%252520%2525E3%252581%2525A8%252520AI%252520%2525E3%252581%2525A7%2525E3%252581%2525A0%2525E3%252581%252584%2525E3%252581%25259F%2525E3%252581%252584%2525E7%2525B0%2525A1%2525E5%25258D%252598%2525E3%252581%2525AB%2525E7%2525B5%252582%2525E3%252582%25258F%2525E3%252582%25258B%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_37%3AKenichi%252520Yoshida%252Cx_90%252Cy_121%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
     </item>
@@ -60,28 +96,28 @@
       <category>プログラミング</category>
     </item>
     <item>
-      <title>価格.comのAI駆動による全面刷新の現在地と振り返り</title>
-      <link>https://speakerdeck.com/tkyowa/kakaku-com-ai-driven-system-renewal-202611</link>
-      <guid isPermaLink="false">urn:sha256:b95aa9fee4681c7e1c28fd62093ae393755c55ea7301d1bca8281419ddc29a8b</guid>
-      <pubDate>Fri, 27 Nov 2026 22:43:11 +0000</pubDate>
-      <description>169ブックマーク / アーキテクチャカンファレンス2026の登壇資料です。 価格.comでは、約960万行のC#／Classic ASPで構築されたシステムを、AIを活用して全面刷新する「DODAIプロジェクト」を進めています。本発表では、2026年6月の発表から約半年が経過したプロジェクトの現在地と、実践を通じて見え…</description>
-      <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/64b9679b375adc422da5dc7c5ada39181285a79b/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Ffiles.speakerdeck.com%2Fpresentations%2F9cf9a0552d5d4680bdec0fe2332f7a77%2Fslide_0.jpg%3F41537110" />
-    </item>
-    <item>
       <title>【資料公開】コードを書くAI、アーキテクチャーを決める組織</title>
       <link>https://www.ryuzee.com/contents/blog/14629</link>
       <guid isPermaLink="false">urn:sha256:165e5060ba10246aa0ce5ef909ddc80ce52d50fd39a59b1cd7092867db7c62b6</guid>
       <pubDate>Fri, 27 Nov 2026 22:43:11 +0000</pubDate>
-      <description>87ブックマーク / みなさんこんにちは。@ryuzeeです。 2026年11月27日に開催されたアーキテクチャConference 2026で、「コードを書くAI、アーキテクチャーを決める組織」というテーマで登壇したので、資料を公開します（同じテーマでの社内講演依頼もお気軽にどうぞ！）。 AIがコードを書くのがあたりまえになって、コードを書くコストは大きく下がりました。でも、アーキテクチャーは自動では決まりません。どこで分けて誰が責任を持つかという判断は、</description>
+      <description>86ブックマーク / みなさんこんにちは。@ryuzeeです。 2026年11月27日に開催されたアーキテクチャConference 2026で、「コードを書くAI、アーキテクチャーを決める組織」というテーマで登壇したので、資料を公開します（同じテーマでの社内講演依頼もお気軽にどうぞ！）。 AIがコードを書くのがあたりまえになって、コードを書くコストは大きく下がりました。でも、アーキテクチャーは自動では決まりません。どこで分けて誰が責任を持つかという判断は、</description>
       <category>プログラミング</category>
+    </item>
+    <item>
+      <title>価格.comのAI駆動による全面刷新の現在地と振り返り</title>
+      <link>https://speakerdeck.com/tkyowa/kakaku-com-ai-driven-system-renewal-202611</link>
+      <guid isPermaLink="false">urn:sha256:b95aa9fee4681c7e1c28fd62093ae393755c55ea7301d1bca8281419ddc29a8b</guid>
+      <pubDate>Fri, 27 Nov 2026 22:43:11 +0000</pubDate>
+      <description>171ブックマーク / アーキテクチャカンファレンス2026の登壇資料です。 価格.comでは、約960万行のC#／Classic ASPで構築されたシステムを、AIを活用して全面刷新する「DODAIプロジェクト」を進めています。本発表では、2026年6月の発表から約半年が経過したプロジェクトの現在地と、実践を通じて見え…</description>
+      <category>プログラミング</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/64b9679b375adc422da5dc7c5ada39181285a79b/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Ffiles.speakerdeck.com%2Fpresentations%2F9cf9a0552d5d4680bdec0fe2332f7a77%2Fslide_0.jpg%3F41537110" />
     </item>
     <item>
       <title>はじめての Lean</title>
       <link>https://unaoya.github.io/lean-intro/</link>
       <guid isPermaLink="false">urn:sha256:d19a74f3fc3e6960fd8d07aa3632c5e3e4556e89a3d765cec3baf01785f564e9</guid>
       <pubDate>Fri, 27 Nov 2026 22:43:11 +0000</pubDate>
-      <description>288ブックマーク / この教材の目的は、Lean のコードを書けるようになることではなく、証明が検査される仕組みを納得することである。 目標目標1 — Lean を読めるようになる。Lean のコードを読むとは、書かれた項の型を推測することである。そしてこの推測は機械的な手順で実行できる——だからコンピュータにも実行できる。実際に自分の手で型を推測できるようになること、少なくとも「これなら機械にもできそうだ」という感覚を持つことを目指す。目標2 — 検証の仕</description>
+      <description>290ブックマーク / この教材の目的は、Lean のコードを書けるようになることではなく、証明が検査される仕組みを納得することである。 目標目標1 — Lean を読めるようになる。Lean のコードを読むとは、書かれた項の型を推測することである。そしてこの推測は機械的な手順で実行できる——だからコンピュータにも実行できる。実際に自分の手で型を推測できるようになること、少なくとも「これなら機械にもできそうだ」という感覚を持つことを目指す。目標2 — 検証の仕</description>
       <category>プログラミング</category>
     </item>
     <item>
@@ -107,7 +143,7 @@
       <link>https://gihyo.jp/article/2026/10/engineer-ai-sounding-board-05</link>
       <guid isPermaLink="false">urn:sha256:f7d83a1ff66a2b3020f42b84fc1f6e86ce21f6a76e3170ae436d02fa3ae3fa56</guid>
       <pubDate>Fri, 27 Nov 2026 04:16:17 +0000</pubDate>
-      <description>90ブックマーク / よくある失敗パターン 実装した機能にバグが見つかったが、処理の流れを理解しておらず、どこから調べればいいか見当がつかなかった コードレビューで「ここの処理はなぜ必要なの？」と聞かれ「AIが生成したコードなので…」としか答えられなかった 仕様変更の工数を聞かれたとき、どこをどれだけ変えればいいか見当もつかず、自分で実装したはずなのにコードを調べ直すことになった これらは、「⁠動いた」という結果だけで思考を止めてしまった典型的な例です。とり</description>
+      <description>91ブックマーク / よくある失敗パターン 実装した機能にバグが見つかったが、処理の流れを理解しておらず、どこから調べればいいか見当がつかなかった コードレビューで「ここの処理はなぜ必要なの？」と聞かれ「AIが生成したコードなので…」としか答えられなかった 仕様変更の工数を聞かれたとき、どこをどれだけ変えればいいか見当もつかず、自分で実装したはずなのにコードを調べ直すことになった これらは、「⁠動いた」という結果だけで思考を止めてしまった典型的な例です。とり</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/037c1ac67ef60b5ae115fdab9dc76ff765b68c0b/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fgihyo.jp%2Fassets%2Fimages%2Farticle%2F2026%2F10%2Fengineer-ai-sounding-board-05%2Fengineer-ai-sounding-board-05.png" />
     </item>
@@ -143,7 +179,7 @@
       <link>https://www.itmedia.co.jp/aiplus/article/2611/26/2000003470/</link>
       <guid isPermaLink="false">urn:sha256:dd16aa4ee4341ecb1f65ade480f8233a46c5608c09e119631f0ecd1d843a6f7d</guid>
       <pubDate>Thu, 26 Nov 2026 10:54:47 +0000</pubDate>
-      <description>56ブックマーク / マークダウンエディタ「Obsidian」の開発チームは11月26日（日本時間）、エージェント向けの「コネクタ」機能を発表した。Obsidianの「Vault」（ファイル保管庫の単位）内の操作方法やWebページからマークダウン形式のテキストを抽出する方法、ファイル形式などをエージェントに指示するスキル集としてオープンソースで公開されている。 このスキル集を使うことで、米OpenAIの「ChatGPT」や「dots」、米Anthropicの</description>
+      <description>57ブックマーク / マークダウンエディタ「Obsidian」の開発チームは11月26日（日本時間）、エージェント向けの「コネクタ」機能を発表した。Obsidianの「Vault」（ファイル保管庫の単位）内の操作方法やWebページからマークダウン形式のテキストを抽出する方法、ファイル形式などをエージェントに指示するスキル集としてオープンソースで公開されている。 このスキル集を使うことで、米OpenAIの「ChatGPT」や「dots」、米Anthropicの</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/c6f49ab8bd91ce141c355b4fae161de2eb78ca93/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.itmedia.co.jp%2Faiplus%2Farticle%2Fogp%2F2611%2F26%2F2000003470%2F10013003%2F2048" />
     </item>
@@ -228,47 +264,11 @@
       <category>プログラミング</category>
     </item>
     <item>
-      <title>適切な時に、適切な場所にいた──RPGの礎を築いた『Wizardry』の生みの親、ロバート・ウッドヘッドが振り返る45年の歳月</title>
-      <link>https://news.denfaminicogamer.jp/interview/261125w</link>
-      <guid isPermaLink="false">urn:sha256:fc671d0d3876f94f77db772bd51054fe8549e62372986c94a7157bb787b314ab</guid>
-      <pubDate>Wed, 25 Nov 2026 14:23:54 +0000</pubDate>
-      <description>219ブックマーク / いま世界で親しまれているロールプレイングゲーム（RPG）は、元を辿れば一本の源流に行き着く。1981年、Apple II向けに初登場した『Wizardry』である。 ©Drecom Co.,Ltd. Wizardry™ is a trademark of Drecom Co.,Ltd.パーティを組み、ダンジョンに足を踏み入れ、モンスターと戦い、アイテムを入手し、キャラクターをレベルアップ──いまでは当たり前となったこれらの遊びは、このW</description>
-      <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/524ba6a98d6fd1c4bfabe0bb166de4da61846722/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fnews.denfaminicogamer.jp%2Fwp-content%2Fuploads%2F2027%2F11%2F2d95e756ea30d2a29f3baf1499aff9fe-1-1024x576.png" />
-    </item>
-    <item>
-      <title>C言語が危険なのではない。コンピュータが危険なのだ - keroxpのScrapbox</title>
-      <link>https://scrapbox.io/keroxp/C%E8%A8%80%E8%AA%9E%E3%81%8C%E5%8D%B1%E9%99%BA%E3%81%AA%E3%81%AE%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%84%E3%80%82%E3%82%B3%E3%83%B3%E3%83%94%E3%83%A5%E3%83%BC%E3%82%BF%E3%81%8C%E5%8D%B1%E9%99%BA%E3%81%AA%E3%81%AE%E3%81%A0</link>
-      <guid isPermaLink="false">urn:sha256:590a9f9c4f3eeb15fe04eb3f08f45467d5817f729ba023a0f5df4f59bd4b80f1</guid>
-      <pubDate>Wed, 25 Nov 2026 14:23:54 +0000</pubDate>
-      <description>123ブックマーク / PHP、Nginx、Ruby、Node.jsなど、あらゆる場所でCriticalな脆弱性の報告が止まらない そしてその多くが、C言語に起因する、『メモリ破壊』系のバグである 「もうCとか使わなきゃいいのに」と、多くのプログラマがため息交じりに呆れている だが待ってほしい。それは思考停止ではないのか C＝悪と刷り込まれすぎて、本質を知らずにいないか なぜCが危険なのか、なぜメモリ破壊が起きるのか、なぜメモリが破壊されるとRCEが起きるのか</description>
-      <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/c0a46f9f2a71b85afeef315d527e28f69a31a62d/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fscrapbox.io%2Ffiles%2F6b05728a87cd2a4723eb3163.png%3Ftype%3Dthumbnail" />
-    </item>
-    <item>
-      <title>Deploying agents safely in your enterprise | Google Cloud Blog</title>
-      <link>https://cloud.google.com/blog/products/identity-security/deploying-agents-safely-in-your-enterprise</link>
-      <guid isPermaLink="false">urn:sha256:bbe6960ce28561b7339c5f7ee083f8381bad68cb02e75b21bdba6f7ecb6d3be9</guid>
-      <pubDate>Wed, 25 Nov 2026 14:23:54 +0000</pubDate>
-      <description>11ブックマーク / Built for trust and control: Powering the next wave of AI agents across Google Workspace and Google Cloud For over 20 years, we have protected 4 billion users and 13 million organizations in Workspace, and critical enter</description>
-      <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/fab7420440433b238c3c1387f7746e30a43a828f/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fstorage.googleapis.com%2Fgweb-cloudblog-publish%2Fimages%2FSecurity__Identity.max-2500x2500.jpg" />
-    </item>
-    <item>
-      <title>「PHP 8.6」が正式リリース、関数型っぽく書ける「Partial Function Application」などを導入／経過時間を表す「Duration」クラスや「clamp()」関数も。2030年末までサポート</title>
-      <link>https://forest.watch.impress.co.jp/docs/news/2158479.html</link>
-      <guid isPermaLink="false">urn:sha256:58dfe5bcdd22e63b4cd89526e45506c4ad30b6aa59bd7da6fdb45f0ad6db4d2d</guid>
-      <pubDate>Wed, 25 Nov 2026 14:23:54 +0000</pubDate>
-      <description>16ブックマーク</description>
-      <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/28dca863a6f888d135b18b158a1b8dce79f9671b/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fforest.watch.impress.co.jp%2Fimg%2Fwf%2Flist%2F2158%2F479%2Fphp.jpg" />
-    </item>
-    <item>
       <title>生成AIは知的労働能力を「ドーピング」することはできるが、「定着」させることはできない - 渋谷駅前で働くデータサイエンティストのブログ</title>
       <link>https://tjo.hatenablog.com/entry/2026/11/28/185602</link>
       <guid isPermaLink="false">urn:sha256:69be00cc5efa67812d866c013e2d4e3262ebb068fb15c3ab7cd4b6e577310846</guid>
       <pubDate>Sat, 28 Nov 2026 16:53:40 +0000</pubDate>
-      <description>194ブックマーク / 先日のことですが、以下のNature Human Behavior掲載論文がSNSで話題になっているのを見かけました。 最初に見た時はそれほど反応が伸びていなかったんですが、後日メディアで取り上げられたことで再度バズっていたのでした。 既に様々な媒体で解説記事が出ているので何番煎じになるかもはや分からない有様ですが、自分向けの備忘録も兼ねてこのブログでも論文レビュー記事としてまとめておこうと思います。 課題意識：生成AIは真に知的労働能</description>
+      <description>199ブックマーク / 先日のことですが、以下のNature Human Behavior掲載論文がSNSで話題になっているのを見かけました。 最初に見た時はそれほど反応が伸びていなかったんですが、後日メディアで取り上げられたことで再度バズっていたのでした。 既に様々な媒体で解説記事が出ているので何番煎じになるかもはや分からない有様ですが、自分向けの備忘録も兼ねてこのブログでも論文レビュー記事としてまとめておこうと思います。 課題意識：生成AIは真に知的労働能</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/404117a4d4cab3d4df80f5ec7ed9afbd40605ae7/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F7657ea3e21ddea0f40db1b209f2c470a74ecf1c5%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252FT%252FTJO%252F20261128%252F20261128174208.png" />
     </item>
@@ -277,7 +277,7 @@
       <link>https://kei-1010.hatenablog.com/entry/2026/11/27/133416</link>
       <guid isPermaLink="false">urn:sha256:df30f9234cbb7cb2d969c6e5b74b9e947f63df836d7da0dd8383af3a6cb470ba</guid>
       <pubDate>Sat, 28 Nov 2026 07:50:52 +0000</pubDate>
-      <description>848ブックマーク / 最近のAI関連のニュースでは、人間離れした成果が次々に出ている。 167年間どの天才数学者も解けなかったリーマン予想をAnthropicのClaudeが約1,700万行のコードで形式証明したかと思えば、OpenAIのGPT-6.2 Astraは200年以上も作者不明だった1808年のスケッチブックの描き手をたった22分で突き止めた。さらに新興企業のArchitect Labsは、AIに非ノイマン型の新しいCPU「Frostbite」を回</description>
+      <description>851ブックマーク / 最近のAI関連のニュースでは、人間離れした成果が次々に出ている。 167年間どの天才数学者も解けなかったリーマン予想をAnthropicのClaudeが約1,700万行のコードで形式証明したかと思えば、OpenAIのGPT-6.2 Astraは200年以上も作者不明だった1808年のスケッチブックの描き手をたった22分で突き止めた。さらに新興企業のArchitect Labsは、AIに非ノイマン型の新しいCPU「Frostbite」を回</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/14c4a5e7513af95c16f85c1013610863d642d3e3/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2Ff58b76cc2a008d78bda974776cc83376c40109bb%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fk%252Fkei_1010%252F20261127%252F20261127115716.png" />
     </item>
@@ -286,7 +286,7 @@
       <link>https://piyolog.hatenadiary.jp/entry/2026/11/28/110735</link>
       <guid isPermaLink="false">urn:sha256:7f99f9eab3ff17da2d5898de2b541c787a3a820f15f56d0161f035e83ebde7dd</guid>
       <pubDate>Sat, 28 Nov 2026 07:50:52 +0000</pubDate>
-      <description>63ブックマーク / 2026年11月27日、GMOペパボは「ロリポップ！レンタルサーバー」などで第三者による不正アクセスが確認され、顧客情報が漏えいしたことが判明したと公表しました。ここでは関連する情報をまとめます。 データ分析基盤を経由した顧客情報の持ち出し GMOペパボは原因について、サービス利用者のWebサイトではなく自社の内部システムへの不正アクセスだとしている(出典: 2)。 攻撃と対処の流れは次のとおり(出典: 1, 2)。 第三者が内部システ</description>
+      <description>64ブックマーク / 2026年11月27日、GMOペパボは「ロリポップ！レンタルサーバー」などで第三者による不正アクセスが確認され、顧客情報が漏えいしたことが判明したと公表しました。ここでは関連する情報をまとめます。 データ分析基盤を経由した顧客情報の持ち出し GMOペパボは原因について、サービス利用者のWebサイトではなく自社の内部システムへの不正アクセスだとしている(出典: 2)。 攻撃と対処の流れは次のとおり(出典: 1, 2)。 第三者が内部システ</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/ed460f27b4d292bc0684ca7db1989118bcc03849/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fogimage.blog.st-hatena.com%2F10257846132616586766%2F14729835035345170454%2F1795831897" />
     </item>
