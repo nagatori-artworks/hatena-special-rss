@@ -1,17 +1,17 @@
 {
   "ai": {
     "items": 33,
-    "last_success_jst": "2026-12-05",
+    "last_success_jst": "2026-12-06",
     "ok": true
   },
   "it": {
-    "items": 33,
-    "last_success_jst": "2026-12-05",
+    "items": 32,
+    "last_success_jst": "2026-12-06",
     "ok": true
   },
   "programming": {
     "items": 33,
-    "last_success_jst": "2026-12-05",
+    "last_success_jst": "2026-12-06",
     "ok": true
   }
 }
