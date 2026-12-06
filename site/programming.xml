@@ -7,20 +7,29 @@
     <language>ja</language>
     <generator>PersonalHatenaRSS</generator>
     <item>
+      <title>AnthropicとOpenAIが未公開のAIモデルで「既存の暗号技術の弱点」を発見したと共同声明、耐量子暗号への移行を2027年前半に前倒し</title>
+      <link>https://gigazine.net/news/20261206-anthropic-openai-statement-on-cryptography/</link>
+      <guid isPermaLink="false">urn:sha256:a87b77c492d7eed8bf54565e5b77174dba09b0a2696f2939c7fe2a3f40832ad9</guid>
+      <pubDate>Sun, 06 Dec 2026 03:15:42 +0000</pubDate>
+      <description>21ブックマーク / AnthropicとOpenAIが2026年12月5日に共同声明を発表し、未公開のAIモデルのテストを通じて、インターネットの安全性を支える暗号技術の一部に弱点を発見したことを明らかにしました。両社は自社システムの耐量子暗号(ポスト量子暗号、PQC)への移行完了時期を2027年前半に前倒しするとともに、AIモデルによる暗号技術への攻撃を防ぐための安全対策を強化しています。 Joint statement from Anthropic a</description>
+      <category>プログラミング</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/9354041c08dbb9d1ec80c0bfd4de7b3a24ee252a/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fi.gzn.jp%2Fimg%2F2026%2F12%2F06%2Fanthropic-openai-statement-on-cryptography%2F00_m.png" />
+    </item>
+    <item>
       <title>GitHub - openai/mcpfs: MCP Filesystem Tools</title>
       <link>https://github.com/openai/mcpfs</link>
       <guid isPermaLink="false">urn:sha256:31a5d4a34c0336ace536f7d313f82368abbf09f1079bd94e59c06fa3648ed2dc</guid>
       <pubDate>Sat, 05 Dec 2026 13:21:40 +0000</pubDate>
-      <description>26ブックマーク / Expose one or more MCP servers as a read-only filesystem. Mount it locally with Linux FUSE or serve it to a Linux guest over vhost-user virtio-fs. Open resource and skill files with normal Unix tools. Run each mounted to</description>
+      <description>30ブックマーク / Expose one or more MCP servers as a read-only filesystem. Mount it locally with Linux FUSE or serve it to a Linux guest over vhost-user virtio-fs. Open resource and skill files with normal Unix tools. Run each mounted to</description>
       <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/3feef9409e36e5d81bb318d1fb1091a7638fd08c/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fopengraph.githubassets.com%2Fd798c6b60a757da58da37206ddba8301a529f87efdbf2f4fd08cb2659e86f590%2Fopenai%2Fmcpfs" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/ac6912af81e3d06d975007776299cb47e4bf9fee/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fopengraph.githubassets.com%2F28f588f1f527fb50b73c2f65ffef4a26f7b99950f0e1a8013fef52194c1a95a0%2Fopenai%2Fmcpfs" />
     </item>
     <item>
       <title>AnthropicやOpenAIなど米テック大手、耐量子暗号への移行急ぐよう共同声明 AIによる「発見」が背景 | テクノエッジ TechnoEdge</title>
       <link>https://www.techno-edge.net/article/2026/12/04/5896.html</link>
       <guid isPermaLink="false">urn:sha256:092839f22692bc74509be0421a4a5f1cbbcd9befc500a0165619447e1ec1cce3</guid>
       <pubDate>Sat, 05 Dec 2026 13:21:40 +0000</pubDate>
-      <description>15ブックマーク / AnthropicやOpenAIなど米テック大手が、耐量子暗号への早期移行を呼びかける共同声明を出しました。米政府はAI企業から暗号の安全性に関わる発見の開示を受けており、即時の脅威ではないとしつつ移行の加速を求めています。</description>
+      <description>17ブックマーク / AnthropicやOpenAIなど米テック大手が、耐量子暗号への早期移行を呼びかける共同声明を出しました。米政府はAI企業から暗号の安全性に関わる発見の開示を受けており、即時の脅威ではないとしつつ移行の加速を求めています。</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/10edb8ad2dba31a4ea35d5c7553512ef800340d0/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.techno-edge.net%2Fimgs%2Fogp_f%2F36332.png" />
     </item>
@@ -56,7 +65,7 @@
       <link>https://automaton-media.com/articles/newsjp/20261204-482805/</link>
       <guid isPermaLink="false">urn:sha256:c4a73bc04a8509a2e666d1ef4c574b8815b82ac7dd4ed5eb99ac2db2c7ed8839</guid>
       <pubDate>Fri, 04 Dec 2026 19:04:18 +0000</pubDate>
-      <description>28ブックマーク / ';target.appendChild(exp);var opened=false;function openAd(){if(opened)return;opened=true;trig.classList.add('is-gone');exp.classList.add('is-open');var cs=document.getElementById('tspHCursorStyle');if(cs&amp;&amp;cs.parentNode)</description>
+      <description>29ブックマーク / ';target.appendChild(exp);var opened=false;function openAd(){if(opened)return;opened=true;trig.classList.add('is-gone');exp.classList.add('is-open');var cs=document.getElementById('tspHCursorStyle');if(cs&amp;&amp;cs.parentNode)</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/9b12961923b5e1a1afa37a428bef00df2ddc264e/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fautomaton-media.com%2Fwp-content%2Fuploads%2F2026%2F12%2F20261204-482805-header.jpg" />
     </item>
@@ -74,7 +83,7 @@
       <link>https://www.techno-edge.net/article/2026/12/04/5897.html</link>
       <guid isPermaLink="false">urn:sha256:eacb1f553514557355afdc5c0816e10f33def9133f79efd43c67db5243b4c557</guid>
       <pubDate>Fri, 04 Dec 2026 09:41:23 +0000</pubDate>
-      <description>315ブックマーク / AnthropicでClaude Codeの開発に携わるAddy Osmani氏が、「Your Ambition is your Agent's Bottleneck」（あなたの野心がエージェントのボトルネックだ）と題した長文の論考をXで公開しました。投稿は日本時間2026年12月2日16時19分。12月4日8時半時点で表示回数は約334万回に達しています。 論考の主張は2つあります。AIエージェントに任せる仕事の大きさは、人間の側が小</description>
+      <description>316ブックマーク / AnthropicでClaude Codeの開発に携わるAddy Osmani氏が、「Your Ambition is your Agent's Bottleneck」（あなたの野心がエージェントのボトルネックだ）と題した長文の論考をXで公開しました。投稿は日本時間2026年12月2日16時19分。12月4日8時半時点で表示回数は約334万回に達しています。 論考の主張は2つあります。AIエージェントに任せる仕事の大きさは、人間の側が小</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/413cf84dd3b17482bdb7be3695d7f9d815856438/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.techno-edge.net%2Fimgs%2Fogp_f%2F36338.png" />
     </item>
@@ -83,7 +92,7 @@
       <link>https://www.superlogical.com/rex</link>
       <guid isPermaLink="false">urn:sha256:1a244b7bb7540ab410703778c64d9e84fa56ff184a1f36b9e3236db8d0faf95c</guid>
       <pubDate>Fri, 04 Dec 2026 09:41:23 +0000</pubDate>
-      <description>70ブックマーク / Rex is a new terminal built for seamless connectivity between devices, flexibility in your workflow, and speed. Use it to manage and orchestrate complex processes and agent workflows across any device. Programs can resto</description>
+      <description>71ブックマーク / Rex is a new terminal built for seamless connectivity between devices, flexibility in your workflow, and speed. Use it to manage and orchestrate complex processes and agent workflows across any device. Programs can resto</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/b8ac6cfee57d8925f44671c70b19d75b9981e475/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.superlogical.com%2Frex%2Fog.jpg" />
     </item>
@@ -136,7 +145,7 @@
       <link>https://wirelesswire.jp/2026/12/95023/</link>
       <guid isPermaLink="false">urn:sha256:0cf2045459d0724e1fbda7922684467789675e2b6588e4c5bfd64e5051e50204</guid>
       <pubDate>Wed, 02 Dec 2026 16:07:50 +0000</pubDate>
-      <description>341ブックマーク / コンピュータを買ったら、まず何をするか。 必要なアプリケーションをインストールする。 考えてみれば、筆者がコンピュータを使い始めてから何十年もの間、この行為はほとんど変わっていない。フロッピーディスクがCD-ROMになり、DVDになり、インターネットからのダウンロードになり、やがてApp Storeになった。 しかし、誰かがあらかじめ書いたプログラムを入手して実行するという、コンピュータの基本的な使い方は変わっていないのである。 ところ</description>
+      <description>342ブックマーク / コンピュータを買ったら、まず何をするか。 必要なアプリケーションをインストールする。 考えてみれば、筆者がコンピュータを使い始めてから何十年もの間、この行為はほとんど変わっていない。フロッピーディスクがCD-ROMになり、DVDになり、インターネットからのダウンロードになり、やがてApp Storeになった。 しかし、誰かがあらかじめ書いたプログラムを入手して実行するという、コンピュータの基本的な使い方は変わっていないのである。 ところ</description>
       <category>プログラミング</category>
     </item>
     <item>
@@ -257,30 +266,22 @@
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/da170039ec92babe445095b8da5af4c7b00e688b/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fopengraph.githubassets.com%2F28a4e13e7f59808f62e5eeec6614eb9fb7b028161ffccc2b13636aea196badf8%2Ftsuyoshi-otake%2Fdisk-manage" />
     </item>
     <item>
-      <title>A Better UTF-8 Automaton | orlp.net</title>
-      <link>https://orlp.net/blog/utf8-dfa/</link>
-      <guid isPermaLink="false">urn:sha256:214e1589d5d4dddbe783669e2ce11fe8bbe78b945fed495ac597c5b6aeb94910</guid>
-      <pubDate>Tue, 01 Dec 2026 19:18:14 +0000</pubDate>
-      <description>44ブックマーク / Without wasting your time, here it is: Any edge not shown goes to an error state. If you can start in ACC, follow the edges for each byte in your input and end up back in ACC, your string is valid UTF-8. Some C code impl</description>
+      <title>AIが進化する速さで、顧客の仕事を変えられるエンジニアになる - 株式会社ヘンリー エンジニアブログ</title>
+      <link>https://dev.henry.jp/entry/2026/12/04/232918</link>
+      <guid isPermaLink="false">urn:sha256:75d1a0b4992b5f103c5e14b92f62b90ae858301d23123a23cd0dc0a39bca8f86</guid>
+      <pubDate>Sun, 06 Dec 2026 03:15:42 +0000</pubDate>
+      <description>22ブックマーク / このブログ記事は 株式会社ヘンリー - Qiita Advent Calendar 2026 - Qiita の12月4日の記事です。 前日は id:eller の 公益テクノロジスト (PIT) という生き方 - Kengo's blog という記事でした。この記事で語りたいことにも通じる内容だと思いますので、ぜひご覧ください！ qiita.com blog.kengo-toda.jp さて、今日は、ヘンリーという会社（やそれに似た性</description>
       <category>プログラミング</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/763558673b56347a5105ff737f1613bf9d90ed52/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fogimage.blog.st-hatena.com%2F4207112889953777012%2F14729835035348616624%2F1796394559" />
     </item>
     <item>
       <title>ソフトウェアエンジニアの通常業務がサブロク協定の枠外、無制限残業の対象に！？</title>
       <link>https://miyakawataku.hatenablog.com/entry/20261205/1796479829</link>
       <guid isPermaLink="false">urn:sha256:010ec80c5ca70039305738f8fcd42b6def09e9e489b882ee3a309adc6f00c5b2</guid>
       <pubDate>Sat, 05 Dec 2026 21:54:34 +0000</pubDate>
-      <description>29ブックマーク / サイバー攻撃を口実として、国家サイバー統括室がムチャクチャな方針を検討している。ソフトウェアの設計、開発、運用、管理にかかわる労働者の通常業務について、会社が無制限に時間外労働を命じられるようになるかもしれない。 企業のサイバー対応業務、残業上限規制の例外に 政府が指針検討（日経新聞2026年12月5日） 記事によると政府は、「攻撃の調査・分析や脆弱性対策といった業務」を、労働基準法33条が言う「臨時の必要がある場合」に含めようとしてい</description>
+      <description>64ブックマーク / サイバー攻撃を口実として、国家サイバー統括室がムチャクチャな方針を検討している。ソフトウェアの設計、開発、運用、管理にかかわる労働者の通常業務について、会社が無制限に残業を命じられるようになるかもしれない。 企業のサイバー対応業務、残業上限規制の例外に 政府が指針検討（日経新聞、2026年12月5日Web版、12月6日朝刊） 記事によると政府は、「攻撃の調査・分析や脆弱性対策といった業務」を、労働基準法33条が言う「臨時の必要がある場合</description>
       <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/16b06c8abf8b6377f59aefc75558203705ea7c14/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fogimage.blog.st-hatena.com%2F6435988827676299513%2F14729835035349234292%2F1796479829" />
-    </item>
-    <item>
-      <title>yomiyasuをAgent Builderでエージェント化して、文章を整えるスキルを社内に広めてみた - NTT docomo Business Engineers' Blog</title>
-      <link>https://engineers.ntt.com/entry/202611-advent-calendar-2026-day4/entry</link>
-      <guid isPermaLink="false">urn:sha256:7de29705940ba32bf741297e7a1de424859aa1864418533404c34ebff8d97c41</guid>
-      <pubDate>Sat, 05 Dec 2026 13:21:40 +0000</pubDate>
-      <description>36ブックマーク / この記事は、NTT docomo Business Advent Calendar 2026 4日目の記事です。 生成AIを使って文章を書く機会が、ソフトウェアエンジニアに限らず増えています。 この記事では、小ネタですが、日本語の文章を整えるAgent Skill「yomiyasu」をMicrosoft 365 Copilotのエージェントにして、社内に紹介した取り組みについてご紹介したいと思います。 はじめに AIが生成した日本語を整</description>
-      <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/ed3f949c11e2a582ce3408f767f28c6088681024/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F426a14c578857a91c9f691ad6dabb3b8cb96d209%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn.blog.st-hatena.com%252Ffiles%252F26006613764871753%252F14729835035346754460" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/3c7bb663499cc3a44a718e72488732b228793d73/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fogimage.blog.st-hatena.com%2F6435988827676299513%2F14729835035349234292%2F1796516500" />
     </item>
     <item>
       <title>DOM Clobbering と UGC の Markdown - id:onk のはてなブログ</title>
@@ -292,13 +293,13 @@
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/041b7413b056a502628de4a47af99fa760750480/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fogimage.blog.st-hatena.com%2F17391345971631172524%2F14729835035348650598%2F1796447702" />
     </item>
     <item>
-      <title>Perplexityへの自律型AIエージェントによる攻撃についてまとめてみた - piyolog</title>
-      <link>https://piyolog.hatenadiary.jp/entry/2026/12/05/032943</link>
-      <guid isPermaLink="false">urn:sha256:bc73be72f4bfa77057ffbde82f3308d9ee1cd3fbecf487ad7bcf3dea2d997310</guid>
+      <title>yomiyasuをAgent Builderでエージェント化して、文章を整えるスキルを社内に広めてみた - NTT docomo Business Engineers' Blog</title>
+      <link>https://engineers.ntt.com/entry/202611-advent-calendar-2026-day4/entry</link>
+      <guid isPermaLink="false">urn:sha256:7de29705940ba32bf741297e7a1de424859aa1864418533404c34ebff8d97c41</guid>
       <pubDate>Sat, 05 Dec 2026 13:21:40 +0000</pubDate>
-      <description>48ブックマーク / 2026年12月2日、Perplexityは自律型AIエージェントによる同社基盤への探索を検知して封じ込め、攻撃者のサーバーで他の企業を標的にした作戦も見つかったと公表しました。ここでは関連する情報をまとめます。 新規アカウントによる探索をログで検知 2026年10月下旬から11月上旬にかけ、攻撃者が自律型のLLMエージェントでPerplexityの基盤を探索し、クラウドとAIサービスの認証情報の入手を試みた。探索は約2週間続いたが、攻</description>
+      <description>40ブックマーク / この記事は、NTT docomo Business Advent Calendar 2026 4日目の記事です。 生成AIを使って文章を書く機会が、ソフトウェアエンジニアに限らず増えています。 この記事では、小ネタですが、日本語の文章を整えるAgent Skill「yomiyasu」をMicrosoft 365 Copilotのエージェントにして、社内に紹介した取り組みについてご紹介したいと思います。 はじめに AIが生成した日本語を整</description>
       <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/bfbc2b961a821276de0896522dd499482e7c9c59/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fogimage.blog.st-hatena.com%2F10257846132616586766%2F14729835035348656758%2F1796408983" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/ed3f949c11e2a582ce3408f767f28c6088681024/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F426a14c578857a91c9f691ad6dabb3b8cb96d209%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn.blog.st-hatena.com%252Ffiles%252F26006613764871753%252F14729835035346754460" />
     </item>
   </channel>
 </rss>
