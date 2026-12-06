@@ -7,29 +7,56 @@
     <language>ja</language>
     <generator>PersonalHatenaRSS</generator>
     <item>
+      <title>Steamの売上はどう受け取る? 銀行で「入金のたびに書類が要る」と言われたので、Wiseの法人アカウントにした話</title>
+      <link>https://www.yotsubagames.com/ja/blog/steam-payout-wise-business</link>
+      <guid isPermaLink="false">urn:sha256:834d528c56d4ed38e5d7ca46c876b62b17c49b25d683e5301fe9c1cd85047a2d</guid>
+      <pubDate>Sun, 06 Dec 2026 21:54:01 +0000</pubDate>
+      <description>69ブックマーク / つまり日本の銀行口座を登録すると、毎月、海外送金でドルが届くことになります。 この記事は、Wise(ワイズ)の法人アカウントで受け取ることに決めて、Steam に口座を登録し終えるまでの記録です。先に正直に書いておくと、まだ1円も受け取っていません(作品を発売していないので)。「受け取れました」という報告ではなく、「受け取る準備をここまで整えました、途中でこれだけつまずきました」という話です。 先にまとめ:やることは5つ急いでいる人向け</description>
+      <category>プログラミング</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/703facdf1780f24a83027139d612ae2b220ae56a/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fstorage.googleapis.com%2Fyotsuba-games-static%2Fblog-content%2Fposts%2F2026%2F11%2Fsteam-payout-wise-business%2Fthumbnail.png" />
+    </item>
+    <item>
+      <title>AIエージェントに大型機能を任せて、初回実装でチェックリスト一致率97.6%を出した開発プロセス</title>
+      <link>https://zenn.dev/hukusuke/articles/8ad9b1a07c64a9</link>
+      <guid isPermaLink="false">urn:sha256:004bea035768a685d61f1e479d68626a2cf65315578157c91d2d2adf6ee45e4f</guid>
+      <pubDate>Sun, 06 Dec 2026 21:54:01 +0000</pubDate>
+      <description>17ブックマーク / はじめに 私が担当する Web SaaS プロダクトでは、チーム全体ですべての開発を AI コーディングエージェントで行っている。 その中で、複数の子 Issue からなる中〜大規模な機能開発（Epic）を安定して任せるための開発プロセスを整備し、実際の開発で運用した。 設計と動作確認チェックリストの作成を Gemini 4 Neon（以下、Neon）、実装・独立レビュー・テストを Claude（Claude Opus 5.5 / Cl</description>
+      <category>プログラミング</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/84a77b9560e9c2c9b45f6d23692a8226a96657bd/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--J80Z_XpL--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3AAI%2525E3%252582%2525A8%2525E3%252583%2525BC%2525E3%252582%2525B8%2525E3%252582%2525A7%2525E3%252583%2525B3%2525E3%252583%252588%2525E3%252581%2525AB%2525E5%2525A4%2525A7%2525E5%25259E%25258B%2525E6%2525A9%25259F%2525E8%252583%2525BD%2525E3%252582%252592%2525E4%2525BB%2525BB%2525E3%252581%25259B%2525E3%252581%2525A6%2525E3%252580%252581%2525E5%252588%25259D%2525E5%25259B%25259E%2525E5%2525AE%25259F%2525E8%2525A3%252585%2525E3%252581%2525A7%2525E3%252583%252581%2525E3%252582%2525A7%2525E3%252583%252583%2525E3%252582%2525AF%2525E3%252583%2525AA%2525E3%252582%2525B9%2525E3%252583%252588%2525E4%2525B8%252580%2525E8%252587%2525B4%2525E7%25258E%25258797.6%252525%2525E3%252582%252592%2525E5%252587%2525BA%2525E3%252581%252597%2525E3%252581%25259F%2525E9%252596%25258B%2525E7%252599%2525BA%2525E3%252583%252597%2525E3%252583%2525AD%2525E3%252582%2525BB%2525E3%252582%2525B9%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_37%3Ashohei%252Cx_203%252Cy_121%2Fg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzNjYjJkYzM4ZjIuanBlZw%3D%3D%252Cr_max%252Cw_90%252Cx_87%252Cy_95%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
+    </item>
+    <item>
       <title>#28 Rex</title>
       <link>https://blog.lai.so/2026-12-05/</link>
       <guid isPermaLink="false">urn:sha256:e3cbfa9bff5cc76d3d36faa1f2de002acbda8e90998345cdcdd94522071b9b28</guid>
       <pubDate>Sun, 06 Dec 2026 03:15:42 +0000</pubDate>
-      <description>48ブックマーク / 前回のOrca Botsの記事で少し触れた、Ghostty 作者の Mitchell Hashimoto らの新会社 Superlogical が出した端末・マルチプレクサー Rex が、パブリックテストを経て誰でも試せるようになりました。ただし現在 Mac と iOS のアプリのみで、Windows や Linux、Android のクライアントアプリはまだアルファ版でDiscordから申し込みが必要です。 ただ、筆者は Rex の本</description>
+      <description>49ブックマーク / 前回のOrca Botsの記事で少し触れた、Ghostty 作者の Mitchell Hashimoto らの新会社 Superlogical が出した端末・マルチプレクサー Rex が、パブリックテストを経て誰でも試せるようになりました。ただし現在 Mac と iOS のアプリのみで、Windows や Linux、Android のクライアントアプリはまだアルファ版でDiscordから申し込みが必要です。 と言っても、筆者は Rex</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/25e8c18cf59c6d0da08d4bbedd4ae85f66858102/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fstorage.ghost.io%2Fc%2F56%2Ffe%2F56fe3d7d-496d-4589-b45d-1a480143aeda%2Fcontent%2Fimages%2Fsize%2Fw1200%2F2026%2F12%2Frex-og.jpg" />
+    </item>
+    <item>
+      <title>PRレビューのダブルミートプロキシ問題</title>
+      <link>https://zenn.dev/karamage/articles/9448158b5e898f</link>
+      <guid isPermaLink="false">urn:sha256:267bc2cc977f76d097f694d28fd24b45fb7b8c6aa740da361eafa873caf457ac</guid>
+      <pubDate>Sat, 05 Dec 2026 21:54:34 +0000</pubDate>
+      <description>86ブックマーク / ワイ氏のとある１日 10時、ワイがチケットをClaude Codeへ投げ、出てきた差分をざっと眺めて「ま、だいじょうでしょ」とPRを立てる 13時、レビュワーが通知を見てため息をつき、差分を別のAIへ食わせ返ってきた指摘文を整えてGitHubのPRのコメント欄に貼る 15時、ワイが「ご指摘ありがとうございます、直します」と返し、その指摘をClaude Codeへコピペして修正してプッシュ 16時、レビュワーが再びAIに「指摘した点は直っ</description>
+      <category>プログラミング</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/82978ddc41d890c3a9cde3a5ea39f09a78436c70/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--JxQGEBm_--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3APR%2525E3%252583%2525AC%2525E3%252583%252593%2525E3%252583%2525A5%2525E3%252583%2525BC%2525E3%252581%2525AE%2525E3%252583%252580%2525E3%252583%252596%2525E3%252583%2525AB%2525E3%252583%25259F%2525E3%252583%2525BC%2525E3%252583%252588%2525E3%252583%252597%2525E3%252583%2525AD%2525E3%252582%2525AD%2525E3%252582%2525B7%2525E5%252595%25258F%2525E9%2525A1%25258C%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_37%3Akaramage%252Cx_203%252Cy_121%2Fg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzc0NTAwMmJiMzQuanBlZw%3D%3D%252Cr_max%252Cw_90%252Cx_87%252Cy_95%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
     </item>
     <item>
       <title>GitHub - openai/mcpfs: MCP Filesystem Tools</title>
       <link>https://github.com/openai/mcpfs</link>
       <guid isPermaLink="false">urn:sha256:31a5d4a34c0336ace536f7d313f82368abbf09f1079bd94e59c06fa3648ed2dc</guid>
       <pubDate>Sat, 05 Dec 2026 13:21:40 +0000</pubDate>
-      <description>31ブックマーク / Expose one or more MCP servers as a read-only filesystem. Mount it locally with Linux FUSE or serve it to a Linux guest over vhost-user virtio-fs. Open resource and skill files with normal Unix tools. Run each mounted to</description>
+      <description>32ブックマーク / Expose one or more MCP servers as a read-only filesystem. Mount it locally with Linux FUSE or serve it to a Linux guest over vhost-user virtio-fs. Open resource and skill files with normal Unix tools. Run each mounted to</description>
       <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/ac6912af81e3d06d975007776299cb47e4bf9fee/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fopengraph.githubassets.com%2F28f588f1f527fb50b73c2f65ffef4a26f7b99950f0e1a8013fef52194c1a95a0%2Fopenai%2Fmcpfs" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/44c2ef92a1c324bcf96509d7744dc34bae77e5d6/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fopengraph.githubassets.com%2F36a788506576e409155d292192039062f83d3b3cba13f0926a2f46a288709cd3%2Fopenai%2Fmcpfs" />
     </item>
     <item>
       <title>AnthropicやOpenAIなど米テック大手、耐量子暗号への移行急ぐよう共同声明 AIによる「発見」が背景 | テクノエッジ TechnoEdge</title>
       <link>https://www.techno-edge.net/article/2026/12/04/5896.html</link>
       <guid isPermaLink="false">urn:sha256:092839f22692bc74509be0421a4a5f1cbbcd9befc500a0165619447e1ec1cce3</guid>
       <pubDate>Sat, 05 Dec 2026 13:21:40 +0000</pubDate>
-      <description>17ブックマーク / AnthropicやOpenAIなど米テック大手が、耐量子暗号への早期移行を呼びかける共同声明を出しました。米政府はAI企業から暗号の安全性に関わる発見の開示を受けており、即時の脅威ではないとしつつ移行の加速を求めています。</description>
+      <description>18ブックマーク / AnthropicやOpenAIなど米テック大手が、耐量子暗号への早期移行を呼びかける共同声明を出しました。米政府はAI企業から暗号の安全性に関わる発見の開示を受けており、即時の脅威ではないとしつつ移行の加速を求めています。</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/10edb8ad2dba31a4ea35d5c7553512ef800340d0/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.techno-edge.net%2Fimgs%2Fogp_f%2F36332.png" />
     </item>
@@ -56,7 +83,7 @@
       <link>https://www.itmedia.co.jp/news/article/2612/04/2000003745/</link>
       <guid isPermaLink="false">urn:sha256:a90661ca5ba03ee4496b0576726b7ba2d6c9d6cb3b0574d25c1eb47a566257a9</guid>
       <pubDate>Sat, 05 Dec 2026 02:27:19 +0000</pubDate>
-      <description>19ブックマーク / ZOZOは12月4日、ZOZOTOWNの開発環境のデータベースで保存していた取引先や従業員の情報が漏えいした、もしくはその可能性があると発表した。同社は11月27日、最大594万人分の注文情報が漏えいした可能性を発表しており、その後の調査で追加の流出が判明した。 新たに漏えいした情報は、取引先の会社名もしくは屋号、住所、電話番号、ファクス番号など3324社分。このうち1506社は、金融機関コードや口座番号、口座名義といったZOZOからの</description>
+      <description>20ブックマーク / ZOZOは12月4日、ZOZOTOWNの開発環境のデータベースで保存していた取引先や従業員の情報が漏えいした、もしくはその可能性があると発表した。同社は11月27日、最大594万人分の注文情報が漏えいした可能性を発表しており、その後の調査で追加の流出が判明した。 新たに漏えいした情報は、取引先の会社名もしくは屋号、住所、電話番号、ファクス番号など3324社分。このうち1506社は、金融機関コードや口座番号、口座名義といったZOZOからの</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/347776eb6165f4d281a401f3dfe24d5d920839f2/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.itmedia.co.jp%2Fnews%2Farticle%2Fogp%2F2612%2F04%2F2000003745%2F10013844%2F2048" />
     </item>
@@ -83,7 +110,7 @@
       <link>https://www.techno-edge.net/article/2026/12/04/5897.html</link>
       <guid isPermaLink="false">urn:sha256:eacb1f553514557355afdc5c0816e10f33def9133f79efd43c67db5243b4c557</guid>
       <pubDate>Fri, 04 Dec 2026 09:41:23 +0000</pubDate>
-      <description>315ブックマーク / AnthropicでClaude Codeの開発に携わるAddy Osmani氏が、「Your Ambition is your Agent's Bottleneck」（あなたの野心がエージェントのボトルネックだ）と題した長文の論考をXで公開しました。投稿は日本時間2026年12月2日16時19分。12月4日8時半時点で表示回数は約334万回に達しています。 論考の主張は2つあります。AIエージェントに任せる仕事の大きさは、人間の側が小</description>
+      <description>316ブックマーク / AnthropicでClaude Codeの開発に携わるAddy Osmani氏が、「Your Ambition is your Agent's Bottleneck」（あなたの野心がエージェントのボトルネックだ）と題した長文の論考をXで公開しました。投稿は日本時間2026年12月2日16時19分。12月4日8時半時点で表示回数は約334万回に達しています。 論考の主張は2つあります。AIエージェントに任せる仕事の大きさは、人間の側が小</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/413cf84dd3b17482bdb7be3695d7f9d815856438/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.techno-edge.net%2Fimgs%2Fogp_f%2F36338.png" />
     </item>
@@ -92,7 +119,7 @@
       <link>https://www.superlogical.com/rex</link>
       <guid isPermaLink="false">urn:sha256:1a244b7bb7540ab410703778c64d9e84fa56ff184a1f36b9e3236db8d0faf95c</guid>
       <pubDate>Fri, 04 Dec 2026 09:41:23 +0000</pubDate>
-      <description>73ブックマーク / Rex is a new terminal built for seamless connectivity between devices, flexibility in your workflow, and speed. Use it to manage and orchestrate complex processes and agent workflows across any device. Programs can resto</description>
+      <description>75ブックマーク / Rex is a new terminal built for seamless connectivity between devices, flexibility in your workflow, and speed. Use it to manage and orchestrate complex processes and agent workflows across any device. Programs can resto</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/b8ac6cfee57d8925f44671c70b19d75b9981e475/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.superlogical.com%2Frex%2Fog.jpg" />
     </item>
@@ -119,7 +146,7 @@
       <link>https://sakurada.github.io/lean-for-programmers/</link>
       <guid isPermaLink="false">urn:sha256:ef0f96fa853a22f872c0ba7b43bf8cbb2e5397bb089305b18e11af03bf7e61cd</guid>
       <pubDate>Thu, 03 Dec 2026 18:10:50 +0000</pubDate>
-      <description>214ブックマーク / プログラマのためのLean 4入門型のあるプログラミングから定理証明へ環境構築なし・Lean 4 Web で手を動かしながら、カリー＝ハワード対応、型推論、タクティク、依存型、プログラムの正しさの証明までを一気通貫で学ぶハンズオン教材</description>
+      <description>215ブックマーク / プログラマのためのLean 4入門型のあるプログラミングから定理証明へ環境構築なし・Lean 4 Web で手を動かしながら、カリー＝ハワード対応、型推論、タクティク、依存型、プログラムの正しさの証明までを一気通貫で学ぶハンズオン教材</description>
       <category>プログラミング</category>
     </item>
     <item>
@@ -239,56 +266,29 @@
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/a507a469887e4e1460a252ff1dfc7031b036537e/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21O6ao%21%2Cw_1200%2Ch_675%2Cc_fill%2Cf_jpg%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Cg_auto%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fa4ed0d90-d517-4254-9ca3-56c1434d6cd7_2048x1512.png" />
     </item>
     <item>
-      <title>ゲームエンジン「OROCHI」が無料で一般公開へ。数々のPS3/PS4ゲームを生んだ国産エンジンを誰でも使える - AUTOMATON</title>
-      <link>https://automaton-media.com/articles/newsjp/20261201-481976/</link>
-      <guid isPermaLink="false">urn:sha256:5762d4346302d5d7896b416420f47685b3afe0fda5bc6116fbfb895c6ab83bdd</guid>
-      <pubDate>Wed, 02 Dec 2026 16:07:50 +0000</pubDate>
-      <description>116ブックマーク / ';target.appendChild(exp);var opened=false;function openAd(){if(opened)return;opened=true;trig.classList.add('is-gone');exp.classList.add('is-open');var cs=document.getElementById('tspHCursorStyle');if(cs&amp;&amp;cs.parentNode)</description>
+      <title>AI企業が開示した暗号解析進展と耐量子暗号への移行前倒しについてまとめてみた - piyolog</title>
+      <link>https://piyolog.hatenadiary.jp/entry/2026/12/06/182337</link>
+      <guid isPermaLink="false">urn:sha256:d93228069f6a29d8809ed6e8c624d59ce5f4501be2b307324c70da9ca7d3013e</guid>
+      <pubDate>Sun, 06 Dec 2026 13:30:32 +0000</pubDate>
+      <description>127ブックマーク / 2026年12月5日、OpenAIとAnthropicは両社の研究者がインターネットを守る暗号の一部の弱点をそれぞれ別に見つけたと公表しました。これに先立ち米政府は耐量子暗号への移行の加速を求め、ブラウザや認証局も対応を前倒ししています。ここでは関連する情報をまとめます。 AI企業が開示した暗号解析の進展とは何か OpenAIとAnthropicは12月5日、共同声明を公表。両社の研究者がここ数か月、未公開モデルのテスト中に、インターネ</description>
       <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/a0fa1923f5faed20db97255939faf92da122d299/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fautomaton-media.com%2Fwp-content%2Fuploads%2F2026%2F12%2F20261201-481976-header.jpg" />
-    </item>
-    <item>
-      <title>AIエージェント時代のE2E自動テストフレームワーク "e2e" について</title>
-      <link>https://zenn.dev/ubie_dev/articles/81194bee65de6a</link>
-      <guid isPermaLink="false">urn:sha256:7e8ecb07a254f6ef624ac33cb0b05bee2c96c892e9644e49c573ac010bc46f9a</guid>
-      <pubDate>Sat, 05 Dec 2026 21:54:34 +0000</pubDate>
-      <description>55ブックマーク / この記事は e2e Advent Calendar の1日目です。 こんにちは！みんなテストしてますか！ AIコーディングエージェントの登場で「そろそろもうエンジニアいらないんじゃないの」となってたのもつかの間、ここ最近はどんどん「AIが出力したコードが正しく動くとどうやって証明するのか」という話題にシフトしつつあるのかなと思います。 そんな折、あるE2E自動テストフレームワークがにわかに自動テスト界隈を騒がせております。その名も "e</description>
-      <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/80b89017f5a2026ddf8f2f9af582bd57134c18ef/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--gxO-5bK6--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3AAI%2525E3%252582%2525A8%2525E3%252583%2525BC%2525E3%252582%2525B8%2525E3%252582%2525A7%2525E3%252583%2525B3%2525E3%252583%252588%2525E6%252599%252582%2525E4%2525BB%2525A3%2525E3%252581%2525AEE2E%2525E8%252587%2525AA%2525E5%25258B%252595%2525E3%252583%252586%2525E3%252582%2525B9%2525E3%252583%252588%2525E3%252583%252595%2525E3%252583%2525AC%2525E3%252583%2525BC%2525E3%252583%2525A0%2525E3%252583%2525AF%2525E3%252583%2525BC%2525E3%252582%2525AF%252520%252522e2e%252522%252520%2525E3%252581%2525AB%2525E3%252581%2525A4%2525E3%252581%252584%2525E3%252581%2525A6%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_34%3Atsuemura%252Cx_220%252Cy_108%2Fbo_3px_solid_rgb%3Ad6e3ed%252Cg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2VlOWMzMWRhODMuanBlZw%3D%3D%252Cr_20%252Cw_90%252Cx_92%252Cy_102%2Fco_rgb%3A6e7b85%252Cg_south_west%252Cl_text%3Anotosansjp-medium.otf_30%3AUbie%252520%2525E3%252583%252586%2525E3%252583%252583%2525E3%252582%2525AF%2525E3%252583%252596%2525E3%252583%2525AD%2525E3%252582%2525B0%252Cx_220%252Cy_160%2Fbo_4px_solid_white%252Cg_south_west%252Ch_50%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzBmODE5ZWI4YjguanBlZw%3D%3D%252Cr_max%252Cw_50%252Cx_139%252Cy_84%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
-    </item>
-    <item>
-      <title>GitHub - tsuyoshi-otake/disk-manage: Windows 用ディスク CLI: パーティションをデータごとスライド (partmove) / 稼働中システムディスクを別 SSD へ複製 (ssdclone)。Rust、TLA+ 検証つき</title>
-      <link>https://github.com/tsuyoshi-otake/disk-manage</link>
-      <guid isPermaLink="false">urn:sha256:dc3c606fef78d2d9ecf2fd4bfb63bea030ee95fa1221c535e06b8f6660997c48</guid>
-      <pubDate>Tue, 01 Dec 2026 19:18:14 +0000</pubDate>
-      <description>27ブックマーク / You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your se</description>
-      <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/da170039ec92babe445095b8da5af4c7b00e688b/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fopengraph.githubassets.com%2F28a4e13e7f59808f62e5eeec6614eb9fb7b028161ffccc2b13636aea196badf8%2Ftsuyoshi-otake%2Fdisk-manage" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/65df487a06f8c28e9b6e8caa08a3edf8ad12ad40/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fogimage.blog.st-hatena.com%2F10257846132616586766%2F14729835035349149831%2F1796550624" />
     </item>
     <item>
       <title>業務理解をSkill化し、二度と考えなくてよい状態へ。開発投資に充てる割合を50%増やした話 - Speee DEVELOPER BLOG</title>
       <link>https://tech.speee.jp/entry/solve-once-never-again</link>
       <guid isPermaLink="false">urn:sha256:70b5be9a42930d591290dcb0c462d375da0259edb2fa9ca5da66e2dc20df7526</guid>
       <pubDate>Sun, 06 Dec 2026 13:30:32 +0000</pubDate>
-      <description>158ブックマーク / ※この記事は、2026 Speee Advent Calendar6日目の記事です。 昨日の記事はこちら こんにちは。DX事業本部、開発基盤グループの川田と申します。 開発基盤グループは、各事業部からの依頼を受けながら、各サービスの基盤を横断的に支えるチームです。2025年の後半にかけて、その依頼は月あたりの件数で倍に増えました。私たちはそれに対応しつつも、仕事全体のうち、基盤として提供できる価値を増やす開発投資に充てる割合を約4割から</description>
+      <description>226ブックマーク / ※この記事は、2026 Speee Advent Calendar6日目の記事です。 昨日の記事はこちら こんにちは。DX事業本部、開発基盤グループの川田と申します。 開発基盤グループは、各事業部からの依頼を受けながら、各サービスの基盤を横断的に支えるチームです。2025年の後半にかけて、その依頼は月あたりの件数で倍に増えました。私たちはそれに対応しつつも、仕事全体のうち、基盤として提供できる価値を増やす開発投資に充てる割合を約4割から</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/31132b28855008922860bd6fbab3d370bac030c2/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fogimage.blog.st-hatena.com%2F6653586347153657344%2F14729835035346725765%2F1796524200" />
-    </item>
-    <item>
-      <title>AI企業が開示した暗号解析進展と耐量子暗号への移行前倒しについてまとめてみた - piyolog</title>
-      <link>https://piyolog.hatenadiary.jp/entry/2026/12/06/182337</link>
-      <guid isPermaLink="false">urn:sha256:d93228069f6a29d8809ed6e8c624d59ce5f4501be2b307324c70da9ca7d3013e</guid>
-      <pubDate>Sun, 06 Dec 2026 13:30:32 +0000</pubDate>
-      <description>45ブックマーク / 2026年12月5日、OpenAIとAnthropicは両社の研究者がインターネットを守る暗号の一部の弱点をそれぞれ別に見つけたと公表しました。これに先立ち米政府は耐量子暗号への移行の加速を求め、ブラウザや認証局も対応を前倒ししています。ここでは関連する情報をまとめます。 AI企業が開示した暗号解析の進展とは何か OpenAIとAnthropicは12月5日、共同声明を公表。両社の研究者がここ数か月、未公開モデルのテスト中に、インターネ</description>
-      <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/65df487a06f8c28e9b6e8caa08a3edf8ad12ad40/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fogimage.blog.st-hatena.com%2F10257846132616586766%2F14729835035349149831%2F1796550624" />
     </item>
     <item>
       <title>AIが進化する速さで、顧客の仕事を変えられるエンジニアになる - 株式会社ヘンリー エンジニアブログ</title>
       <link>https://dev.henry.jp/entry/2026/12/04/232918</link>
       <guid isPermaLink="false">urn:sha256:75d1a0b4992b5f103c5e14b92f62b90ae858301d23123a23cd0dc0a39bca8f86</guid>
       <pubDate>Sun, 06 Dec 2026 03:15:42 +0000</pubDate>
-      <description>46ブックマーク / このブログ記事は 株式会社ヘンリー - Qiita Advent Calendar 2026 - Qiita の12月4日の記事です。 前日は id:eller の 公益テクノロジスト (PIT) という生き方 - Kengo's blog という記事でした。この記事で語りたいことにも通じる内容だと思いますので、ぜひご覧ください！ qiita.com blog.kengo-toda.jp さて、今日は、ヘンリーという会社（やそれに似た性</description>
+      <description>47ブックマーク / このブログ記事は 株式会社ヘンリー - Qiita Advent Calendar 2026 - Qiita の12月4日の記事です。 前日は id:eller の 公益テクノロジスト (PIT) という生き方 - Kengo's blog という記事でした。この記事で語りたいことにも通じる内容だと思いますので、ぜひご覧ください！ qiita.com blog.kengo-toda.jp さて、今日は、ヘンリーという会社（やそれに似た性</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/763558673b56347a5105ff737f1613bf9d90ed52/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fogimage.blog.st-hatena.com%2F4207112889953777012%2F14729835035348616624%2F1796394559" />
     </item>
@@ -297,9 +297,9 @@
       <link>https://miyakawataku.hatenablog.com/entry/20261205/1796479829</link>
       <guid isPermaLink="false">urn:sha256:010ec80c5ca70039305738f8fcd42b6def09e9e489b882ee3a309adc6f00c5b2</guid>
       <pubDate>Sat, 05 Dec 2026 21:54:34 +0000</pubDate>
-      <description>80ブックマーク / サイバー攻撃を口実として、国家サイバー統括室がムチャクチャな方針を検討している。ソフトウェアの設計、開発、運用、管理にかかわる労働者の通常業務について、会社が無制限に残業を命じられるようになるかもしれない。 企業のサイバー対応業務、残業上限規制の例外に 政府が指針検討（日経新聞、2026年12月5日Web版、12月6日朝刊） 記事によると政府は、「攻撃の調査・分析や脆弱性対策といった業務」を、労働基準法33条が言う「臨時の必要がある場合</description>
+      <description>81ブックマーク / サイバー攻撃を口実として、国家サイバー統括室がムチャクチャな方針を検討している。ソフトウェアの設計、開発、運用、管理にかかわる労働者の通常業務について、会社が無制限に残業を命じられるようになるかもしれない。 企業のサイバー対応業務、残業上限規制の例外に 政府が指針検討（日経新聞、2026年12月5日Web版、12月6日朝刊） 記事によると政府は、「攻撃の調査・分析や脆弱性対策といった業務」を、労働基準法33条が言う「臨時の必要がある場合</description>
       <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/3c7bb663499cc3a44a718e72488732b228793d73/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fogimage.blog.st-hatena.com%2F6435988827676299513%2F14729835035349234292%2F1796516500" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/f186951556875f906e20b9490453000d43fe1535/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fogimage.blog.st-hatena.com%2F6435988827676299513%2F14729835035349234292%2F1796523375" />
     </item>
   </channel>
 </rss>
