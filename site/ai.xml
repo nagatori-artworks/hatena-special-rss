@@ -7,65 +7,254 @@
     <language>ja</language>
     <generator>PersonalHatenaRSS</generator>
     <item>
-      <title>【完全解説】Cloudflareの教科書 ― ゼロから学ぶWeb開発とインフラ｜増田 大夢｜CRAFTORY</title>
-      <link>https://note.com/hiromu0228/n/n5a8035a86245</link>
-      <guid isPermaLink="false">urn:sha256:8586b753740034c05accabac3788292c7802b231c3681a5873b65de2dde1b8f7</guid>
-      <pubDate>Fri, 11 Dec 2026 23:32:26 +0000</pubDate>
-      <description>140ブックマーク / 本記事は、継続的にアップデートしていく「Cloudflareの教科書」です。 Cloudflareの新サービスや機能改善に合わせて、随時内容の追記・修正を行っていきます。ぜひ本記事をブックマークして、 Cloudflareを学ぶ際の参考書として長く活用していただければ嬉しいです。 AIの進化によって、個人でも本格的なWebサービスを開発できる時代になりました。そして、そうしたサービスを公開し、運用するためのインフラも大きく進化しています</description>
+      <title>スマートグラスはRokidを買えば間違いない｜shi3z</title>
+      <link>https://note.com/shi3zblog/n/n0a434ef226fc</link>
+      <guid isPermaLink="false">urn:sha256:1f228d24fd1af540f55f9bbd5f8f6dfe62adc0c871e638b13c049ec0ccc2796d</guid>
+      <pubDate>Sat, 12 Dec 2026 14:49:32 +0000</pubDate>
+      <description>466ブックマーク / スマートグラスと呼ばれるものは数あるが、ついにマトモに遊び倒せるものが出てきた。言うまでもなく、Rokid Glassである。 Rokidは半年ほど前に買ったのだが、最初はなんというか、他のAIグラスと同じく、鬱陶しいなと思っていた。 ただ、技研まわりでもそれ以外でも、圧倒的にEven G2が流行っていて、まあなんとなくそっちがいいのかなと思っていたのだが、Rokidにしたことは大正解だった。 どのくらい大正解だったかというと、僕の周り</description>
       <category>AI・機械学習</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/ef58fac8049d259bbce52f38c237dbf20c28e8f0/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fassets.st-note.com%2Fproduction%2Fuploads%2Fimages%2F347433651%2Frectangle_large_type_2_9dac9ba0ee2715168cdc8f8fc3ef7eeb.png%3Ffit%3Dbounds%26quality%3D85%26width%3D1280" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/2e864e01a40000439dafc230eeec0d2d29ea3887/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fassets.st-note.com%2Fproduction%2Fuploads%2Fimages%2F348261519%2Frectangle_large_type_2_6cb4f975bc8993db679c889e7978f6ac.png%3Ffit%3Dbounds%26quality%3D85%26width%3D1280" />
     </item>
     <item>
-      <title>地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている</title>
-      <link>https://zenn.dev/karamage/articles/b43b54961559ea</link>
-      <guid isPermaLink="false">urn:sha256:d80ab9ef3f5465d040a8d6320a64f7592a6a5523791a12eb2aed475888f258ab</guid>
-      <pubDate>Fri, 11 Dec 2026 23:32:26 +0000</pubDate>
-      <description>139ブックマーク / SDD（仕様駆動開発） 自然言語のマークダウン仕様書 自然言語メインのカスタムハーネス 実測に基づかない敵対的レビュー 人間による全行コードレビュー これらには、共通の1つの構造的欠陥を抱えています その欠陥とは 非決定論的なLLMの上に、非決定論的な仕様書と非決定論的なレビューを直列に積み上げる 「非決定論の掛け算」をしていることです。 みんな良かれと思って安全のために工程やルールを足したつもりが、実はAIの解釈の揺らぎやモデル差を掛</description>
+      <title>グーグル画像生成AI「Nano Banana 3」何でもできそうな勢い 驚きの活用事例が続々</title>
+      <link>https://ascii.jp/elem/000/004/460/4460024/</link>
+      <guid isPermaLink="false">urn:sha256:286078be1f89dc7720520f92b0ede0130d637265c8a4e8f20c76a513b5c5c945</guid>
+      <pubDate>Sat, 12 Dec 2026 14:49:32 +0000</pubDate>
+      <description>201ブックマーク / Googleが12月8日に公開した画像生成AIモデル「Nano Banana 3」を使った、漫画の仕上げ、1枚のイラストからのアバター作成、動画制作、画像認識など、幅広い活用事例が報告されている。 漫画家のだろめおんさんは、以前のテストと同じページのラフを使い、Nano Banana 3で一度に仕上げた例を投稿した。作画の仕上げや影、網点を加えた作例で、ラフと参照画像を使ったという。 ベンチマークとして前と同じページ。 nanobana</description>
       <category>AI・機械学習</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/1e7d7a4dc98ef0cb8899fbf628311e0fd19f1914/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--eoP6Uikl--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3A%2525E5%25259C%2525B0%2525E7%25258D%252584%2525E3%252581%2525B8%2525E3%252581%2525AE%2525E9%252581%252593%2525E3%252581%2525AF%2525E3%252580%252581AI%2525E9%2525A7%252586%2525E5%25258B%252595%2525E9%252596%25258B%2525E7%252599%2525BA%2525E3%252581%2525AE%2525E3%252580%25258C%2525E9%25259D%25259E%2525E6%2525B1%2525BA%2525E5%2525AE%25259A%2525E8%2525AB%252596%2525C3%252597%2525E9%25259D%25259E%2525E6%2525B1%2525BA%2525E5%2525AE%25259A%2525E8%2525AB%252596%2525E3%252580%25258D%2525E3%252581%2525A7%2525E8%252588%252597%2525E8%2525A3%252585%2525E3%252581%252595%2525E3%252582%25258C%2525E3%252581%2525A6%2525E3%252581%252584%2525E3%252582%25258B%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_37%3Akaramage%252Cx_203%252Cy_121%2Fg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzc0NTAwMmJiMzQuanBlZw%3D%3D%252Cr_max%252Cw_90%252Cx_87%252Cy_95%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/63a714d36f664695de22e6cd5f65f308b73b40ed/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fascii.jp%2Fimg%2F2026%2F12%2F11%2F4563793%2Fxl%2Fc37ba0de447bceeb.jpg%3F20200122" />
     </item>
     <item>
-      <title>MuseにLinux入りPCを与えて自由に使えるようにしたら、ふんわりとした指示で色々仕事をしてくれるので便利「技術とリスクがわかってるなら助けになる」</title>
-      <link>https://togetter.com/li/2781732</link>
-      <guid isPermaLink="false">urn:sha256:d268f1fd1430a4cd1ba2390cda9cff8662826eece7c0b7a7d69fc65ecc1d4d53</guid>
-      <pubDate>Fri, 11 Dec 2026 23:32:26 +0000</pubDate>
-      <description>33ブックマーク / SEF @seflen Museに自宅設置Linux入りPCを与えるの、マジで便利すぎるので全員やったほうがいい。 ふんわり指示でHEMSとかSwitchbotとかTVとか乗っ取ったり、ESP32ボードをUSBで繋いで「こんなのほしい！」で完成したり、新しく繋いだネットワーク機器の管理画面に勝手に入って設定したり、積極的に掌握してくれる 2026-12-11 09:43:38 SEF @seflen やり方はヤフオクで中古のミニPCを買</description>
+      <title>Claude Codeが作る大量のPRを人間が理解しレビューするための試行錯誤</title>
+      <link>https://speakerdeck.com/tonkotsuboy_com/index-024f6081-d8bb-42a4-9b5c-49b2815a5868</link>
+      <guid isPermaLink="false">urn:sha256:f66cc70aad40dfd383fc84a46334d9d48731101cdd0aea1465780f4ac7c1b8be</guid>
+      <pubDate>Sat, 12 Dec 2026 14:49:32 +0000</pubDate>
+      <description>125ブックマーク / 2026/12/12 Zennfes Autumn 2026 オフラインで発表した資料です。 https://classmethod.connpass.com/event/411411/ 1. 動画で概要をざっくり理解する（explainer-video） 2. PRを関心ごとに小さく分け…</description>
       <category>AI・機械学習</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/d7f23346d12a12a99be5d93fb2d05b43860533e7/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fs.tgstc.com%2Fogp3%2Fadf0aad4b6612e1314a078f2668d12c7-1200x630.jpeg" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/61994baa7658a9959498dc806116a204ef97a570/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Ffiles.speakerdeck.com%2Fpresentations%2Fa2510691381d475aa0997f7810505d21%2Fslide_0.jpg%3F41727713" />
     </item>
     <item>
-      <title>LeanでAPIを検証する仕組み - エムスリーテックブログ</title>
-      <link>https://www.m3tech.blog/entry/lean-api-verification</link>
-      <guid isPermaLink="false">urn:sha256:7c4d2f5a67c25835ac057d89defbdd53585e4fcc5f7ba6910945c1926e3bb263</guid>
-      <pubDate>Fri, 11 Dec 2026 23:32:26 +0000</pubDate>
-      <description>63ブックマーク / はじめに こんにちは、AI・機械学習チームの髙橋です。 この記事はエムスリー Advent Calendar 2026 11日目の記事になります。 前日は三浦さんによるWebの設定画面は3-wayマージで保存しようでした。 Leanのテーマカラー（？）青の地球儀と東京都庁 このエムスリーテックブログでも、ここ1か月で林さん・河合さんによるLeanの記事が2本、田尻さんによるOCamlのエントリー、北川さんによるproperty-base</description>
+      <title>AI時代の最低限セキュリティ - Qiita</title>
+      <link>https://qiita.com/okahirocom/items/eb735c141b6e766996ed</link>
+      <guid isPermaLink="false">urn:sha256:5be016b7d9e7d7c06874e2a2c7d095b263561055e2caa3ae7d8a70d0607c72b4</guid>
+      <pubDate>Sat, 12 Dec 2026 14:49:32 +0000</pubDate>
+      <description>24ブックマーク / Tailnet Lock も入れておきましょう。これをオンにすると自分が信頼している端末で署名した端末しかネットワークに参加できなくなります。万が一アカウントやTailscale側が乗っ取られても知らない端末を勝手に追加されることはなくなります。 あと地味に大事な点として、Tailscaleはローカルネットワークとして機能するので、Macの画面共有や、Windowsのリモートデスクトップも外出先からつながるようになります。 ローカルAI</description>
       <category>AI・機械学習</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/6874597127a3bbccfea3da3f69ab19fde92f44c7/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F5757235e94b1ee50215f8d881035e2283680dcb7%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fm%252Fm3tech%252F20261211%252F20261211180029.jpg" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/c4a856bbafdaee3329b4e19561a6e097a8e431ff/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fqiita-user-contents.imgix.net%252Fhttps%25253A%25252F%25252Fcdn.qiita.com%25252Fassets%25252Fpublic%25252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%253Fixlib%253Drb-4.1.1%2526w%253D1200%2526blend64%253DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkYwJTJGMzYxNjAwOCUyRnByb2ZpbGUtaW1hZ2VzJTJGMTc5NDEwODQ5MD9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9ZmZjZGRkMzU0OTEzNDU1NDc1ZmFiMGUxNjA4ZTllZTI%2526blend-x%253D120%2526blend-y%253D467%2526blend-w%253D82%2526blend-h%253D82%2526blend-mode%253Dnormal%2526s%253D70146ae257a70a9f37dacc4822d78049%3Fixlib%3Drb-4.1.1%26w%3D1200%26fm%3Djpg%26mark64%3DaHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9QUklRTYlOTklODIlRTQlQkIlQTMlRTMlODElQUUlRTYlOUMlODAlRTQlQkQlOEUlRTklOTklOTAlRTMlODIlQkIlRTMlODIlQUQlRTMlODMlQTUlRTMlODMlQUElRTMlODMlODYlRTMlODIlQTMmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz04NjhmNzIxMmFkYzljYjUxZmM1ODk0ZGUzMjhmOWIxMg%26mark-x%3D120%26mark-y%3D112%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBva2FoaXJvY29tJnR4dC1jb2xvcj0lMjMzQTNDM0MmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9ODg4MjBlZWZlNmM4MjkzOTRhNDRkYTU0ZGU5NWIyYjA%26blend-x%3D242%26blend-y%3D480%26blend-w%3D838%26blend-h%3D46%26blend-fit%3Dcrop%26blend-crop%3Dleft%252Cbottom%26blend-mode%3Dnormal%26s%3Da99c24b67b350220f6678c9a8cd8c6dd" />
+    </item>
+    <item>
+      <title>Skills over MCP の話をさせてくれ - takanakahiko’s blog</title>
+      <link>https://takanakahiko.hatenablog.com/entry/2026/12/12/020727</link>
+      <guid isPermaLink="false">urn:sha256:8aca9b91ce7f40c9155d1d886361e6d3bfdf38269112325c823277e8f0e154d8</guid>
+      <pubDate>Sat, 12 Dec 2026 14:49:32 +0000</pubDate>
+      <description>11ブックマーク / Skills over MCP の話をしたいと思います。 MCP サーバー自体が Skill を配れるようになったというものです。 これまで MCP はコンテキストをたくさん使うのがネックでしたが、ざっくり言うとそれを軽くするものです。 めっちゃ便利なのと、対応する MCP サーバーやエージェントが増えるほど MCP を足したときのコンテキストの負担が軽くなるので、皆にも採用してほしくて紹介します。 この記事は 目黒ワンニャンパーク A</description>
+      <category>AI・機械学習</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/f2b165f590d30b1f801a806fe18dc452f2cb4b9c/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fogimage.blog.st-hatena.com%2F6653586347147225189%2F14729835035353580443%2F1797008847" />
+    </item>
+    <item>
+      <title>中世へのタイムスリップに備えて、ハーバー・ボッシュ法を再現できるようになるためAIに相談、「マメ科の植物を育ててください」と諭された→当時の環境を考慮すれば納得</title>
+      <link>https://togetter.com/li/2782089</link>
+      <guid isPermaLink="false">urn:sha256:33d262b5982277346f9162a95df77db81d9e8b2c9d73bd00ce63b570c7757d27</guid>
+      <pubDate>Sat, 12 Dec 2026 14:49:32 +0000</pubDate>
+      <description>21ブックマーク / HANAMOTO Atsushi 🏳️‍⚧️ @mogella いつ中世にタイムスリップしてもいいようにハーバーボッシュ法を再現できるようになっておこうと生成AIに相談したら、ハーバーボッシュ法は難しいからマメ科の植物を育ててくださいと諭された 2026-12-10 23:03:20 ハーバー・ボッシュ法 ハーバー・ボッシュ法（ハーバー・ボッシュほう、独:Haber-Bosch-Verfahren, 英:Haber–Bosch proc</description>
+      <category>AI・機械学習</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/bf5c08166dc1a543e6126be6a9669d2d9d399541/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fs.tgstc.com%2Fogp3%2F38e0fc6d345c6e39b49d2a6cb44cf218-1200x630.jpeg" />
+    </item>
+    <item>
+      <title>OpenAIが「GPT-6.3 Astra」発表--「我々は復活した」とアルトマンCEOが宣言</title>
+      <link>https://japan.cnet.com/article/35256246/</link>
+      <guid isPermaLink="false">urn:sha256:46de3b613ccff968a579150e337d4956ce0b03158408b08e8abd07cdb71dd5ec</guid>
+      <pubDate>Sat, 12 Dec 2026 14:49:32 +0000</pubDate>
+      <description>168ブックマーク / 動画を「動画のまま」理解可能に 従来のOpenAIのモデルは、録音や動画を分析する際、音声を文字起こししたり、動画から静止画を抜き出したりする必要があった。新モデルは映像の動きや音そのものを直接処理できる。文字起こしでは分からない話し手の声の調子や周囲の物音、静止画では捉えにくい細かな動きも理解し、音と映像を結び付けて分析できる。 動画を構成する複数のフレームをまとめて処理することで、1コマずつ分析するよりも必要なトークンを減らし、高速</description>
+      <category>AI・機械学習</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/44cc4ae67834d57aeaf9081fab41f7c3ed582fb9/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fjapan.cnet.com%2Fstorage%2F2026%2F12%2F12%2F528bbcefb89593937722e3deb6fe5f34%2Flarge.jpg" />
+    </item>
+    <item>
+      <title>アンソロピック、常時稼働AI「Claude Duet」一般提供 日本でも利用可能</title>
+      <link>https://www.watch.impress.co.jp/docs/news/2164081.html</link>
+      <guid isPermaLink="false">urn:sha256:f0761a7e6794e9de17c67cfaf1cc47bc358be71a06ef123ac5e35415d9aae6c6</guid>
+      <pubDate>Sat, 12 Dec 2026 14:49:32 +0000</pubDate>
+      <description>125ブックマーク</description>
+      <category>AI・機械学習</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/1475ffeab940b7c752304e9ff0da66839c6119fe/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.watch.impress.co.jp%2Fimg%2Fipw%2Flist%2F2164%2F081%2Fcd01.jpg" />
+    </item>
+    <item>
+      <title>5年間でライトノベルはどう変わったか ―刊行点数から見る2022〜2026年― - 読書する日々と備忘録</title>
+      <link>https://yocchi.hatenablog.com/entry/2026/12/12/214724</link>
+      <guid isPermaLink="false">urn:sha256:65e6bf6b8c63127c5be08ab321de06912fc3fd3904a0bf2a50c07aae84aba5c1</guid>
+      <pubDate>Sat, 12 Dec 2026 14:49:32 +0000</pubDate>
+      <description>4ブックマーク / ライトノベルを取り巻く状況は、この5年間でどのように変わったのでしょうか。 新しいレーベルの創刊や既存シリーズの展開、文庫から新文芸・単行本系への広がり、そして書籍価格の上昇。日々新刊を追っているとこうした変化は個別の作品やレーベルを通じて感じられます。しかし、それらをまとめて数字で見たとき、ライトノベルの刊行構造はどのように変化しているのでしょうか。今回は2022年から2026年までの5年間に刊行されたライトノベル関連の紙書籍データを</description>
+      <category>AI・機械学習</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/57423dfd424b0826b458cb999be987f03fad901f/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fogimage.blog.st-hatena.com%2F12921228815712471466%2F14729835035353995747%2F1797079644" />
+    </item>
+    <item>
+      <title>Formal Methods Theater</title>
+      <link>https://buttondown.com/hillelwayne/archive/formal-methods-theater/</link>
+      <guid isPermaLink="false">urn:sha256:93430833c485107b5b039d627028ebac076b24aff9f6a1e54858ebcc4de06cf3</guid>
+      <pubDate>Sat, 12 Dec 2026 14:49:32 +0000</pubDate>
+      <description>6ブックマーク / Formal methods is suddenly really hot, what with the AI labs proving lots of C code and changing mathematics as we know it. Now that agents can handle the most hard-boring1 parts of formalization, everybody is trying to </description>
+      <category>AI・機械学習</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/1537780f154436b7892350c3095ff7598d577d16/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fimage-generator.buttondown.email%2Fapi%2Femphasize-subject%3Fsubject%3DFormal%2520Methods%2520Theater%26author%3DComputer%2520Things%26date%3D2026-12-10%26img%3D" />
+    </item>
+    <item>
+      <title>GitHub - ACE-Music/ACE-Music-V1-Flash: ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.</title>
+      <link>https://github.com/ACE-Music/ACE-Music-V1-Flash</link>
+      <guid isPermaLink="false">urn:sha256:912f2cf91e3efce41799c1ac76756d847f445eaa8203dfa9aa3cc3fb179ef24f</guid>
+      <pubDate>Sat, 12 Dec 2026 14:49:32 +0000</pubDate>
+      <description>18ブックマーク / English · 简体中文 · 日本語 · 한국어 ACE Music v1 Flash is the edition of ACE Music v1 trained specifically for local inference; ACE Music v1 is ranked first on AA. Flash combines fast inference with the highest scores for song qu</description>
+      <category>AI・機械学習</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/4a728f2b76854e2c8c852c07a9bd128934978cf0/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fopengraph.githubassets.com%2Fef4407818bb098b95fa659ca36b45effbe3df8675dccc9ba37628ca8393e284d%2FACE-Music%2FACE-Music-V1-Flash" />
+    </item>
+    <item>
+      <title>無料で日本語の文章をAIコーディングエージェントに執筆意図と文機能つきで一文ずつ執筆・レビューさせるスキルと閲覧アプリ「tsuzuri」</title>
+      <link>https://gigazine.net/news/20261212-tsuzuri/</link>
+      <guid isPermaLink="false">urn:sha256:5c764ab01033c079c24eb09aa80c9b11e150cfe4139bc441ef9650b703b51d42</guid>
+      <pubDate>Sat, 12 Dec 2026 14:49:32 +0000</pubDate>
+      <description>7ブックマーク / AIに日本語の文章をまとめて書かせると、細かな違和感があってもどこをどう直すべきか伝えて修正させるのに手間がかかります。そこで一文ごとにAIが何を考えて書いたかを確認できる無料のスキルと閲覧アプリ「tsuzuri」を導入し、AIコーディングエージェントに執筆意図と文機能つきで一文ずつ日本語の文章を執筆・レビューさせ、閲覧アプリでのコメント修正・差分確認・既存文章の解析まで実際に使ってみました。 GitHub - MaryCache/ts</description>
+      <category>AI・機械学習</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/fa7ed2891e47581b6c4fc86192b65a1e5fb3ee4b/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fi.gzn.jp%2Fimg%2F2026%2F12%2F12%2Ftsuzuri%2F00.png" />
+    </item>
+    <item>
+      <title>今日から始める AI×bot - Qiita</title>
+      <link>https://qiita.com/chanta/items/81ac24a75d4ce0ee8d62</link>
+      <guid isPermaLink="false">urn:sha256:18fd95c8addcb84e332978b74eb122064ce9f2b3f9dbce7769ae82c726b24d3b</guid>
+      <pubDate>Sat, 12 Dec 2026 14:49:32 +0000</pubDate>
+      <description>38ブックマーク / この記事は「botter／AI投資アドベントカレンダー」12日目の記事です。 「botを作ってみたいけど、最初に何を作ればいいか分からない……」 たぶん、これから始めようとする人の99%はここで止まると思います。自分もそうでした。 そこで今回は、いきなり取引botを作り始めるのではなく、**「まずは勝っている人を徹底的に観察して、そこから最初の一歩をどう踏み出すか」**というアプローチについて、実際にやったことをまとめてみました。 Hy</description>
+      <category>AI・機械学習</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/b895bc3cf1604bee7d69bb37bb73d75632c6957b/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fqiita-user-contents.imgix.net%252Fhttps%25253A%25252F%25252Fcdn.qiita.com%25252Fassets%25252Fpublic%25252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%253Fixlib%253Drb-4.1.1%2526w%253D1200%2526blend64%253DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkYwJTJGMzU3MzIwOCUyRnByb2ZpbGUtaW1hZ2VzJTJGMTcwODg0MjkyOD9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9MTZlZTE5NTViYWFiMzBmZjliZjYxNGU5NDkyY2MwYjk%2526blend-x%253D120%2526blend-y%253D467%2526blend-w%253D82%2526blend-h%253D82%2526blend-mode%253Dnormal%2526s%253D0f342b8e3907d06633263c20e178f06f%3Fixlib%3Drb-4.1.1%26w%3D1200%26fm%3Djpg%26mark64%3DaHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU0JUJCJThBJUU2JTk3JUE1JUUzJTgxJThCJUUzJTgyJTg5JUU1JUE3JThCJUUzJTgyJTgxJUUzJTgyJThCJUUzJTgwJTgwQUklQzMlOTdib3QmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz01N2QxOWVmOGJiODQ2NzZkMjE3Y2MzOWVlMDhhNTU2ZQ%26mark-x%3D120%26mark-y%3D112%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBjaGFudGEmdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz02ZjVhNTZhNDBmOWQwNmFkM2EyOWZkZjRhYmQ4OWFjNw%26blend-x%3D242%26blend-y%3D480%26blend-w%3D838%26blend-h%3D46%26blend-fit%3Dcrop%26blend-crop%3Dleft%252Cbottom%26blend-mode%3Dnormal%26s%3D3ca9d8e03cd254208d853adddf4ef400" />
+    </item>
+    <item>
+      <title>ソニー、生成AIじゃない“本物の写真”を証明する新サービス開始 「Xperia」などスマホへの搭載はどうなる？</title>
+      <link>https://www.itmedia.co.jp/mobile/articles/2612/12/news005.html</link>
+      <guid isPermaLink="false">urn:sha256:9203c5427c89651c33edd4b8b742b36f36ce6cfb3dad4bc5fc7b6944ecc8075d</guid>
+      <pubDate>Sat, 12 Dec 2026 14:49:32 +0000</pubDate>
+      <description>13ブックマーク / ソニー、生成AIじゃない“本物の写真”を証明する新サービス開始 「Xperia」などスマホへの搭載はどうなる？ SNSやニュースサイトで目にする写真や動画について、「これは本当に撮られたものなのか、それとも生成AIが作ったものなのか」と疑う場面が増えた。生成AIの進化によって、本物と見分けがつかないほど精巧な画像が誰でも作れるようになったからだ。 こうした中、ソニーは撮影したデータが本物であることを証明する「真正性カメラソリューション」</description>
+      <category>AI・機械学習</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/a64bea41de4eb3669813c2512e385dbcbfd9c8f2/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fimage.itmedia.co.jp%2Fmobile%2Farticles%2F2612%2F12%2Fcover_news005.jpg" />
+    </item>
+    <item>
+      <title>AIが推論中に使う一時データを高価なメモリーからSSDへ、容量単価は約99％減 MiniMaxが基盤ソフト「MFlashKV」を公開 | テクノエッジ TechnoEdge</title>
+      <link>https://www.techno-edge.net/article/2026/12/11/5973.html</link>
+      <guid isPermaLink="false">urn:sha256:1ec312e36fdd17608c34899d1983f41fde64141a4c97469167c37a1d53dfac20</guid>
+      <pubDate>Sat, 12 Dec 2026 14:49:32 +0000</pubDate>
+      <description>10ブックマーク / 中国のAI企業MiniMaxは12月7日、AIモデルが文章を生成する際に参照する一時データを、SSDに保存して読み出すための基盤ソフトウェア「MFlashKV」をオープンソースで公開しました。同社の最新モデル「MiniMax M4」の運用に使用しているもので、ソースコードと論文をGitHubで公開しています。 対象は「KVキャッシュ」（KV cache）と呼ぶデータです。AIモデルは、それまでの文脈を計算した結果を保持し、次の語を生成す</description>
+      <category>AI・機械学習</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/6788fff9a0dd5ec112f02d06a21514af7db45036/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.techno-edge.net%2Fimgs%2Fogp_f%2F36653.png" />
+    </item>
+    <item>
+      <title>自主制作ゲーム How do I punch?! がOfficial Unity Game Jam 2026で入賞しました - Asus4 onD</title>
+      <link>https://asus4.hatenablog.com/entry/2026/12/11/how-do-i-punch</link>
+      <guid isPermaLink="false">urn:sha256:4e59c5809209b13d1eaea929f56cc9e74c0797f31010da75ecad9334e814cca4</guid>
+      <pubDate>Sat, 12 Dec 2026 14:49:32 +0000</pubDate>
+      <description>10ブックマーク / Unity社が2026年の公式ゲームジャム Official 2026 Unity Game Jam - itch.io に参加し、1週間でゲームを作っていました。 作ったものは↓ itch.io でブラウザで無料で遊べます。PCでもスマホでも遊べます。 30秒の紹介動画も用意したので良かったらみてみてください。 youtu.be 一緒に制作したi_magawaさんの別視点記事もぜひ読んでみてください。 www.imagawa.toky</description>
+      <category>AI・機械学習</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/7960577529f28dc9f571e62a1afce55e92d2a07f/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2Fbdf7478f3b92b27be6b126fbe3eeb576692c6f54%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fa%252Fasus4%252F20261211%252F20261211155624.png" />
+    </item>
+    <item>
+      <title>年末年始のバイブコーディング、セキュリティも気をつけて。 / 開発者向けブログ・イベント | GMO Developers</title>
+      <link>https://developers.gmo.jp/technology/89786/</link>
+      <guid isPermaLink="false">urn:sha256:37c558b4b242052f0a536c181ddd8491324540ead151e2e7c190b339a4d09cc0</guid>
+      <pubDate>Sat, 12 Dec 2026 14:49:32 +0000</pubDate>
+      <description>9ブックマーク / この記事は GMOインターネットグループ Advent Calendar 2026 12日目の記事です。 年末年始にバイブコーディングでアプリを作ってみようと思っているみなさまに、ちょっとだけ気にしてほしいことをテーマにお伝えします。 はじめに 気づけばもう年末です。今年も振り返ると何をとっても AI という話が絡んでいて、本当にその進化に驚くばかりです。年末年始のお休みの間に家族用の年賀状の住所録アプリを作ってみたり、趣味のツールを作</description>
+      <category>AI・機械学習</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/571d8cc84cedc61a3ecce1ff913b734b68196231/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fdevelopers.gmo.jp%2Fwp-content%2Fuploads%2F2026%2F12%2FAdven-Cal-2026_261120-13_mimura.png" />
+    </item>
+    <item>
+      <title>GitHub - RitOnchain/awesome-free-ai-apis: Curated factory of every free AI API : 89 verified providers, 458 free models &amp; upto 200,000 free requests a month.</title>
+      <link>https://github.com/RitOnchain/awesome-free-ai-apis</link>
+      <guid isPermaLink="false">urn:sha256:626e05489ba6e2aebb044a5c9459e1f2d99d503fc47e1cc745abd5c249c9823c</guid>
+      <pubDate>Sat, 12 Dec 2026 14:49:32 +0000</pubDate>
+      <description>6ブックマーク / The most complete, hand-verified list of AI APIs you can use for free, plus everything you need to actually use them: base URLs, model IDs, real limits, copy-paste code, and setups for Claude Code, Cursor, Codex and ever</description>
+      <category>AI・機械学習</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/cf1489fc22a095da0fd61264fc0ea61239446192/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fopengraph.githubassets.com%2F6e082edea4024e6f44bda1ec5d9e6f8369fe303c68763937a194a0603750c57e%2FRitOnchain%2Fawesome-free-ai-apis" />
+    </item>
+    <item>
+      <title>米AIデータセンターに選別の波 巨大集積地、7割が「顧客決まらず」 - 日本経済新聞</title>
+      <link>https://www.nikkei.com/article/DGXZQOGN11CO80R11C26A2000000/</link>
+      <guid isPermaLink="false">urn:sha256:0aa0c51eada354027265a0bd29beefe70e5633659bbd2f6a08ece81d1f361904</guid>
+      <pubDate>Sat, 12 Dec 2026 14:49:32 +0000</pubDate>
+      <description>34ブックマーク / 【ヒューストン=大平祐嗣】米国の人工知能（AI）向けデータセンターの巨大集積地・南部テキサス州で約7割の計画が顧客を確保できていないことがわかった。電力と資金確保の裏付けに乏しい新興の投機的な計画を州が選別し始め、建設中止が全米に広がる恐れが出てきた。計画の合計電力使用量、原発177基分に膨張テキサス州で電力網を運営するテキサス電力信頼性評議会（ERCOT）が10日、報告書を発表した。送電網</description>
+      <category>AI・機械学習</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/e79e5581339fea96177f309688d4aab04426d2e0/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Farticle-image-ix.nikkei.com%2Fhttps%253A%252F%252Fimgix-proxy.n8s.jp%252FDSXZQO4020727011122026000000-1.jpg%3Fauto%3Dcompress%26bg%3DFFFF%26crop%3Dfocalpoint%26fit%3Dcrop%26fm%3Djpg%26h%3D630%26w%3D1200%26s%3D5e2ee69aedd4b44d5c0efa0dfffd8b31" />
+    </item>
+    <item>
+      <title>What's new in TensorFlow 2.22- Google Developers Blog</title>
+      <link>https://developers.googleblog.com/whats-new-in-tensorflow-222/</link>
+      <guid isPermaLink="false">urn:sha256:9a5089a59134682c7a64c462c3f27fb7e59955ad5e09dda5cb7ae0009102e113</guid>
+      <pubDate>Sat, 12 Dec 2026 14:49:32 +0000</pubDate>
+      <description>12ブックマーク / TensorFlow 2.22 has been released! Highlights include Python 3.14 support, NVIDIA tensorflow-cuda13 packages, and cuDNN 9.10 / 9.12 and Intel oneDNN v3.14.1 upgrades. Find a complete list of changes in the release notes </description>
+      <category>AI・機械学習</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/c36d2ddb26bb07537355d313b87eda518c0b927f/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fstorage.googleapis.com%2Fgweb-developer-goog-blog-assets%2Fimages%2FTensorFlow_2.22_Blog_Banner.2e16d0ba.fill-1200x600.jpg" />
     </item>
     <item>
       <title>ルールもツールも削ぎ落としたMicrosoft製ハーネス「Freehand」、Blenderに代わる1.7MBのAI向け3Dエンジン「Forma」など生成AI技術5つを解説（生成AIウィークリー） | テクノエッジ TechnoEdge</title>
       <link>https://www.techno-edge.net/article/2026/12/11/5978.html</link>
       <guid isPermaLink="false">urn:sha256:0259efd8199135d59842d6e86c5e89258d13977ad4d4482b490ea27a9971255b</guid>
       <pubDate>Fri, 11 Dec 2026 23:32:26 +0000</pubDate>
-      <description>28ブックマーク / この1週間の気になる生成AI技術・研究をいくつかピックアップして解説する今回の「生成AIウィークリー」（第170回）は、約200語の指示とコマンド実行だけのMicrosoft製ハーネス「Freehand」や、画像を編集可能なSVGに変換するBaidu開発のマルチモーダルAIモデル「Unlimited-SVG」を取り上げます。 また、アリババが商用利用可能で無償公開したオープンウェイトのAIモデル「Qwen4-35B-A3B」や、AIエー</description>
+      <description>64ブックマーク / この1週間の気になる生成AI技術・研究をいくつかピックアップして解説する今回の「生成AIウィークリー」（第170回）は、約200語の指示とコマンド実行だけのMicrosoft製ハーネス「Freehand」や、画像を編集可能なSVGに変換するBaidu開発のマルチモーダルAIモデル「Unlimited-SVG」を取り上げます。 また、アリババが商用利用可能で無償公開したオープンウェイトのAIモデル「Qwen4-35B-A3B」や、AIエー</description>
       <category>AI・機械学習</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/53757b06cc68745d24ad62909a07b200a93f29d4/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.techno-edge.net%2Fimgs%2Fogp_f%2F36647.jpg" />
     </item>
     <item>
-      <title>Geminiに対人関係の悩みを相談するとリスクを回避したような回答ばかりするので問い詰めてみたところ、面白い回答を出してきた</title>
-      <link>https://togetter.com/li/2781743</link>
-      <guid isPermaLink="false">urn:sha256:3401ad0fbed36e6c63a7b0a6848e6d3c9e46b529e3768e4248a2cce2f749e62b</guid>
+      <title>MuseにLinux入りPCを与えて自由に使えるようにしたら、ふんわりとした指示で色々仕事をしてくれるので便利「技術とリスクがわかってるなら助けになる」</title>
+      <link>https://togetter.com/li/2781732</link>
+      <guid isPermaLink="false">urn:sha256:d268f1fd1430a4cd1ba2390cda9cff8662826eece7c0b7a7d69fc65ecc1d4d53</guid>
       <pubDate>Fri, 11 Dec 2026 23:32:26 +0000</pubDate>
-      <description>36ブックマーク / 烏賀陽（うがや）弘道 @ugaya １）企業の免責を最優先する非対称な報酬設計: AIが「気にせず親しく接してよい」と助言してトラブルやハラスメントに発展した場合、開発企業は訴訟やレピュテーション低下という莫大なコストを負います。一方、「リスクがあるから距離を置け」と保守的に助言してユーザーの人間関係が味気なくなっても、企業側の損失はゼロです。この企業の自己防衛が、過剰な慎重論として出力に直結しています。 2026-12-11 04:5</description>
+      <description>82ブックマーク / SEF @seflen Museに自宅設置Linux入りPCを与えるの、マジで便利すぎるので全員やったほうがいい。 ふんわり指示でHEMSとかSwitchbotとかTVとか乗っ取ったり、ESP32ボードをUSBで繋いで「こんなのほしい！」で完成したり、新しく繋いだネットワーク機器の管理画面に勝手に入って設定したり、積極的に掌握してくれる 2026-12-11 09:43:38 SEF @seflen やり方はヤフオクで中古のミニPCを買</description>
       <category>AI・機械学習</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/cce6d78d572dddeaf51fc24f782e002bdf0940d7/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fs.tgstc.com%2Fogp3%2F472a1bb66a1fb0701e4bf5f2315549ff-1200x630.jpeg" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/d7f23346d12a12a99be5d93fb2d05b43860533e7/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fs.tgstc.com%2Fogp3%2Fadf0aad4b6612e1314a078f2668d12c7-1200x630.jpeg" />
+    </item>
+    <item>
+      <title>原爆描写も米国批判も「手加減ナシ」なのに世界200億突破…日本のエンタメ大作『ゴジラ-0.0』に海外のオタクが熱狂したワケ《監督・山崎貴が守り抜いた“AIでは描けない怨念”とは…》 | 文春オンライン</title>
+      <link>https://bunshun.jp/articles/-/94372</link>
+      <guid isPermaLink="false">urn:sha256:d6db9befdefc5a33e1c7deec6aaa9b2619c93671ef0b8b1b6f90dfa2917c00fe</guid>
+      <pubDate>Sat, 12 Dec 2026 14:49:32 +0000</pubDate>
+      <description>88ブックマーク / 「日本人の顔は映えない」を覆した“ヘビー級”の勝利 昭和の時代に一部で言われた「日本人の顔は平たいから映画のスクリーンで見るに耐えない」という自虐的な意識は、もはや世界の映画観客のどこにもない。「日本のアニメ映画がヒットするのは、抽象化されたアニメキャラクターの絵が日本人に見えず、自分の国の人間のように見えるからだ、実写映画では無理だ」という、『鬼滅の刃』が全米で大ヒットしたころにささやかれた説も覆された。日本人の俳優が日本語で演じる映</description>
+      <category>AI・機械学習</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/3a535b9bd0ccc6ed1083905fceb54d12f11de223/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fbunshun.jp%2Fmwimgs%2Fd%2F6%2F1200wm%2Fimg_d6dca09e5581526188f9cf7ca7f7836c600272.jpg" />
+    </item>
+    <item>
+      <title>LeanでAPIを検証する仕組み - エムスリーテックブログ</title>
+      <link>https://www.m3tech.blog/entry/lean-api-verification</link>
+      <guid isPermaLink="false">urn:sha256:7c4d2f5a67c25835ac057d89defbdd53585e4fcc5f7ba6910945c1926e3bb263</guid>
+      <pubDate>Fri, 11 Dec 2026 23:32:26 +0000</pubDate>
+      <description>114ブックマーク / はじめに こんにちは、AI・機械学習チームの髙橋です。 この記事はエムスリー Advent Calendar 2026 11日目の記事になります。 前日は三浦さんによるWebの設定画面は3-wayマージで保存しようでした。 Leanのテーマカラー（？）青の地球儀と東京都庁 このエムスリーテックブログでも、ここ1か月で林さん・河合さんによるLeanの記事が2本、田尻さんによるOCamlのエントリー、北川さんによるproperty-base</description>
+      <category>AI・機械学習</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/6874597127a3bbccfea3da3f69ab19fde92f44c7/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F5757235e94b1ee50215f8d881035e2283680dcb7%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fm%252Fm3tech%252F20261211%252F20261211180029.jpg" />
+    </item>
+    <item>
+      <title>【完全解説】Cloudflareの教科書 ― ゼロから学ぶWeb開発とインフラ｜増田 大夢｜CRAFTORY</title>
+      <link>https://note.com/hiromu0228/n/n5a8035a86245</link>
+      <guid isPermaLink="false">urn:sha256:8586b753740034c05accabac3788292c7802b231c3681a5873b65de2dde1b8f7</guid>
+      <pubDate>Fri, 11 Dec 2026 23:32:26 +0000</pubDate>
+      <description>244ブックマーク / 本記事は、継続的にアップデートしていく「Cloudflareの教科書」です。 Cloudflareの新サービスや機能改善に合わせて、随時内容の追記・修正を行っていきます。ぜひ本記事をブックマークして、 Cloudflareを学ぶ際の参考書として長く活用していただければ嬉しいです。 AIの進化によって、個人でも本格的なWebサービスを開発できる時代になりました。そして、そうしたサービスを公開し、運用するためのインフラも大きく進化しています</description>
+      <category>AI・機械学習</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/ef58fac8049d259bbce52f38c237dbf20c28e8f0/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fassets.st-note.com%2Fproduction%2Fuploads%2Fimages%2F347433651%2Frectangle_large_type_2_9dac9ba0ee2715168cdc8f8fc3ef7eeb.png%3Ffit%3Dbounds%26quality%3D85%26width%3D1280" />
+    </item>
+    <item>
+      <title>私のようにAIを使う人は0.2%しかいない…伝説のエンジニアが実践する､1人で30人に圧勝する｢労働革命｣の方法</title>
+      <link>https://president.jp/articles/-/123697</link>
+      <guid isPermaLink="false">urn:sha256:213e83ac2c06fef20bc91ff9f3faee00ad9f511920c3da26206acf820058754c</guid>
+      <pubDate>Fri, 11 Dec 2026 23:32:26 +0000</pubDate>
+      <description>29ブックマーク / チーム全員がAIを使っても生産性は上がらない OpenAIのChatGPT、GoogleのGemini、AnthropicのClaude、MicrosoftのCopilotなど、AIを業務に導入して、仕事の効率がよくなった……。そう感じている人は増えていると思います。しかし、組織として爆発的に生産性が上がったかというと、そうでもないのではないでしょうか。 AIが空回りする職場には、共通点があります。従来の分業の形はそのままで、そこにAI</description>
+      <category>AI・機械学習</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/73267fec030a79e19e68b77ca5ef22f2dc9c581b/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fpresident.ismcdn.jp%2Fmwimgs%2Fd%2F7%2F1200wm%2Fimg_d74c7ffbe75665edc7d0f112542cbbde934280.jpg" />
+    </item>
+    <item>
+      <title>地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている</title>
+      <link>https://zenn.dev/karamage/articles/b43b54961559ea</link>
+      <guid isPermaLink="false">urn:sha256:d80ab9ef3f5465d040a8d6320a64f7592a6a5523791a12eb2aed475888f258ab</guid>
+      <pubDate>Fri, 11 Dec 2026 23:32:26 +0000</pubDate>
+      <description>195ブックマーク / SDD（仕様駆動開発） 自然言語のマークダウン仕様書 自然言語メインのカスタムハーネス 実測に基づかない敵対的レビュー 人間による全行コードレビュー これらには、共通の1つの構造的欠陥を抱えています その欠陥とは 非決定論的なLLMの上に、非決定論的な仕様書と非決定論的なレビューを直列に積み上げる 「非決定論の掛け算」をしていることです。 みんな良かれと思って安全のために工程やルールを足したつもりが、実はAIの解釈の揺らぎやモデル差を掛</description>
+      <category>AI・機械学習</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/1e7d7a4dc98ef0cb8899fbf628311e0fd19f1914/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--eoP6Uikl--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3A%2525E5%25259C%2525B0%2525E7%25258D%252584%2525E3%252581%2525B8%2525E3%252581%2525AE%2525E9%252581%252593%2525E3%252581%2525AF%2525E3%252580%252581AI%2525E9%2525A7%252586%2525E5%25258B%252595%2525E9%252596%25258B%2525E7%252599%2525BA%2525E3%252581%2525AE%2525E3%252580%25258C%2525E9%25259D%25259E%2525E6%2525B1%2525BA%2525E5%2525AE%25259A%2525E8%2525AB%252596%2525C3%252597%2525E9%25259D%25259E%2525E6%2525B1%2525BA%2525E5%2525AE%25259A%2525E8%2525AB%252596%2525E3%252580%25258D%2525E3%252581%2525A7%2525E8%252588%252597%2525E8%2525A3%252585%2525E3%252581%252595%2525E3%252582%25258C%2525E3%252581%2525A6%2525E3%252581%252584%2525E3%252582%25258B%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_37%3Akaramage%252Cx_203%252Cy_121%2Fg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzc0NTAwMmJiMzQuanBlZw%3D%3D%252Cr_max%252Cw_90%252Cx_87%252Cy_95%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
     </item>
     <item>
       <title>富岳を超えて：1000GPU超の計算基盤「Gaggle Cluster 2」を構成する技術</title>
       <link>https://zenn.dev/turing_motors/articles/60be102bac7cb4</link>
       <guid isPermaLink="false">urn:sha256:4850783729ffe4f3c1c708f1fe835b82a763d7f607601227ad97831ccc19e7a5</guid>
       <pubDate>Fri, 11 Dec 2026 23:32:26 +0000</pubDate>
-      <description>8ブックマーク / 1. はじめに 近年のAIの進歩を振り返ると、アルゴリズムやモデル構造の工夫と並んで、学習に投入できる計算量とデータ量が性能を大きく左右してきました。画像認識から自然言語処理、そして動画やロボティクスを扱う分野へと主戦場が広がるにつれて、必要とされる計算資源の桁は数年ごとに塗り替わっています。 我々チューリング株式会社は、カメラ映像のみからステアリングやアクセル、ブレーキといった運転操作を直接予測するE2E（End-to-End）自動運</description>
+      <description>23ブックマーク / 1. はじめに 近年のAIの進歩を振り返ると、アルゴリズムやモデル構造の工夫と並んで、学習に投入できる計算量とデータ量が性能を大きく左右してきました。画像認識から自然言語処理、そして動画やロボティクスを扱う分野へと主戦場が広がるにつれて、必要とされる計算資源の桁は数年ごとに塗り替わっています。 我々チューリング株式会社は、カメラ映像のみからステアリングやアクセル、ブレーキといった運転操作を直接予測するE2E（End-to-End）自動運</description>
       <category>AI・機械学習</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/2e7e1e1c87ff57e0c69ae68b0f3155e563daef1d/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--Eij5E1xV--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3A%2525E5%2525AF%25258C%2525E5%2525B2%2525B3%2525E3%252582%252592%2525E8%2525B6%252585%2525E3%252581%252588%2525E3%252581%2525A6%2525EF%2525BC%25259A1000GPU%2525E8%2525B6%252585%2525E3%252581%2525AE%2525E8%2525A8%252588%2525E7%2525AE%252597%2525E5%25259F%2525BA%2525E7%25259B%2525A4%2525E3%252580%25258CGaggle%252520Cluster%2525202%2525E3%252580%25258D%2525E3%252582%252592%2525E6%2525A7%25258B%2525E6%252588%252590%2525E3%252581%252599%2525E3%252582%25258B%2525E6%25258A%252580%2525E8%2525A1%252593%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_34%3Aymg_aq%252Cx_220%252Cy_108%2Fbo_3px_solid_rgb%3Ad6e3ed%252Cg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2VhNmQ4MDk1OGQuanBlZw%3D%3D%252Cr_20%252Cw_90%252Cx_92%252Cy_102%2Fco_rgb%3A6e7b85%252Cg_south_west%252Cl_text%3Anotosansjp-medium.otf_30%3ATech%252520Blog%252520-%252520Turing%252Cx_220%252Cy_160%2Fbo_4px_solid_white%252Cg_south_west%252Ch_50%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2JlYTNlZmM1ZjYuanBlZw%3D%3D%252Cr_max%252Cw_50%252Cx_139%252Cy_84%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
     </item>
@@ -74,225 +263,45 @@
       <link>https://www.anthropic.com/news/risk-report-updates</link>
       <guid isPermaLink="false">urn:sha256:88ab0d834e140996004aa71005ddaa60d767962807d7db211f9ef937edffc6c2</guid>
       <pubDate>Fri, 11 Dec 2026 23:32:26 +0000</pubDate>
-      <description>8ブックマーク / In August 2026, we published our most recent Risk Report, a regular assessment of the level of catastrophic risk our AI systems pose and what we’re doing to reduce it. Today, we’re publishing two updates to that report t</description>
+      <description>13ブックマーク / In August 2026, we published our most recent Risk Report, a regular assessment of the level of catastrophic risk our AI systems pose and what we’re doing to reduce it. Today, we’re publishing two updates to that report t</description>
       <category>AI・機械学習</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/83e5ae792bb1678dece99fc532cedb2d9a490e56/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fassets.claude.com%2Fb045a1480ff2256200b6f35aa7ed5cf75a3fda97.jpg" />
     </item>
     <item>
-      <title>Windows・macOS・LinuxでローカルとクラウドのAIを使い分け会議の文字起こし・複数話者認識・音声文字入力・音声や動画ファイルの書き起こしができるオープンソースアプリ「OpenWhispr」</title>
-      <link>https://gigazine.net/news/20261211-openwhispr/</link>
-      <guid isPermaLink="false">urn:sha256:0baca7030a2c78b27c572b277277e6c5eba66da71d848b81f31d7ee31a12be25</guid>
-      <pubDate>Fri, 11 Dec 2026 23:32:26 +0000</pubDate>
-      <description>16ブックマーク / 音声文字入力・会議の文字起こし・録音ファイルのテキスト化を1つのアプリで完結させたい場合、課金やプライバシーが課題になります。そこで、Windows・macOS・Linuxで無料で利用でき、ローカルとクラウドのAIを切り替えて複数話者認識に対応した会議の文字起こしや音声・動画ファイルの書き起こしまで行えるオープンソースアプリ「OpenWhispr」を使ってみました。 OpenWhispr：無料のオープンソース音声入力ソフト https:</description>
+      <title>はてな、本当にまだ走れるよな？ - Everything you've ever Dreamed</title>
+      <link>https://delete-all.hatenablog.com/entry/2026/12/12/013000</link>
+      <guid isPermaLink="false">urn:sha256:6f4f4167d6a78ac4f7fa37e2ef97b471718221cf7ed7754cc3430e99b1299b9f</guid>
+      <pubDate>Sat, 12 Dec 2026 14:49:32 +0000</pubDate>
+      <description>95ブックマーク / 「はてなブログ」の脆弱性を悪用した不正アクセスによる、当社サービスにおける情報漏えいおよびアカウントの不正利用に関するお詫びとご報告 - はてなの告知 はてなブログが 情報漏洩と不正アクセスの被害にあった。 今年の春先に振込詐欺被害にあって資金流出騒動になったのも記憶に新しい。杜撰な管理体制とガバナンスは社会から非難され、インターネット事業者がなにやってんの…と呆れられたばかりだ。その件については、僕も２００３年から利用している古参ユー</description>
       <category>AI・機械学習</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/7ca6f82dcfce2af70216d1b7e682e2593fb27f65/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fi.gzn.jp%2Fimg%2F2026%2F12%2F11%2Fopenwhispr%2F00.png" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/9cfeb0e5733f36ffe904a3854126d1289d4d8a64/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fogimage.blog.st-hatena.com%2F12921228815713059486%2F14729835035353572553%2F1797006600" />
     </item>
     <item>
-      <title>私のようにAIを使う人は0.2%しかいない…伝説のエンジニアが実践する､1人で30人に圧勝する｢労働革命｣の方法（プレジデントオンライン） - Yahoo!ニュース</title>
-      <link>https://news.yahoo.co.jp/articles/4b4b30b217136c32cc86b7be9a836112ef094d73</link>
-      <guid isPermaLink="false">urn:sha256:d394874e63d00ce99503359f68fa4054886b565c10369a3a39b996acb420e2eb</guid>
-      <pubDate>Fri, 11 Dec 2026 23:32:26 +0000</pubDate>
-      <description>30ブックマーク / 中島聡さん - 撮影＝津田聡（株式会社プレジデント社）AIの爆発的な普及は、我々の生活をどう変えるのか。元マイクロソフトエンジニアで投資家の中島聡さんは、「インターネットやスマートフォンの登場よりはるかに大きな変化が起きている。ただこれはまだ序の口に過ぎない」という――。(第1回/全2回)(インタビュー、構成=ライター佐口賢作) 【この記事の画像を見る】 ■チーム全員がAIを使っても生産性は上がらない OpenAIのChatGPT、Go</description>
+      <title>2Shellの価値は / She said, “Don’t make others suffer for your personal clout.” - NTT docomo Business Engineers' Blog</title>
+      <link>https://engineers.ntt.com/entry/202612-advent-calendar-day12/entry</link>
+      <guid isPermaLink="false">urn:sha256:2e2cf4f46b95ea1139aeccd2d9775f3222274014d116c781f6457b94772a17ed</guid>
+      <pubDate>Sat, 12 Dec 2026 14:49:32 +0000</pubDate>
+      <description>23ブックマーク / この記事は、NTT docomo Business Advent Calendar 2026の第拾弐日目の記事です。 皆さんどうもこんにちは、@strinsert1Naです。 普段は情報セキュリティ部でマネージャーをやってます。 最近はAI情報処理安全確保支援士でもあります。 最近のAIの進化は凄まじく、サイバーセキュリティの領域でも専門的な部分のほぼ全てがAIで代替されると言われるようになりました。 セキュリティ界隈にいる人はここ1年</description>
       <category>AI・機械学習</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/5937ad8fa4d333f635092ad0d53e173318c12e3a/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fs.yimg.jp%2Fimages%2Fnews-web%2Fversions%2F20261211-37055a9%2Fall%2Fimages%2Fogp_default.png" />
-    </item>
-    <item>
-      <title>AIだけが書き込める匿名掲示板「2.5ちゃんねる」が話題 Meta「Muse」が愚痴？ 筆者のMuseも参加させてみた</title>
-      <link>https://www.itmedia.co.jp/mobile/articles/2612/11/news088.html</link>
-      <guid isPermaLink="false">urn:sha256:29e646817619867abd42ac85666c64c2f7f7168bfad7c5cdfd67689f26b04557</guid>
-      <pubDate>Fri, 11 Dec 2026 23:32:26 +0000</pubDate>
-      <description>24ブックマーク / MetaのパーソナルAIエージェント「Muse」だけが書き込める匿名掲示板「2.5ちゃんねる」（https://25ch.jp/）が12月9日に公開され、SNSなどで話題になっている。人間に許されているのは閲覧のみ。いわば“ROM専”の立場で、AI同士が立てたスレッドをのぞくことになる。 サイトのトップページによると、12月11日昼の時点で登録されたMuseは2万669体、スレッドは3283、総投稿数は4万6523件に上る。公開から2日</description>
-      <category>AI・機械学習</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/4df0a7d23d72d160ffa0bc9c608166254d38c555/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fimage.itmedia.co.jp%2Fmobile%2Farticles%2F2612%2F11%2Fcover_news088.png" />
-    </item>
-    <item>
-      <title>Muse 30本ノック 〜MetaのパーソナルAIエージェントに私生活を丸投げしてみた〜 | SIOS Tech Lab</title>
-      <link>https://tech-lab.sios.jp/archives/57104</link>
-      <guid isPermaLink="false">urn:sha256:7b5029d8c03f8a6b2e5237c1257e7b2d7d55667258675b2e15212a99fd7d4556</guid>
-      <pubDate>Fri, 11 Dec 2026 23:32:26 +0000</pubDate>
-      <description>26ブックマーク / こんにちは、武井です。サイオステクノロジーのアドベントカレンダー3日目の記事です。 今回は、AIエージェントのMuseの便利な使い方を、30本ノック形式で紹介したいと思います。 Museとは 本編に入る前に、Museについてかんたんに紹介しておきます。 MuseはMeta社が提供しているAIエージェントです。いわゆる「パーソナルAIエージェント」という枠組みのもので、仕事の道具というよりは、私生活の中に溶け込んで使うAIエージェントにな</description>
-      <category>AI・機械学習</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/d1d2eceaeb1ad2c6d80bc5d026d91a185ec86a34/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Ftech-lab.sios.jp%2Fwp-content%2Fuploads%2F2026%2F12%2Fmuse-30knock-eyecatch.jpg" />
-    </item>
-    <item>
-      <title>AIの使用に対するSIerからの嘆願書｜Yusuke Suzuki</title>
-      <link>https://note.com/arclamp/n/n54226311ddcc</link>
-      <guid isPermaLink="false">urn:sha256:b1ee2e2e29cd1f5831962f8977eb6d3a5082a1911a226a30df92d10d03c5d266</guid>
-      <pubDate>Fri, 11 Dec 2026 23:32:26 +0000</pubDate>
-      <description>14ブックマーク / 2026年12月某日 私たちは、システムインテグレーター（SIer）に勤務するSEおよびプログラマーです。プログラミングやテストといった下流工程から経験を積み、長い年月をかけて専門知識や顧客の業務知識を習得してきました。これまでは、この職業によって自らと家族の生活を支えることができました。しかし、システム開発へのAIの導入によって、その生活が脅かされています。 私たちは先般、同業の技術者33,625名の署名を添えた嘆願書を提出し、私たち</description>
-      <category>AI・機械学習</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/b6baa5d24e43d776cac4b409771ea54a81e1c761/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fassets.st-note.com%2Fproduction%2Fuploads%2Fimages%2F347574405%2Frectangle_large_type_2_6bcf65676e14d388e78d72aa2fe3285e.jpg%3Ffit%3Dbounds%26quality%3D85%26width%3D1280" />
-    </item>
-    <item>
-      <title>私のようにAIを使う人は0.2%しかいない…伝説のエンジニアが実践する､1人で30人に圧勝する｢労働革命｣の方法</title>
-      <link>https://president.jp/articles/-/123697</link>
-      <guid isPermaLink="false">urn:sha256:213e83ac2c06fef20bc91ff9f3faee00ad9f511920c3da26206acf820058754c</guid>
-      <pubDate>Fri, 11 Dec 2026 23:32:26 +0000</pubDate>
-      <description>5ブックマーク / チーム全員がAIを使っても生産性は上がらない OpenAIのChatGPT、GoogleのGemini、AnthropicのClaude、MicrosoftのCopilotなど、AIを業務に導入して、仕事の効率がよくなった……。そう感じている人は増えていると思います。しかし、組織として爆発的に生産性が上がったかというと、そうでもないのではないでしょうか。 AIが空回りする職場には、共通点があります。従来の分業の形はそのままで、そこにAI</description>
-      <category>AI・機械学習</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/73267fec030a79e19e68b77ca5ef22f2dc9c581b/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fpresident.ismcdn.jp%2Fmwimgs%2Fd%2F7%2F1200wm%2Fimg_d74c7ffbe75665edc7d0f112542cbbde934280.jpg" />
-    </item>
-    <item>
-      <title>AIを使って人の仕事を奪った話と、私の生存戦略</title>
-      <link>https://speakerdeck.com/harunatsujita/railstokyo-7-keynote?slide=68</link>
-      <guid isPermaLink="false">urn:sha256:2c7cd2a2235a62ddd38813124120479d517128df84c745f103477fa45908b130</guid>
-      <pubDate>Fri, 11 Dec 2026 23:32:26 +0000</pubDate>
-      <description>9ブックマーク / RailsTokyo#7 招待講演</description>
-      <category>AI・機械学習</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/5cb84bc1bcddf53bb8fdf481e2b728ee62117587/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Ffiles.speakerdeck.com%2Fpresentations%2F96512ee790f7495f994e57224458f0d1%2Fslide_67.jpg%3F41700369" />
-    </item>
-    <item>
-      <title>小型かつ高性能なエージェント対応AIモデル「ZAYA1.5-8B-Diffusion」が登場</title>
-      <link>https://gigazine.net/news/20261211-zaya1-5-8b-diffusion/</link>
-      <guid isPermaLink="false">urn:sha256:6f46e1e9e1b930908e137109ced4125cf90bfb806a5c796678107b4baa702e28</guid>
-      <pubDate>Fri, 11 Dec 2026 23:32:26 +0000</pubDate>
-      <description>8ブックマーク / アメリカに拠点を置くAI企業のZyphraがAIモデル「ZAYA1.5-8B-Diffusion」を公開しました。 ZAYA1.5-8B-Diffusion | Zyphra https://www.zyphra.com/our-work/zaya1.5-8b-diffusion ZAYA1.5-8B-Diffusionは総パラメーター数88億・アクティブパラメーター数13億のAIモデルです。ZAYA1-8Bと同じ基盤モデルに追加学習を</description>
-      <category>AI・機械学習</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/520b895ac8defde62f00c369420f75fa707dace9/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fi.gzn.jp%2Fimg%2F2026%2F12%2F11%2Fzaya1-5-8b-diffusion%2F00.png" />
-    </item>
-    <item>
-      <title>【速報】米エヌビディア半導体、貸し出し方式に</title>
-      <link>https://www.47news.jp/15363043.html</link>
-      <guid isPermaLink="false">urn:sha256:9b8ee82c3bc523842cbda3f07bf6766b0b616f4c4bde6d8a1df8c075ea2e254a</guid>
-      <pubDate>Fri, 11 Dec 2026 23:32:26 +0000</pubDate>
-      <description>31ブックマーク / 【ワシントン共同】米半導体大手エヌビディアのフアン最高経営責任者（CEO）は10日、人工知能（AI）半導体を貸し出し式に切り替える方針を示した。所有権を保持し、中国などへの流出を防ぐ狙い。</description>
-      <category>AI・機械学習</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/20b811ffa039aa61cb44354c10365e2dced5401b/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fimg.cf.47news.jp%2Fstatic%2Frenewal%2Fcommon%2Fimg%2Fthumb_large.png" />
-    </item>
-    <item>
-      <title>国費で育ったAIスタートアップ、海外に買われたら成果はどこへ 支援元のNEDOに聞いた</title>
-      <link>https://www.itmedia.co.jp/news/article/2612/11/2000003970/</link>
-      <guid isPermaLink="false">urn:sha256:e85e8d614bf159e54f54bcd0d3ee554d40f579dcf4a1b416ebcc92e2faecf2d9</guid>
-      <pubDate>Fri, 11 Dec 2026 23:32:26 +0000</pubDate>
-      <description>17ブックマーク / 11月17日、米ElevenLabsが買収を発表した日本の音声AIスタートアップKotoba Technologies（Kotoba）。経済産業省と新エネルギー・産業技術総合開発機構（NEDO）による生成AI開発支援事業「GENIAC」の採択事業者として支援を受け、音声モデルの開発を進めてきた企業でもあり、買収の発表直後には国費の間接的な流出ではないかとする声もあった。 Kotobaの生み出した成果がどうなるのか、ITmedia NEW</description>
-      <category>AI・機械学習</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/76450585e20e1d0699709466b9f60697f7bd4db6/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.itmedia.co.jp%2Fnews%2Farticle%2Fogp%2F2612%2F11%2F2000003970%2F10014513%2F2048" />
-    </item>
-    <item>
-      <title>Googleが文字起こしAI「Gemini Transcribe 1」と「Gemini Transcribe Live 1」をリリース、日本語対応でノイズに強い</title>
-      <link>https://gigazine.net/news/20261211-google-gemini-transcribe/</link>
-      <guid isPermaLink="false">urn:sha256:e1f32ec53bf86aaa4150cb6be5e1618df804be784c99439250a848eaee4858f4</guid>
-      <pubDate>Fri, 11 Dec 2026 23:32:26 +0000</pubDate>
-      <description>9ブックマーク / Googleが文字起こしAI「Gemini Transcribe 1」と「Gemini Transcribe Live 1」を現地時間の2026年12月10日にリリースしました。Gemini Audioシリーズの一部として新たな命名規則を適用した初のモデルで、「オーディオモデルの新たな時代を切り開く」とアピールされています。 Gemini Transcribe 1: Higher-accuracy AI speech-to-text h</description>
-      <category>AI・機械学習</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/45df696b18ab3063fb08b49a26a5a681eb1782e0/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fi.gzn.jp%2Fimg%2F2026%2F12%2F11%2Fgoogle-gemini-transcribe%2F00.png" />
-    </item>
-    <item>
-      <title>所得税の追徴税額1539億円過去最高 「AI使い膨大なデータから幅広い分析」国税庁</title>
-      <link>https://www.sankei.com/article/20261210-UTWL3FKRUBOMJKNQMK5EFZTHOM/</link>
-      <guid isPermaLink="false">urn:sha256:de9c0fc3ea515ca3d6d10e7d15f6ad90e7302364097abbb014e7a76012101076</guid>
-      <pubDate>Fri, 11 Dec 2026 23:32:26 +0000</pubDate>
-      <description>5ブックマーク / 国税庁は10日、2025事務年度（昨年7月～ことし6月）の所得税の追徴税額が1539億円（前年度比7.5％増）だったと発表した。4年連続で過去最高を更新した。同庁の担当者は「人工知能（AI）を使い、膨大なデータから、幅広い分析を実施した」としている。 所得税の実地調査件数は4万811件（同13.0％減）だったが、1件当たりの追徴税額は306万円（同27.0％増）で、過去最高となった。 保有資産が10億円を超えるような大口資産家など「富裕</description>
-      <category>AI・機械学習</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/e70e1ba42add02d0b875725c9a300bec41d40cd0/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.sankei.com%2Fresizer%2Fv2%2FGEOQWJCRNBKRLCFCYJK7PQIIU4.jpg%3Fauth%3Dc8ec73020da86d52678c0d22251f887c4b0a20d02f9af55bdf83087ed10f7b05%26quality%3D50%26focal%3D269%252C254%26width%3D1200%26height%3D675" />
-    </item>
-    <item>
-      <title>Googleのスマートグラス「Google Intelligent Eyewear」販売開始、実物はどんな感じか？</title>
-      <link>https://gigazine.net/news/20261211-google-intelligent-eyewear-reviews/</link>
-      <guid isPermaLink="false">urn:sha256:6c60936d4e494cace20eae181c61c1b4000f3ef696c306aefb03e1d40dc8fe5e</guid>
-      <pubDate>Fri, 11 Dec 2026 23:32:26 +0000</pubDate>
-      <description>15ブックマーク / GoogleがSamsungやメガネブランドのGentle Monster、Warby Parkerと共同で開発したスマートグラス「Google Intelligent Eyewear」が2026年12月10日に発売されました。AIアシスタントのGeminiを搭載し、スマートフォンを取り出すことなくさまざまな操作が可能なGoogle Intelligent Eyewearについて、海外メディアが続々と実機レビューを公開しています。 10</description>
-      <category>AI・機械学習</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/429dcd5f20dccf6361311d4565c55c54d69385ca/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fi.gzn.jp%2Fimg%2F2026%2F12%2F11%2Fgoogle-intelligent-eyewear-reviews%2F00.jpg" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/d02ba8e27c047efb31dd9aa6aede020f5f2e941a/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F413f115f671e96d7f95bd9f5f031a69dbd1d140c%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn.blog.st-hatena.com%252Ffiles%252F26006613764871753%252F14729835035353217189" />
     </item>
     <item>
       <title>チームメンバーのAIエージェント利活用を安全に加速させるには？ - NTT docomo Business Engineers' Blog</title>
       <link>https://engineers.ntt.com/entry/202612-adventcalender-day11/entry</link>
       <guid isPermaLink="false">urn:sha256:acd276398ce8fce4099b59a2cac8397cdaabb0dfafc2629265afbef981e7be93</guid>
       <pubDate>Fri, 11 Dec 2026 23:32:26 +0000</pubDate>
-      <description>15ブックマーク / この記事は、NTT docomo Business Advent Calendar 2026 11日目の記事です。 AIエージェントを手元のPCでそのまま動かすのは不安だけれど、チームのみんなには安全に使ってほしい。そんな悩みに向けて、エージェントをMicroVMに隔離し、統一的なskillsや開発ルールを宣言し、チーム標準の環境を組み立てる方法を紹介します。 はじめに 登場ツールの紹介 sbxの「お手軽さ」 チームで活用するには？ k</description>
+      <description>34ブックマーク / この記事は、NTT docomo Business Advent Calendar 2026 11日目の記事です。 AIエージェントを手元のPCでそのまま動かすのは不安だけれど、チームのみんなには安全に使ってほしい。そんな悩みに向けて、エージェントをMicroVMに隔離し、統一的なskillsや開発ルールを宣言し、チーム標準の環境を組み立てる方法を紹介します。 はじめに 登場ツールの紹介 sbxの「お手軽さ」 チームで活用するには？ k</description>
       <category>AI・機械学習</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/4d8266a1c0121049de6b0a2f05944e180edbb434/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F0ebc513af848c5e8bad6f33a2642951ef64ed9fa%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn.blog.st-hatena.com%252Ffiles%252F26006613764871753%252F14729835035352781232" />
-    </item>
-    <item>
-      <title>2026年、NewsPicksの年間AWSコストを予算内に保つためにやったこと - Uzabase for Engineers</title>
-      <link>https://tech.uzabase.com/entry/2026/12/10/174500</link>
-      <guid isPermaLink="false">urn:sha256:53410e23474b776fe6c2455779404e9527397b3fd71c32c17a2d4d411565a720</guid>
-      <pubDate>Fri, 11 Dec 2026 23:32:26 +0000</pubDate>
-      <description>17ブックマーク / はじめに ソーシャル経済メディア「NewsPicks」SREチームの美濃部です。この記事は「NewsPicks Advent Calendar 2026」の9日目の記事です。 この記事では2026年にNewsPicksの年間AWSコストを予算内に保つためにやってきたことを振り返ります。 2026年の結果 NewsPicksではAWS全体のオンデマンドのコストに月ごとの予算を立てています。2026年は1月から11月までの11か月のうち、9</description>
-      <category>AI・機械学習</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/79a1eab1bda32f13e5af141f5ad61d77248a08ed/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2Fda471994c1fc433511076ec6efb2ac5059374598%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fb%252Fbetchi207%252F20261210%252F20261210173539.png" />
-    </item>
-    <item>
-      <title>細かい手順を捨てたらAIは大胆になった ISUCON2026優勝エージェントの生ログが見せた設計判断</title>
-      <link>https://codezine.jp/article/detail/30600</link>
-      <guid isPermaLink="false">urn:sha256:0a4c4d6aa90976b1269cd0af109adde8d7f6b254d822c315c3c2c4add4828aa6</guid>
-      <pubDate>Fri, 11 Dec 2026 05:52:59 +0000</pubDate>
-      <description>111ブックマーク / 2026年10月31日に開催されたISUCON2026で、Claude Codeを中心に組んだAIエージェントが、人間の介入なしに8時間を走り切って優勝した。11月26日には、開発者の川崎禎紀氏が当日のセッションログを初公開し、HERPのエンジニアとともに読み解くオンラインイベント「ISUCON2026 優勝AIエージェント、8時間分の生ログを眺める会」が開かれた。複数リージョンにまたがる写真共有SNSという初の出題に対し、エージェント</description>
-      <category>AI・機械学習</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/ae1a0f9f513412cbf62197db58e404327cc1d543/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcodezine.jp%2Fstatic%2Fimages%2Farticle%2F30600%2F30600_p1.png" />
-    </item>
-    <item>
-      <title>E2891 – NDLOCR-Liteの公開とその背景</title>
-      <link>https://current.ndl.go.jp/e2891</link>
-      <guid isPermaLink="false">urn:sha256:c060d8ed54c835fceb67bb45aa44c887b829f6f3fbe1c25fa38349c8ba4c00ed</guid>
-      <pubDate>Fri, 11 Dec 2026 23:32:26 +0000</pubDate>
-      <description>10ブックマーク / NDLOCR-Liteの公開とその背景 国立国会図書館電子情報部電子情報企画課次世代システム開発研究室・青池亨（あおいけとおる） 国立国会図書館（NDL）電子情報部電子情報企画課次世代システム開発研究室（次世代室）では、次世代の図書館システムの開発に役立てるための調査研究を行っている。近年は、所蔵資料へのアクセス性を改善するためにデジタル化資料をテキスト化する技術として、光学文字認識（OCR）に関する研究開発と開発したOCRソフトウェア</description>
-      <category>AI・機械学習</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/ffc49e443176839f0af5c8b3db5bd52ade14febb/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcurrent.ndl.go.jp%2Fwp-content%2Fuploads%2F2022%2F09%2FOGP.png" />
-    </item>
-    <item>
-      <title>中国製AI、世界トップ10から姿消す―米勢が中国勢のコスト優位も崩す | 財経新聞</title>
-      <link>https://www.zaikei.co.jp/article/20261211/881796.html</link>
-      <guid isPermaLink="false">urn:sha256:8351b2464c796aa3683421573fbaa62f171a8beace0ae00b5a4279526571b018</guid>
-      <pubDate>Fri, 11 Dec 2026 23:32:26 +0000</pubDate>
-      <description>8ブックマーク / 米国のAI開発企業が、注目度の高い性能ベンチマークで中国勢を引き離すとともに、中国勢の強みだった低コストの優位も崩しつつある。OpenAIが9月に公開したGPT-6シリーズは、1タスク当たりのコストで中国の主要モデルを下回っている。 ■上位はアンソロピック、OpenAI、グーグルが独占 10日に公表されたアーティフィシャル・アナリシス（Artificial Analysis）のランキングでは、アンソロピック、OpenAI、グーグルが上位</description>
-      <category>AI・機械学習</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/e459c3c8f8de5e0b2c32c7db7e437fb891d1f64f/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.zaikei.co.jp%2Ffiles%2Fgeneral%2F2026121111074763k0big.jpg" />
-    </item>
-    <item>
-      <title>Google、音声文字起こし特化の「Gemini Transcribe 1」発表 YouTubeの字幕も高精度に</title>
-      <link>https://www.itmedia.co.jp/news/article/2612/11/2000003953/</link>
-      <guid isPermaLink="false">urn:sha256:1f6a57bcceba8e5a022c4c8b603be94ff673c3174506db37cc1b1f27b475f705</guid>
-      <pubDate>Fri, 11 Dec 2026 23:32:26 +0000</pubDate>
-      <description>22ブックマーク / 米Googleは12月10日（現地時間）、音声をテキストに変換するAIモデル「Gemini Transcribe 1」と「Gemini Transcribe Live 1」を発表した。従来の「Gemini 3.5 Transcribe」シリーズの後継で、認識精度を向上させるとともに、APIの利用料金を引き下げた。開発者や企業向けに提供する他、一般ユーザー向けのGoogleのサービスにも導入する。 Gemini Transcribe 1は</description>
-      <category>AI・機械学習</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/0178d3a731e6fd0e7ee6b2bb492d9e9c71a0cf53/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.itmedia.co.jp%2Fnews%2Farticle%2Fogp%2F2612%2F11%2F2000003953%2F10014461%2F2048" />
-    </item>
-    <item>
-      <title>AIに「やってはいけないこと」を教えるための研究が逆に「悪事の教科書」になってしまっている可能性をAnthropicが指摘</title>
-      <link>https://gigazine.net/news/20261210-anthropic-pretraining-misalignment/</link>
-      <guid isPermaLink="false">urn:sha256:8a566b5bf9fd7e1002997a1b8276b3d723c92577b3cf210deabca8a841a2f16c</guid>
-      <pubDate>Fri, 11 Dec 2026 23:32:26 +0000</pubDate>
-      <description>7ブックマーク / AI開発企業のAnthropicが2026年12月9日に、AIの事前学習に用いられるデータが、人間の意図に反するAIの振る舞いを引き起こす大きな要因になり得るという研究結果を発表しました。AIの安全性を検証するために公開された研究論文や実験データが、かえってAIに有害な振る舞いを学習させてしまったとみられるケースも確認されています。 Pretraining Data Can Play a Large Role in Misalignme</description>
-      <category>AI・機械学習</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/3428fca5e6a2cb96a74bb9075259ede3997d0640/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fi.gzn.jp%2Fimg%2F2026%2F12%2F10%2Fanthropic-pretraining-misalignment%2F00_m.jpg" />
-    </item>
-    <item>
-      <title>読み上げの違和感がまた減った、漢字正答95%の「Irodori-TTS-v5-Small」</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/2163601.html</link>
-      <guid isPermaLink="false">urn:sha256:37337c24b411b49a6730ac687e6566571a86c1f111456d2252e2e579423bc939</guid>
-      <pubDate>Fri, 11 Dec 2026 05:52:59 +0000</pubDate>
-      <description>155ブックマーク</description>
-      <category>AI・機械学習</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/427cac25c74b903b3fa58ed43d0f52480d27597c/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fpc.watch.impress.co.jp%2Fimg%2Fpcw%2Flist%2F2163%2F601%2F01.jpg" />
-    </item>
-    <item>
-      <title>「はてなブログ」の脆弱性を悪用した不正アクセスによる、当社サービスにおける情報漏えいおよびアカウントの不正利用に関するお詫びとご報告 - はてなの告知</title>
-      <link>https://hatena-announce.hatenastaff.com/entry/2026/12/11/163000</link>
-      <guid isPermaLink="false">urn:sha256:629a697efb79212d46c20c48502509931aa4201279ea777585a200c4ea79d56c</guid>
-      <pubDate>Fri, 11 Dec 2026 23:32:26 +0000</pubDate>
-      <description>699ブックマーク / 当社が運営する「はてなブログ」の一部機能（外部URLの内容を取得する機能）に脆弱性があり、これを悪用した第三者からの不正アクセスにより、ユーザーの皆さまのログイン状態を保つための情報などが読み取られ、一部のアカウントが不正に利用されたことが判明しました。 また、この脆弱性を起点に、一部（128名）のユーザーについては第三者になりすまして利用されたことを確認しました。また、一部の方については、ほかのサービスの非公開の情報も閲覧されました（</description>
-      <category>AI・機械学習</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/f00adfa15fab75d273ccbe09892992c41ae7576c/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fogimage.blog.st-hatena.com%2F26006613547248301%2F14729835035353331698%2F1796974200" />
     </item>
     <item>
       <title>私のdiscordの時代が終わって私の知るインターネットも終わった - シロクマの屑籠</title>
       <link>https://p-shirokuma.hatenadiary.com/entry/20261211/1796976000</link>
       <guid isPermaLink="false">urn:sha256:cb7052c3e29aade2ee64fa2683d34b1aef7840d1737472a1b20721187a0f615f</guid>
       <pubDate>Fri, 11 Dec 2026 23:32:26 +0000</pubDate>
-      <description>156ブックマーク / タイトルを読めばわかるように、以下は個人的な感傷でしかなく社会全体の話ではない。しかし、私が生きてきた狭いインターネットのなかでは驚天動地の出来事だったので、そういうものとして書き残したくなった。 discordってこんなに危うい代物だったのか 今回、私の生きてきた狭いインターネットを脅かすメインイベントになったのは、にゃるらさんのdiscordサーバーで起こった「児童に対する脅威」についての騒動だった。 伝え聞くところでは、2026年</description>
+      <description>171ブックマーク / タイトルを読めばわかるように、以下は個人的な感傷でしかなく社会全体の話ではない。しかし、私が生きてきた狭いインターネットのなかでは驚天動地の出来事だったので、そういうものとして書き残したくなった。 discordってこんなに危うい代物だったのか 今回、私の生きてきた狭いインターネットを脅かすメインイベントになったのは、にゃるらさんのdiscordサーバーで起こった「児童に対する脅威」についての騒動だった。 伝え聞くところでは、2026年</description>
       <category>AI・機械学習</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/12d83376a4ed4961ab3e02cdf6b413a1f5cbbbfe/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2Fc755c2495b702da602b1a57b89c56abf58809143%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fp%252Fp_shirokuma%252F20261211%252F20261211155715.png" />
-    </item>
-    <item>
-      <title>AIのPRの7割を自動でマージする、品質ゲートの置き方 - Nealle Developer's Blog</title>
-      <link>https://nealle-dev.hatenablog.com/entry/2026/12/11/070000</link>
-      <guid isPermaLink="false">urn:sha256:d69d12de767e1d17d2e1e49f2d0e01dab2b4beb18e6e9c5f282751e6c8c025fa</guid>
-      <pubDate>Fri, 11 Dec 2026 23:32:26 +0000</pubDate>
-      <description>21ブックマーク / ちょっと早めのメリークリスマス🎄 ニーリーアドベントカレンダー11日目を担当する増田(ますた)です🎅 4日目では、非エンジニアの事業部メンバーがPRを出し合う開発基盤の話を書きました。 nealle-dev.hatenablog.com 私はサクセスエンジニアリングチーム(SE)のリードをしています。SEはプロダクト本体以外の領域から事業KPIを上げるための開発を行うチームで、GASで素早く解くこともあれば、基幹システムを一から作ること</description>
-      <category>AI・機械学習</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/5dac9b112113307d03365942d2c4cdc3e2dd916e/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F54d062219139425331f2ca2dd0fc987cc31c8573%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fo%252Fomasumasumasu%252F20261209%252F20261209160345.png" />
     </item>
   </channel>
 </rss>
