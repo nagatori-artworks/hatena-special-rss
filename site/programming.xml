@@ -7,65 +7,127 @@
     <language>ja</language>
     <generator>PersonalHatenaRSS</generator>
     <item>
-      <title>Orca使ってないやつおるか？</title>
-      <link>https://zenn.dev/kra8/articles/777dd3cd435e89</link>
-      <guid isPermaLink="false">urn:sha256:9ae43dbcb917b9c92b2d9864d00e1250554b13f054a36dff014df9a8cdad5459</guid>
-      <pubDate>Tue, 15 Dec 2026 11:27:40 +0000</pubDate>
-      <description>241ブックマーク / Orca使ってないやつおるか？ こんにちは！ 今回は、AI Agentのための開発環境であるOrcaについて書きます。 Orcaは、Claude CodeやCodex、Grokなど、さまざまなAI Agentを一元管理できるOSSのADE（Agent Development Environment）です。 一般的な機能紹介はすでに世の中にたくさんあるので、今回は個人的に「これは便利！」と感じた機能と、あえてOrcaが向いていない人につい</description>
+      <title>プログラミング経験ゼロの税理士がAIで業務ツール自作 待っていたのは月100時間の“保守地獄” ……一体何が起きた？</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/16/2000004051/</link>
+      <guid isPermaLink="false">urn:sha256:973bacf3b1696a8baa800de71397d99a9de029d4901671883c6bfc456134e8e7</guid>
+      <pubDate>Wed, 16 Dec 2026 05:57:28 +0000</pubDate>
+      <description>52ブックマーク / プログラミング未経験の税理士が、米AnthropicのAIコーディングツール「Claude Code」を使い、通帳や領収書から仕訳データを作るシステムを約1カ月で自作した。稼働後に待っていたのは、7月だけで変更履歴が81本に上る“保守地獄”だった――。 システムを開発したのは、鈴木税務経営事務所（名古屋市）の鈴木昌道代表。作成したのは毎月の記帳業務を支援するツールだ。通帳や領収書などをまとめて取り込める仕組みで、資料の読み取りは米Goo</description>
       <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/49c160f67d1ee2f2ff4c64b673833fcb01ef57c6/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs---twtkXE6--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3AOrca%2525E4%2525BD%2525BF%2525E3%252581%2525A3%2525E3%252581%2525A6%2525E3%252581%2525AA%2525E3%252581%252584%2525E3%252582%252584%2525E3%252581%2525A4%2525E3%252581%25258A%2525E3%252582%25258B%2525E3%252581%25258B%2525EF%2525BC%25259F%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_37%3Akra8%252Cx_203%252Cy_121%2Fg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EtL0FPaDE0R2lWZnhseVJ2ajMtVG1sU1VWNDY0NHd6Z3QtV3FmaVRHQ0xrNzdpPXM5Ni1j%252Cr_max%252Cw_90%252Cx_87%252Cy_95%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/d77ea37eec7440dc92406d87f06eee39f9516e40/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.itmedia.co.jp%2Fnews%2Farticle%2Fogp%2F2612%2F16%2F2000004051%2F10014808%2F2048" />
     </item>
     <item>
-      <title>Paco: コピペがもっと楽になるMacのクリップボード管理アプリ</title>
-      <link>https://paco.tools/ja</link>
-      <guid isPermaLink="false">urn:sha256:ab807263f044810798c47cab9e877945ef3409ceccc4008e63b065ea7b270845</guid>
-      <pubDate>Tue, 15 Dec 2026 11:27:40 +0000</pubDate>
-      <description>281ブックマーク / ダウンロードPacoはmacOSでのみ利用できますダウンロードリンクをコピーコピーしましたmacOS 26〜 · Apple silicon</description>
+      <title>今すぐ Lean を使うのをやめてください - cannorin.net</title>
+      <link>https://www.cannorin.net/blog/2026-12-16-lean</link>
+      <guid isPermaLink="false">urn:sha256:e9dc207bf569c51dd99dbdfbe0fa8609ec6159bbdbf8ea0b6fb958ab274db209</guid>
+      <pubDate>Wed, 16 Dec 2026 05:57:28 +0000</pubDate>
+      <description>264ブックマーク / Mathematics is now a subfield of computer science. — Pedro Domingos (@pmddomingos) November 21, 2026 大学時代に ε-δ 論法に挫折し，暗記でなんとか試験を乗り越えて全て忘れ，今に至るまで過ごしていますか？ そんな自分でも，コーディング LLM に Lean で書いてもらえば大丈夫！ ソフトウェアの仕様も，法律の条文も，LLM に Lea</description>
       <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/d9876a6ccb8dad0c549082dfcaff279777502579/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fpaco.tools%2Fogp.jpg" />
     </item>
     <item>
-      <title>プログラミングを勉強してみて思ったこと</title>
-      <link>https://anond.hatelabo.jp/20261215101609</link>
-      <guid isPermaLink="false">urn:sha256:57787b639e35f794963207d13775f56182fb68875b3a313d14577fd78446945c</guid>
-      <pubDate>Tue, 15 Dec 2026 11:27:40 +0000</pubDate>
-      <description>25ブックマーク / ごく簡単なコードを書いたらそれが画面上に反映される ↑楽しい ググりながらかなり頑張って多少複雑なものを書いてうまく動く ↑まだ楽しい 中身は理解しきれないもののフレームワークやライブラリを導入して便利な機能を活用し、作りたい車輪を再発明 ↑まあ……充実感はあるか Docker、Github、vite、AWS... ↑なんかさ、これ全部やんないとだめか？ 裏でゴチャゴチャ動きやがって面倒くせえ Codex、Claude Code、 ↑グ</description>
+      <title>Go Contributions in the LLM Era - The Go Programming Language</title>
+      <link>https://go.dev/blog/llm-era</link>
+      <guid isPermaLink="false">urn:sha256:6dee9d87e9d020e01e4826c7b2c526dea9cc221fe4f6972a0fd62bab090d057b</guid>
+      <pubDate>Wed, 16 Dec 2026 05:57:28 +0000</pubDate>
+      <description>41ブックマーク / The Go Blog Go Contributions in the LLM Era The Go team 14 December 2026 Sometime in early 2026, publicly available generative AI systems became much more capable of producing working code. Over the course of this year, </description>
       <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/38578e6dc5f6cd90f048513aa029b01995f10a11/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fanond.hatelabo.jp%2Fassets%2Fimages%2Fog-image-1500.gif" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/864008f80f31216eed668d0016a5f2cb7fa3eb0c/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fgo.dev%2Fdoc%2Fgopher%2Frunningsquare.jpg" />
+    </item>
+    <item>
+      <title>Meta、コードの形式検証を支援する「code-proof」を公開 ——AIエージェントが証明を組み立て、Leanが検査 | gihyo.jp</title>
+      <link>https://gihyo.jp/article/2026/12/meta-code-proof</link>
+      <guid isPermaLink="false">urn:sha256:b26aefdb8f1dc346e152641ba35b332df7e82ce7795f679f73a6bbea804a7f36</guid>
+      <pubDate>Wed, 16 Dec 2026 05:57:28 +0000</pubDate>
+      <description>21ブックマーク / Meta⁠⁠、コードの形式検証を支援する「code-proof」を公開 —⁠—AIエージェントが証明を組み立て⁠⁠、Leanが検査 Metaは2026年12月14日、コーディングエージェント向けの形式検証スキル「code-proof」をGitHubで公開した。AIエージェントがプログラムの動作をモデル化し、仕様に反する例を探したり、仕様を満たすことの証明を試みたりする。Claude CodeやCodex、GitHub Copilotなど</description>
+      <category>プログラミング</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/b90feb0c313b200733f2198ea7787d9d71ba6d7d/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fgihyo.jp%2Fassets%2Fimages%2Farticle%2F2026%2F12%2Fmeta-code-proof%2Fmeta-code-proof.png" />
+    </item>
+    <item>
+      <title>Software Factoryから考えるAI-Nativeな開発組織のつくり方</title>
+      <link>https://speakerdeck.com/yukukotani/software-factory-and-ai-native-org</link>
+      <guid isPermaLink="false">urn:sha256:709ed1b80e674c29c0d105ebc8848da650164142a0963430c35b77fdf526f72e</guid>
+      <pubDate>Tue, 15 Dec 2026 11:27:40 +0000</pubDate>
+      <description>173ブックマーク / https://findy.connpass.com/event/414728/</description>
+      <category>プログラミング</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/f0213d947f2f2bfbb39321ae853b561c261aac5f/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Ffiles.speakerdeck.com%2Fpresentations%2F597cbbb16dea4e819befe7eb8825aa54%2Fslide_0.jpg%3F41759274" />
     </item>
     <item>
       <title>プログラミング言語の形式的意味論 集中講義</title>
       <link>https://jij-inc.github.io/study-proglang-202611/</link>
       <guid isPermaLink="false">urn:sha256:7da025bd724c5a16649c102a25d9f0f286eda1fa03d1fb000319fa707db9fc5d</guid>
       <pubDate>Tue, 15 Dec 2026 11:27:40 +0000</pubDate>
-      <description>4ブックマーク / プログラミング言語の形式的意味論 集中講義 Winskel『プログラミング言語の形式的意味論入門』＋ TaPL（8〜9.3章） JIJ の社内勉強会（2026年11月、2日間）で使ったスライドです。ページの下に挙げた 2 冊を教科書として、石井と Kory で分担して講義しました。 1日目 範囲内容担当スライド</description>
+      <description>95ブックマーク / プログラミング言語の形式的意味論 集中講義 Winskel『プログラミング言語の形式的意味論入門』＋ TaPL（8〜9.3章） JIJ の社内勉強会（2026年11月、2日間）で使ったスライドです。ページの下に挙げた 2 冊を教科書として、石井と Kory で分担して講義しました。 1日目 範囲内容担当スライド</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/c96ada73c46bbeaf84f40633de383cb33b6130d2/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fjij-inc.github.io%2Fstudy-proglang-202611%2Fog-image.png" />
+    </item>
+    <item>
+      <title>PC用のXBOXアプリがRustで書き直されて爆速化、2秒以内に起動できてメモリ使用量も70％削減</title>
+      <link>https://gigazine.net/news/20261215-xbox-pc-app/</link>
+      <guid isPermaLink="false">urn:sha256:b4ad2987c516dc730fdafcb1188684c592c59a768ac7f7b1537b3d98a82cf241</guid>
+      <pubDate>Wed, 16 Dec 2026 05:57:28 +0000</pubDate>
+      <description>12ブックマーク / Microsoftが「XBOX PC アプリ」の改善を進めており、開発版では起動の高速化やメモリ使用量の大幅な削減が達成されています。 XBOX LABS | XBOX PC app https://labs.xbox.com/xbox-pc-app/ Two weeks after making the XBOX PC app 60% faster, a small team rewrote it in Rust. It now bo</description>
+      <category>プログラミング</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/da49b9181404bc88640011d0df36023e02a5850d/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fi.gzn.jp%2Fimg%2F2026%2F12%2F15%2Fxbox-pc-app%2F00.png" />
+    </item>
+    <item>
+      <title>「中高生 Ruby プログラミングコンテスト 2026」受賞者が決定！ - Qiita Zine</title>
+      <link>https://qiita.com/official-columns/event/202612-ruby-procon-2026/</link>
+      <guid isPermaLink="false">urn:sha256:3af34cdf42e7d9070e2abd0c603127354f606edaddd012afff9b4f9f140a5cb5</guid>
+      <pubDate>Wed, 16 Dec 2026 05:57:28 +0000</pubDate>
+      <description>12ブックマーク / 「中高生 Ruby プログラミングコンテスト 2026」受賞者が決定！ こんにちは！Qiita Zine編集部です。 2026年11月28日（土）に、「中高生Rubyプログラミングコンテスト2026」最終審査発表会が開催されました。数多くの方に最終審査会会場にご来場いただき、リアル開催ならではの和やかな空気の中、熱のこもった審査が行われ、最優秀賞、優秀賞、審査員特別賞等の各賞が決定しました。 応募総数100件の中から最終審査に残ったのは</description>
+      <category>プログラミング</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/51b70ffd4ecd9e5f1e0f21819432549871adb48d/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fqiita.com%2Fofficial-columns%2Fwp-content%2Fuploads%2F2026%2F07%2F2026-07-16-site-open.jpg" />
+    </item>
+    <item>
+      <title>プログラミングを勉強してみて思ったこと</title>
+      <link>https://anond.hatelabo.jp/20261215101609</link>
+      <guid isPermaLink="false">urn:sha256:57787b639e35f794963207d13775f56182fb68875b3a313d14577fd78446945c</guid>
+      <pubDate>Tue, 15 Dec 2026 11:27:40 +0000</pubDate>
+      <description>34ブックマーク / ごく簡単なコードを書いたらそれが画面上に反映される ↑楽しい ググりながらかなり頑張って多少複雑なものを書いてうまく動く ↑まだ楽しい 中身は理解しきれないもののフレームワークやライブラリを導入して便利な機能を活用し、作りたい車輪を再発明 ↑まあ……充実感はあるか Docker、Github、vite、AWS... ↑なんかさ、これ全部やんないとだめか？ 裏でゴチャゴチャ動きやがって面倒くせえ Codex、Claude Code、 ↑グ</description>
+      <category>プログラミング</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/38578e6dc5f6cd90f048513aa029b01995f10a11/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fanond.hatelabo.jp%2Fassets%2Fimages%2Fog-image-1500.gif" />
+    </item>
+    <item>
+      <title>GitHub - facebookresearch/code-proof: Agentic skill that find bugs in real code with Lean 4, and prove their absence in C</title>
+      <link>https://github.com/facebookresearch/code-proof</link>
+      <guid isPermaLink="false">urn:sha256:01b30520aff315e1e94d4ce1121ddb50d42ff7a9387e9e59064716419c9c6527</guid>
+      <pubDate>Wed, 16 Dec 2026 05:57:28 +0000</pubDate>
+      <description>17ブックマーク / You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your se</description>
+      <category>プログラミング</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/5d8e1709ffb8f65c21341afd9cec2baf150889ca/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fopengraph.githubassets.com%2F7d76587561572b21e564742891e88977d800ec25534e86a1bd1ca2585a2fef73%2Ffacebookresearch%2Fcode-proof" />
     </item>
     <item>
       <title>GitHub - rokartur/rscode: Visual Studio Code, rebuilt in Rust</title>
       <link>https://github.com/rokartur/rscode</link>
       <guid isPermaLink="false">urn:sha256:bcb9c709c69edb7385f684994dff5d12aa50983b3e463d8a9ae9343048974a95</guid>
       <pubDate>Tue, 15 Dec 2026 11:27:40 +0000</pubDate>
-      <description>23ブックマーク / Visual Studio Code, rebuilt in Rust Download · Benchmark · Coverage · Translation · Build VS Code 1.150.0 rebuilt as a native app in Rust on GPUI. The workbench, editor and services are Rust; extensions run unchanged in </description>
+      <description>23ブックマーク / Visual Studio Code, rebuilt in Rust Download · Benchmark · Coverage · Translation · Build VS Code 1.151.0 rebuilt as a native app in Rust on GPUI. The workbench, editor and services are Rust; extensions run unchanged in </description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/55fb76f80db2f15c9528b5a6742a223e20acf536/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Frepository-images.githubusercontent.com%2F1471593203%2F4164794c-08aa-4f51-a705-8ea384fd4f13" />
     </item>
     <item>
-      <title>Googleドライブ、HTMLファイルのWeb公開に対応 Googleサイトで編集</title>
-      <link>https://www.watch.impress.co.jp/docs/news/2164497.html</link>
-      <guid isPermaLink="false">urn:sha256:82d43802eb9392530e0c56c808f3cc454041233a254e6b5eb73b168d2921fed9</guid>
-      <pubDate>Mon, 14 Dec 2026 14:07:04 +0000</pubDate>
-      <description>198ブックマーク</description>
+      <title>Macのクリップボード管理アプリ - コピー履歴を瞬時に検索</title>
+      <link>https://paco.tools/ja</link>
+      <guid isPermaLink="false">urn:sha256:ab807263f044810798c47cab9e877945ef3409ceccc4008e63b065ea7b270845</guid>
+      <pubDate>Tue, 15 Dec 2026 11:27:40 +0000</pubDate>
+      <description>287ブックマーク / ダウンロードPacoはmacOSでのみ利用できますダウンロードリンクをコピーコピーしましたmacOS 26〜 · Apple silicon</description>
       <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/04f77cf081bf0a35a35c396fe4f5fbe7c63227c2/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.watch.impress.co.jp%2Fimg%2Fipw%2Flist%2F2164%2F497%2Fgd01.jpg" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/d9876a6ccb8dad0c549082dfcaff279777502579/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fpaco.tools%2Fogp.jpg" />
+    </item>
+    <item>
+      <title>Orca使ってないやつおるか？</title>
+      <link>https://zenn.dev/kra8/articles/777dd3cd435e89</link>
+      <guid isPermaLink="false">urn:sha256:9ae43dbcb917b9c92b2d9864d00e1250554b13f054a36dff014df9a8cdad5459</guid>
+      <pubDate>Tue, 15 Dec 2026 11:27:40 +0000</pubDate>
+      <description>264ブックマーク / Orca使ってないやつおるか？ こんにちは！ 今回は、AI Agentのための開発環境であるOrcaについて書きます。 Orcaは、Claude CodeやCodex、Grokなど、さまざまなAI Agentを一元管理できるOSSのADE（Agent Development Environment）です。 一般的な機能紹介はすでに世の中にたくさんあるので、今回は個人的に「これは便利！」と感じた機能と、あえてOrcaが向いていない人につい</description>
+      <category>プログラミング</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/49c160f67d1ee2f2ff4c64b673833fcb01ef57c6/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs---twtkXE6--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3AOrca%2525E4%2525BD%2525BF%2525E3%252581%2525A3%2525E3%252581%2525A6%2525E3%252581%2525AA%2525E3%252581%252584%2525E3%252582%252584%2525E3%252581%2525A4%2525E3%252581%25258A%2525E3%252582%25258B%2525E3%252581%25258B%2525EF%2525BC%25259F%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_37%3Akra8%252Cx_203%252Cy_121%2Fg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EtL0FPaDE0R2lWZnhseVJ2ajMtVG1sU1VWNDY0NHd6Z3QtV3FmaVRHQ0xrNzdpPXM5Ni1j%252Cr_max%252Cw_90%252Cx_87%252Cy_95%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
     </item>
     <item>
       <title>週明けに出勤したら、CI の LLM 料金が 15 万円になっていた</title>
       <link>https://zenn.dev/timetree/articles/ci-llm-cost-weekend-loop</link>
       <guid isPermaLink="false">urn:sha256:b314567fb417cf75cae37b657b236225504ecefdaa924bae145ea64217d703cb</guid>
       <pubDate>Mon, 14 Dec 2026 14:07:04 +0000</pubDate>
-      <description>17ブックマーク / push のたびにテスト以外のワークフローもいくつか起動していたので、1,586 回より多くなっています。 TimeTree では AI を使った機能の開発がいくつも進んでおり、自分は現在エージェントを開発しています。ADK（Agent Development Kit）を中心とした Google Cloud のサービスを使い、応答のうち答えが決まっているものは決定論的なテストで確かめ、LLM の出力の質は LLM as a judge（</description>
+      <description>18ブックマーク / push のたびにテスト以外のワークフローもいくつか起動していたので、1,586 回より多くなっています。 TimeTree では AI を使った機能の開発がいくつも進んでおり、自分は現在エージェントを開発しています。ADK（Agent Development Kit）を中心とした Google Cloud のサービスを使い、応答のうち答えが決まっているものは決定論的なテストで確かめ、LLM の出力の質は LLM as a judge（</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/c09138982a036248d3cd6c851bc1555588314773/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--QcfTS4Ns--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3A%2525E9%252580%2525B1%2525E6%252598%25258E%2525E3%252581%252591%2525E3%252581%2525AB%2525E5%252587%2525BA%2525E5%25258B%2525A4%2525E3%252581%252597%2525E3%252581%25259F%2525E3%252582%252589%2525E3%252580%252581CI%252520%2525E3%252581%2525AE%252520LLM%252520%2525E6%252596%252599%2525E9%252587%252591%2525E3%252581%25258C%25252015%252520%2525E4%2525B8%252587%2525E5%252586%252586%2525E3%252581%2525AB%2525E3%252581%2525AA%2525E3%252581%2525A3%2525E3%252581%2525A6%2525E3%252581%252584%2525E3%252581%25259F%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_34%3Ayana-gi%252Cx_220%252Cy_108%2Fbo_3px_solid_rgb%3Ad6e3ed%252Cg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2U1MDU4MGVlNDguanBlZw%3D%3D%252Cr_20%252Cw_90%252Cx_92%252Cy_102%2Fco_rgb%3A6e7b85%252Cg_south_west%252Cl_text%3Anotosansjp-medium.otf_30%3ATimeTree%252520Tech%252520Blog%252Cx_220%252Cy_160%2Fbo_4px_solid_white%252Cg_south_west%252Ch_50%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzlkZDA2NTUxNTkuanBlZw%3D%3D%252Cr_max%252Cw_50%252Cx_139%252Cy_84%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
     </item>
@@ -92,7 +154,7 @@
       <link>https://blog.kuniwak.com/entry/2026/12/14/100222</link>
       <guid isPermaLink="false">urn:sha256:b680c121ef834c2976b806b1a93e4bcb6fd2cb0c3d267d908e4d43a365e258e2</guid>
       <pubDate>Mon, 14 Dec 2026 14:07:04 +0000</pubDate>
-      <description>26ブックマーク / この記事はコインチェック株式会社（以下、コインチェック）のアドベントカレンダー14日目の記事です。 コインチェック Advent Calendar 2026 こんにちは。 Kuniwak です。 AI コーディングツールの普及によって、形式仕様を誰でも手軽に生成できるようになりました。 しかし、AI に書かせた仕様の中身を人間が理解して運用できている現場はまだ少ないように見えます。 この記事では、ふつうの Web サービス開発に形式手法</description>
+      <description>27ブックマーク / この記事はコインチェック株式会社（以下、コインチェック）のアドベントカレンダー14日目の記事です。 コインチェック Advent Calendar 2026 こんにちは。 Kuniwak です。 AI コーディングツールの普及によって、形式仕様を誰でも手軽に生成できるようになりました。 しかし、AI に書かせた仕様の中身を人間が理解して運用できている現場はまだ少ないように見えます。 この記事では、ふつうの Web サービス開発に形式手法</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/28fc087d717c52f40b802e3953efef2a75aef230/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F2d8fd0931664ec7c952d40b0178337fc05f699be%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn.user.blog.st-hatena.com%252Fdefault_entry_og_image%252F69020888%252F1637037505451613" />
     </item>
@@ -101,16 +163,25 @@
       <link>https://blog.masahiko.info/entry/2026/11/23/113000</link>
       <guid isPermaLink="false">urn:sha256:c433c2f16cb6be61dbd2db3a788b6fde2a8a9395371367d492b22f1fe37710c5</guid>
       <pubDate>Sun, 13 Dec 2026 23:48:48 +0000</pubDate>
-      <description>110ブックマーク / 住所データを整えようと調べると、住所正規化ライブラリ、住所パーサー、ジオコーダー、公的な住所データ、商用のデータクレンジングサービスが候補に挙がります。どれも住所を扱いますが、同じ処理をする道具ではありません。 例えば、住所の書き方をそろえたい場合と、都道府県や市区町村へ分割したい場合、緯度経度まで取得したい場合では、必要な機能が異なります。外部へ送れない顧客住所を扱うなら、公開APIよりローカルで実行できることが重要です。 この記事で</description>
+      <description>111ブックマーク / 住所データを整えようと調べると、住所正規化ライブラリ、住所パーサー、ジオコーダー、公的な住所データ、商用のデータクレンジングサービスが候補に挙がります。どれも住所を扱いますが、同じ処理をする道具ではありません。 例えば、住所の書き方をそろえたい場合と、都道府県や市区町村へ分割したい場合、緯度経度まで取得したい場合では、必要な機能が異なります。外部へ送れない顧客住所を扱うなら、公開APIよりローカルで実行できることが重要です。 この記事で</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/31632ec45a5978bd5be33d11df5f57c4fcabd97a/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F7587f80e5d2674a8263bdde1ec9b64f0695b2b0e%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fm%252Fmisshiki%252F20261122%252F20261122005641.png" />
+    </item>
+    <item>
+      <title>Googleドライブ、HTMLファイルのWeb公開に対応 Googleサイトで編集</title>
+      <link>https://www.watch.impress.co.jp/docs/news/2164497.html</link>
+      <guid isPermaLink="false">urn:sha256:82d43802eb9392530e0c56c808f3cc454041233a254e6b5eb73b168d2921fed9</guid>
+      <pubDate>Mon, 14 Dec 2026 14:07:04 +0000</pubDate>
+      <description>202ブックマーク</description>
+      <category>プログラミング</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/04f77cf081bf0a35a35c396fe4f5fbe7c63227c2/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.watch.impress.co.jp%2Fimg%2Fipw%2Flist%2F2164%2F497%2Fgd01.jpg" />
     </item>
     <item>
       <title>AIがコードを書く時代に、Rubyは必要か？ 人間は必要か？ まつもとゆきひろの答えは「イエス」</title>
       <link>https://atmarkit.itmedia.co.jp/ait/articles/2612/14/news009.html</link>
       <guid isPermaLink="false">urn:sha256:db01e34cb3b79f518c772a09b6b1e41988f7cb8344cc02ea883a728b6730aa27</guid>
       <pubDate>Mon, 14 Dec 2026 14:07:04 +0000</pubDate>
-      <description>16ブックマーク / AIがコードを書くなら、もうRubyは要らないのではないか。そもそもソフトウェア開発に人間は必要なのか。2026年12月4日、島根県松江市の「くにびきメッセ」で開かれたRubyWorld Conference 2026の基調講演で、Rubyの父 まつもとゆきひろ氏は自らこの2つの問いを立て、AIだけで開発した新しいRuby処理系「Spinel」の経験を基に答えを示した。 「AIが書くなら、言語は何でもいい」は本当か 2025年の同カンフ</description>
+      <description>17ブックマーク / AIがコードを書くなら、もうRubyは要らないのではないか。そもそもソフトウェア開発に人間は必要なのか。2026年12月4日、島根県松江市の「くにびきメッセ」で開かれたRubyWorld Conference 2026の基調講演で、Rubyの父 まつもとゆきひろ氏は自らこの2つの問いを立て、AIだけで開発した新しいRuby処理系「Spinel」の経験を基に答えを示した。 「AIが書くなら、言語は何でもいい」は本当か 2025年の同カンフ</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/9eab7c974bf3b9ee640b09c72128306bdb003449/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fimage.itmedia.co.jp%2Fait%2Farticles%2F2612%2F14%2Fcover_news009.jpg" />
     </item>
@@ -119,7 +190,7 @@
       <link>https://blog.lai.so/llm-ui-smells/</link>
       <guid isPermaLink="false">urn:sha256:2cabbf6e2a34ea2839f9f0c337fff3d4636d220cf3de8e5de143c0d408017a91</guid>
       <pubDate>Mon, 14 Dec 2026 14:07:04 +0000</pubDate>
-      <description>44ブックマーク / 少し前にHacker NewsでLLM UI Smellsというポストが話題になりました。ソフトウェア開発者のTaylor Finley氏が、AIにウェブサイトのデザインやコーディングをさせた時にありがちなUIのパターンをまとめたGist投稿です。Simon Willison氏が試した記事を書いたことで一気に広まり、筆者もそこで知りました。 文章でよくAI臭という言葉が使われますが、これはいわばウェブデザイン版のAI臭といったところで、</description>
+      <description>46ブックマーク / 少し前にHacker NewsでLLM UI Smellsというポストが話題になりました。ソフトウェア開発者のTaylor Finley氏が、AIにウェブサイトのデザインやコーディングをさせた時にありがちなUIのパターンをまとめたGist投稿です。Simon Willison氏が試した記事を書いたことで一気に広まり、筆者もそこで知りました。 文章でよくAI臭という言葉が使われますが、これはいわばウェブデザイン版のAI臭といったところで、</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/298cc20005deb74a6ddc81df0a112728e338aad5/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fstorage.ghost.io%2Fc%2F56%2Ffe%2F56fe3d7d-496d-4589-b45d-1a480143aeda%2Fcontent%2Fimages%2Fsize%2Fw1200%2F2026%2F12%2Ftopic1-a-desktop-fold.png" />
     </item>
@@ -128,7 +199,7 @@
       <link>https://zenn.dev/moshjp/articles/42dab8d7d0a429</link>
       <guid isPermaLink="false">urn:sha256:8e62949690ce3cf2e4f4b5acfee37b76bb931a1fd0f691dd88c4c67b50b16d02</guid>
       <pubDate>Sun, 13 Dec 2026 23:48:48 +0000</pubDate>
-      <description>110ブックマーク / MOSHでソフトウェアエンジニアをしている masuyama です。 この記事はMOSHアドベントカレンダー12日目の記事です。 本日はネタ枠なので、気楽に読んでください。 前置き 今年、なんとサグラダ・ファミリアの主塔の外観が出来上がり[1]、完成する可能性が見えてきました。生きている間には完成しないだろうと聞いていたのですが、いつかは出来上がるものなんですね。このままAIが順調に進化したら、家庭用の、四次元ポケットのないドラえもんく</description>
+      <description>111ブックマーク / MOSHでソフトウェアエンジニアをしている masuyama です。 この記事はMOSHアドベントカレンダー12日目の記事です。 本日はネタ枠なので、気楽に読んでください。 前置き 今年、なんとサグラダ・ファミリアの主塔の外観が出来上がり[1]、完成する可能性が見えてきました。生きている間には完成しないだろうと聞いていたのですが、いつかは出来上がるものなんですね。このままAIが順調に進化したら、家庭用の、四次元ポケットのないドラえもんく</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/29cba92c76d8d3cf131b68ad6e5d07f9008bc53a/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--d4z1EJ-A--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3A%2525E9%252582%252584%2525E6%25259A%2525A6%2525E3%252581%25258C%2525E8%2525A6%25258B%2525E3%252581%252588%2525E3%252581%2525A6%2525E3%252581%25258D%2525E3%252581%25259F%2525E3%252582%2525A8%2525E3%252583%2525B3%2525E3%252582%2525B8%2525E3%252583%25258B%2525E3%252582%2525A2%2525E3%252581%2525AE%2525E7%25258F%2525BE%2525E5%2525AE%25259F%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_34%3Amasuyama%252520kazuyuki%252Cx_220%252Cy_108%2Fbo_3px_solid_rgb%3Ad6e3ed%252Cg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzRkYzRiMzQ0MTEuanBlZw%3D%3D%252Cr_20%252Cw_90%252Cx_92%252Cy_102%2Fco_rgb%3A6e7b85%252Cg_south_west%252Cl_text%3Anotosansjp-medium.otf_30%3AMOSH%252Cx_220%252Cy_160%2Fbo_4px_solid_white%252Cg_south_west%252Ch_50%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2M0YjRkZDU5MDAuanBlZw%3D%3D%252Cr_max%252Cw_50%252Cx_139%252Cy_84%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
     </item>
@@ -137,7 +208,7 @@
       <link>https://zenn.dev/zundamon_it/articles/forgotten-authz-azure-aws</link>
       <guid isPermaLink="false">urn:sha256:a66295ac110064704ba652c0361a90b3f2b65fcf370357aa373ee3766aab4592</guid>
       <pubDate>Sun, 13 Dec 2026 23:48:48 +0000</pubDate>
-      <description>107ブックマーク / 🎍 はじめに：この記事を見て、思ったこと アドベントカレンダーで、気になる記事を見つけました。📰 年末年始のバイブコーディングの記事です（この後は「元の記事」と書きます）。AI に年賀状の住所録アプリを 1 人用で作ってもらい、後から複数人で使えるようにログイン機能を載せたら、ログインした人が URL の番号を書き換えるだけで、他人の宛先が見えてしまうアプリになっていた、という話です。 他人の住所が見えるので、これは情報漏洩にあたります</description>
+      <description>108ブックマーク / 🎍 はじめに：この記事を見て、思ったこと アドベントカレンダーで、気になる記事を見つけました。📰 年末年始のバイブコーディングの記事です（この後は「元の記事」と書きます）。AI に年賀状の住所録アプリを 1 人用で作ってもらい、後から複数人で使えるようにログイン機能を載せたら、ログインした人が URL の番号を書き換えるだけで、他人の宛先が見えてしまうアプリになっていた、という話です。 他人の住所が見えるので、これは情報漏洩にあたります</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/6c47602efd4a915fb60c0652367ebb1a5d3f41e6/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--fLTahsSL--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3A%2525E6%252583%252585%2525E5%2525A0%2525B1%2525E6%2525BC%25258F%2525E6%2525B4%2525A9%2525E3%252581%2525AE%2525E5%2525A4%25259A%2525E3%252581%25258F%2525E3%252581%2525AF%2525E3%252580%25258C%2525E8%2525AA%25258D%2525E5%25258F%2525AF%2525E3%252580%25258D%2525E3%252581%2525AE%2525E6%25259B%2525B8%2525E3%252581%25258D%2525E5%2525BF%252598%2525E3%252582%25258C%2525EF%2525BC%25259F%252520%2525E2%252594%252580%2525E2%252594%252580%252520Azure%252520%2525E3%252582%252584%252520AWS%252520%2525E3%252581%2525AB%2525E4%2525BB%2525BB%2525E3%252581%25259B%2525E3%252581%25259F%2525E3%252582%252589%2525E9%252598%2525B2%2525E3%252581%252592%2525E3%252582%25258B%2525E3%252581%25258B%2525E3%252582%252592%2525E8%2525AA%2525BF%2525E3%252581%2525B9%2525E3%252581%2525A6%2525E3%252581%2525BF%2525E3%252581%25259F%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_37%3Azundamon_IT%252Cx_203%252Cy_121%2Fg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzJlZWI5ZWM4YzUuanBlZw%3D%3D%252Cr_max%252Cw_90%252Cx_87%252Cy_95%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
     </item>
@@ -146,7 +217,7 @@
       <link>https://zenn.dev/kauche/articles/8bf74bb1e73085</link>
       <guid isPermaLink="false">urn:sha256:e8d00aef4c032cc5458bd027544a237c6ec84ece9138eca3ad288c0abf6f0985</guid>
       <pubDate>Sun, 13 Dec 2026 23:48:48 +0000</pubDate>
-      <description>130ブックマーク / カウシェでQAリードをしている亀井です。前回の記事ではAI時代のQAキャリアについて書きました。今回は「リグレッションテストほぼ自動化したやで (^_^)v」という話です。 結論：リグレッションは、ほぼ自動で回るようになった カウシェのアプリではリグレッションテストが、今ではほぼ自動で回っています。 私がやるのは、Claude Codeへの依頼文を書いて実行することだけです。途中でやり取りをすることもほとんどなく、終わると結果を教えてく</description>
+      <description>131ブックマーク / カウシェでQAリードをしている亀井です。前回の記事ではAI時代のQAキャリアについて書きました。今回は「リグレッションテストほぼ自動化したやで (^_^)v」という話です。 結論：リグレッションは、ほぼ自動で回るようになった カウシェのアプリではリグレッションテストが、今ではほぼ自動で回っています。 私がやるのは、Claude Codeへの依頼文を書いて実行することだけです。途中でやり取りをすることもほとんどなく、終わると結果を教えてく</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/dddc352327738ba93b162ebc885cc15e5c60de60/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--VlxuPSlX--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3A%2525E3%252583%2525AA%2525E3%252582%2525B0%2525E3%252583%2525AC%2525E3%252583%252583%2525E3%252582%2525B7%2525E3%252583%2525A7%2525E3%252583%2525B3%2525E3%252583%252586%2525E3%252582%2525B9%2525E3%252583%252588%2525E3%252581%2525BB%2525E3%252581%2525BC%2525E8%252587%2525AA%2525E5%25258B%252595%2525E5%25258C%252596%2525E3%252581%252597%2525E3%252581%25259F%2525E3%252582%252584%2525E3%252581%2525A7%252520%252528%25255E_%25255E%252529v%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_34%3A%2525E4%2525BA%252580%2525E4%2525BA%252595%2525E4%2525BA%2525AE%2525E4%2525BB%25258B%252540%2525E3%252582%2525AB%2525E3%252582%2525A6%2525E3%252582%2525B7%2525E3%252582%2525A7%252Cx_220%252Cy_108%2Fbo_3px_solid_rgb%3Ad6e3ed%252Cg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzA0YzgwYTVkNzEuanBlZw%3D%3D%252Cr_20%252Cw_90%252Cx_92%252Cy_102%2Fco_rgb%3A6e7b85%252Cg_south_west%252Cl_text%3Anotosansjp-medium.otf_30%3A%2525E3%252582%2525AB%2525E3%252582%2525A6%2525E3%252582%2525B7%2525E3%252582%2525A7%252520Tech%252520Blog%252Cx_220%252Cy_160%2Fbo_4px_solid_white%252Cg_south_west%252Ch_50%252Cl_fetch%3AaHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jS0lRSHcyTGhTUVIwd2tHMU5fdURSSnNGQjNkUFljMkFaRnJhd1UySFRkTU00TGxxSUE9czI1MC1j%252Cr_max%252Cw_50%252Cx_139%252Cy_84%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
     </item>
@@ -155,7 +226,7 @@
       <link>https://gihyo.jp/book/2026/978-4-297-16001-2</link>
       <guid isPermaLink="false">urn:sha256:6ad2fa4909979ad3cded00ad2a3d8c399261c0a05465e50db1482b07a01e7af7</guid>
       <pubDate>Sun, 13 Dec 2026 23:48:48 +0000</pubDate>
-      <description>166ブックマーク / 概要 バッチ処理とは、複数のデータや処理を一括で実行する方式です。紙テープやパンチカードによるプログラミングが主流だった時代から存在する歴史ある処理方式ですが、現代でも利用される処理方式です。また近年では、クラウドサービスやKubernetesといったモダンな実行環境でのバッチアプリケーションの利用も拡大しています。オンライン処理と比較して、バッチアプリケーションは処理が比較的単純であり、設計や実装の複雑度も低い傾向にあります。しかし、</description>
+      <description>167ブックマーク / 概要 バッチ処理とは、複数のデータや処理を一括で実行する方式です。紙テープやパンチカードによるプログラミングが主流だった時代から存在する歴史ある処理方式ですが、現代でも利用される処理方式です。また近年では、クラウドサービスやKubernetesといったモダンな実行環境でのバッチアプリケーションの利用も拡大しています。オンライン処理と比較して、バッチアプリケーションは処理が比較的単純であり、設計や実装の複雑度も低い傾向にあります。しかし、</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/61afb28c91e8687ab999367b69e86cad57743437/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fgihyo.jp%2Fassets%2Fimages%2Fogp%2F2026%2F9784297160012.jpg" />
     </item>
@@ -166,7 +237,7 @@
       <pubDate>Sun, 13 Dec 2026 06:26:38 +0000</pubDate>
       <description>66ブックマーク / Mecari is a C++20 Japanese pronunciation and pitch-accent predictor. Mecari runs entirely on the CPU, is thread-safe, and its models can be memory-mapped. Mecari is a structured-perceptron that predicts the highest-scori</description>
       <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/8b80b771e5bae108988a97eab9cd3c84bdd7940b/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fopengraph.githubassets.com%2Fe123dbe502e66275d709e83cfa4eaff7085bff9da2658a1ffc42ca3e4ce1cea0%2Fgoogle%2Fmecari" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/287f0b00e0ce2902cea337cbcc810206fb49aa48/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fopengraph.githubassets.com%2F183f4ed21e8f0f5afbca8cd06be335949882f520fb70d9cab4c62765b5c60552%2Fgoogle%2Fmecari" />
     </item>
     <item>
       <title>State of AI 2026 | OpenRouter</title>
@@ -195,112 +266,40 @@
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/514c9eb6db63a38d6193220a62f7cd934c8b3dd9/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.itmedia.co.jp%2Fnews%2Farticle%2Fogp%2F2612%2F11%2F2000003942%2F10014427%2F2048" />
     </item>
     <item>
-      <title>Claude Codeが作る大量のPRを人間が理解しレビューするための試行錯誤</title>
-      <link>https://speakerdeck.com/tonkotsuboy_com/index-024f6081-d8bb-42a4-9b5c-49b2815a5868</link>
-      <guid isPermaLink="false">urn:sha256:f66cc70aad40dfd383fc84a46334d9d48731101cdd0aea1465780f4ac7c1b8be</guid>
-      <pubDate>Sat, 12 Dec 2026 14:49:32 +0000</pubDate>
-      <description>189ブックマーク / 2026/12/12 Zennfes Autumn 2026 オフラインで発表した資料です。 https://classmethod.connpass.com/event/411411/ 次のような技術を紹介しつつ、現状の課題と解決案を紹介しました。 ・gh stack ・gh pr c…</description>
+      <title>阿頼耶識MCPで君のAIに「存在しない記憶」を叩き込め！ - Tabelog Tech Blog</title>
+      <link>https://tech-blog.tabelog.com/entry/advent-calendar-20261216</link>
+      <guid isPermaLink="false">urn:sha256:66abe09169985aae6afb15a7cf52f8a3f12fa9454158beeb89c194f0d766c43e</guid>
+      <pubDate>Wed, 16 Dec 2026 05:57:28 +0000</pubDate>
+      <description>44ブックマーク / はじめに この記事は 食べログアドベントカレンダー2026 の16日目の記事です🎄 こんにちは。食べログカンパニー 開発本部 技術部 マイクロサービスチームの栗山 a.k.a. @weakboson です。 呪術廻戦には、初対面の相手との思い出が突然よみがえる「存在しない記憶」という有名な場面があります。これを AI で起こしたい、というのが本記事の話です。初めて頼んだ作業なのに、誰かが前に詰まって見つけた回避策を自分の AI が知って</description>
       <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/bdd011e4865fd61dd39f107985e896e8621ae29d/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Ffiles.speakerdeck.com%2Fpresentations%2Fa2510691381d475aa0997f7810505d21%2Fslide_0.jpg%3F41742013" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/b5cc31c293985ed95103331f1bcd3518700e0be1/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F47543c587bc8ce778f1665007ee6ca30af3799d2%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Ft%252Ftabelog_tech_blog%252F20261215%252F20261215104233.png" />
     </item>
     <item>
-      <title>いま、あえて手でコードを書いてみる</title>
-      <link>https://zenn.dev/xtm_blog/articles/e06cda9644182f</link>
-      <guid isPermaLink="false">urn:sha256:15c65e873669016868367cfc467b935791d79869119ff9a8a257bdec58767504</guid>
-      <pubDate>Sat, 12 Dec 2026 14:49:32 +0000</pubDate>
-      <description>25ブックマーク / この記事は「クロステック・マネジメント（京都芸術大学） Advent Calendar 2026」の 10 日目の記事です。 手でコードを書かなくなった この 1 年、手でコードを書くことがほとんどありませんでした。 9 割はコーディングエージェントが書いたと思います。 そんな中、YouTube でこんな動画を見かけました。 C 言語で tree コマンドのようなディレクトリビューワーを作る内容です。 Vim を使ってコードを書いており</description>
+      <title>エンジニアがマーケティング領域に深く入り込んで気づいた、本当の課題 - Speee DEVELOPER BLOG</title>
+      <link>https://tech.speee.jp/entry/engineer-in-marketing-field</link>
+      <guid isPermaLink="false">urn:sha256:9f4f11c07b6ffc70da1aed807853e6acb8df24b502d94bd730abf755758e78ca</guid>
+      <pubDate>Wed, 16 Dec 2026 05:57:28 +0000</pubDate>
+      <description>50ブックマーク / ※この記事は、2026 Speee Advent Calendar17日目の記事です。 昨日の記事はこちら はじめに こんにちは、リフォーム・リペア事業本部でエンジニアをしている橋本です。リフォームを考えている人とリフォーム会社をつなぐ「ヌリカエ」というサービスを担当しています。この記事は、エンジニアを目指しつつ、事業側の仕事にも関わってみたい28卒の学生に向けて書きました。 まずは、今の私の働き方をざっくり紹介させてください。 私のい</description>
       <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/72b700b268a007557d5849f063901d99e14a162c/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--fGZnbShp--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3A%2525E3%252581%252584%2525E3%252581%2525BE%2525E3%252580%252581%2525E3%252581%252582%2525E3%252581%252588%2525E3%252581%2525A6%2525E6%252589%25258B%2525E3%252581%2525A7%2525E3%252582%2525B3%2525E3%252583%2525BC%2525E3%252583%252589%2525E3%252582%252592%2525E6%25259B%2525B8%2525E3%252581%252584%2525E3%252581%2525A6%2525E3%252581%2525BF%2525E3%252582%25258B%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_34%3Achocoby%252Cx_220%252Cy_108%2Fbo_3px_solid_rgb%3Ad6e3ed%252Cg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2I3NDdiNWU1YTcuanBlZw%3D%3D%252Cr_20%252Cw_90%252Cx_92%252Cy_102%2Fg_south_west%252Ch_34%252Cl_default%3Aog-publication-pro-mark-xcosax%252Cw_34%252Cx_217%252Cy_158%2Fco_rgb%3A6e7b85%252Cg_south_west%252Cl_text%3Anotosansjp-medium.otf_30%3A%2525E3%252582%2525AF%2525E3%252583%2525AD%2525E3%252582%2525B9%2525E3%252583%252586%2525E3%252583%252583%2525E3%252582%2525AF%2525E3%252583%2525BB%2525E3%252583%25259E%2525E3%252583%25258D%2525E3%252582%2525B8%2525E3%252583%2525A1%2525E3%252583%2525B3%2525E3%252583%252588%2525EF%2525BC%252588KUA%252520%2525E4%2525BA%2525AC%2525E9%252583%2525BD...%252Cx_255%252Cy_160%2Fbo_4px_solid_white%252Cg_south_west%252Ch_50%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2FmYmY0NTFhNzIuanBlZw%3D%3D%252Cr_max%252Cw_50%252Cx_139%252Cy_84%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/65c6d502e36bc6c55bb6d262e1ff3680916fbf1f/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fogimage.blog.st-hatena.com%2F6653586347153657344%2F14729835035348568984%2F1797388202" />
     </item>
     <item>
-      <title>TeXShopの開発引き継ぎ ― TeXShop 6 リリースまでの舞台裏 - TeX Alchemist Online</title>
-      <link>https://doratex.hatenablog.jp/entry/20261211/1796968620</link>
-      <guid isPermaLink="false">urn:sha256:300f8497d5022a5ae9b4dbb694ec1892da4f3bbca958a453ff1adc625fb6e295</guid>
-      <pubDate>Sat, 12 Dec 2026 14:49:32 +0000</pubDate>
-      <description>17ブックマーク / この記事は TeX &amp; LaTeX Advent Calendar 2026 の4日目の記事です。 【目次】 歴史と思い出話（(La)TeXむかしばなし） TeXShop開発引き継ぎの話（9～10月） GitHubレポジトリと新配布サイトの準備（10月） History Archive の準備（10月） 過去のリリース日の特定（10月） 関係各所への連絡（10～12月） 暫定新バージョン5.59公開（10月末） 引き継ぎの公式告知（10</description>
+      <title>「チームを守る」つもりが、成長の蓋をしていた 〜EM1年目で気づいた、チームをスケールさせるということ〜 - freee Developers Hub</title>
+      <link>https://developers.freee.co.jp/entry/from-protecting-to-stretching-team</link>
+      <guid isPermaLink="false">urn:sha256:6d4dd2a38266c2cccb09e1aad0815e679706365bf72ee35778493db00d82fffa</guid>
+      <pubDate>Wed, 16 Dec 2026 05:57:28 +0000</pubDate>
+      <description>49ブックマーク / この記事は、freee Developers Advent Calendar 2026 の14日目の記事です。 adventar.org 昨日の mitsuba-san の記事「AI時代にテストレシピをやってみた」 はどうでしたか？テストレシピの作成をAIに任せることでエンジニアとQAエンジニアの役割が変わったことや、新たに見つかった課題の話がリアルで面白かったですね！他の記事も良ければ読んでみてください🙌 freee で外部サービス連</description>
       <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/2172a5407804cc2046dc6d9f31be02d646f81270/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F8abd7b6f16e62793d0af3d1542379f57b8a0bcb3%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fd%252FdoraTeX%252F20261211%252F20261211120856.png" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/df01e2bb67e255ff584db28bdbb6aa6ba37ea5e1/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F5c3ba34725d9e89deeda82b213b1c8638d8cbb64%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Ff%252Ffreee_osso%252F20261206%252F20261206160400.png" />
     </item>
     <item>
-      <title>私のようにAIを使う人は0.2%しかいない…伝説のエンジニアが実践する､1人で30人に圧勝する｢労働革命｣の方法</title>
-      <link>https://president.jp/articles/-/123697</link>
-      <guid isPermaLink="false">urn:sha256:213e83ac2c06fef20bc91ff9f3faee00ad9f511920c3da26206acf820058754c</guid>
-      <pubDate>Fri, 11 Dec 2026 23:32:26 +0000</pubDate>
-      <description>38ブックマーク / チーム全員がAIを使っても生産性は上がらない OpenAIのChatGPT、GoogleのGemini、AnthropicのClaude、MicrosoftのCopilotなど、AIを業務に導入して、仕事の効率がよくなった……。そう感じている人は増えていると思います。しかし、組織として爆発的に生産性が上がったかというと、そうでもないのではないでしょうか。 AIが空回りする職場には、共通点があります。従来の分業の形はそのままで、そこにAI</description>
+      <title>AIでも間違える？？SELECTとUPDATEの実行計画の違い - iimon TECH BLOG</title>
+      <link>https://tech.iimon.co.jp/entry/2026/12/16</link>
+      <guid isPermaLink="false">urn:sha256:d894951f014e6fd448453746ca5fd65e2f9ed77106c7c9d22e117c5c7e1c20fa</guid>
+      <pubDate>Wed, 16 Dec 2026 05:57:28 +0000</pubDate>
+      <description>29ブックマーク / 1. はじめに 2. SELECT と UPDATE で実行計画が違う range_optimizer_max_mem_sizeとは 3. 同じ現象を手元で再現する 3.1 検証に使うテーブル 3.2 準備 3.3 下調べのメモリが上限（range_optimizer_max_mem_size）に収まる場合 3.4 下調べのメモリが上限（range_optimizer_max_mem_size）を超える場合 4. なぜ UPDATE だ</description>
       <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/73267fec030a79e19e68b77ca5ef22f2dc9c581b/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fpresident.ismcdn.jp%2Fmwimgs%2Fd%2F7%2F1200wm%2Fimg_d74c7ffbe75665edc7d0f112542cbbde934280.jpg" />
-    </item>
-    <item>
-      <title>ルールもツールも削ぎ落としたMicrosoft製ハーネス「Freehand」、Blenderに代わる1.7MBのAI向け3Dエンジン「Forma」など生成AI技術5つを解説（生成AIウィークリー） | テクノエッジ TechnoEdge</title>
-      <link>https://www.techno-edge.net/article/2026/12/11/5978.html</link>
-      <guid isPermaLink="false">urn:sha256:0259efd8199135d59842d6e86c5e89258d13977ad4d4482b490ea27a9971255b</guid>
-      <pubDate>Fri, 11 Dec 2026 23:32:26 +0000</pubDate>
-      <description>69ブックマーク / この1週間の気になる生成AI技術・研究をいくつかピックアップして解説する今回の「生成AIウィークリー」（第170回）は、約200語の指示とコマンド実行だけのMicrosoft製ハーネス「Freehand」や、画像を編集可能なSVGに変換するBaidu開発のマルチモーダルAIモデル「Unlimited-SVG」を取り上げます。 また、アリババが商用利用可能で無償公開したオープンウェイトのAIモデル「Qwen4-35B-A3B」や、AIエー</description>
-      <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/53757b06cc68745d24ad62909a07b200a93f29d4/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.techno-edge.net%2Fimgs%2Fogp_f%2F36647.jpg" />
-    </item>
-    <item>
-      <title>LeanでAPIを検証する仕組み - エムスリーテックブログ</title>
-      <link>https://www.m3tech.blog/entry/lean-api-verification</link>
-      <guid isPermaLink="false">urn:sha256:7c4d2f5a67c25835ac057d89defbdd53585e4fcc5f7ba6910945c1926e3bb263</guid>
-      <pubDate>Fri, 11 Dec 2026 23:32:26 +0000</pubDate>
-      <description>141ブックマーク / はじめに こんにちは、AI・機械学習チームの髙橋です。 この記事はエムスリー Advent Calendar 2026 11日目の記事になります。 前日は三浦さんによるWebの設定画面は3-wayマージで保存しようでした。 Leanのテーマカラー（？）青の地球儀と東京都庁 このエムスリーテックブログでも、ここ1か月で林さん・河合さんによるLeanの記事が2本、田尻さんによるOCamlのエントリー、北川さんによるproperty-base</description>
-      <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/6874597127a3bbccfea3da3f69ab19fde92f44c7/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F5757235e94b1ee50215f8d881035e2283680dcb7%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fm%252Fm3tech%252F20261211%252F20261211180029.jpg" />
-    </item>
-    <item>
-      <title>地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている</title>
-      <link>https://zenn.dev/karamage/articles/b43b54961559ea</link>
-      <guid isPermaLink="false">urn:sha256:d80ab9ef3f5465d040a8d6320a64f7592a6a5523791a12eb2aed475888f258ab</guid>
-      <pubDate>Fri, 11 Dec 2026 23:32:26 +0000</pubDate>
-      <description>218ブックマーク / SDD（仕様駆動開発） 自然言語のマークダウン仕様書 自然言語メインのカスタムハーネス 実測に基づかない敵対的レビュー 人間による全行コードレビュー これらには、共通の1つの構造的欠陥を抱えています その欠陥とは 非決定論的なLLMの上に、非決定論的な仕様書と非決定論的なレビューを直列に積み上げる 「非決定論の掛け算」をしていることです。 みんな良かれと思って安全のために工程やルールを足したつもりが、実はAIの解釈の揺らぎやモデル差を掛</description>
-      <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/1e7d7a4dc98ef0cb8899fbf628311e0fd19f1914/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--eoP6Uikl--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3A%2525E5%25259C%2525B0%2525E7%25258D%252584%2525E3%252581%2525B8%2525E3%252581%2525AE%2525E9%252581%252593%2525E3%252581%2525AF%2525E3%252580%252581AI%2525E9%2525A7%252586%2525E5%25258B%252595%2525E9%252596%25258B%2525E7%252599%2525BA%2525E3%252581%2525AE%2525E3%252580%25258C%2525E9%25259D%25259E%2525E6%2525B1%2525BA%2525E5%2525AE%25259A%2525E8%2525AB%252596%2525C3%252597%2525E9%25259D%25259E%2525E6%2525B1%2525BA%2525E5%2525AE%25259A%2525E8%2525AB%252596%2525E3%252580%25258D%2525E3%252581%2525A7%2525E8%252588%252597%2525E8%2525A3%252585%2525E3%252581%252595%2525E3%252582%25258C%2525E3%252581%2525A6%2525E3%252581%252584%2525E3%252582%25258B%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_37%3Akaramage%252Cx_203%252Cy_121%2Fg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzc0NTAwMmJiMzQuanBlZw%3D%3D%252Cr_max%252Cw_90%252Cx_87%252Cy_95%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
-    </item>
-    <item>
-      <title>「Rust」＋「GPUI」で速さを追求したファイラー「Arke」、脱「エクスプローラー」の新たな候補／縦タブ、2画面分割、クイックプレビュー、写真ビューなど機能も充実【レビュー】</title>
-      <link>https://forest.watch.impress.co.jp/docs/review/2163895.html</link>
-      <guid isPermaLink="false">urn:sha256:626dc985ddf129659db6a6405c400e6f10699a1b34f924fa1573ce362035f1b1</guid>
-      <pubDate>Fri, 11 Dec 2026 23:32:26 +0000</pubDate>
-      <description>201ブックマーク</description>
-      <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/213db86dfb29ee0d626c40d20ed3adfd7c3b5b69/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fforest.watch.impress.co.jp%2Fimg%2Fwf%2Flist%2F2163%2F895%2Fimage8.png" />
-    </item>
-    <item>
-      <title>答えより、問いを作る。AI に解を求めるほど、要件が膨らんでいくと気がついた話 - Speee DEVELOPER BLOG</title>
-      <link>https://tech.speee.jp/entry/rethink-the-question</link>
-      <guid isPermaLink="false">urn:sha256:9803086c2bffb8ac0e069136fad656607ca79f2b64818b719fb9807f187750cf</guid>
-      <pubDate>Tue, 15 Dec 2026 11:27:40 +0000</pubDate>
-      <description>101ブックマーク / ※この記事は、2026 Speee Advent Calendar15日目の記事です。 昨日の記事はこちら こんにちは。DX事業本部で、エンジニアをしている木俣雄太です。 AI を使うようになってから、コードを書くことも、解決策の案を出すことも、スピード自体はたしかに上がりました。一方で、AI はこちらが投げた問いに対してそれっぽい答えをすぐ返してくれるぶん、「そもそもその問いが合っているのか」を疑わないまま話が進んでしまうことが増えた</description>
-      <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/1f10783ba75dc7b687ef2bb57e39d3665ca59df3/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fogimage.blog.st-hatena.com%2F6653586347153657344%2F14729835035352020264%2F1797301800" />
-    </item>
-    <item>
-      <title>AI時代のコードレビューで大切にしたいこと - iimon TECH BLOG</title>
-      <link>https://tech.iimon.co.jp/entry/2026/12/15</link>
-      <guid isPermaLink="false">urn:sha256:2291c2b7e467bed81f514b21fd6d99637f9f49c7e449c55e069e739e47b2b0f0</guid>
-      <pubDate>Tue, 15 Dec 2026 11:27:40 +0000</pubDate>
-      <description>92ブックマーク / はじめに 「違和感」が消えたレビュー 存在しないのに「ありそう」なもの テストが実装をなぞってしまう ドキュメント同士が食い違っていた 最後に 参考 はじめに こんにちは、iimonエンジニアのmariです！本記事はiimon Advent Calendar 2026の15日目の記事となります！ 今所属しているチームでは、開発のほとんどをAIで進めています。その中で、AIが書いたコードをレビューする機会も増えましたが、コードを一通り読ん</description>
-      <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/23e96bf35e61ecd5dfe64ce7c31c3ef6b0019b36/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2Fb53a4240421522c5a382dcd531a92bf9750f7af4%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fb%252Fbannri_3333%252F20261211%252F20261211130843.png" />
-    </item>
-    <item>
-      <title>セコムトラストシステムズのサーバー証明書の失効についてまとめてみた - piyolog</title>
-      <link>https://piyolog.hatenadiary.jp/entry/2026/12/15/074637</link>
-      <guid isPermaLink="false">urn:sha256:e404798b6ed7b5c2b9985a451bfbc995752fbd2656d94526d29eaa8f51a1212a</guid>
-      <pubDate>Tue, 15 Dec 2026 11:27:40 +0000</pubDate>
-      <description>102ブックマーク / 2026年12月12日、セコムトラストシステムズは同社が発行するSSL/TLSサーバー証明書の一部についてシリアル番号の生成に不備があったとして、12月19日に失効させると公表しました。ここでは関連する情報をまとめます。 起動時刻由来のシードで再現可能なシリアル番号 セコムトラストシステムズ(STS)の証明書発行環境のアプリケーションは証明書のシリアル番号の生成にJavaのSHA1PRNGを使っていた。不備の成り立ちは次の3段階(出典:</description>
-      <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/39d687762344b718aef0fd6b00b12fa0534a044a/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F44e5aac0a163c5326e76b271e0dc994652a04de8%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fp%252Fpiyokango%252F20261215%252F20261215074342.png" />
-    </item>
-    <item>
-      <title>Distrolessは侵入後の攻撃をどこまで防げるか ― AWS Fargateでの検証 - NTT WEST Engineers' Blog</title>
-      <link>https://engineers.ntt-west.co.jp/entry/2026/12/15/093000</link>
-      <guid isPermaLink="false">urn:sha256:d7b1f2048594c72b8bdd5380d2981c6f3c7affccbeb63e6c49e7ba511f3dada1</guid>
-      <pubDate>Tue, 15 Dec 2026 11:27:40 +0000</pubDate>
-      <description>22ブックマーク / この記事はNTTWEST Engineer's Blogアドベントカレンダー2026、15日目の記事です。 免責事項 本記事は学習目的で執筆されています。 本記事をもとに実環境へ悪用することは決して行わないでください。 NTT西日本 セキュリティ＆トラスト部所属の片野田です。 コンテナイメージから不要なプログラムやファイルを除き、攻撃に使えるコンポーネントを減らすディストリビューションの一つにDistrolessがあります。Distro</description>
-      <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/c0fc21b2010315ca856b1c924af78388ab4272d7/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F28861ebe45417c5a812ecc49107e3df73d7408bd%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Ft%252Ftakumi142857%252F20261121%252F20261121154012.png" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/2cf24cea72b50c97de10ef394682ac9ebe84c585/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2Fe206eac0c9f60a06d3eddd4a6a81026d99924cd3%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fs%252Fsaito7777%252F20261214%252F20261214110507.png" />
     </item>
   </channel>
 </rss>
