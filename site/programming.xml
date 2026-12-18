@@ -11,7 +11,7 @@
       <link>https://tellme.tokyo/post/2026/12/16/rex/</link>
       <guid isPermaLink="false">urn:sha256:920191e0403e574b7225bd618f50f707e4089b5ce1967421b90facbf5eb872e3</guid>
       <pubDate>Thu, 17 Dec 2026 19:01:52 +0000</pubDate>
-      <description>140ブックマーク / Rex 自体は、waitlist に登録して public testing の頃から触ってはいた。ただ、その頃の印象は「ちょっと見た目が良くて便利なターミナル」くらいだった。それが変わったのは、12月3日に iPhone と iPad のアプリが 1.0 として出てから。 今回の記事では、Rex に移行して良かったところと、気になったところを書いてみる。 Rex はあくまでターミナル 最近は、Orca、Paseo、T3 Code のよう</description>
+      <description>189ブックマーク / Rex 自体は、waitlist に登録して public testing の頃から触ってはいた。ただ、その頃の印象は「ちょっと見た目が良くて便利なターミナル」くらいだった。それが変わったのは、12月3日に iPhone と iPad のアプリが 1.0 として出てから。 今回の記事では、Rex に移行して良かったところと、気になったところを書いてみる。 Rex はあくまでターミナル 最近は、Orca、Paseo、T3 Code のよう</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/f93f32fe43e8368fafd1823198bd73867dc831fb/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Ftellme.tokyo%2Fog.png" />
     </item>
@@ -20,7 +20,7 @@
       <link>https://claude.dev/blog/rethinking-claude-code-best-practices/</link>
       <guid isPermaLink="false">urn:sha256:d38ba134a2f93f2663e281b88974c94fdb2faacb0c8551d58446283d5a2d89e6</guid>
       <pubDate>Thu, 17 Dec 2026 13:06:57 +0000</pubDate>
-      <description>97ブックマーク / Our best practices for Claude Code have shifted a lot this year. They used to be about the prompt; you wanted to make sure that you were prompting the model in the right way, and giving it enough context to work with. No</description>
+      <description>122ブックマーク / Our best practices for Claude Code have shifted a lot this year. They used to be about the prompt; you wanted to make sure that you were prompting the model in the right way, and giving it enough context to work with. No</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/4d1c1f5873644673ea92cce866c59ecbe8036926/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fclaude.dev%2Fblog%2Frethinking-claude-code-best-practices%2Fog.png" />
     </item>
@@ -29,7 +29,7 @@
       <link>https://aws.amazon.com/jp/blogs/news/announce-aidm-ets/</link>
       <guid isPermaLink="false">urn:sha256:7ece673fdbbacbe9a49233404ac0fa29fbab385892011ce6d8428061a38b4dfd</guid>
       <pubDate>Thu, 17 Dec 2026 13:06:57 +0000</pubDate>
-      <description>72ブックマーク / は世界で最も包括的なクラウドである AWS を利用することで、イノベーションを加速し、コストを削減して、より効率的にスケールできます</description>
+      <description>75ブックマーク / は世界で最も包括的なクラウドである AWS を利用することで、イノベーションを加速し、コストを削減して、より効率的にスケールできます</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/3a27ad00c296d1942cafacb4f72b2a635ab1af18/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fd2908q01vomqb2.cloudfront.net%2F827bfc458708f0b442009c9c9836f7e4b65557fb%2F2020%2F06%2F03%2FBlog-Post_thumbnail.png" />
     </item>
@@ -38,7 +38,7 @@
       <link>https://tech.mobilefactory.jp/entry/2026/12/17/150000</link>
       <guid isPermaLink="false">urn:sha256:a748a71650a9318dfe58c1977ba2da8e2f4fb7c01975c6ca5ec1776fde39b685</guid>
       <pubDate>Thu, 17 Dec 2026 19:01:52 +0000</pubDate>
-      <description>13ブックマーク / これはモバイルファクトリー Advent Calendar 2026 17日目の記事です。 こんにちは。駅メモ！開発チームエンジニアの id:maeken2010 です。 この記事では、iPhone Duoを持ち運べる開発環境として使うために実践したことを紹介します。 iPhone Duo から自宅の Mac につないで、カフェでも電車の中でも、すぐに開いて開発できる環境を作るのが目標です。ノート PC や iPad でも同じことはでき</description>
+      <description>19ブックマーク / これはモバイルファクトリー Advent Calendar 2026 17日目の記事です。 こんにちは。駅メモ！開発チームエンジニアの id:maeken2010 です。 この記事では、iPhone Duoを持ち運べる開発環境として使うために実践したことを紹介します。 iPhone Duo から自宅の Mac につないで、カフェでも電車の中でも、すぐに開いて開発できる環境を作るのが目標です。ノート PC や iPad でも同じことはでき</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/9a5d6689d0b8ce69f834ba2637dd626d204bcaa4/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F42dbccca0d8cce3933462859e431ae55a24d3d1f%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fm%252Fmobile-factory%252F20261217%252F20261217150004.png" />
     </item>
@@ -47,27 +47,27 @@
       <link>https://shuymn.me/posts/2026-12-17-rethinking-software-factory</link>
       <guid isPermaLink="false">urn:sha256:acc88d21a89deaf88375dc5439aaf6648c4b64262f968029ae4f30d656730835</guid>
       <pubDate>Thu, 17 Dec 2026 13:06:57 +0000</pubDate>
-      <description>55ブックマーク / 最近、開発ループ全体をクラウド基盤やハーネスで自律化する「Software Factory」や、LLMが書くコードの正しさを機械的に保証しようという形式検証の話題をよく目にする。どちらも個々の技術としては面白いのだが、今のソフトウェアエンジニアリング全体がこぞってそちらへ向かっている空気にはどうも納得がいっていない。解こうとしている問題の設定自体がズレているように見えるからだ。 このモヤモヤを考えていたとき、Programming as</description>
+      <description>63ブックマーク / 最近、開発ループ全体をクラウド基盤やハーネスで自律化する「Software Factory」や、LLMが書くコードの正しさを機械的に保証しようという形式検証の話題をよく目にする。どちらも個々の技術としては面白いのだが、今のソフトウェアエンジニアリング全体がこぞってそちらへ向かっている空気にはどうも納得がいっていない。解こうとしている問題の設定自体がズレているように見えるからだ。 このモヤモヤを考えていたとき、Programming as</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/0ea1839823c8ca1f6de1b9217cfc05409b5fdc4b/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fshuymn.me%2Fog%2Fja%2F2026-12-17-rethinking-software-factory-998cfc89.png" />
-    </item>
-    <item>
-      <title>30年以上の時を越えた『エストポリス伝記 I&amp;II』復刻の舞台裏──2年かけて契約関係をクリア、遠方の倉庫からのソースコード発掘、そしてエムツー解析班が難解なデータを解読するまでの記録</title>
-      <link>https://news.denfaminicogamer.jp/interview/261217e</link>
-      <guid isPermaLink="false">urn:sha256:2d47c453a7791a0eaf9d9006b5684a287202b065059bc9ee5c8c512295bbdd10</guid>
-      <pubDate>Thu, 17 Dec 2026 05:53:51 +0000</pubDate>
-      <description>71ブックマーク / 取材の席に広げられたのは、色褪せた紙資料だった──。 いまから35年前、当時20代半ばだった若きクリエイター・宮田正英氏が綴った『エストポリス伝記』の企画書である。 そこには、シリーズを3部作として作る構想も記されていた。 1993年に『1』、1995年に『2』が、スーパーファミコン用のRPGとしてタイトーから発売される。しかし物語を締めくくるはずだった3作目は、開発の途中で発売元の日本フレックスが突然倒産し、そのまま幻の作品となった。</description>
-      <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/cd1352b2226e702b7fbcd6cb051c9bd783299564/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fnews.denfaminicogamer.jp%2Fwp-content%2Fuploads%2F2027%2F12%2F03202c29a1cd4997000073967fa7c38b.jpg" />
     </item>
     <item>
       <title>ComfyUI開発企業が初の独自開発モデル「Comfy Tatami」を公開、3DCGやゲーム制作に役立つPBRマテリアルをローカルで生成可能</title>
       <link>https://gigazine.net/news/20261217-comfy-tatami/</link>
       <guid isPermaLink="false">urn:sha256:6fc0c815b5b20614e25a4eb69f56791b3ae74e8899bd2feac32845183ae78d43</guid>
       <pubDate>Thu, 17 Dec 2026 13:06:57 +0000</pubDate>
-      <description>17ブックマーク / 画像生成AIや動画生成AIの実行アプリとして人気を集めているComfyUIの開発企業が、同社初の独自開発モデル「Comfy Tatami」を2026年12月16日に公開しました。Comfy Tatamiはテキストや画像を入力してPBRマテリアルを生成することができます。 Comfy Tatami — PBR material estimation in ComfyUI https://comfy.org/comfy-tatami/ In</description>
+      <description>19ブックマーク / 画像生成AIや動画生成AIの実行アプリとして人気を集めているComfyUIの開発企業が、同社初の独自開発モデル「Comfy Tatami」を2026年12月16日に公開しました。Comfy Tatamiはテキストや画像を入力してPBRマテリアルを生成することができます。 Comfy Tatami — PBR material estimation in ComfyUI https://comfy.org/comfy-tatami/ In</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/ed46fcc9425267cdd5209027b1319ce8b652b3c0/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fi.gzn.jp%2Fimg%2F2026%2F12%2F17%2Fcomfy-tatami%2F00.png" />
+    </item>
+    <item>
+      <title>30年以上の時を越えた『エストポリス伝記 I&amp;II』復刻の舞台裏──2年かけて契約関係をクリア、遠方の倉庫からのソースコード発掘、そしてエムツー解析班が難解なデータを解読するまでの記録</title>
+      <link>https://news.denfaminicogamer.jp/interview/261217e</link>
+      <guid isPermaLink="false">urn:sha256:2d47c453a7791a0eaf9d9006b5684a287202b065059bc9ee5c8c512295bbdd10</guid>
+      <pubDate>Thu, 17 Dec 2026 05:53:51 +0000</pubDate>
+      <description>72ブックマーク / 取材の席に広げられたのは、色褪せた紙資料だった──。 いまから35年前、当時20代半ばだった若きクリエイター・宮田正英氏が綴った『エストポリス伝記』の企画書である。 そこには、シリーズを3部作として作る構想も記されていた。 1993年に『1』、1995年に『2』が、スーパーファミコン用のRPGとしてタイトーから発売される。しかし物語を締めくくるはずだった3作目は、開発の途中で発売元の日本フレックスが突然倒産し、そのまま幻の作品となった。</description>
+      <category>プログラミング</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/cd1352b2226e702b7fbcd6cb051c9bd783299564/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fnews.denfaminicogamer.jp%2Fwp-content%2Fuploads%2F2027%2F12%2F03202c29a1cd4997000073967fa7c38b.jpg" />
     </item>
     <item>
       <title>[みんなのケータイ]なぜライターは自分用のテキストエディタを作るのか。それは茨の道だというのに</title>
@@ -92,7 +92,7 @@
       <link>https://type.jp/et/feature/32323/</link>
       <guid isPermaLink="false">urn:sha256:ff41fbc362ded92d4b92cca9df1c2a62050219df024a47a6c974406ea459ee58</guid>
       <pubDate>Wed, 16 Dec 2026 17:15:09 +0000</pubDate>
-      <description>612ブックマーク / 転職・求人情報サイトのtype エンジニアtype スキル コードを1行も書かず、レビューもAIに任せる。Rubyの父・まつもとゆきひろが自らを開発ループから外した理由 NEW! 2026.12.16 スキル RubyまつもとゆきひろAI 人間がプログラミングを楽しむために『Ruby』を生み出した、まつもとゆきひろさん。 その彼が今、新たなRubyのコンパイラを開発するにあたって、自分では1行もコードを書いていない。AIが書いたコードさ</description>
+      <description>624ブックマーク / 転職・求人情報サイトのtype エンジニアtype スキル コードを1行も書かず、レビューもAIに任せる。Rubyの父・まつもとゆきひろが自らを開発ループから外した理由 NEW! 2026.12.16 スキル RubyまつもとゆきひろAI 人間がプログラミングを楽しむために『Ruby』を生み出した、まつもとゆきひろさん。 その彼が今、新たなRubyのコンパイラを開発するにあたって、自分では1行もコードを書いていない。AIが書いたコードさ</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/938de88a32f7d25ffba38deca68263a60f01ac7b/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Ftype.jp%2Fet%2Ffeature%2Fwp-content%2Fuploads%2F2026%2F12%2FMatz_EXvibecoding.jpg" />
     </item>
@@ -115,14 +115,6 @@
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/2794d47012937c79107a40d02ee48c1c9934b504/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fresearch.meta.ai%2Farticles%2Fcode-proof-for-everybody%2Fsocial%2Fcode-proof-social-v1.webp" />
     </item>
     <item>
-      <title>プログラミング経験ゼロの税理士がAIで業務ツール自作 待っていたのは月100時間の“保守地獄” ……一体何が起きた？</title>
-      <link>https://www.itmedia.co.jp/news/article/2612/16/2000004051/</link>
-      <guid isPermaLink="false">urn:sha256:973bacf3b1696a8baa800de71397d99a9de029d4901671883c6bfc456134e8e7</guid>
-      <pubDate>Wed, 16 Dec 2026 05:57:28 +0000</pubDate>
-      <description>300ブックマーク / プログラミング未経験の税理士が、米AnthropicのAIコーディングツール「Claude Code」を使い、通帳や領収書から仕訳データを作るシステムを約1カ月で自作した。稼働後に待っていたのは、7月だけで変更履歴が81本に上る“保守地獄”だった――。 システムを開発したのは、鈴木税務経営事務所（名古屋市）の鈴木昌道代表。作成したのは毎月の記帳業務を支援するツールだ。通帳や領収書などをまとめて取り込める仕組みで、資料の読み取りは米Goo</description>
-      <category>プログラミング</category>
-    </item>
-    <item>
       <title>Meta、コードの形式検証を支援する「code-proof」を公開 ——AIエージェントが証明を組み立て、Leanが検査 | gihyo.jp</title>
       <link>https://gihyo.jp/article/2026/12/meta-code-proof</link>
       <guid isPermaLink="false">urn:sha256:b26aefdb8f1dc346e152641ba35b332df7e82ce7795f679f73a6bbea804a7f36</guid>
@@ -139,6 +131,14 @@
       <description>44ブックマーク / The Go Blog Go Contributions in the LLM Era The Go team 14 December 2026 Sometime in early 2026, publicly available generative AI systems became much more capable of producing working code. Over the course of this year, </description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/864008f80f31216eed668d0016a5f2cb7fa3eb0c/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fgo.dev%2Fdoc%2Fgopher%2Frunningsquare.jpg" />
+    </item>
+    <item>
+      <title>プログラミング経験ゼロの税理士がAIで業務ツール自作 待っていたのは月100時間の“保守地獄” ……一体何が起きた？</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/16/2000004051/</link>
+      <guid isPermaLink="false">urn:sha256:973bacf3b1696a8baa800de71397d99a9de029d4901671883c6bfc456134e8e7</guid>
+      <pubDate>Wed, 16 Dec 2026 05:57:28 +0000</pubDate>
+      <description>302ブックマーク / プログラミング未経験の税理士が、米AnthropicのAIコーディングツール「Claude Code」を使い、通帳や領収書から仕訳データを作るシステムを約1カ月で自作した。稼働後に待っていたのは、7月だけで変更履歴が81本に上る“保守地獄”だった――。 システムを開発したのは、鈴木税務経営事務所（名古屋市）の鈴木昌道代表。作成したのは毎月の記帳業務を支援するツールだ。通帳や領収書などをまとめて取り込める仕組みで、資料の読み取りは米Goo</description>
+      <category>プログラミング</category>
     </item>
     <item>
       <title>今すぐ Lean を使うのをやめてください - cannorin.net</title>
@@ -266,40 +266,40 @@
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/28fc087d717c52f40b802e3953efef2a75aef230/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F2d8fd0931664ec7c952d40b0178337fc05f699be%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn.user.blog.st-hatena.com%252Fdefault_entry_og_image%252F69020888%252F1637037505451613" />
     </item>
     <item>
-      <title>全社セキュリティ組織の設計と配置について - ANDPAD Tech Blog</title>
-      <link>https://tech.andpad.co.jp/entry/2026/12/17/100000</link>
-      <guid isPermaLink="false">urn:sha256:ea6ed99cb57c0ad9c97d8510cb47680655994ca1a50de02a499c52c8fe1f2649</guid>
-      <pubDate>Thu, 17 Dec 2026 13:06:57 +0000</pubDate>
-      <description>102ブックマーク / はじめに 本記事におけるセキュリティの3領域 3ラインモデルで見たセキュリティ組織 なぜ3ラインモデルで考えるのか セキュリティの3領域と3ラインの対応 ガイドラインはなぜ組織配置を指定しないのか 支援とモニタリング セキュリティ組織の類型と比較 セキュリティ組織類型の選び方 さいごに We are hiring! はじめに こちらは ANDPAD Advent Calendar 2026 の17日目の記事です。 セキュリティグループの</description>
+      <title>AIで大きく変わった開発プロセスを1年分振り返り、AIが力を発揮できる環境の整え方を考えてみる - ぐるなびをちょっと良くするエンジニアブログ</title>
+      <link>https://developers.gnavi.co.jp/entry/ai-dev-process-retrospective-2026</link>
+      <guid isPermaLink="false">urn:sha256:6ed13bc1175aa1c23ad8157c2c8dc356d7fb3cf14bae2dc59775e0b1a78a8444</guid>
+      <pubDate>Fri, 18 Dec 2026 05:24:28 +0000</pubDate>
+      <description>14ブックマーク / こんにちは。Restaurant Platform Devグループの高岡です。 昨年のこの時期はウエディング検索システムのリニューアルプロジェクトに取り組んでいました。あれから1年、現在は同システムの運用を続けつつ、社内向けの店舗運用業務を効率化するシステムの開発をメインに担当しています。 この1年間で、私自身の開発スタイルやチームの進め方は大きく変わりました。 本記事では去年と今年で開発がどう変わったのかを振り返ります。そのうえで変化</description>
       <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/bc40e049d6bb443b52b0b67b0a4f8d2663bb0bb5/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F517966e34e9820767f7f8d2493989cb8c1f32718%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fs%252Fsezemi%252F20261216%252F20261216180935.jpg" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/82f31a81bb763526637de03528fe9de7dfd5b516/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F4b8beee18ae014dcc9c10f89e8a8b7f40cc572b2%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fg%252Fgnavi_developers%252F20261216%252F20261216121945.png" />
     </item>
     <item>
-      <title>朝起きたら、Claude Code が改善 PR を作っている生活を半年続けてみた - kickflow Tech Blog</title>
-      <link>https://tech.kickflow.co.jp/entry/2026/12/17/150256</link>
-      <guid isPermaLink="false">urn:sha256:80e911e8977523c5c61a2ba97673bf2bc1abce9144e29cbde3f276c85ff1fe88</guid>
-      <pubDate>Thu, 17 Dec 2026 13:06:57 +0000</pubDate>
-      <description>87ブックマーク / こんにちは。kickflow でエンジニアをしている川島です。 先日、「Devin Bot に毎朝のパフォーマンス改善を任せてみた」という記事が公開されました。 社内では Devin Bot を使った取り組みが複数始まっており、Devin の機運が高まっています。 今回は、それより以前から私がコツコツ取り組んでいた Claude Code を使った自律的なコードベースの改善と、仕組み自体の改善ループを回し続けてみた事例を紹介してみたいと</description>
+      <title>12月に修正されたPHPの脆弱性についてまとめてみた - piyolog</title>
+      <link>https://piyolog.hatenadiary.jp/entry/2026/12/18/073854</link>
+      <guid isPermaLink="false">urn:sha256:7740a29e954e7ebcd9e92af673ebeb32041fc13414981d387acb7bb67413950b</guid>
+      <pubDate>Fri, 18 Dec 2026 05:24:28 +0000</pubDate>
+      <description>29ブックマーク / 2026年12月17日、PHPを開発するThe PHP Groupは5系統のセキュリティリリース(PHP 8.6.1、8.5.14、8.4.29、8.3.38、8.2.37)を公開し、複数の脆弱性を修正しました。ここでは関連する情報をまとめます。 どんな脆弱性が修正されたの? The PHP Groupは12月16日、17日14時から14時30分(協定世界時、日本時間23時から23時30分)に定例のセキュリティリリースを行うと予告。サポ</description>
       <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/126b830434d924322e58712d46ffb562aaba71dd/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F4e49a4c6b0a783e9ee19eceb8c98c6931e3edd74%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fk%252Fkickflow%252F20261216%252F20261216193309.png" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/45462a0018e9ad32a9b7d56d256260f29881b0ce/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F2b85697d6c6a4449d9763723737680c20b3d0432%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fp%252Fpiyokango%252F20261218%252F20261218070738.png" />
     </item>
     <item>
-      <title>Oracle Database の脆弱性 CVE-2026-127507(Oracle24Shell)についてまとめてみた - piyolog</title>
-      <link>https://piyolog.hatenadiary.jp/entry/2026/12/17/015702</link>
-      <guid isPermaLink="false">urn:sha256:11b1a5eef1f984218a99d75bed109ef895900ff286839b2aed07e00af6674933</guid>
-      <pubDate>Thu, 17 Dec 2026 13:06:57 +0000</pubDate>
-      <description>8ブックマーク / 2026年12月15日、Oracle は Critical Security Patch Update(CSPU)で Oracle Database の XML Database に存在する脆弱性 CVE-2026-127507(通称 Oracle24Shell)を修正し、脆弱性情報を公開しました。ここでは関連する情報をまとめます。 どんな脆弱性が確認されたの? Oracle Database Server の XML Database</description>
+      <title>開発メンバーから、プロジェクトオーナーへ ―― 新卒2年目エンジニアが「タスクの完了」から「KPI」に責任を持つまで - Speee DEVELOPER BLOG</title>
+      <link>https://tech.speee.jp/entry/from-member-to-owner</link>
+      <guid isPermaLink="false">urn:sha256:cc85f487a81bb2ad3de3e45fb2389d97c658c20fd526661d838e7ca17bbee26c</guid>
+      <pubDate>Fri, 18 Dec 2026 05:24:28 +0000</pubDate>
+      <description>26ブックマーク / ※この記事は、2026 Speee Advent Calendar 18日目の記事です。昨日の記事はこちら 目次 はじめに 開発メンバーから、プロジェクトオーナーへ どんなプロジェクトだったか 先輩のエンジニアとの役割分担 4月から、私が責任者になった タスクはすべて完了したのに、成果が出ていなかった 進め方は開発メンバーのころのままだった 返信案は生成できていたのに、ほとんど使われていなかった なぜ成果が出なかったのか 直接の原因：返</description>
       <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/cec5c6d0f72419b371935c131aab3339a930a2da/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fogimage.blog.st-hatena.com%2F10257846132616586766%2F14729835035356066419%2F1797440222" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/ce84e6f9c46bba8894d506508ef602b790674c99/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fogimage.blog.st-hatena.com%2F6653586347153657344%2F14729835035353484447%2F1797561002" />
     </item>
     <item>
-      <title>MediaTek の Wi-Fi ドライバーの脆弱性「SAEnguine」についてまとめてみた - piyolog</title>
-      <link>https://piyolog.hatenadiary.jp/entry/2026/12/17/015201</link>
-      <guid isPermaLink="false">urn:sha256:37d02e0f07d153add976cb574708b2a3ca49987e645270e15cefe34b2da40388</guid>
-      <pubDate>Thu, 17 Dec 2026 19:01:52 +0000</pubDate>
-      <description>14ブックマーク / 2026年12月12日、セキュリティ研究者が MediaTek の Wi-Fi ドライバー mt_wifi の認証回避など複数の脆弱性を、事前の調整なしに技術解説と PoC とともに公開しました。ここでは関連する情報をまとめます。 どんな脆弱性が確認されたの? 研究者は MediaTek のクローズドソースの Wi-Fi ドライバー mt_wifi に、パスワードを知らない端末が WPA2 と WPA3 のネットワークへ接続できる認証回</description>
+      <title>Kibana 9.6のCustom Panelを試す！AIに指示を出して売上実績と目標を可視化 - Taste of Tech Topics</title>
+      <link>https://acro-engineer.hatenablog.com/entry/2026/12/18/120000</link>
+      <guid isPermaLink="false">urn:sha256:48b7ea858fad90b053359e72df9a5766c3970f4974ff24afa981a143dac995c6</guid>
+      <pubDate>Fri, 18 Dec 2026 05:24:28 +0000</pubDate>
+      <description>8ブックマーク / こんにちは、ノムラです。 この記事は、Elastic Stack (Elasticsearch) Advent Calendar 2026の18日目の記事です。 今回は、Kibana 9.6で新しく追加されたCustom Panelを使い、AIとの対話で、以前作成したECサイトの売上ダッシュボードをよりリッチなものにしてみます。 はじめに 1. Kibana 9.6のCustom Panelとは 2. 検証環境と利用データ 3. Age</description>
       <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/c72956f3aab09c34b302817183502928cb382efa/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fogimage.blog.st-hatena.com%2F10257846132616586766%2F14729835035356065979%2F1797439921" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/069762d6cf0fc510f49c3b7268636304b1507b04/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2Fcbcb42ecca5d054ff897d137ba7696d3ec60c68f%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fa%252Facro_nomura%252F20261217%252F20261217003448.png" />
     </item>
   </channel>
 </rss>
