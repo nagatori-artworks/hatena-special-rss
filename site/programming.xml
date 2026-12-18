@@ -7,31 +7,30 @@
     <language>ja</language>
     <generator>PersonalHatenaRSS</generator>
     <item>
-      <title>Rex というターミナルが最高だった</title>
-      <link>https://tellme.tokyo/post/2026/12/16/rex/</link>
-      <guid isPermaLink="false">urn:sha256:920191e0403e574b7225bd618f50f707e4089b5ce1967421b90facbf5eb872e3</guid>
+      <title>これ、Microsoft純正で無料なの？MicrosoftのOSSで仕事が楽になりそうなものを3つピックアップ - Qiita</title>
+      <link>https://qiita.com/katohiro_fi/items/10c6b735f86e9659b9a0?utm_campaign=popular_items&amp;utm_medium=twitter&amp;utm_source=buffer</link>
+      <guid isPermaLink="false">urn:sha256:dd7854a24bf4c5f3fcc9f53ab5d15d285b04dd86b6ef51d91a0f8cccfd741ed2</guid>
       <pubDate>Thu, 17 Dec 2026 19:01:52 +0000</pubDate>
-      <description>194ブックマーク / Rex 自体は、waitlist に登録して public testing の頃から触ってはいた。ただ、その頃の印象は「ちょっと見た目が良くて便利なターミナル」くらいだった。それが変わったのは、12月3日に iPhone と iPad のアプリが 1.0 として出てから。 今回の記事では、Rex に移行して良かったところと、気になったところを書いてみる。 Rex はあくまでターミナル 最近は、Orca、Paseo、T3 Code のよう</description>
+      <description>42ブックマーク / きっかけは MCT の研修で教わった PowerToys 私は2026年9月に MCT（Microsoft Certified Trainer）になりました（Credly のバッジ） MCT は Microsoft の公式トレーニングを教える講師のプログラムです。 MCT になるにはMicrosoft認定資格のBusiness Level（AB-730 か AB-731）を持った上で「MCT オンボーディング エクスペリエンス」という3</description>
       <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/f93f32fe43e8368fafd1823198bd73867dc831fb/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Ftellme.tokyo%2Fog.png" />
     </item>
     <item>
       <title>[AI-Driven Modernization] 仕様書とアプリの動きからAIエージェントがE2Eテストを作る「E2E Testing Skill」を公開しました | Amazon Web Services</title>
       <link>https://aws.amazon.com/jp/blogs/news/announce-aidm-ets/</link>
       <guid isPermaLink="false">urn:sha256:7ece673fdbbacbe9a49233404ac0fa29fbab385892011ce6d8428061a38b4dfd</guid>
       <pubDate>Thu, 17 Dec 2026 13:06:57 +0000</pubDate>
-      <description>75ブックマーク / は世界で最も包括的なクラウドである AWS を利用することで、イノベーションを加速し、コストを削減して、より効率的にスケールできます</description>
+      <description>76ブックマーク / は世界で最も包括的なクラウドである AWS を利用することで、イノベーションを加速し、コストを削減して、より効率的にスケールできます</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/3a27ad00c296d1942cafacb4f72b2a635ab1af18/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fd2908q01vomqb2.cloudfront.net%2F827bfc458708f0b442009c9c9836f7e4b65557fb%2F2020%2F06%2F03%2FBlog-Post_thumbnail.png" />
     </item>
     <item>
-      <title>Rethinking Claude Code best practices / claude.dev Blog</title>
-      <link>https://claude.dev/blog/rethinking-claude-code-best-practices/</link>
-      <guid isPermaLink="false">urn:sha256:d38ba134a2f93f2663e281b88974c94fdb2faacb0c8551d58446283d5a2d89e6</guid>
-      <pubDate>Thu, 17 Dec 2026 13:06:57 +0000</pubDate>
-      <description>131ブックマーク / Our best practices for Claude Code have shifted a lot this year. They used to be about the prompt; you wanted to make sure that you were prompting the model in the right way, and giving it enough context to work with. No</description>
+      <title>Rex というターミナルが最高だった</title>
+      <link>https://tellme.tokyo/post/2026/12/16/rex/</link>
+      <guid isPermaLink="false">urn:sha256:920191e0403e574b7225bd618f50f707e4089b5ce1967421b90facbf5eb872e3</guid>
+      <pubDate>Thu, 17 Dec 2026 19:01:52 +0000</pubDate>
+      <description>199ブックマーク / Rex 自体は、waitlist に登録して public testing の頃から触ってはいた。ただ、その頃の印象は「ちょっと見た目が良くて便利なターミナル」くらいだった。それが変わったのは、12月3日に iPhone と iPad のアプリが 1.0 として出てから。 今回の記事では、Rex に移行して良かったところと、気になったところを書いてみる。 Rex はあくまでターミナル 最近は、Orca、Paseo、T3 Code のよう</description>
       <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/4d1c1f5873644673ea92cce866c59ecbe8036926/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fclaude.dev%2Fblog%2Frethinking-claude-code-best-practices%2Fog.png" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/f93f32fe43e8368fafd1823198bd73867dc831fb/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Ftellme.tokyo%2Fog.png" />
     </item>
     <item>
       <title>iPhone Duoで、いつでもどこでも使える開発環境を作ってみた - Mobile Factory Tech Blog</title>
@@ -41,6 +40,15 @@
       <description>20ブックマーク / これはモバイルファクトリー Advent Calendar 2026 17日目の記事です。 こんにちは。駅メモ！開発チームエンジニアの id:maeken2010 です。 この記事では、iPhone Duoを持ち運べる開発環境として使うために実践したことを紹介します。 iPhone Duo から自宅の Mac につないで、カフェでも電車の中でも、すぐに開いて開発できる環境を作るのが目標です。ノート PC や iPad でも同じことはでき</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/9a5d6689d0b8ce69f834ba2637dd626d204bcaa4/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F42dbccca0d8cce3933462859e431ae55a24d3d1f%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fm%252Fmobile-factory%252F20261217%252F20261217150004.png" />
+    </item>
+    <item>
+      <title>Rethinking Claude Code best practices / claude.dev Blog</title>
+      <link>https://claude.dev/blog/rethinking-claude-code-best-practices/</link>
+      <guid isPermaLink="false">urn:sha256:d38ba134a2f93f2663e281b88974c94fdb2faacb0c8551d58446283d5a2d89e6</guid>
+      <pubDate>Thu, 17 Dec 2026 13:06:57 +0000</pubDate>
+      <description>135ブックマーク / Our best practices for Claude Code have shifted a lot this year. They used to be about the prompt; you wanted to make sure that you were prompting the model in the right way, and giving it enough context to work with. No</description>
+      <category>プログラミング</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/4d1c1f5873644673ea92cce866c59ecbe8036926/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fclaude.dev%2Fblog%2Frethinking-claude-code-best-practices%2Fog.png" />
     </item>
     <item>
       <title>ComfyUI開発企業が初の独自開発モデル「Comfy Tatami」を公開、3DCGやゲーム制作に役立つPBRマテリアルをローカルで生成可能</title>
@@ -56,7 +64,7 @@
       <link>https://shuymn.me/posts/2026-12-17-rethinking-software-factory</link>
       <guid isPermaLink="false">urn:sha256:acc88d21a89deaf88375dc5439aaf6648c4b64262f968029ae4f30d656730835</guid>
       <pubDate>Thu, 17 Dec 2026 13:06:57 +0000</pubDate>
-      <description>64ブックマーク / 最近、開発ループ全体をクラウド基盤やハーネスで自律化する「Software Factory」や、LLMが書くコードの正しさを機械的に保証しようという形式検証の話題をよく目にする。どちらも個々の技術としては面白いのだが、今のソフトウェアエンジニアリング全体がこぞってそちらへ向かっている空気にはどうも納得がいっていない。解こうとしている問題の設定自体がズレているように見えるからだ。 このモヤモヤを考えていたとき、Programming as</description>
+      <description>65ブックマーク / 最近、開発ループ全体をクラウド基盤やハーネスで自律化する「Software Factory」や、LLMが書くコードの正しさを機械的に保証しようという形式検証の話題をよく目にする。どちらも個々の技術としては面白いのだが、今のソフトウェアエンジニアリング全体がこぞってそちらへ向かっている空気にはどうも納得がいっていない。解こうとしている問題の設定自体がズレているように見えるからだ。 このモヤモヤを考えていたとき、Programming as</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/0ea1839823c8ca1f6de1b9217cfc05409b5fdc4b/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fshuymn.me%2Fog%2Fja%2F2026-12-17-rethinking-software-factory-998cfc89.png" />
     </item>
@@ -65,7 +73,7 @@
       <link>https://news.denfaminicogamer.jp/interview/261217e</link>
       <guid isPermaLink="false">urn:sha256:2d47c453a7791a0eaf9d9006b5684a287202b065059bc9ee5c8c512295bbdd10</guid>
       <pubDate>Thu, 17 Dec 2026 05:53:51 +0000</pubDate>
-      <description>74ブックマーク / 取材の席に広げられたのは、色褪せた紙資料だった──。 いまから35年前、当時20代半ばだった若きクリエイター・宮田正英氏が綴った『エストポリス伝記』の企画書である。 そこには、シリーズを3部作として作る構想も記されていた。 1993年に『1』、1995年に『2』が、スーパーファミコン用のRPGとしてタイトーから発売される。しかし物語を締めくくるはずだった3作目は、開発の途中で発売元の日本フレックスが突然倒産し、そのまま幻の作品となった。</description>
+      <description>77ブックマーク / 取材の席に広げられたのは、色褪せた紙資料だった──。 いまから35年前、当時20代半ばだった若きクリエイター・宮田正英氏が綴った『エストポリス伝記』の企画書である。 そこには、シリーズを3部作として作る構想も記されていた。 1993年に『1』、1995年に『2』が、スーパーファミコン用のRPGとしてタイトーから発売される。しかし物語を締めくくるはずだった3作目は、開発の途中で発売元の日本フレックスが突然倒産し、そのまま幻の作品となった。</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/cd1352b2226e702b7fbcd6cb051c9bd783299564/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fnews.denfaminicogamer.jp%2Fwp-content%2Fuploads%2F2027%2F12%2F03202c29a1cd4997000073967fa7c38b.jpg" />
     </item>
@@ -74,7 +82,7 @@
       <link>https://k-tai.watch.impress.co.jp/docs/column/minna/2164566.html</link>
       <guid isPermaLink="false">urn:sha256:ab29c2af7db297575dcb0cbd0437bc8b85faefb3c0d2bb31b74e9a1895296868</guid>
       <pubDate>Thu, 17 Dec 2026 00:05:50 +0000</pubDate>
-      <description>55ブックマーク</description>
+      <description>57ブックマーク</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/5c53f3f8bb8fe07d623652835d03564277a1571e/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fk-tai.watch.impress.co.jp%2Fimg%2Fktw%2Flist%2F2164%2F566%2F001.jpg" />
     </item>
@@ -83,7 +91,7 @@
       <link>https://tjo.hatenablog.com/entry/2026/12/16/180000</link>
       <guid isPermaLink="false">urn:sha256:7fbf25e234bd4364a358b027a8a96141a8b72352025710fa097a41d8f8bcfccc</guid>
       <pubDate>Wed, 16 Dec 2026 17:15:09 +0000</pubDate>
-      <description>109ブックマーク / 今回の記事ですが、当初は「AIエージェント時代にデータサイエンティストはいかにして生き延びるべきか」みたいな総花的なテーマにしようかと考えていました。ところが、 AIエージェント時代において「〇〇（専門的な職種）は失業する・しない」という大雑把な議論はもはや意味をなさない気がしているので、今後は「俺は失業する・しない」とか「お前は失業する・しない」とか「俺は失業しないために〇〇をしている」みたいな議論をした方がまだ何ぼか建設的なのではと</description>
+      <description>110ブックマーク / 今回の記事ですが、当初は「AIエージェント時代にデータサイエンティストはいかにして生き延びるべきか」みたいな総花的なテーマにしようかと考えていました。ところが、 AIエージェント時代において「〇〇（専門的な職種）は失業する・しない」という大雑把な議論はもはや意味をなさない気がしているので、今後は「俺は失業する・しない」とか「お前は失業する・しない」とか「俺は失業しないために〇〇をしている」みたいな議論をした方がまだ何ぼか建設的なのではと</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/f95d26fb116a2111054378438aba7f1aa08a7f23/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F6e435bf5364adca497cf6167471db2d8ef3aea57%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252FT%252FTJO%252F20261215%252F20261215003028.jpg" />
     </item>
@@ -92,7 +100,7 @@
       <link>https://type.jp/et/feature/32323/</link>
       <guid isPermaLink="false">urn:sha256:ff41fbc362ded92d4b92cca9df1c2a62050219df024a47a6c974406ea459ee58</guid>
       <pubDate>Wed, 16 Dec 2026 17:15:09 +0000</pubDate>
-      <description>627ブックマーク / 転職・求人情報サイトのtype エンジニアtype スキル コードを1行も書かず、レビューもAIに任せる。Rubyの父・まつもとゆきひろが自らを開発ループから外した理由 NEW! 2026.12.16 スキル RubyまつもとゆきひろAI 人間がプログラミングを楽しむために『Ruby』を生み出した、まつもとゆきひろさん。 その彼が今、新たなRubyのコンパイラを開発するにあたって、自分では1行もコードを書いていない。AIが書いたコードさ</description>
+      <description>629ブックマーク / 転職・求人情報サイトのtype エンジニアtype スキル コードを1行も書かず、レビューもAIに任せる。Rubyの父・まつもとゆきひろが自らを開発ループから外した理由 NEW! 2026.12.16 スキル RubyまつもとゆきひろAI 人間がプログラミングを楽しむために『Ruby』を生み出した、まつもとゆきひろさん。 その彼が今、新たなRubyのコンパイラを開発するにあたって、自分では1行もコードを書いていない。AIが書いたコードさ</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/938de88a32f7d25ffba38deca68263a60f01ac7b/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Ftype.jp%2Fet%2Ffeature%2Fwp-content%2Fuploads%2F2026%2F12%2FMatz_EXvibecoding.jpg" />
     </item>
@@ -137,7 +145,7 @@
       <link>https://www.itmedia.co.jp/news/article/2612/16/2000004051/</link>
       <guid isPermaLink="false">urn:sha256:973bacf3b1696a8baa800de71397d99a9de029d4901671883c6bfc456134e8e7</guid>
       <pubDate>Wed, 16 Dec 2026 05:57:28 +0000</pubDate>
-      <description>303ブックマーク / プログラミング未経験の税理士が、米AnthropicのAIコーディングツール「Claude Code」を使い、通帳や領収書から仕訳データを作るシステムを約1カ月で自作した。稼働後に待っていたのは、7月だけで変更履歴が81本に上る“保守地獄”だった――。 システムを開発したのは、鈴木税務経営事務所（名古屋市）の鈴木昌道代表。作成したのは毎月の記帳業務を支援するツールだ。通帳や領収書などをまとめて取り込める仕組みで、資料の読み取りは米Goo</description>
+      <description>304ブックマーク / プログラミング未経験の税理士が、米AnthropicのAIコーディングツール「Claude Code」を使い、通帳や領収書から仕訳データを作るシステムを約1カ月で自作した。稼働後に待っていたのは、7月だけで変更履歴が81本に上る“保守地獄”だった――。 システムを開発したのは、鈴木税務経営事務所（名古屋市）の鈴木昌道代表。作成したのは毎月の記帳業務を支援するツールだ。通帳や領収書などをまとめて取り込める仕組みで、資料の読み取りは米Goo</description>
       <category>プログラミング</category>
     </item>
     <item>
@@ -207,7 +215,7 @@
       <link>https://github.com/rokartur/rscode</link>
       <guid isPermaLink="false">urn:sha256:bcb9c709c69edb7385f684994dff5d12aa50983b3e463d8a9ae9343048974a95</guid>
       <pubDate>Tue, 15 Dec 2026 11:27:40 +0000</pubDate>
-      <description>23ブックマーク / The ledger tracks 442 parts and 236 milestone tasks. A part matches VS Code 1:1 when upstream tests or a named check against VS Code pass. The count excludes 156 parts left out by design. 30 parts with open gaps · Area a</description>
+      <description>24ブックマーク / The ledger tracks 442 parts and 236 milestone tasks. A part matches VS Code 1:1 when upstream tests or a named check against VS Code pass. The count excludes 156 parts left out by design. 28 parts with open gaps · Area a</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/39aa36bad10be4464535ac492ba5a49fba52b7d6/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Frepository-images.githubusercontent.com%2F1471593203%2Fc53e4cf7-c8ce-4249-956f-1f2808eaf25f" />
     </item>
@@ -225,7 +233,7 @@
       <link>https://zenn.dev/kra8/articles/777dd3cd435e89</link>
       <guid isPermaLink="false">urn:sha256:9ae43dbcb917b9c92b2d9864d00e1250554b13f054a36dff014df9a8cdad5459</guid>
       <pubDate>Tue, 15 Dec 2026 11:27:40 +0000</pubDate>
-      <description>269ブックマーク / Orca使ってないやつおるか？ こんにちは！ 今回は、AI Agentのための開発環境であるOrcaについて書きます。 Orcaは、Claude CodeやCodex、Grokなど、さまざまなAI Agentを一元管理できるOSSのADE（Agent Development Environment）です。 一般的な機能紹介はすでに世の中にたくさんあるので、今回は個人的に「これは便利！」と感じた機能と、あえてOrcaが向いていない人につい</description>
+      <description>270ブックマーク / Orca使ってないやつおるか？ こんにちは！ 今回は、AI Agentのための開発環境であるOrcaについて書きます。 Orcaは、Claude CodeやCodex、Grokなど、さまざまなAI Agentを一元管理できるOSSのADE（Agent Development Environment）です。 一般的な機能紹介はすでに世の中にたくさんあるので、今回は個人的に「これは便利！」と感じた機能と、あえてOrcaが向いていない人につい</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/49c160f67d1ee2f2ff4c64b673833fcb01ef57c6/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs---twtkXE6--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3AOrca%2525E4%2525BD%2525BF%2525E3%252581%2525A3%2525E3%252581%2525A6%2525E3%252581%2525AA%2525E3%252581%252584%2525E3%252582%252584%2525E3%252581%2525A4%2525E3%252581%25258A%2525E3%252582%25258B%2525E3%252581%25258B%2525EF%2525BC%25259F%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_37%3Akra8%252Cx_203%252Cy_121%2Fg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EtL0FPaDE0R2lWZnhseVJ2ajMtVG1sU1VWNDY0NHd6Z3QtV3FmaVRHQ0xrNzdpPXM5Ni1j%252Cr_max%252Cw_90%252Cx_87%252Cy_95%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
     </item>
@@ -257,49 +265,40 @@
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/fcb40c8ddff5af7b633154447914e46ad6b71b81/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F68643aa3f1f5f528117b6f5b15aa1e47ad5a2040%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252FB%252FBlueTowel%252F20261210%252F20261210134212.png" />
     </item>
     <item>
-      <title>仕様の表現とAIが変えた生産性 〜形式手法ガチでやってみた〜 - 若くない何かの悩み</title>
-      <link>https://blog.kuniwak.com/entry/2026/12/14/100222</link>
-      <guid isPermaLink="false">urn:sha256:b680c121ef834c2976b806b1a93e4bcb6fd2cb0c3d267d908e4d43a365e258e2</guid>
-      <pubDate>Mon, 14 Dec 2026 14:07:04 +0000</pubDate>
-      <description>28ブックマーク / この記事はコインチェック株式会社（以下、コインチェック）のアドベントカレンダー14日目の記事です。 コインチェック Advent Calendar 2026 こんにちは。 Kuniwak です。 AI コーディングツールの普及によって、形式仕様を誰でも手軽に生成できるようになりました。 しかし、AI に書かせた仕様の中身を人間が理解して運用できている現場はまだ少ないように見えます。 この記事では、ふつうの Web サービス開発に形式手法</description>
-      <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/28fc087d717c52f40b802e3953efef2a75aef230/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F2d8fd0931664ec7c952d40b0178337fc05f699be%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn.user.blog.st-hatena.com%252Fdefault_entry_og_image%252F69020888%252F1637037505451613" />
-    </item>
-    <item>
       <title>2026年のローカルLLMまとめ - きしだのHatena</title>
       <link>https://nowokay.hatenablog.com/entry/2026/12/18/030822</link>
       <guid isPermaLink="false">urn:sha256:c529363915192dcd0694c5b6824df164323e1ef5513ccf04ac48620f0b3d4b0f</guid>
       <pubDate>Fri, 18 Dec 2026 12:46:59 +0000</pubDate>
-      <description>110ブックマーク / 今年のローカルLLMをふりかえります 生成AI Advent Calendar 2026の7日目の記事です(10日遅れ)。 https://adventar.org/calendars/12942 今年はローカルLLMが一番面白かった年になるんじゃないかなと思います。あとで並べますが、40モデルくらい紹介記事かいてますね。 使えるようになったと思っていたら、実務向けになって、そして実行環境の最適化もはじまり、小さいハードウェアでもサイズ</description>
+      <description>222ブックマーク / 今年のローカルLLMをふりかえります 生成AI Advent Calendar 2026の7日目の記事です(10日遅れ)。 https://adventar.org/calendars/12942 今年はローカルLLMが一番面白かった年になるんじゃないかなと思います。あとで並べますが、40モデルくらい紹介記事かいてますね。 使えるようになったと思っていたら、実務向けになって、そして実行環境の最適化もはじまり、小さいハードウェアでもサイズ</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/f140bf7c79123d5f6ed58eed230ac02d95f10a86/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2Fa82ce1777a8c5c1384ee9dfe738adc4c9a76189c%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fn%252Fnowokay%252F20261218%252F20261218030700.png" />
     </item>
     <item>
-      <title>AIで大きく変わった開発プロセスを1年分振り返り、AIが力を発揮できる環境の整え方を考えてみる - ぐるなびをちょっと良くするエンジニアブログ</title>
-      <link>https://developers.gnavi.co.jp/entry/ai-dev-process-retrospective-2026</link>
-      <guid isPermaLink="false">urn:sha256:6ed13bc1175aa1c23ad8157c2c8dc356d7fb3cf14bae2dc59775e0b1a78a8444</guid>
-      <pubDate>Fri, 18 Dec 2026 05:24:28 +0000</pubDate>
-      <description>39ブックマーク / こんにちは。Restaurant Platform Devグループの高岡です。 昨年のこの時期はウエディング検索システムのリニューアルプロジェクトに取り組んでいました。あれから1年、現在は同システムの運用を続けつつ、社内向けの店舗運用業務を効率化するシステムの開発をメインに担当しています。 この1年間で、私自身の開発スタイルやチームの進め方は大きく変わりました。 本記事では去年と今年で開発がどう変わったのかを振り返ります。そのうえで変化</description>
+      <title>AI導入で新たな業務が発生して忙しいのだが。 - Everything you've ever Dreamed</title>
+      <link>https://delete-all.hatenablog.com/entry/2026/12/18/214500</link>
+      <guid isPermaLink="false">urn:sha256:f77fe2e4757eec905aa0944fed09b1dd70ca17d55162ce1f3ed1c7cbdbf40731</guid>
+      <pubDate>Fri, 18 Dec 2026 18:55:27 +0000</pubDate>
+      <description>4ブックマーク / 僕は給食会社の営業部長、給食事業と食品事業と飲食店コンサル事業の新規開発営業が主な仕事だ。世の中にはAIによって仕事が奪われると戦々恐々としている人がいる。僕は営業ノルマから解放される！やったー！次はシニア向けのホストでもやろうかしらーと嬉々としていたけれども、いっこうに仕事が減らない。否、増えている。今月は近年過去最高クラスの面談数だ。定年にむけて仕事量を緩やかに減らしていきたいのに何が起きたのか。僕の知らぬところで未来からAIを抹殺</description>
       <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/82f31a81bb763526637de03528fe9de7dfd5b516/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F4b8beee18ae014dcc9c10f89e8a8b7f40cc572b2%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fg%252Fgnavi_developers%252F20261216%252F20261216121945.png" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/57f99a96b6b1c4cc9ed22ee2d61b142dcd336b67/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fogimage.blog.st-hatena.com%2F12921228815713059486%2F14729835035357021170%2F1797597900" />
+    </item>
+    <item>
+      <title>AIツールをガンガン使って研究する（2026年版） - 実践的倫理学</title>
+      <link>https://practical-ethics.hatenablog.jp/entry/2026/12/18/005407</link>
+      <guid isPermaLink="false">urn:sha256:61af9c967cd15eca747196302f02d11078006586c95f0c5519cb526806055d20</guid>
+      <pubDate>Fri, 18 Dec 2026 18:55:27 +0000</pubDate>
+      <description>8ブックマーク / この記事は、生成AIアドベントカレンダー2026の18日目の記事である。また、本記事はタイポ修正を除きすべて人間の手で書かれている。 本記事ではAIをガンガン使って研究している私のAI環境を紹介する（「ガンガン研究する」ではない）。昨年の12月も同様の記事を書いた。（昨年と大幅に状況が変わった様子がよくわかると思う。） practical-ethics.hatenablog.jp なお、私は主に哲学研究をしつつ、AI for Philo</description>
+      <category>プログラミング</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/134281a2b0328e38204f07baae6409e954bb7b5a/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fogimage.blog.st-hatena.com%2F6802418398316806448%2F14729835035356323950%2F1797553504" />
     </item>
     <item>
       <title>ラクスベトナムと進めるグローバル開発 ― AIで顧客視点とスピードの両立を目指す開発プロセス改善 - RAKUS Developers Blog | ラクス エンジニアブログ</title>
       <link>https://tech-blog.rakus.co.jp/entry/20261218/vietnam</link>
       <guid isPermaLink="false">urn:sha256:6d5ed1cf332cd83d393a0a92a54ac06be9f204d289938b8b3a1eb4095e2d5c7c</guid>
       <pubDate>Fri, 18 Dec 2026 12:46:59 +0000</pubDate>
-      <description>12ブックマーク / ■ 目次 はじめに グローバル開発の課題 Runbookの設計 実践から得られた気づき ラクスベトナムへの展開 おわりに はじめに 着手から3営業日目、最初の機能単位が見積もりどおりローカルで動きました。この機能単位の受け入れ条件作成から実装、AIによるレビューまでのAI作業時間は約7時間。一方、分割後のバックエンドの機能PR15件は、作成からマージまで中央値21日を要しました。変更行数500行以上の通常の作業PRでは約2日です。仕様の</description>
+      <description>13ブックマーク / ■ 目次 はじめに グローバル開発の課題 Runbookの設計 実践から得られた気づき ラクスベトナムへの展開 おわりに はじめに 着手から3営業日目、最初の機能単位が見積もりどおりローカルで動きました。この機能単位の受け入れ条件作成から実装、AIによるレビューまでのAI作業時間は約7時間。一方、分割後のバックエンドの機能PR15件は、作成からマージまで中央値21日を要しました。変更行数500行以上の通常の作業PRでは約2日です。仕様の</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/b3665e49ae023e2390307fc8bad5c9e4367cdab4/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F8230180b2c2a9e88d72529267cbab4bdf0f6567f%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Ft%252Ftech-rakus%252F20261202%252F20261202094022.png" />
-    </item>
-    <item>
-      <title>開発メンバーから、プロジェクトオーナーへ ―― 新卒2年目エンジニアが「タスクの完了」から「KPI」に責任を持つまで - Speee DEVELOPER BLOG</title>
-      <link>https://tech.speee.jp/entry/from-member-to-owner</link>
-      <guid isPermaLink="false">urn:sha256:cc85f487a81bb2ad3de3e45fb2389d97c658c20fd526661d838e7ca17bbee26c</guid>
-      <pubDate>Fri, 18 Dec 2026 05:24:28 +0000</pubDate>
-      <description>36ブックマーク / ※この記事は、2026 Speee Advent Calendar 18日目の記事です。昨日の記事はこちら 目次 はじめに 開発メンバーから、プロジェクトオーナーへ どんなプロジェクトだったか 先輩のエンジニアとの役割分担 4月から、私が責任者になった タスクはすべて完了したのに、成果が出ていなかった 進め方は開発メンバーのころのままだった 返信案は生成できていたのに、ほとんど使われていなかった なぜ成果が出なかったのか 直接の原因：返</description>
-      <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/ce84e6f9c46bba8894d506508ef602b790674c99/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fogimage.blog.st-hatena.com%2F6653586347153657344%2F14729835035353484447%2F1797561002" />
     </item>
   </channel>
 </rss>
