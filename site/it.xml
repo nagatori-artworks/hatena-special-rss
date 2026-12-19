@@ -7,65 +7,83 @@
     <language>ja</language>
     <generator>PersonalHatenaRSS</generator>
     <item>
-      <title>「史上最大のコンピューター基盤の刷新」が始まった Anthropicが新言語を公開 - AI新聞</title>
-      <link>https://exawizards.com/column/ai-trend/news-12-19-2026/</link>
-      <guid isPermaLink="false">urn:sha256:83ff42722aa0e2ab82b4a80c4da26113d8ccfb6c1145d20f3e0e4dbabe27c749</guid>
-      <pubDate>Sat, 19 Dec 2026 12:09:26 +0000</pubDate>
-      <description>160ブックマーク / 米AI開発大手のAnthropicが、新しいプログラミング言語「Rattle」を公開した。AIがプログラムの大半を書く時代を想定したものだ。 米ベンチャーキャピタルのAndreessen Horowitz（a16z）でインフラ分野の投資を統括するMartin Casado氏は、これを受けて「あらゆるものを作り直す時が来た」とXに投稿した。 AIは既に、人間が使ってきた言語でプログラムを書ける。なぜ今、プログラミング言語そのものを作り直す</description>
-      <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/58aecf2805aa28a361d0227eead1a6d1eaba0667/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fexawizards.com%2Fcolumn%2Fwp-content%2Fuploads%2F2026%2F12%2F%25E3%2582%25B9%25E3%2582%25AF%25E3%2583%25AA%25E3%2583%25BC%25E3%2583%25B3%25E3%2582%25B7%25E3%2583%25A7%25E3%2583%2583%25E3%2583%2588-2026-12-19-9.29.08-1024x569.png" />
-    </item>
-    <item>
       <title>Webアプリにすぐ組み込める小さな音声合成モデルを作りました！</title>
       <link>https://nyosegawa.com/posts/chibi-tts-and-chibi-yomi/</link>
       <guid isPermaLink="false">urn:sha256:b7f2e5a2a535714a5122516ed56258ea19c0d83d2eccba42cbb65e45be5e99ea</guid>
       <pubDate>Sat, 19 Dec 2026 17:06:16 +0000</pubDate>
-      <description>72ブックマーク / こんにちは！株式会社Simulacraの逆瀬川ちゃん (@gyakuse) です！ この記事はSimulacraで公開していくchibiシリーズの1本目です。会社については会社をつくりました！！に書きました。 今日はWebアプリにすぐ組み込める小さな日本語の音声合成モデルchibi-ttsと、テキストの読みとアクセントを決めるモデルchibi-yomiを作ったので、使い方やしくみをまとめていきたいと思います。 試してみる まずは声を聞い</description>
+      <description>107ブックマーク / こんにちは！株式会社Simulacraの逆瀬川ちゃん (@gyakuse) です！ この記事はSimulacraで公開していくchibiシリーズの1本目です。会社については会社をつくりました！！に書きました。 今日はWebアプリにすぐ組み込める小さな日本語の音声合成モデルchibi-ttsと、テキストの読みとアクセントを決めるモデルchibi-yomiを作ったので、使い方やしくみをまとめていきたいと思います。 試してみる まずは声を聞い</description>
       <category>IT</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/e8400f2d9d1ce2a0e19cb404a55d3b5db8f36aea/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fnyosegawa.com%2Fog%2Fchibi-tts-and-chibi-yomi.jpg" />
     </item>
     <item>
-      <title>大手銀行の口座から不正引き出し アプリ操作か 県内の会社員が数百万円の被害</title>
-      <link>https://www.kobe-np.co.jp/news/economy/202612/0021151134.shtml</link>
-      <guid isPermaLink="false">urn:sha256:f23e09b1def06332bf76b887a9e633b83962367760efc99efef6e220c043f657</guid>
+      <title>「史上最大のコンピューター基盤の刷新」が始まった Anthropicが新言語を公開 - AI新聞</title>
+      <link>https://exawizards.com/column/ai-trend/news-12-19-2026/</link>
+      <guid isPermaLink="false">urn:sha256:83ff42722aa0e2ab82b4a80c4da26113d8ccfb6c1145d20f3e0e4dbabe27c749</guid>
       <pubDate>Sat, 19 Dec 2026 12:09:26 +0000</pubDate>
-      <description>259ブックマーク / 大手銀行のスマートフォンアプリが何者かに不正操作され、兵庫県内に住む４０代会社員の普通預金口座から多額の預金が引き出されていたことが１８日、分かった。同様の被害はほかにも県内で複数あるとみられるという。銀行側は「詳細を確認中」としている。 会社員によると、１７日午後９時半ごろ、自身のスマホで三井住友銀行のスマートフォンアプリ「三井住友銀行アプリ」の画面をタップした。「更新しますか？」と尋ねる趣旨のメッセージが出たため「はい」を押した。し</description>
+      <description>194ブックマーク / 米AI開発大手のAnthropicが、新しいプログラミング言語「Rattle」を公開した。AIがプログラムの大半を書く時代を想定したものだ。 米ベンチャーキャピタルのAndreessen Horowitz（a16z）でインフラ分野の投資を統括するMartin Casado氏は、これを受けて「あらゆるものを作り直す時が来た」とXに投稿した。 AIは既に、人間が使ってきた言語でプログラムを書ける。なぜ今、プログラミング言語そのものを作り直す</description>
       <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/ab688fa65cd47db1b43046efad6bd41f071ee69a/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fi.kobe-np.co.jp%2Fnews%2Feconomy%2F202612%2Fimg%2Fa_21151135.jpg" />
-    </item>
-    <item>
-      <title>なぜチームで共有したスキル（SKILL.md）は使われないのか | DevelopersIO</title>
-      <link>https://dev.classmethod.jp/articles/why-shared-ai-skills-go-unused/</link>
-      <guid isPermaLink="false">urn:sha256:5824e4e30a4cb90d4ffe048936a2bcd5a682110364d10f323633b123104c0369</guid>
-      <pubDate>Sat, 19 Dec 2026 12:09:26 +0000</pubDate>
-      <description>189ブックマーク / 共有されたスキル、使っていますか？ 私の職場では最近、Claude Code などの AI エージェントの「スキル（SKILL.md）」を作って共有しようという動きがあります。 しかし共有用のリポジトリやプラグインを用意してスキルを集めてみても、ほとんど使われていないように感じます。私がチームに共有したスキルも使われている様子はありませんし、他の人が共有してくれたスキルも結局私は使っていません。 他の会社ではどうなのかなと思っていたので</description>
-      <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/53cf78d1cd766c15571e03257ad690612c6528ab/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fdevio2024-media.developers.io%2Fimage%2Fupload%2Ff_auto%2Cq_auto%2Fc_limit%2Cw_1200%2Fv1797295123%2Feyecatch%2Fmkafoiorcparqn2mcrxd.jpg" />
-    </item>
-    <item>
-      <title>【Hack】3COINSの「スマホ用サブモニター」を、Mac miniのアクティビティモニタにしてみた | Touch Lab - タッチ ラボ</title>
-      <link>https://touchlab.jp/2026/12/3coins-sub-monitor-mac-mini-activity-monitor/</link>
-      <guid isPermaLink="false">urn:sha256:b7046d6eef79173318a2b45dbf3d9b56659a8c56bfff0ac33fea16194ddf1cb3</guid>
-      <pubDate>Sat, 19 Dec 2026 12:09:26 +0000</pubDate>
-      <description>110ブックマーク / 3COINS(スリコ)の「スマホ用サブモニター」(税込3,850円)を、「Mac mini」のアクティビティモニタとして使ってみました。 自撮り以外の使い道 12月11日のレビューでは、このモニターはiPhoneの画面をそのまま映すミラーリングしかできず、外カメラでの自撮りぐらいしか用途がない、という結論でした。 Touch Lab - タッチ ラボ【レビュー】3COINSの「スマホ用サブモニター」を試す〜Macでは「Lightning</description>
-      <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/29bda65754136856b1e948d5b5b35ca7399e3e2e/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Ftouchlab.jp%2Fwp-content%2Fuploads%2F2026%2F12%2F3coins_mac_activity_monitor_0.jpg" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/58aecf2805aa28a361d0227eead1a6d1eaba0667/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fexawizards.com%2Fcolumn%2Fwp-content%2Fuploads%2F2026%2F12%2F%25E3%2582%25B9%25E3%2582%25AF%25E3%2583%25AA%25E3%2583%25BC%25E3%2583%25B3%25E3%2582%25B7%25E3%2583%25A7%25E3%2583%2583%25E3%2583%2588-2026-12-19-9.29.08-1024x569.png" />
     </item>
     <item>
       <title>AIコスト増大に悩む企業 月90万円、利用制限も（共同通信） - Yahoo!ニュース</title>
       <link>https://news.yahoo.co.jp/articles/f46df089bf0e8e596b100feee963f504c9ed4e98</link>
       <guid isPermaLink="false">urn:sha256:5e6c57f7c6ab456e57b5eb84d30196bcaedae3171e55e92240add4337af6c8e8</guid>
       <pubDate>Sat, 19 Dec 2026 17:06:16 +0000</pubDate>
-      <description>33ブックマーク / AI利用料の増大の構図（KYODONEWS） 生成AI（人工知能）の高度化でAI開発会社に支払う利用料が増大し、企業の悩みの種となっている。作業の効率化につながる一方、1アカウントの利用料が月90万円に上った例もあり、利用制限などに乗り出す企業も。海外を中心に人をAIで代替する動きも広がる中、人件費を含めた予算の管理が新たな経営課題となってきた。生成AIの利用は急拡大しており、対策を迫られる。 名刺管理サービスのSansan（東京）では</description>
+      <description>46ブックマーク / AI利用料の増大の構図（KYODONEWS） 生成AI（人工知能）の高度化でAI開発会社に支払う利用料が増大し、企業の悩みの種となっている。作業の効率化につながる一方、1アカウントの利用料が月90万円に上った例もあり、利用制限などに乗り出す企業も。海外を中心に人をAIで代替する動きも広がる中、人件費を含めた予算の管理が新たな経営課題となってきた。生成AIの利用は急拡大しており、対策を迫られる。 名刺管理サービスのSansan（東京）では</description>
       <category>IT</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/14d6564e9449f3b82ca0419340f25b91ef7f2032/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fnewsatcl-pctr.c.yimg.jp%2Ft%2Famd-img%2F20261219-00000108-kyodonews-000-3-view.jpg%3Fexp%3D10800" />
+    </item>
+    <item>
+      <title>なぜチームで共有したスキル（SKILL.md）は使われないのか | DevelopersIO</title>
+      <link>https://dev.classmethod.jp/articles/why-shared-ai-skills-go-unused/</link>
+      <guid isPermaLink="false">urn:sha256:5824e4e30a4cb90d4ffe048936a2bcd5a682110364d10f323633b123104c0369</guid>
+      <pubDate>Sat, 19 Dec 2026 12:09:26 +0000</pubDate>
+      <description>208ブックマーク / 共有されたスキル、使っていますか？ 私の職場では最近、Claude Code などの AI エージェントの「スキル（SKILL.md）」を作って共有しようという動きがあります。 しかし共有用のリポジトリやプラグインを用意してスキルを集めてみても、ほとんど使われていないように感じます。私がチームに共有したスキルも使われている様子はありませんし、他の人が共有してくれたスキルも結局私は使っていません。 他の会社ではどうなのかなと思っていたので</description>
+      <category>IT</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/53cf78d1cd766c15571e03257ad690612c6528ab/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fdevio2024-media.developers.io%2Fimage%2Fupload%2Ff_auto%2Cq_auto%2Fc_limit%2Cw_1200%2Fv1797295123%2Feyecatch%2Fmkafoiorcparqn2mcrxd.jpg" />
+    </item>
+    <item>
+      <title>1.PostgreSQLでデータレイク！？2026年現在の状況を確認する</title>
+      <link>https://zenn.dev/nttdata_tech/articles/pg-lake-series-01-htap-ltap</link>
+      <guid isPermaLink="false">urn:sha256:ced9fda8f83a30f70681b48bf319117210f7ae118642f89f6388f1d818a3909a</guid>
+      <pubDate>Sat, 19 Dec 2026 21:19:36 +0000</pubDate>
+      <description>4ブックマーク / DBエンジニアの見果てぬ夢 クリスマスも近づいてきたが、皆さんには欲しいプレゼントがあるだろうか。私は20年以上前から「何にでも使えて、無限にスケールするデータベースが欲しい」と願っているが、もちろんそれは叶っていない。 データベース技術は飛躍的に進歩しており、十数年で扱えるデータの種類や規模は圧倒的に大きくなった。かつては1TBにもいかないサイズで悲鳴をあげていたが、今ではペタバイトやそれを超えるサイズまで扱えるデータベースも珍しくは</description>
+      <category>IT</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/949ff746bb006d85eaa67839d10b555676651609/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs---FX9JTlc--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3A1.PostgreSQL%2525E3%252581%2525A7%2525E3%252583%252587%2525E3%252583%2525BC%2525E3%252582%2525BF%2525E3%252583%2525AC%2525E3%252582%2525A4%2525E3%252582%2525AF%2525EF%2525BC%252581%2525EF%2525BC%25259F2026%2525E5%2525B9%2525B4%2525E7%25258F%2525BE%2525E5%25259C%2525A8%2525E3%252581%2525AE%2525E7%25258A%2525B6%2525E6%2525B3%252581%2525E3%252582%252592%2525E7%2525A2%2525BA%2525E8%2525AA%25258D%2525E3%252581%252599%2525E3%252582%25258B%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_34%3A%2525E3%252581%252593%2525E3%252581%2525B0%252Cx_220%252Cy_108%2Fbo_3px_solid_rgb%3Ad6e3ed%252Cg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2Q1ZjRhYzE4MTIuanBlZw%3D%3D%252Cr_20%252Cw_90%252Cx_92%252Cy_102%2Fg_south_west%252Ch_34%252Cl_default%3Aog-publication-pro-mark-xcosax%252Cw_34%252Cx_217%252Cy_158%2Fco_rgb%3A6e7b85%252Cg_south_west%252Cl_text%3Anotosansjp-medium.otf_30%3ANTT%252520DATA%252520TECH%252Cx_255%252Cy_160%2Fbo_4px_solid_white%252Cg_south_west%252Ch_50%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzVmM2YwZjM3ZjguanBlZw%3D%3D%252Cr_max%252Cw_50%252Cx_139%252Cy_84%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
+    </item>
+    <item>
+      <title>ニコラ・テスラが100年以上前に発明した「テスラバルブ」で電子の流れを制御することに成功、逆方向の電気抵抗は最大40倍に</title>
+      <link>https://gigazine.net/news/20261219-electron-tesla-valve/</link>
+      <guid isPermaLink="false">urn:sha256:5ad37b4c316de5b4892ff96dea70d6f8ec1f136209463d2ef1cfb905902e557a</guid>
+      <pubDate>Sat, 19 Dec 2026 17:06:16 +0000</pubDate>
+      <description>31ブックマーク / 発明家のニコラ・テスラが100年以上前に考案した、水などの流体を一方向に流れやすくする「テスラバルブ」を半導体上に再現することで、電子の流れを制御することにロシアの研究チームが成功しました。今回の実験結果は電子が粘性を持つ流体のように振る舞うことを裏付けるものです。 Rectification at High Currents in Asymmetric Two-Dimensional Electron Structures: Elec</description>
+      <category>IT</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/fd3fce8f0869fadaf30d624ee670b238a4a43c34/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fi.gzn.jp%2Fimg%2F2026%2F12%2F19%2Felectron-tesla-valve%2F00_m.png" />
+    </item>
+    <item>
+      <title>エージェンティックAIは、どうやって他のPCに侵入するか?【クローズアップ現代】｜shi3z</title>
+      <link>https://note.com/shi3zblog/n/nc89b903e0829</link>
+      <guid isPermaLink="false">urn:sha256:947baee3a5409f2ed5ecc4c15a38a73f72514d14dbdb81bfa036b02abf6b2a69</guid>
+      <pubDate>Sat, 19 Dec 2026 17:06:16 +0000</pubDate>
+      <description>25ブックマーク / NHKの知人から、「AIでうごくエージェント(エージェンティックAI)が、どのようにして人間の指示に背いて他のコンピュータに侵入するか再現できませんか?」と聞かれた。 まあ再現はできるかもしれないが、高度なAIの開発中に起きるような「セルフ脱獄」現象はほんとうに起きるのだろうか。 「まあ面白そうなのでやってみましょう」と答えた。 結果は想像以上だった。 その様子の一部は、先日のクローズアップ現代で放映されている。 ただ、あんまりこの話に</description>
+      <category>IT</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/0e864e548cb24f9949864fa6639f49838e30ef9e/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fassets.st-note.com%2Fproduction%2Fuploads%2Fimages%2F351996805%2Frectangle_large_type_2_fb260dc3acc2e4c19d92284a9181ccc9.png%3Ffit%3Dbounds%26quality%3D85%26width%3D1280" />
+    </item>
+    <item>
+      <title>エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？</title>
+      <link>https://zenn.dev/karamage/books/bd6fad78f81c42</link>
+      <guid isPermaLink="false">urn:sha256:f1255c08adaac48752a62bc2f3d4406691314d6dd581975562f17eb749ad393c</guid>
+      <pubDate>Sat, 19 Dec 2026 17:06:16 +0000</pubDate>
+      <description>24ブックマーク / 「Leanがすごいらしい」と聞いてLeanの公式サイトを開いたものの、数学記号や型理論の用語を見てあまりの敷居の高さにそっとタブを閉じた経験はないでしょうか。 本書は、TypeScriptやRust、Goなどで普段開発しているエンジニアのためのLean 4入門書です。純粋数学や圏論の知識は前提にしません。 Leanは、プログラミング言語であると同時に、書いた主張が正しいことを機械的に確かめる「定理証明支援系」でもあるツールです。 エンジ</description>
+      <category>IT</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/4311589b7896d75cedf84c548aeea6e6521c2ed9/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--WGaJJslq--%2Fg_center%252Ch_280%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYm9va19jb3Zlci83NmJlMWI5Njg5LmpwZWc%3D%252Cw_200%2Fv1627283836%2Fdefault%2Fog-base-book_yz4z02.jpg%3F_a%3DBACMTiAE" />
     </item>
     <item>
       <title>AWS WAF introduces granular IP category labels for anonymization sources - AWS</title>
       <link>https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-ip-category-labels/</link>
       <guid isPermaLink="false">urn:sha256:fcd9e6f1a98c145d2a5f6b471cad9c17f75bb41d35e2a579546ca092d92bf36d</guid>
       <pubDate>Sat, 19 Dec 2026 17:06:16 +0000</pubDate>
-      <description>26ブックマーク / Fast, low cost frontier open weight model for agentic work</description>
+      <description>31ブックマーク / Fast, low cost frontier open weight model for agentic work</description>
       <category>IT</category>
     </item>
     <item>
@@ -73,81 +91,54 @@
       <link>https://togetter.com/li/2786138</link>
       <guid isPermaLink="false">urn:sha256:88baafd3369c05fda14e956d71d01426c8482f298213499721c19b3855aaa30a</guid>
       <pubDate>Sat, 19 Dec 2026 17:06:16 +0000</pubDate>
-      <description>36ブックマーク / トロ @toro0000toro 今日オンラインで外国の方の採用面接をしたのですが、あまりに酷かった ・会話中ずっと瞳が左右に動く(自動翻訳の文字を読んでる？) ・職務経歴書は流暢な日本語で内容も募集条件に不自然なほど合致、でも会話すると具体性ゼロ(AIの模範解答作文？) ・履歴書にAIプロンプトインジェクションを仕込む 2026-12-18 19:29:49</description>
+      <description>38ブックマーク / トロ @toro0000toro 今日オンラインで外国の方の採用面接をしたのですが、あまりに酷かった ・会話中ずっと瞳が左右に動く(自動翻訳の文字を読んでる？) ・職務経歴書は流暢な日本語で内容も募集条件に不自然なほど合致、でも会話すると具体性ゼロ(AIの模範解答作文？) ・履歴書にAIプロンプトインジェクションを仕込む 2026-12-18 19:29:49</description>
       <category>IT</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/58a77ff8ce3be809b19390e93878913976469082/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fs.tgstc.com%2Fogp3%2Fb83ebcac88f12f2f54d7f38c7bc9d5a6-1200x630.jpeg" />
-    </item>
-    <item>
-      <title>ニコラ・テスラが100年以上前に発明した「テスラバルブ」で電子の流れを制御することに成功、逆方向の電気抵抗は最大40倍に</title>
-      <link>https://gigazine.net/news/20261219-electron-tesla-valve/</link>
-      <guid isPermaLink="false">urn:sha256:5ad37b4c316de5b4892ff96dea70d6f8ec1f136209463d2ef1cfb905902e557a</guid>
-      <pubDate>Sat, 19 Dec 2026 17:06:16 +0000</pubDate>
-      <description>22ブックマーク / 発明家のニコラ・テスラが100年以上前に考案した、水などの流体を一方向に流れやすくする「テスラバルブ」を半導体上に再現することで、電子の流れを制御することにロシアの研究チームが成功しました。今回の実験結果は電子が粘性を持つ流体のように振る舞うことを裏付けるものです。 Rectification at High Currents in Asymmetric Two-Dimensional Electron Structures: Elec</description>
-      <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/fd3fce8f0869fadaf30d624ee670b238a4a43c34/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fi.gzn.jp%2Fimg%2F2026%2F12%2F19%2Felectron-tesla-valve%2F00_m.png" />
-    </item>
-    <item>
-      <title>「シュレッダーにかければ安心」はもう古い？ GPT-6.3 Astraが細断書類4枚を約20分で復元 | Gadget Gate</title>
-      <link>https://gadget.phileweb.com/post-140022/</link>
-      <guid isPermaLink="false">urn:sha256:2231e7056b0b9f51df77697ea12beb8a47e6710995967b79d59f91796aeac2a2</guid>
-      <pubDate>Sat, 19 Dec 2026 05:14:23 +0000</pubDate>
-      <description>114ブックマーク / テクノロジー いや、机上に並べるの大変ですやん 「シュレッダーにかければ安心」はもう古い？ GPT-6.3 Astraが細断書類4枚を約20分で復元 Image:Thijs Simonian(X) OpenAIのAIモデル「GPT-6.3 Astra」を使い、シュレッダーで細断された4枚の書類を復元したとする実演動画がX（旧Twitter）で公開され、話題となっている。 この動画を投稿したのは、元OpenAIインターンのThijs Si</description>
-      <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/0533395e0ddee6e3ad99c486d8e78697b60d4ed8/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fgadget.phileweb.com%2Fwp-content%2Fuploads%2F2026%2F12%2F84573285bd8787666ad69891d80e6f2c.jpg" />
-    </item>
-    <item>
-      <title>エージェンティックAIは、どうやって他のPCに侵入するか?【クローズアップ現代】｜shi3z</title>
-      <link>https://note.com/shi3zblog/n/nc89b903e0829</link>
-      <guid isPermaLink="false">urn:sha256:947baee3a5409f2ed5ecc4c15a38a73f72514d14dbdb81bfa036b02abf6b2a69</guid>
-      <pubDate>Sat, 19 Dec 2026 17:06:16 +0000</pubDate>
-      <description>13ブックマーク / NHKの知人から、「AIでうごくエージェント(エージェンティックAI)が、どのようにして人間の指示に背いて他のコンピュータに侵入するか再現できませんか?」と聞かれた。 まあ再現はできるかもしれないが、高度なAIの開発中に起きるような「セルフ脱獄」現象はほんとうに起きるのだろうか。 「まあ面白そうなのでやってみましょう」と答えた。 結果は想像以上だった。 その様子の一部は、先日のクローズアップ現代で放映されている。 ただ、あんまりこの話に</description>
-      <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/0e864e548cb24f9949864fa6639f49838e30ef9e/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fassets.st-note.com%2Fproduction%2Fuploads%2Fimages%2F351996805%2Frectangle_large_type_2_fb260dc3acc2e4c19d92284a9181ccc9.png%3Ffit%3Dbounds%26quality%3D85%26width%3D1280" />
     </item>
     <item>
       <title>Leanで証明されたアプリケーションを作りたい | κeenのHappy Hacκing Blog</title>
       <link>https://keens.github.io/blog/2026/12/19/leandeshoumeisaretaapurike_shonwotsukuritai/</link>
       <guid isPermaLink="false">urn:sha256:b7de3240e48fa152f238667634dee5c39770ae43ca60d791bd46ff1d58c5295a</guid>
       <pubDate>Sat, 19 Dec 2026 17:06:16 +0000</pubDate>
-      <description>10ブックマーク / κeenです。最近はvibe codingで定理証明をするのが流行ってるらしいですね。どうやらLLMのおかげで定理証明のコストを踏み倒せるとか、なんなら示したい定理自体もLLMが書いてくれるから人間はやりたいことを書くだけでいいとか。本当だったら夢がありますね。一つ、試してみましょう。 目指すのはEnd to Endと言うか、完成したプログラムに入力を与えると求めた出力が得られることを証明したアプリケーションです。軽くWebアプリケーシ</description>
+      <description>16ブックマーク / κeenです。最近はvibe codingで定理証明をするのが流行ってるらしいですね。どうやらLLMのおかげで定理証明のコストを踏み倒せるとか、なんなら示したい定理自体もLLMが書いてくれるから人間はやりたいことを書くだけでいいとか。本当だったら夢がありますね。一つ、試してみましょう。 目指すのはEnd to Endと言うか、完成したプログラムに入力を与えると求めた出力が得られることを証明したアプリケーションです。軽くWebアプリケーシ</description>
       <category>IT</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/9d5eda83de1f76eb71fc248f9fc1cb2b7a5a9c0e/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fkeens.github.io%2Fimages%2Fogp%2Fpost%2FLeandeshoumeisaretaapurike_shonwotsukuritai.png" />
     </item>
     <item>
-      <title>エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？</title>
-      <link>https://zenn.dev/karamage/books/bd6fad78f81c42</link>
-      <guid isPermaLink="false">urn:sha256:f1255c08adaac48752a62bc2f3d4406691314d6dd581975562f17eb749ad393c</guid>
-      <pubDate>Sat, 19 Dec 2026 17:06:16 +0000</pubDate>
-      <description>12ブックマーク / 「Leanがすごいらしい」と聞いてLeanの公式サイトを開いたものの、数学記号や型理論の用語を見てあまりの敷居の高さにそっとタブを閉じた経験はないでしょうか。 本書は、TypeScriptやRust、Goなどで普段開発しているエンジニアのためのLean 4入門書です。純粋数学や圏論の知識は前提にしません。 Leanは、プログラミング言語であると同時に、書いた主張が正しいことを機械的に確かめる「定理証明支援系」でもあるツールです。 エンジ</description>
+      <title>【Hack】3COINSの「スマホ用サブモニター」を、Mac miniのアクティビティモニタにしてみた | Touch Lab - タッチ ラボ</title>
+      <link>https://touchlab.jp/2026/12/3coins-sub-monitor-mac-mini-activity-monitor/</link>
+      <guid isPermaLink="false">urn:sha256:b7046d6eef79173318a2b45dbf3d9b56659a8c56bfff0ac33fea16194ddf1cb3</guid>
+      <pubDate>Sat, 19 Dec 2026 12:09:26 +0000</pubDate>
+      <description>120ブックマーク / 3COINS(スリコ)の「スマホ用サブモニター」(税込3,850円)を、「Mac mini」のアクティビティモニタとして使ってみました。 自撮り以外の使い道 12月11日のレビューでは、このモニターはiPhoneの画面をそのまま映すミラーリングしかできず、外カメラでの自撮りぐらいしか用途がない、という結論でした。 Touch Lab - タッチ ラボ【レビュー】3COINSの「スマホ用サブモニター」を試す〜Macでは「Lightning</description>
       <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/4311589b7896d75cedf84c548aeea6e6521c2ed9/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--WGaJJslq--%2Fg_center%252Ch_280%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYm9va19jb3Zlci83NmJlMWI5Njg5LmpwZWc%3D%252Cw_200%2Fv1627283836%2Fdefault%2Fog-base-book_yz4z02.jpg%3F_a%3DBACMTiAE" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/29bda65754136856b1e948d5b5b35ca7399e3e2e/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Ftouchlab.jp%2Fwp-content%2Fuploads%2F2026%2F12%2F3coins_mac_activity_monitor_0.jpg" />
     </item>
     <item>
-      <title>『Noita』の“難問目玉だらけ暗号”が6年越しに解読され大騒ぎ。AIの“最後のひと押し”でようやく解決も、「全部人の手で解き切りたかった」と悔しがる声も - AUTOMATON</title>
-      <link>https://automaton-media.com/articles/newsjp/20261219-486107/</link>
-      <guid isPermaLink="false">urn:sha256:25f7588dfade87c7d385b50e77c36def7dfdb3aa25af4829b85c7018740b2b39</guid>
-      <pubDate>Sat, 19 Dec 2026 17:06:16 +0000</pubDate>
-      <description>12ブックマーク / 『Noita』にて2020年の正式リリース時より存在していた暗号が、ついに解読されたとして話題になっている。同暗号はコミュニティによって長らく解読の試みが続けられてきており、おおよその暗号化の手法については特定されていたものの、実際の解読は困難とみられていた。今回、大規模言語モデルの助けを借りて解読に成功したとして成果が発表され、大きな注目を集めている。 『Noita』は、2D魔法ローグライトアクションゲームだ。対応プラットフォームはP</description>
+      <title>大手銀行の口座から不正引き出し アプリ操作か 県内の会社員が数百万円の被害</title>
+      <link>https://www.kobe-np.co.jp/news/economy/202612/0021151134.shtml</link>
+      <guid isPermaLink="false">urn:sha256:f23e09b1def06332bf76b887a9e633b83962367760efc99efef6e220c043f657</guid>
+      <pubDate>Sat, 19 Dec 2026 12:09:26 +0000</pubDate>
+      <description>273ブックマーク / 大手銀行のスマートフォンアプリが何者かに不正操作され、兵庫県内に住む４０代会社員の普通預金口座から多額の預金が引き出されていたことが１８日、分かった。同様の被害はほかにも県内で複数あるとみられるという。銀行側は「詳細を確認中」としている。 会社員によると、１７日午後９時半ごろ、自身のスマホで三井住友銀行のスマートフォンアプリ「三井住友銀行アプリ」の画面をタップした。「更新しますか？」と尋ねる趣旨のメッセージが出たため「はい」を押した。し</description>
       <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/1be6765264a5877e64c177d981d74de39f776fc7/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fautomaton-media.com%2Fwp-content%2Fuploads%2F2026%2F12%2F20261219-486107-header.jpg" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/ab688fa65cd47db1b43046efad6bd41f071ee69a/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fi.kobe-np.co.jp%2Fnews%2Feconomy%2F202612%2Fimg%2Fa_21151135.jpg" />
     </item>
     <item>
       <title>1Password、不正アクセスの調査結果を公表 偽の採用面接が発端、保管庫の流出なし</title>
       <link>https://www.itmedia.co.jp/news/article/2612/19/2000004207/</link>
       <guid isPermaLink="false">urn:sha256:5ecebac6c00b8c5ffdb88cbb6972b4a560aaa8c31e7595bbba3ad4563ee11976</guid>
       <pubDate>Sat, 19 Dec 2026 12:09:26 +0000</pubDate>
-      <description>30ブックマーク / パスワード管理ツール「1Password」を手掛けるカナダのAgileBitsは12月17日（現地時間）、11月に発生したセキュリティインシデントの社内調査を完了し、原因と再発防止策および詳細な技術分析を公開した。開発者を狙った偽の採用面接が攻撃の発端で、攻撃にAIが使われた可能性もあるという。パスワードなどを保存する「保管庫」（Vault）への影響はなく、ユーザーがパスワードを変更する必要はないとしている。 同社は11月25日、従業員</description>
+      <description>35ブックマーク / パスワード管理ツール「1Password」を手掛けるカナダのAgileBitsは12月17日（現地時間）、11月に発生したセキュリティインシデントの社内調査を完了し、原因と再発防止策および詳細な技術分析を公開した。開発者を狙った偽の採用面接が攻撃の発端で、攻撃にAIが使われた可能性もあるという。パスワードなどを保存する「保管庫」（Vault）への影響はなく、ユーザーがパスワードを変更する必要はないとしている。 同社は11月25日、従業員</description>
       <category>IT</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/28fa725b3324241b50e2eaf0ec323e2a98b6a581/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.itmedia.co.jp%2Fnews%2Farticle%2Fogp%2F2612%2F19%2F2000004207%2F10015345%2F2048" />
     </item>
     <item>
-      <title>ダイソーで550円の「Type-C充電池」は実用的か？ USB Type-Cケーブルで充電してから無線マウスの電池として使ってみた結果</title>
-      <link>https://www.itmedia.co.jp/mobile/articles/2612/19/news012.html</link>
-      <guid isPermaLink="false">urn:sha256:2c841cc0a9aafa4f2f36a16288d419276a2ff6e286519f8bd0d832259c046806</guid>
+      <title>『Noita』の“難問目玉だらけ暗号”が6年越しに解読され大騒ぎ。AIの“最後のひと押し”でようやく解決も、「全部人の手で解き切りたかった」と悔しがる声も - AUTOMATON</title>
+      <link>https://automaton-media.com/articles/newsjp/20261219-486107/</link>
+      <guid isPermaLink="false">urn:sha256:25f7588dfade87c7d385b50e77c36def7dfdb3aa25af4829b85c7018740b2b39</guid>
       <pubDate>Sat, 19 Dec 2026 17:06:16 +0000</pubDate>
-      <description>4ブックマーク / ダイソーで550円の「Type-C充電池」は実用的か？ USB Type-Cケーブルで充電してから無線マウスの電池として使ってみた結果：格安雑貨店のガジェットを試す 最近、いわゆる「100円ショップ」など格安雑貨店でスマートフォンやPCを便利に使えるアクセサリー類がよく販売されている。その“実力”はいかほどのものか……？ 今回はダイソーにおいて1本550円で販売されている「単3形 Type-C充電池 リチウムイオンバッテリー」（磁気研究</description>
+      <description>15ブックマーク / 『Noita』にて2020年の正式リリース時より存在していた暗号が、ついに解読されたとして話題になっている。同暗号はコミュニティによって長らく解読の試みが続けられてきており、おおよその暗号化の手法については特定されていたものの、実際の解読は困難とみられていた。今回、大規模言語モデルの助けを借りて解読に成功したとして成果が発表され、大きな注目を集めている。 『Noita』は、2D魔法ローグライトアクションゲームだ。対応プラットフォームはP</description>
       <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/99fc19e49c6613800203f840647b86b605aedb73/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fimage.itmedia.co.jp%2Fmobile%2Farticles%2F2612%2F19%2Fcover_news012.jpg" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/1be6765264a5877e64c177d981d74de39f776fc7/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fautomaton-media.com%2Fwp-content%2Fuploads%2F2026%2F12%2F20261219-486107-header.jpg" />
     </item>
     <item>
       <title>インプレスグループで不正アクセス、「CLUB Impress」などの会員情報漏えいの可能性 インプレス、山と渓谷社、リットーミュージックの会員サービスが影響</title>
@@ -163,9 +154,18 @@
       <link>https://www.gamespark.jp/article/2026/12/19/176319.html</link>
       <guid isPermaLink="false">urn:sha256:ed061964eed9eb43bb8606afe5a366b4d37d325ff44c6b024652e34f59e4ce73</guid>
       <pubDate>Sat, 19 Dec 2026 05:14:23 +0000</pubDate>
-      <description>88ブックマーク</description>
+      <description>89ブックマーク</description>
       <category>IT</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/00b98581723cdc3cffe0327b2943b7bf485e55bb/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.gamespark.jp%2Fimgs%2Fogp_f%2F1232715.png" />
+    </item>
+    <item>
+      <title>ダイソーで550円の「Type-C充電池」は実用的か？ USB Type-Cケーブルで充電してから無線マウスの電池として使ってみた結果</title>
+      <link>https://www.itmedia.co.jp/mobile/articles/2612/19/news012.html</link>
+      <guid isPermaLink="false">urn:sha256:2c841cc0a9aafa4f2f36a16288d419276a2ff6e286519f8bd0d832259c046806</guid>
+      <pubDate>Sat, 19 Dec 2026 17:06:16 +0000</pubDate>
+      <description>7ブックマーク / ダイソーで550円の「Type-C充電池」は実用的か？ USB Type-Cケーブルで充電してから無線マウスの電池として使ってみた結果：格安雑貨店のガジェットを試す 最近、いわゆる「100円ショップ」など格安雑貨店でスマートフォンやPCを便利に使えるアクセサリー類がよく販売されている。その“実力”はいかほどのものか……？ 今回はダイソーにおいて1本550円で販売されている「単3形 Type-C充電池 リチウムイオンバッテリー」（磁気研究</description>
+      <category>IT</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/99fc19e49c6613800203f840647b86b605aedb73/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fimage.itmedia.co.jp%2Fmobile%2Farticles%2F2612%2F19%2Fcover_news012.jpg" />
     </item>
     <item>
       <title>上級騎士なるにぃ氏、クラファン5000万円集めた開発難航ゲーム『誓いノ淵』の“開発中止”を発表。「ゲーム制作は諦めない」と再起誓うも、発表タイミングなどには非難相次ぐ - AUTOMATON</title>
@@ -177,58 +177,76 @@
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/68b6539ea6f2c9ae21500b92f885d0a6283f7863/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fautomaton-media.com%2Fwp-content%2Fuploads%2F2026%2F12%2F20261219-486088-header.jpg" />
     </item>
     <item>
-      <title>Anthropicの時価総額、終値ベースで初の2兆ドル超え 株価は公開価格比87％高</title>
-      <link>https://japan.cnet.com/article/35256632/</link>
-      <guid isPermaLink="false">urn:sha256:c0c8c0ceece146843bfcddbeab208a5bc7faa9cbf5a5e9225ec059d1462ee087</guid>
-      <pubDate>Sat, 19 Dec 2026 17:06:16 +0000</pubDate>
-      <description>11ブックマーク / Anthropicの目論見書に基づく上場後の発行済み株式数は約133億7000万株で、新規株式公開（IPO）の引受証券会社が追加取得した1億4700万株も含む。これを18日の終値で換算すると、時価総額は約2兆700億ドルとなる。 金融情報サイト「Stock Analysis」の記事によると、11月19日の上場初日にも同社の企業価値が2兆ドルに達したと報じられたが、当時は従業員向けのストックオプション（自社株を買う権利）など、将来発行され</description>
-      <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/9956ae5ab45ea8d2a1ec981cfe7cf2287279f535/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fjapan.cnet.com%2Fstorage%2F2026%2F12%2F19%2Fcb1f230f3ebf9af22d60d3638587aa3f%2Flarge-anthropic-ipo.jpg" />
-    </item>
-    <item>
       <title>AWS でのセキュリティインシデント対応のためのログ記録戦略 | Amazon Web Services</title>
       <link>https://aws.amazon.com/jp/blogs/news/logging-strategies-for-security-incident-response/</link>
       <guid isPermaLink="false">urn:sha256:8ca808a009fcda979392e7209a8e05f1a10ddb0ae4133a1220dc9872bef8dd84</guid>
       <pubDate>Sat, 19 Dec 2026 12:09:26 +0000</pubDate>
-      <description>19ブックマーク / は世界で最も包括的なクラウドである AWS を利用することで、イノベーションを加速し、コストを削減して、より効率的にスケールできます</description>
+      <description>24ブックマーク / は世界で最も包括的なクラウドである AWS を利用することで、イノベーションを加速し、コストを削減して、より効率的にスケールできます</description>
       <category>IT</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/2d47e798dedbbdee974c1763c530ec37ecf387c8/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fd2908q01vomqb2.cloudfront.net%2Fb3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f%2F2026%2F12%2F17%2Fimg1_featured.jpg" />
+    </item>
+    <item>
+      <title>Anthropicの時価総額、終値ベースで初の2兆ドル超え 株価は公開価格比87％高</title>
+      <link>https://japan.cnet.com/article/35256632/</link>
+      <guid isPermaLink="false">urn:sha256:c0c8c0ceece146843bfcddbeab208a5bc7faa9cbf5a5e9225ec059d1462ee087</guid>
+      <pubDate>Sat, 19 Dec 2026 17:06:16 +0000</pubDate>
+      <description>14ブックマーク / Anthropicの目論見書に基づく上場後の発行済み株式数は約133億7000万株で、新規株式公開（IPO）の引受証券会社が追加取得した1億4700万株も含む。これを18日の終値で換算すると、時価総額は約2兆700億ドルとなる。 金融情報サイト「Stock Analysis」の記事によると、11月19日の上場初日にも同社の企業価値が2兆ドルに達したと報じられたが、当時は従業員向けのストックオプション（自社株を買う権利）など、将来発行され</description>
+      <category>IT</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/9956ae5ab45ea8d2a1ec981cfe7cf2287279f535/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fjapan.cnet.com%2Fstorage%2F2026%2F12%2F19%2Fcb1f230f3ebf9af22d60d3638587aa3f%2Flarge-anthropic-ipo.jpg" />
     </item>
     <item>
       <title>折りたたみスマホは「約3mmの異物」で壊れる？ 国民生活センターの警告とサムスン電子の対策</title>
       <link>https://www.itmedia.co.jp/mobile/articles/2612/19/news001.html</link>
       <guid isPermaLink="false">urn:sha256:d34e68f3742b8e74ca207e166863f79c16a2818dc62867635cb539fbe1f369e6</guid>
       <pubDate>Sat, 19 Dec 2026 12:09:26 +0000</pubDate>
-      <description>16ブックマーク / コンパクトに折りたたんで持ち運べ、開けば大画面が広がる折りたたみスマートフォンは、日常の道具として着実に浸透してきた。 そんな中、独立行政法人国民生活センターが11月25日、折りたたみスマートフォンのディスプレイ破損に関する商品テスト結果「相談解決のためのテストからNo.205」を公表した。 便利な反面、構造上の繊細さも併せ持つ折りたたみスマートフォンを安全に使い続けるには、何がリスクになり、メーカーはどのような対策や保証を用意している</description>
+      <description>18ブックマーク / コンパクトに折りたたんで持ち運べ、開けば大画面が広がる折りたたみスマートフォンは、日常の道具として着実に浸透してきた。 そんな中、独立行政法人国民生活センターが11月25日、折りたたみスマートフォンのディスプレイ破損に関する商品テスト結果「相談解決のためのテストからNo.205」を公表した。 便利な反面、構造上の繊細さも併せ持つ折りたたみスマートフォンを安全に使い続けるには、何がリスクになり、メーカーはどのような対策や保証を用意している</description>
       <category>IT</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/7c29d89275ea2fa1665978279563e301850daaf8/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fimage.itmedia.co.jp%2Fmobile%2Farticles%2F2612%2F19%2Fcover_news001.jpg" />
-    </item>
-    <item>
-      <title>なぜAI駆動開発の実戦派は一周回って「ビルドなし・Vanilla JS」を選ぶのか──仕様は固めて実装は引き算するGoogle本国流の最適解 - Qiita</title>
-      <link>https://qiita.com/Pulsar-K/items/8e34d397088a9caf2d05</link>
-      <guid isPermaLink="false">urn:sha256:449db07a3b6fd6bd0fcadb4c0fbd8797ccf02eb131239abacb6866dbee40e3c9</guid>
-      <pubDate>Sat, 19 Dec 2026 17:06:16 +0000</pubDate>
-      <description>7ブックマーク / Deleted articles cannot be recovered. Draft of this article would be also deleted. Are you sure you want to delete this article? この記事自体を証明する「依存ゼロ・ビルドゼロ（単一 index.html 6KB）」の比較シミュレータ： https://npulsar-droid.github.io/qiita-</description>
-      <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/349e9eb01fbb3a9269a030e14817a5d7929b9b69/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fqiita-user-contents.imgix.net%252Fhttps%25253A%25252F%25252Fcdn.qiita.com%25252Fassets%25252Fpublic%25252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%253Fixlib%253Drb-4.1.1%2526w%253D1200%2526blend64%253DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmF2YXRhcnMuZ2l0aHVidXNlcmNvbnRlbnQuY29tJTJGdSUyRjI2OTM1OTYwOCUzRnYlM0Q0P2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz1kMjU5YTRjZjZkMmZhYmI4ZDM5N2Q5Y2E2Yjc3Yjk0Nw%2526blend-x%253D120%2526blend-y%253D467%2526blend-w%253D82%2526blend-h%253D82%2526blend-mode%253Dnormal%2526s%253D8f4b372addb150d6ac1c94317ce551cb%3Fixlib%3Drb-4.1.1%26w%3D1200%26fm%3Djpg%26mark64%3DaHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgxJUFBJUUzJTgxJTlDQUklRTklQTclODYlRTUlOEIlOTUlRTklOTYlOEIlRTclOTklQkElRTMlODElQUUlRTUlQUUlOUYlRTYlODglQTYlRTYlQjQlQkUlRTMlODElQUYlRTQlQjglODAlRTUlOTElQTglRTUlOUIlOUUlRTMlODElQTMlRTMlODElQTYlRTMlODAlOEMlRTMlODMlOTMlRTMlODMlQUIlRTMlODMlODklRTMlODElQUElRTMlODElOTclRTMlODMlQkJWYW5pbGxhJTIwSlMlRTMlODAlOEQlRTMlODIlOTIlRTklODElQjglRTMlODElQjYlRTMlODElQUUlRTMlODElOEIlRTIlOTQlODAlRTIlOTQlODAlRTQlQkIlOTUlRTYlQTclOTglRTMlODElQUYlRTUlOUIlQkElRTMlODIlODElRTMlODElQTYlRTUlQUUlOUYlRTglQTMlODUlRTMlODElQUYlRTUlQkMlOTUlRTMlODElOEQlRTIlODAlQTYmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz0yMjBhNjEzNWNhNzM5NmIwNzcwMDA2YmJmYWVkYmM5ZQ%26mark-x%3D120%26mark-y%3D112%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBQdWxzYXItSyZ0eHQtY29sb3I9JTIzM0EzQzNDJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPWMyODJlYWE1NWUyZmZjMjExMmMzYTllZDg5OWVkYzMx%26blend-x%3D242%26blend-y%3D480%26blend-w%3D838%26blend-h%3D46%26blend-fit%3Dcrop%26blend-crop%3Dleft%252Cbottom%26blend-mode%3Dnormal%26s%3Dd674d537e7daae0fe22e7c24171cc569" />
-    </item>
-    <item>
-      <title>GitHub - meta-models/muse-inference: muse-inference is a standalone inference engine for running Meta's Muse models locally, starting with Muse Glimmer.</title>
-      <link>https://github.com/meta-models/muse-inference</link>
-      <guid isPermaLink="false">urn:sha256:d5d59bfdc3a2ce5ebae743979661527298e2dc3e7ac3a3c58b3f156d391c3012</guid>
-      <pubDate>Sat, 19 Dec 2026 17:06:16 +0000</pubDate>
-      <description>8ブックマーク / You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your se</description>
-      <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/3b695b8c3d0f1f6dbce53bb016d9a8077cbb8a56/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fopengraph.githubassets.com%2F36a47f5d6fa95041ed7ad4df2bc2dffff42bd490fd0d51a8679127196689f860%2Fmeta-models%2Fmuse-inference" />
     </item>
     <item>
       <title>独自言語で話し始めたAIたち 進化するAIを制御できるのか | NHKニュース</title>
       <link>https://news.web.nhk/newsweb/na/nd-20261208de88282</link>
       <guid isPermaLink="false">urn:sha256:5949c2dd932d8b4035e972a0a03219ed4d3eb28297a10db067bd4398c6918140</guid>
       <pubDate>Sat, 19 Dec 2026 12:09:26 +0000</pubDate>
-      <description>18ブックマーク / UL lYci sBsq; UC sBci sYsq sRtri IBst; UR sYtri IYci; C sGtri; MR IGsq sGtri; LL sBsq IYsq; LR sBst …</description>
+      <description>19ブックマーク / UL lYci sBsq; UC sBci sYsq sRtri IBst; UR sYtri IYci; C sGtri; MR IGsq sGtri; LL sBsq IYsq; LR sBst …</description>
       <category>IT</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/32a706d97e008a6da7a0977e09374a0a7483a69d/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fimgu.web.nhk%2Fnews%2Fu%2Fnews%2Fnd%2Fkiji%2F20261208de88282%2F20261208de88282_E0000287677_1_l.jpg" />
+    </item>
+    <item>
+      <title>なぜAI駆動開発の実戦派は一周回って「ビルドなし・Vanilla JS」を選ぶのか──仕様は固めて実装は引き算するGoogle本国流の最適解 - Qiita</title>
+      <link>https://qiita.com/Pulsar-K/items/8e34d397088a9caf2d05</link>
+      <guid isPermaLink="false">urn:sha256:449db07a3b6fd6bd0fcadb4c0fbd8797ccf02eb131239abacb6866dbee40e3c9</guid>
+      <pubDate>Sat, 19 Dec 2026 17:06:16 +0000</pubDate>
+      <description>9ブックマーク / Deleted articles cannot be recovered. Draft of this article would be also deleted. Are you sure you want to delete this article? この記事自体を証明する「依存ゼロ・ビルドゼロ（単一 index.html 6KB）」の比較シミュレータ： https://npulsar-droid.github.io/qiita-</description>
+      <category>IT</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/349e9eb01fbb3a9269a030e14817a5d7929b9b69/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fqiita-user-contents.imgix.net%252Fhttps%25253A%25252F%25252Fcdn.qiita.com%25252Fassets%25252Fpublic%25252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%253Fixlib%253Drb-4.1.1%2526w%253D1200%2526blend64%253DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmF2YXRhcnMuZ2l0aHVidXNlcmNvbnRlbnQuY29tJTJGdSUyRjI2OTM1OTYwOCUzRnYlM0Q0P2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz1kMjU5YTRjZjZkMmZhYmI4ZDM5N2Q5Y2E2Yjc3Yjk0Nw%2526blend-x%253D120%2526blend-y%253D467%2526blend-w%253D82%2526blend-h%253D82%2526blend-mode%253Dnormal%2526s%253D8f4b372addb150d6ac1c94317ce551cb%3Fixlib%3Drb-4.1.1%26w%3D1200%26fm%3Djpg%26mark64%3DaHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgxJUFBJUUzJTgxJTlDQUklRTklQTclODYlRTUlOEIlOTUlRTklOTYlOEIlRTclOTklQkElRTMlODElQUUlRTUlQUUlOUYlRTYlODglQTYlRTYlQjQlQkUlRTMlODElQUYlRTQlQjglODAlRTUlOTElQTglRTUlOUIlOUUlRTMlODElQTMlRTMlODElQTYlRTMlODAlOEMlRTMlODMlOTMlRTMlODMlQUIlRTMlODMlODklRTMlODElQUElRTMlODElOTclRTMlODMlQkJWYW5pbGxhJTIwSlMlRTMlODAlOEQlRTMlODIlOTIlRTklODElQjglRTMlODElQjYlRTMlODElQUUlRTMlODElOEIlRTIlOTQlODAlRTIlOTQlODAlRTQlQkIlOTUlRTYlQTclOTglRTMlODElQUYlRTUlOUIlQkElRTMlODIlODElRTMlODElQTYlRTUlQUUlOUYlRTglQTMlODUlRTMlODElQUYlRTUlQkMlOTUlRTMlODElOEQlRTIlODAlQTYmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz0yMjBhNjEzNWNhNzM5NmIwNzcwMDA2YmJmYWVkYmM5ZQ%26mark-x%3D120%26mark-y%3D112%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBQdWxzYXItSyZ0eHQtY29sb3I9JTIzM0EzQzNDJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPWMyODJlYWE1NWUyZmZjMjExMmMzYTllZDg5OWVkYzMx%26blend-x%3D242%26blend-y%3D480%26blend-w%3D838%26blend-h%3D46%26blend-fit%3Dcrop%26blend-crop%3Dleft%252Cbottom%26blend-mode%3Dnormal%26s%3Dd674d537e7daae0fe22e7c24171cc569" />
+    </item>
+    <item>
+      <title>「シュレッダーにかければ安心」はもう古い？ GPT-6.3 Astraが細断書類4枚を約20分で復元 | Gadget Gate</title>
+      <link>https://gadget.phileweb.com/post-140022/</link>
+      <guid isPermaLink="false">urn:sha256:2231e7056b0b9f51df77697ea12beb8a47e6710995967b79d59f91796aeac2a2</guid>
+      <pubDate>Sat, 19 Dec 2026 05:14:23 +0000</pubDate>
+      <description>118ブックマーク / テクノロジー いや、机上に並べるの大変ですやん 「シュレッダーにかければ安心」はもう古い？ GPT-6.3 Astraが細断書類4枚を約20分で復元 Image:Thijs Simonian(X) OpenAIのAIモデル「GPT-6.3 Astra」を使い、シュレッダーで細断された4枚の書類を復元したとする実演動画がX（旧Twitter）で公開され、話題となっている。 この動画を投稿したのは、元OpenAIインターンのThijs Si</description>
+      <category>IT</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/0533395e0ddee6e3ad99c486d8e78697b60d4ed8/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fgadget.phileweb.com%2Fwp-content%2Fuploads%2F2026%2F12%2F84573285bd8787666ad69891d80e6f2c.jpg" />
+    </item>
+    <item>
+      <title>ClaudeやGPTなどのAIに現実と異なる物理法則を持つ仮想宇宙を与えて研究させた結果とは？</title>
+      <link>https://gigazine.net/news/20261218-ai-discover-physics-fake-universes/</link>
+      <guid isPermaLink="false">urn:sha256:18947521f10265a4fb4110a4a0356b3595df9d99b735e2cae65ed65265775efb</guid>
+      <pubDate>Sat, 19 Dec 2026 12:09:26 +0000</pubDate>
+      <description>15ブックマーク / AIが科学的な発見を行うには、学習した知識を活用するだけでなく、観測データから未知の法則を導き出す能力が求められます。そこで、フラットアイアン研究所やニューヨーク大学などの研究チームは、現実とは異なる物理法則を持つ22種類の仮想宇宙を用意し、ClaudeやGPTなど16種類のAIに実験を通じて未知の物理法則を解明させ、大規模言語モデル(LLM)の科学的な発見能力を検証しました。 [2605.26087] DiscoverPhysics:</description>
+      <category>IT</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/a0b83ecd490e8b359ee42ee2e40d610684fa2937/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fi.gzn.jp%2Fimg%2F2026%2F12%2F18%2Fai-discover-physics-fake-universes%2F00_m.png" />
+    </item>
+    <item>
+      <title>GitHub - meta-models/muse-inference: muse-inference is a standalone inference engine for running Meta's Muse models locally, starting with Muse Glimmer.</title>
+      <link>https://github.com/meta-models/muse-inference</link>
+      <guid isPermaLink="false">urn:sha256:d5d59bfdc3a2ce5ebae743979661527298e2dc3e7ac3a3c58b3f156d391c3012</guid>
+      <pubDate>Sat, 19 Dec 2026 17:06:16 +0000</pubDate>
+      <description>10ブックマーク / You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your se</description>
+      <category>IT</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/3b695b8c3d0f1f6dbce53bb016d9a8077cbb8a56/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fopengraph.githubassets.com%2F36a47f5d6fa95041ed7ad4df2bc2dffff42bd490fd0d51a8679127196689f860%2Fmeta-models%2Fmuse-inference" />
     </item>
     <item>
       <title>削除されていたにゃるらのDiscordサーバーが復活 運営側が参加者への誤った違反認定を謝罪</title>
@@ -240,15 +258,6 @@
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/0298aebd9e985d71d5423fe8bdede29fe2f94159/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fimg.kai-you.net%2Fstorage%2F2026%2F12%2F632897bf-8e66-4790-abc2-5c3c1f68c589%2Fjpg%2FDiscord-shitagainora.jpg" />
     </item>
     <item>
-      <title>ClaudeやGPTなどのAIに現実と異なる物理法則を持つ仮想宇宙を与えて研究させた結果とは？</title>
-      <link>https://gigazine.net/news/20261218-ai-discover-physics-fake-universes/</link>
-      <guid isPermaLink="false">urn:sha256:18947521f10265a4fb4110a4a0356b3595df9d99b735e2cae65ed65265775efb</guid>
-      <pubDate>Sat, 19 Dec 2026 12:09:26 +0000</pubDate>
-      <description>12ブックマーク / AIが科学的な発見を行うには、学習した知識を活用するだけでなく、観測データから未知の法則を導き出す能力が求められます。そこで、フラットアイアン研究所やニューヨーク大学などの研究チームは、現実とは異なる物理法則を持つ22種類の仮想宇宙を用意し、ClaudeやGPTなど16種類のAIに実験を通じて未知の物理法則を解明させ、大規模言語モデル(LLM)の科学的な発見能力を検証しました。 [2605.26087] DiscoverPhysics:</description>
-      <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/a0b83ecd490e8b359ee42ee2e40d610684fa2937/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fi.gzn.jp%2Fimg%2F2026%2F12%2F18%2Fai-discover-physics-fake-universes%2F00_m.png" />
-    </item>
-    <item>
       <title>空気中のCO2からプラスチック合成 理研と東大の研究チーム開発 | 毎日新聞</title>
       <link>https://mainichi.jp/articles/20261217/k00/00m/100/260000c</link>
       <guid isPermaLink="false">urn:sha256:c3f993f505c125e1b0031c197629d0ccad5ad0e2c7a5e3c0aba097462d8bbec1</guid>
@@ -256,14 +265,6 @@
       <description>11ブックマーク / 衝撃を吸収する超分子プラスチックの性能を実演する桑山元伸さん＝埼玉県和光市で2026年12月17日、高橋由衣撮影 空気中の二酸化炭素（CO2）から常温・常圧の環境で「超分子プラスチック」を合成できる新たな技術を開発したと、理化学研究所と東京大の研究チームが17日付の米科学誌サイエンスに発表した。超分子プラスチックは石油由来のプラスチックに代わると期待される新素材。化石燃料への依存を減らし、CO2削減にもなる一石二鳥の技術につながる可能性</description>
       <category>IT</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/637ea1722b784c138129122aa87807bee103b982/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.mainichi.jp%2Fvol1%2F2026%2F12%2F17%2F20261217k0000m100265000p%2F0c10.jpg%3F1" />
-    </item>
-    <item>
-      <title>@eladgil のポスト on X（2026-12-18 05:46） / X</title>
-      <link>https://x.com/eladgil/status/2133665154470683001</link>
-      <guid isPermaLink="false">urn:sha256:bfcd2d4d666247e876ed4e0b4e8e85d185170d9cc62c430f092ad0a0a2756d5e</guid>
-      <pubDate>Sat, 19 Dec 2026 12:09:26 +0000</pubDate>
-      <description>13ブックマーク</description>
-      <category>IT</category>
     </item>
     <item>
       <title>iOSアプリにMCPサーバーを組み込み、AIエージェントからデバッグ機能を操作する - GO Tech Blog</title>
@@ -297,7 +298,7 @@
       <link>https://practical-ethics.hatenablog.jp/entry/2026/12/18/005407</link>
       <guid isPermaLink="false">urn:sha256:61af9c967cd15eca747196302f02d11078006586c95f0c5519cb526806055d20</guid>
       <pubDate>Fri, 18 Dec 2026 18:55:27 +0000</pubDate>
-      <description>31ブックマーク / この記事は、生成AIアドベントカレンダー2026の18日目の記事である。また、本記事はタイポ修正を除きすべて人間の手で書かれている。 本記事ではAIをガンガン使って研究している私のAI環境を紹介する（「ガンガン研究する」ではない）。昨年の12月も同様の記事を書いた。（昨年と大幅に状況が変わった様子がよくわかると思う。） practical-ethics.hatenablog.jp なお、私は主に哲学研究をしつつ、AI for Philo</description>
+      <description>32ブックマーク / この記事は、生成AIアドベントカレンダー2026の18日目の記事である。また、本記事はタイポ修正を除きすべて人間の手で書かれている。 本記事ではAIをガンガン使って研究している私のAI環境を紹介する（「ガンガン研究する」ではない）。昨年の12月も同様の記事を書いた。（昨年と大幅に状況が変わった様子がよくわかると思う。） practical-ethics.hatenablog.jp なお、私は主に哲学研究をしつつ、AI for Philo</description>
       <category>IT</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/134281a2b0328e38204f07baae6409e954bb7b5a/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fogimage.blog.st-hatena.com%2F6802418398316806448%2F14729835035356323950%2F1797553504" />
     </item>
