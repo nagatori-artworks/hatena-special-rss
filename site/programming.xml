@@ -7,38 +7,20 @@
     <language>ja</language>
     <generator>PersonalHatenaRSS</generator>
     <item>
-      <title>Authorization: Bearer を書くのをやめて、DPoPを使おう</title>
-      <link>https://zenn.dev/indigo_san/articles/dpop-instead-of-bearer</link>
-      <guid isPermaLink="false">urn:sha256:8e8aa1b237d6dc1a4cef1b334ddf46ce6c0d190514780685af1a0a2aceedb709</guid>
-      <pubDate>Sun, 20 Dec 2026 14:33:16 +0000</pubDate>
-      <description>91ブックマーク / ※この記事は KDIX Advent Calendar 2026 20日の記事です。 こんにちは！ みなさん、ブラウザやモバイルアプリなどのパブリッククライアントでAPIを叩くときに思考停止でこう書いていませんか？ DPoPを使いましょう。 Bearerトークンはチュートリアルやドキュメント、技術記事でもよく見ますよね。ですが、Bearerトークンは盗まれてしまうとそのまま使用されてしまいます。 Wikipediaの「Bearerトーク</description>
-      <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/a5c3f29946617a18b4edd0940ea07fa8c640b96f/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--7YRKGMYb--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3AAuthorization%25253A%252520Bearer%252520%2525E3%252582%252592%2525E6%25259B%2525B8%2525E3%252581%25258F%2525E3%252581%2525AE%2525E3%252582%252592%2525E3%252582%252584%2525E3%252582%252581%2525E3%252581%2525A6%2525E3%252580%252581DPoP%2525E3%252582%252592%2525E4%2525BD%2525BF%2525E3%252581%25258A%2525E3%252581%252586%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_37%3Ayutotuy%252Cx_203%252Cy_121%2Fg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2M2ZWEzYmM0ZTcuanBlZw%3D%3D%252Cr_max%252Cw_90%252Cx_87%252Cy_95%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
-    </item>
-    <item>
       <title>仕様検証に使う形式言語を比較してみた（Z3 / Quint / Alloy / Lean 4 ほか全17種）</title>
       <link>https://zenn.dev/neko3cs/articles/formal-spec-verification-tools-comparison</link>
       <guid isPermaLink="false">urn:sha256:4aed8e0aefe4eb9c7a48464a838ebd675c3baf0f652d2b7eeadc03145d120bf9</guid>
       <pubDate>Sun, 20 Dec 2026 14:33:16 +0000</pubDate>
-      <description>43ブックマーク / はじめに 先日、DSLを仕様の正本にする流れが「MDAと同じ轍」に見えていたけど、話を聞いて見方が変わったという記事を書きました。その最後で、「まずは食わず嫌いをやめて、QuintやLean 4といった周辺の動きも少しずつ追いかけてみようと思います」と書いています。 その続きとして、仕様検証の文脈でよく名前が挙がる形式言語や検証ツールを比較してみました。Geminiと壁打ちして使い分けを整理しつつ、同じ題材を17種類のツールで書き比べて</description>
+      <description>82ブックマーク / はじめに 先日、DSLを仕様の正本にする流れが「MDAと同じ轍」に見えていたけど、話を聞いて見方が変わったという記事を書きました。その最後で、「まずは食わず嫌いをやめて、QuintやLean 4といった周辺の動きも少しずつ追いかけてみようと思います」と書いています。 その続きとして、仕様検証の文脈でよく名前が挙がる形式言語や検証ツールを比較してみました。Geminiと壁打ちして使い分けを整理しつつ、同じ題材を17種類のツールで書き比べて</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/f2b46c5d11c4eddbd24394a0a9ce4690e5efeb1b/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--hS2zhNbp--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3A%2525E4%2525BB%252595%2525E6%2525A7%252598%2525E6%2525A4%25259C%2525E8%2525A8%2525BC%2525E3%252581%2525AB%2525E4%2525BD%2525BF%2525E3%252581%252586%2525E5%2525BD%2525A2%2525E5%2525BC%25258F%2525E8%2525A8%252580%2525E8%2525AA%25259E%2525E3%252582%252592%2525E6%2525AF%252594%2525E8%2525BC%252583%2525E3%252581%252597%2525E3%252581%2525A6%2525E3%252581%2525BF%2525E3%252581%25259F%2525EF%2525BC%252588Z3%252520%25252F%252520Quint%252520%25252F%252520Alloy%252520%25252F%252520Lean%2525204%252520%2525E3%252581%2525BB%2525E3%252581%25258B%2525E5%252585%2525A817%2525E7%2525A8%2525AE%2525EF%2525BC%252589%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_37%3Aneko3cs%252Cx_203%252Cy_121%2Fg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzQzNzM0NmNjNmMuanBlZw%3D%3D%252Cr_max%252Cw_90%252Cx_87%252Cy_95%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
-    </item>
-    <item>
-      <title>Amazon Echoの中にMuseを住ませる方法</title>
-      <link>https://zenn.dev/nuits_jp/articles/2026-12-19-echo-show-5-muse</link>
-      <guid isPermaLink="false">urn:sha256:586c6eadc325eb9ec808463667b8b5aa329572cf569e636afd7db1b838e8fe97</guid>
-      <pubDate>Sun, 20 Dec 2026 14:33:16 +0000</pubDate>
-      <description>50ブックマーク / 純正 Fire OS が新しいビルドへ OTA 更新されるとブートローダーアンロックに使う脆弱性が塞がれてダウングレードもできなくなるため、アンロック前の実機は Wi-Fi に接続しない運用が必要です。 Bluetooth / BLE パッチ済みビルドと技適対応 Echo Show 5 向け LineageOS 18.1 を Muse と接続するには、次の2点が重要になります。 Bluetooth / BLE 有効化パッチ適用済みビルド</description>
-      <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/65bb083b0cf73c02292d508bc5425b421872dc91/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--ujMtpaPw--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3AAmazon%252520Echo%2525E3%252581%2525AE%2525E4%2525B8%2525AD%2525E3%252581%2525ABMuse%2525E3%252582%252592%2525E4%2525BD%25258F%2525E3%252581%2525BE%2525E3%252581%25259B%2525E3%252582%25258B%2525E6%252596%2525B9%2525E6%2525B3%252595%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_37%3AAtsushi%252520Nakamura%252Cx_203%252Cy_121%2Fg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EtL0FPaDE0R2kxcWVVUGV3Z1lrYXhhaE1uWW1rQnRRT0RVLWtNemJiMEhfTHo4MkE9czI1MC1j%252Cr_max%252Cw_90%252Cx_87%252Cy_95%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
     </item>
     <item>
       <title>What Comes After Agentic Coding</title>
       <link>https://speakerdeck.com/watany/ai-kudou-kaihatsu-o-shikou-kara-jissen-he-agentic-coding-no-tsugi-ni-kuru-mono</link>
       <guid isPermaLink="false">urn:sha256:c6206b5ab8078431f0aed3a0cb26c87025e3cea7e22fae15dc4ee8999cdf99af</guid>
       <pubDate>Sun, 20 Dec 2026 08:11:54 +0000</pubDate>
-      <description>85ブックマーク / About Me 渡邉 洋平(watany) • • • • 所属：NTTテクノクロス株式会社 AWS Ambassadors(2024〜) JAWS-UG東京(AWSコミュニティ) 運営 寄稿：CodeZine ◦ 仕様駆動開発への期待と誤解 2026年5月2日（土）発売 https://www.sbcr.jp/product/4815636593/ 2 スピーチで頻出の説話 - アル‧ゴア⽒（2007年) - &gt; (私訳)アフリカの</description>
+      <description>89ブックマーク / About Me 渡邉 洋平(watany) • • • • 所属：NTTテクノクロス株式会社 AWS Ambassadors(2024〜) JAWS-UG東京(AWSコミュニティ) 運営 寄稿：CodeZine ◦ 仕様駆動開発への期待と誤解 2026年5月2日（土）発売 https://www.sbcr.jp/product/4815636593/ 2 スピーチで頻出の説話 - アル‧ゴア⽒（2007年) - &gt; (私訳)アフリカの</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/e49784663ef7bde2b5b5846b149e0076552a85f2/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Ffiles.speakerdeck.com%2Fpresentations%2F34f78ffa8c1943eb99e0644ac873cc71%2Fslide_0.jpg%3F41814203" />
     </item>
@@ -47,7 +29,7 @@
       <link>https://gihyo.jp/article/2026/12/cel-skills</link>
       <guid isPermaLink="false">urn:sha256:d3e1e68eb3b50395d4742c48e788e5142f21aa3fa0e5c202e9cf397907fcabe7</guid>
       <pubDate>Sun, 20 Dec 2026 08:11:54 +0000</pubDate>
-      <description>36ブックマーク / Google⁠⁠、アクセス制御などに使う式言語「CEL」のスキル集を紹介 —⁠—CEL Skills v0.5.0で式の最適化と形式検証に対応 Googleは2026年12月16日、Open Sourceブログで、式言語「CEL」のスキルとツールをAIエージェント向けにまとめた「CEL Skills」を紹介した。同日リリースのv0.5.0では、CEL式の最適化と形式検証を行うスキル「cel-optimize」が追加された。 Google</description>
+      <description>37ブックマーク / Google⁠⁠、アクセス制御などに使う式言語「CEL」のスキル集を紹介 —⁠—CEL Skills v0.5.0で式の最適化と形式検証に対応 Googleは2026年12月16日、Open Sourceブログで、式言語「CEL」のスキルとツールをAIエージェント向けにまとめた「CEL Skills」を紹介した。同日リリースのv0.5.0では、CEL式の最適化と形式検証を行うスキル「cel-optimize」が追加された。 Google</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/d7915142b71cf0f2cd0aada7f2bc01d919a9de92/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fgihyo.jp%2Fassets%2Fimages%2Farticle%2F2026%2F12%2Fcel-skills%2Fcell-skills.png" />
     </item>
@@ -56,7 +38,7 @@
       <link>https://github.com/githubnext/pdd-kit</link>
       <guid isPermaLink="false">urn:sha256:37b5f59ade9b6ca7db1733cda8ab8cf17eec0d9859065ee2a1fdf19e992aac37</guid>
       <pubDate>Sun, 20 Dec 2026 08:11:54 +0000</pubDate>
-      <description>12ブックマーク / PDD Kit is built with PDD Kit. Install · Example · How it works · Supported languages · Supported agents Proof-Driven Development Kit (PDD Kit) gives your coding agent skills and tools for formal verification. Your agent</description>
+      <description>14ブックマーク / PDD Kit is built with PDD Kit. Install · Example · How it works · Supported languages · Supported agents Proof-Driven Development Kit (PDD Kit) gives your coding agent skills and tools for formal verification. Your agent</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/28cbb28bfa256be68e583177231419e9745af98b/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fopengraph.githubassets.com%2Fbaf1ca46da29a818909f10e40e19798796cb8993e044eef42f36006dece9e256%2Fgithubnext%2Fpdd-kit" />
     </item>
@@ -65,7 +47,7 @@
       <link>https://gihyo.jp/article/2026/12/pdd-kit-mit-license</link>
       <guid isPermaLink="false">urn:sha256:0851117f2f95a53d98669b8e21c72b99accdbe7cb5b507df7f80c8ec32fb53fb</guid>
       <pubDate>Sun, 20 Dec 2026 08:11:54 +0000</pubDate>
-      <description>18ブックマーク / GitHub Next⁠⁠、形式検証を支援する「PDD Kit」をMITライセンスで公開 ――コードが仕様どおりに動くことをAIエージェントが証明し⁠⁠、仕様が開発者の意図に沿っているかも確認 GitHub Nextは2026年12月18日、コードの形式検証を支援する「Proof-Driven Development Kit（PDD Kit）」のソースコードをMITライセンスで公開した[1]。PDD Kitは、GitHub NextとM</description>
+      <description>24ブックマーク / GitHub Next⁠⁠、形式検証を支援する「PDD Kit」をMITライセンスで公開 ――コードが仕様どおりに動くことをAIエージェントが証明し⁠⁠、仕様が開発者の意図に沿っているかも確認 GitHub Nextは2026年12月18日、コードの形式検証を支援する「Proof-Driven Development Kit（PDD Kit）」のソースコードをMITライセンスで公開した[1]。PDD Kitは、GitHub NextとM</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/3484b441565de1e9dce1d2c06263775384d30de5/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fgihyo.jp%2Fassets%2Fimages%2Farticle%2F2026%2F12%2Fpdd-kit-mit-license%2Fpdd-kit.png" />
     </item>
@@ -83,7 +65,7 @@
       <link>https://exawizards.com/column/ai-trend/news-12-19-2026/</link>
       <guid isPermaLink="false">urn:sha256:83ff42722aa0e2ab82b4a80c4da26113d8ccfb6c1145d20f3e0e4dbabe27c749</guid>
       <pubDate>Sat, 19 Dec 2026 12:09:26 +0000</pubDate>
-      <description>265ブックマーク / 米AI開発大手のAnthropicが、新しいプログラミング言語「Rattle」を公開した。AIがプログラムの大半を書く時代を想定したものだ。 米ベンチャーキャピタルのAndreessen Horowitz（a16z）でインフラ分野の投資を統括するMartin Casado氏は、これを受けて「あらゆるものを作り直す時が来た」とXに投稿した。 AIは既に、人間が使ってきた言語でプログラムを書ける。なぜ今、プログラミング言語そのものを作り直す</description>
+      <description>268ブックマーク / 米AI開発大手のAnthropicが、新しいプログラミング言語「Rattle」を公開した。AIがプログラムの大半を書く時代を想定したものだ。 米ベンチャーキャピタルのAndreessen Horowitz（a16z）でインフラ分野の投資を統括するMartin Casado氏は、これを受けて「あらゆるものを作り直す時が来た」とXに投稿した。 AIは既に、人間が使ってきた言語でプログラムを書ける。なぜ今、プログラミング言語そのものを作り直す</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/58aecf2805aa28a361d0227eead1a6d1eaba0667/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fexawizards.com%2Fcolumn%2Fwp-content%2Fuploads%2F2026%2F12%2F%25E3%2582%25B9%25E3%2582%25AF%25E3%2583%25AA%25E3%2583%25BC%25E3%2583%25B3%25E3%2582%25B7%25E3%2583%25A7%25E3%2583%2583%25E3%2583%2588-2026-12-19-9.29.08-1024x569.png" />
     </item>
@@ -130,7 +112,7 @@
       <pubDate>Fri, 18 Dec 2026 23:42:57 +0000</pubDate>
       <description>187ブックマーク / Rattle is a Rust-like, dependently-typed language with the following goals: Correctness: Rattle enables end-to-end verification of general-purpose programs, all the way down to their executable's bytes running on the tar</description>
       <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/a74bdefd516b4820d24712c23797fd1c1a8c52c4/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fopengraph.githubassets.com%2F6347fde57fde0ea2380583d2cc7d1d9385137ab5c3ef09e1f857603e589cf1b0%2Fanthropics%2Frattle" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/b5a24e91bb74de60e949c48db2461b8511a42aa6/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fopengraph.githubassets.com%2Ffe47b75c64d94ebbc9d2c9bdc292a77c2b54852e24925a5957f39b78ff4c0f7d%2Fanthropics%2Frattle" />
     </item>
     <item>
       <title>AI駆動開発の認知負荷を下げるために自分がやっている工夫</title>
@@ -146,7 +128,7 @@
       <link>https://aws.amazon.com/jp/blogs/news/announce-aidm-ets/</link>
       <guid isPermaLink="false">urn:sha256:7ece673fdbbacbe9a49233404ac0fa29fbab385892011ce6d8428061a38b4dfd</guid>
       <pubDate>Thu, 17 Dec 2026 13:06:57 +0000</pubDate>
-      <description>79ブックマーク / は世界で最も包括的なクラウドである AWS を利用することで、イノベーションを加速し、コストを削減して、より効率的にスケールできます</description>
+      <description>80ブックマーク / は世界で最も包括的なクラウドである AWS を利用することで、イノベーションを加速し、コストを削減して、より効率的にスケールできます</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/3a27ad00c296d1942cafacb4f72b2a635ab1af18/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fd2908q01vomqb2.cloudfront.net%2F827bfc458708f0b442009c9c9836f7e4b65557fb%2F2020%2F06%2F03%2FBlog-Post_thumbnail.png" />
     </item>
@@ -195,6 +177,15 @@
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/ed46fcc9425267cdd5209027b1319ce8b652b3c0/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fi.gzn.jp%2Fimg%2F2026%2F12%2F17%2Fcomfy-tatami%2F00.png" />
     </item>
     <item>
+      <title>AIを活用した政府情報システム開発の実践的な指針「AI駆動開発実践ガイドブック」を公表します｜デジタル庁</title>
+      <link>https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79</link>
+      <guid isPermaLink="false">urn:sha256:b530d3e278b58d5dcb8e321341b96f4587000a72a5dbfa823ca7163de854346e</guid>
+      <pubDate>Thu, 17 Dec 2026 05:53:51 +0000</pubDate>
+      <description>389ブックマーク / ホームプレスルームAIを活用した政府情報システム開発の実践的な指針「AI駆動開発実践ガイドブック」を公表します AIを活用した政府情報システム開発の実践的な指針「AI駆動開発実践ガイドブック」を公表します 公開日：2026年12月17日 デジタル庁は、AIを活用して政府情報システムを開発するための実践的な指針として、「AI駆動開発実践ガイドブック」（DS-930）を、デジタル社会推進標準ガイドライン群の一つとして公表します。AIに開発作</description>
+      <category>プログラミング</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/ac2910a03395cfc03933ad75bc7565b84763c9e2/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.digital.go.jp%2Fthemes%2Fcustom%2Fgov_theme_da_2023%2Fassets%2Fimages%2Fogp.png" />
+    </item>
+    <item>
       <title>Software Factoryも形式検証も必要ありません</title>
       <link>https://shuymn.me/posts/2026-12-17-rethinking-software-factory</link>
       <guid isPermaLink="false">urn:sha256:acc88d21a89deaf88375dc5439aaf6648c4b64262f968029ae4f30d656730835</guid>
@@ -204,20 +195,11 @@
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/0ea1839823c8ca1f6de1b9217cfc05409b5fdc4b/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fshuymn.me%2Fog%2Fja%2F2026-12-17-rethinking-software-factory-998cfc89.png" />
     </item>
     <item>
-      <title>AIを活用した政府情報システム開発の実践的な指針「AI駆動開発実践ガイドブック」を公表します｜デジタル庁</title>
-      <link>https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79</link>
-      <guid isPermaLink="false">urn:sha256:b530d3e278b58d5dcb8e321341b96f4587000a72a5dbfa823ca7163de854346e</guid>
-      <pubDate>Thu, 17 Dec 2026 05:53:51 +0000</pubDate>
-      <description>387ブックマーク / ホームプレスルームAIを活用した政府情報システム開発の実践的な指針「AI駆動開発実践ガイドブック」を公表します AIを活用した政府情報システム開発の実践的な指針「AI駆動開発実践ガイドブック」を公表します 公開日：2026年12月17日 デジタル庁は、AIを活用して政府情報システムを開発するための実践的な指針として、「AI駆動開発実践ガイドブック」（DS-930）を、デジタル社会推進標準ガイドライン群の一つとして公表します。AIに開発作</description>
-      <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/ac2910a03395cfc03933ad75bc7565b84763c9e2/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.digital.go.jp%2Fthemes%2Fcustom%2Fgov_theme_da_2023%2Fassets%2Fimages%2Fogp.png" />
-    </item>
-    <item>
       <title>30年以上の時を越えた『エストポリス伝記 I&amp;II』復刻の舞台裏──2年かけて契約関係をクリア、遠方の倉庫からのソースコード発掘、そしてエムツー解析班が難解なデータを解読するまでの記録</title>
       <link>https://news.denfaminicogamer.jp/interview/261217e</link>
       <guid isPermaLink="false">urn:sha256:2d47c453a7791a0eaf9d9006b5684a287202b065059bc9ee5c8c512295bbdd10</guid>
       <pubDate>Thu, 17 Dec 2026 05:53:51 +0000</pubDate>
-      <description>79ブックマーク / 取材の席に広げられたのは、色褪せた紙資料だった──。 いまから35年前、当時20代半ばだった若きクリエイター・宮田正英氏が綴った『エストポリス伝記』の企画書である。 そこには、シリーズを3部作として作る構想も記されていた。 1993年に『1』、1995年に『2』が、スーパーファミコン用のRPGとしてタイトーから発売される。しかし物語を締めくくるはずだった3作目は、開発の途中で発売元の日本フレックスが突然倒産し、そのまま幻の作品となった。</description>
+      <description>80ブックマーク / 取材の席に広げられたのは、色褪せた紙資料だった──。 いまから35年前、当時20代半ばだった若きクリエイター・宮田正英氏が綴った『エストポリス伝記』の企画書である。 そこには、シリーズを3部作として作る構想も記されていた。 1993年に『1』、1995年に『2』が、スーパーファミコン用のRPGとしてタイトーから発売される。しかし物語を締めくくるはずだった3作目は、開発の途中で発売元の日本フレックスが突然倒産し、そのまま幻の作品となった。</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/cd1352b2226e702b7fbcd6cb051c9bd783299564/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fnews.denfaminicogamer.jp%2Fwp-content%2Fuploads%2F2027%2F12%2F03202c29a1cd4997000073967fa7c38b.jpg" />
     </item>
@@ -267,11 +249,29 @@
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/938de88a32f7d25ffba38deca68263a60f01ac7b/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Ftype.jp%2Fet%2Ffeature%2Fwp-content%2Fuploads%2F2026%2F12%2FMatz_EXvibecoding.jpg" />
     </item>
     <item>
+      <title>Meta、コードの形式検証を支援する「code-proof」を公開 ——AIエージェントが証明を組み立て、Leanが検査 | gihyo.jp</title>
+      <link>https://gihyo.jp/article/2026/12/meta-code-proof</link>
+      <guid isPermaLink="false">urn:sha256:b26aefdb8f1dc346e152641ba35b332df7e82ce7795f679f73a6bbea804a7f36</guid>
+      <pubDate>Wed, 16 Dec 2026 05:57:28 +0000</pubDate>
+      <description>29ブックマーク / Meta⁠⁠、コードの形式検証を支援する「code-proof」を公開 —⁠—AIエージェントが証明を組み立て⁠⁠、Leanが検査 Metaは2026年12月14日、コーディングエージェント向けの形式検証スキル「code-proof」をGitHubで公開した。AIエージェントがプログラムの動作をモデル化し、仕様に反する例を探したり、仕様を満たすことの証明を試みたりする。Claude CodeやCodex、GitHub Copilotなど</description>
+      <category>プログラミング</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/b90feb0c313b200733f2198ea7787d9d71ba6d7d/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fgihyo.jp%2Fassets%2Fimages%2Farticle%2F2026%2F12%2Fmeta-code-proof%2Fmeta-code-proof.png" />
+    </item>
+    <item>
+      <title>Go Contributions in the LLM Era - The Go Programming Language</title>
+      <link>https://go.dev/blog/llm-era</link>
+      <guid isPermaLink="false">urn:sha256:6dee9d87e9d020e01e4826c7b2c526dea9cc221fe4f6972a0fd62bab090d057b</guid>
+      <pubDate>Wed, 16 Dec 2026 05:57:28 +0000</pubDate>
+      <description>44ブックマーク / The Go Blog Go Contributions in the LLM Era The Go team 14 December 2026 Sometime in early 2026, publicly available generative AI systems became much more capable of producing working code. Over the course of this year, </description>
+      <category>プログラミング</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/864008f80f31216eed668d0016a5f2cb7fa3eb0c/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fgo.dev%2Fdoc%2Fgopher%2Frunningsquare.jpg" />
+    </item>
+    <item>
       <title>チームみらい、なんかちげぇんだよね。「賢い」人たちの限界っつーか。博士課程の人ならわかると思う - 曇りなき眼で見定めブログ</title>
       <link>https://cut-elimination.hatenablog.com/entry/2026/12/19/172800</link>
       <guid isPermaLink="false">urn:sha256:c46fc040b1b8db0786bcab975854c98ae30cae859abf5351cfb71d280d3e6a60</guid>
       <pubDate>Sun, 20 Dec 2026 08:11:54 +0000</pubDate>
-      <description>405ブックマーク / 法律をLeanで検証するという動きがあり、チームみらいの人たちがそれに乗っかってなんかやっていた。 アメリカの法令をLeanで形式化し検証する実験を見たので手元で日本の法令でもとりあえずやってみた。 まだ精査前ですが、いくつか参照関係においてのバグは今の法令にもありそうでした https://t.co/6t5rMndaOv pic.twitter.com/fouzIqSZik — 安野貴博＠チームみらい (@takahiroanno) </description>
+      <description>434ブックマーク / 法律をLeanで検証するという動きがあり、チームみらいの人たちがそれに乗っかってなんかやっていた。 アメリカの法令をLeanで形式化し検証する実験を見たので手元で日本の法令でもとりあえずやってみた。 まだ精査前ですが、いくつか参照関係においてのバグは今の法令にもありそうでした https://t.co/6t5rMndaOv pic.twitter.com/fouzIqSZik — 安野貴博＠チームみらい (@takahiroanno) </description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/08d1b4a724d6bc55e984db336f71542078226ebe/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fogimage.blog.st-hatena.com%2F26006613658529188%2F14729835035357407166%2F1797671386" />
     </item>
@@ -280,7 +280,7 @@
       <link>https://nowokay.hatenablog.com/entry/2026/12/20/003534</link>
       <guid isPermaLink="false">urn:sha256:d08c64bcfeecd309f409a571314e4b14f7034d71fb4d4894a2c5d07be9373f2a</guid>
       <pubDate>Sun, 20 Dec 2026 00:58:40 +0000</pubDate>
-      <description>305ブックマーク / 人より多い知識や進んだ知識で価値を出していた仕事がAIにとって代わられて、経験や人間関係、体力、思考力、行動力で価値をださないといけなくなった結果、即時性が重要で、朝おきれないとかリモートがどんどん不利になっているのを感じる。 人より多い知識や進んだ知識、つまり情報の非対称性というやつが、AIによって均質化して、それだけでは価値を出しにくくなってる。 そのかわりに、経験や人間関係、体力、思考力で価値を出す必要がでてる。 知識によって価値</description>
+      <description>315ブックマーク / 人より多い知識や進んだ知識で価値を出していた仕事がAIにとって代わられて、経験や人間関係、体力、思考力、行動力で価値をださないといけなくなった結果、即時性が重要で、朝おきれないとかリモートがどんどん不利になっているのを感じる。 人より多い知識や進んだ知識、つまり情報の非対称性というやつが、AIによって均質化して、それだけでは価値を出しにくくなってる。 そのかわりに、経験や人間関係、体力、思考力で価値を出す必要がでてる。 知識によって価値</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/83dfbb022719d5146f529843a0b79e18fbd7d67e/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F8e323008b0e9f5441a401feb221d1bf61938aba8%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fn%252Fnowokay%252F20261220%252F20261220003512.png" />
     </item>
