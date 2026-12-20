@@ -11,16 +11,25 @@
       <link>https://exawizards.com/column/ai-trend/news-12-19-2026/</link>
       <guid isPermaLink="false">urn:sha256:83ff42722aa0e2ab82b4a80c4da26113d8ccfb6c1145d20f3e0e4dbabe27c749</guid>
       <pubDate>Sat, 19 Dec 2026 12:09:26 +0000</pubDate>
-      <description>194ブックマーク / 米AI開発大手のAnthropicが、新しいプログラミング言語「Rattle」を公開した。AIがプログラムの大半を書く時代を想定したものだ。 米ベンチャーキャピタルのAndreessen Horowitz（a16z）でインフラ分野の投資を統括するMartin Casado氏は、これを受けて「あらゆるものを作り直す時が来た」とXに投稿した。 AIは既に、人間が使ってきた言語でプログラムを書ける。なぜ今、プログラミング言語そのものを作り直す</description>
+      <description>239ブックマーク / 米AI開発大手のAnthropicが、新しいプログラミング言語「Rattle」を公開した。AIがプログラムの大半を書く時代を想定したものだ。 米ベンチャーキャピタルのAndreessen Horowitz（a16z）でインフラ分野の投資を統括するMartin Casado氏は、これを受けて「あらゆるものを作り直す時が来た」とXに投稿した。 AIは既に、人間が使ってきた言語でプログラムを書ける。なぜ今、プログラミング言語そのものを作り直す</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/58aecf2805aa28a361d0227eead1a6d1eaba0667/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fexawizards.com%2Fcolumn%2Fwp-content%2Fuploads%2F2026%2F12%2F%25E3%2582%25B9%25E3%2582%25AF%25E3%2583%25AA%25E3%2583%25BC%25E3%2583%25B3%25E3%2582%25B7%25E3%2583%25A7%25E3%2583%2583%25E3%2583%2588-2026-12-19-9.29.08-1024x569.png" />
+    </item>
+    <item>
+      <title>神託を検算する — LLM が信頼の root を作る時代の処理系づくり - Islands in the byte stream</title>
+      <link>https://gfx.hatenablog.com/entry/2026/12/19/224758</link>
+      <guid isPermaLink="false">urn:sha256:b5d97ea6ea6fb01f214fe4dc6e6476ec1754acfa953522ba7e9ac6a1a4d7c200</guid>
+      <pubDate>Sun, 20 Dec 2026 00:58:40 +0000</pubDate>
+      <description>10ブックマーク / 「agentic coding 時代のプログラミング言語」を目指して Wado を作り始めて、一年ほどになります。Wado は 100% agentic coding で作っています。コンパイラも標準ライブラリも、書いているのは Anthropic の LLM です。コンパイラは 50 万行、Wado で書いたコードも 50 万行ほどになりました。最近は、Wado 製のツールである Windrow を仕事でも使い始めています。 そんな折</description>
+      <category>プログラミング</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/940360dec9f837d91652432419621766e888d4eb/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fogimage.blog.st-hatena.com%2F13208692334729887881%2F14729835035357524041%2F1797688917" />
     </item>
     <item>
       <title>Anthropic、プログラミング言語「Rattle」を研究プレビューとして公開 ――x86-64版Linux向け実行ファイルの動作まで形式検証 | gihyo.jp</title>
       <link>https://gihyo.jp/article/2026/12/rattle-research-preview</link>
       <guid isPermaLink="false">urn:sha256:d23308369fb4a527297cf3f4971b12e3d53b1157a98eef0a7103281df27e353b</guid>
       <pubDate>Sat, 19 Dec 2026 12:09:26 +0000</pubDate>
-      <description>38ブックマーク / Anthropic⁠⁠、プログラミング言語「Rattle」を研究プレビューとして公開 ――x86-64版Linux向け実行ファイルの動作まで形式検証 Anthropicは、プログラミング言語「Rattle」の研究プレビューをGitHubで公開した。Rattleでは、x86-64版Linux向けに生成した実行ファイルが、開発者の定めた仕様通りに動くことを数学的に証明できる。 証明には、x86-64プロセッサーとLinuxの動作を表すモデル</description>
+      <description>40ブックマーク / Anthropic⁠⁠、プログラミング言語「Rattle」を研究プレビューとして公開 ――x86-64版Linux向け実行ファイルの動作まで形式検証 Anthropicは、プログラミング言語「Rattle」の研究プレビューをGitHubで公開した。Rattleでは、x86-64版Linux向けに生成した実行ファイルが、開発者の定めた仕様通りに動くことを数学的に証明できる。 証明には、x86-64プロセッサーとLinuxの動作を表すモデル</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/14bfdf9859a5d0b5d19061f3c3cfffad38b68e91/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fgihyo.jp%2Fassets%2Fimages%2Farticle%2F2026%2F12%2Frattle-research-preview%2Frattle.png" />
     </item>
@@ -38,16 +47,16 @@
       <link>https://github.com/anthropics/rattle</link>
       <guid isPermaLink="false">urn:sha256:496e24f305498e1dfd3c23283372674d294e76b9eb9da37dc1812961157e1c95</guid>
       <pubDate>Fri, 18 Dec 2026 23:42:57 +0000</pubDate>
-      <description>177ブックマーク / Rattle is a Rust-like, dependently-typed language with the following goals: Correctness: Rattle enables end-to-end verification of general-purpose programs, all the way down to their executable's bytes running on the tar</description>
+      <description>179ブックマーク / Rattle is a Rust-like, dependently-typed language with the following goals: Correctness: Rattle enables end-to-end verification of general-purpose programs, all the way down to their executable's bytes running on the tar</description>
       <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/d07406ffef24161372148a61909fe4d4dffe7fec/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fopengraph.githubassets.com%2F6cd53bad2b7d8072c32a64b33f0aeaa622ab165c62f162a2997bed1fbb4a43d3%2Fanthropics%2Frattle" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/a74bdefd516b4820d24712c23797fd1c1a8c52c4/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fopengraph.githubassets.com%2F6347fde57fde0ea2380583d2cc7d1d9385137ab5c3ef09e1f857603e589cf1b0%2Fanthropics%2Frattle" />
     </item>
     <item>
       <title>iOSアプリにMCPサーバーを組み込み、AIエージェントからデバッグ機能を操作する - GO Tech Blog</title>
       <link>https://techblog.goinc.jp/entry/2026/12/20/090000</link>
       <guid isPermaLink="false">urn:sha256:43030481924c0b6fb2444a57a915da5be0f8aa280cbaa2b384d257bb0cb9e92e</guid>
       <pubDate>Fri, 18 Dec 2026 23:42:57 +0000</pubDate>
-      <description>37ブックマーク / こんにちは！タクシーアプリ『GO』のiOS版を開発している和尚です。 GO Tech Blogでは初めまして！ さっそくですが、今回はアプリ内のデバッグ機能をCodexやClaude CodeといったAIエージェントから操作できるようにした話を書いていきたいと思います。 この記事で話したいこと ここ一年の開発プロセスの変わりようには、私も正直驚いています。日々ついていくのに必死です…。 この記事を読んでくださっている人間の皆さま、そして</description>
+      <description>38ブックマーク / こんにちは！タクシーアプリ『GO』のiOS版を開発している和尚です。 GO Tech Blogでは初めまして！ さっそくですが、今回はアプリ内のデバッグ機能をCodexやClaude CodeといったAIエージェントから操作できるようにした話を書いていきたいと思います。 この記事で話したいこと ここ一年の開発プロセスの変わりようには、私も正直驚いています。日々ついていくのに必死です…。 この記事を読んでくださっている人間の皆さま、そして</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/bde79e0ada81fdc84fde8345114d5c0bba6d29a1/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F2288068ee181e4b45f86a2195fcd251fedfe80e6%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fg%252Fgo_dev%252F20261216%252F20261216104331.jpg" />
     </item>
@@ -91,7 +100,7 @@
       <link>https://claude.dev/blog/rethinking-claude-code-best-practices/</link>
       <guid isPermaLink="false">urn:sha256:d38ba134a2f93f2663e281b88974c94fdb2faacb0c8551d58446283d5a2d89e6</guid>
       <pubDate>Thu, 17 Dec 2026 13:06:57 +0000</pubDate>
-      <description>140ブックマーク / Our best practices for Claude Code have shifted a lot this year. They used to be about the prompt; you wanted to make sure that you were prompting the model in the right way, and giving it enough context to work with. No</description>
+      <description>142ブックマーク / Our best practices for Claude Code have shifted a lot this year. They used to be about the prompt; you wanted to make sure that you were prompting the model in the right way, and giving it enough context to work with. No</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/4d1c1f5873644673ea92cce866c59ecbe8036926/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fclaude.dev%2Fblog%2Frethinking-claude-code-best-practices%2Fog.png" />
     </item>
@@ -145,7 +154,7 @@
       <link>https://type.jp/et/feature/32323/</link>
       <guid isPermaLink="false">urn:sha256:ff41fbc362ded92d4b92cca9df1c2a62050219df024a47a6c974406ea459ee58</guid>
       <pubDate>Wed, 16 Dec 2026 17:15:09 +0000</pubDate>
-      <description>644ブックマーク / 転職・求人情報サイトのtype エンジニアtype スキル コードを1行も書かず、レビューもAIに任せる。Rubyの父・まつもとゆきひろが自らを開発ループから外した理由 NEW! 2026.12.16 スキル RubyまつもとゆきひろAI 人間がプログラミングを楽しむために『Ruby』を生み出した、まつもとゆきひろさん。 その彼が今、新たなRubyのコンパイラを開発するにあたって、自分では1行もコードを書いていない。AIが書いたコードさ</description>
+      <description>646ブックマーク / 転職・求人情報サイトのtype エンジニアtype スキル コードを1行も書かず、レビューもAIに任せる。Rubyの父・まつもとゆきひろが自らを開発ループから外した理由 NEW! 2026.12.16 スキル RubyまつもとゆきひろAI 人間がプログラミングを楽しむために『Ruby』を生み出した、まつもとゆきひろさん。 その彼が今、新たなRubyのコンパイラを開発するにあたって、自分では1行もコードを書いていない。AIが書いたコードさ</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/938de88a32f7d25ffba38deca68263a60f01ac7b/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Ftype.jp%2Fet%2Ffeature%2Fwp-content%2Fuploads%2F2026%2F12%2FMatz_EXvibecoding.jpg" />
     </item>
@@ -251,18 +260,18 @@
       <link>https://github.com/facebookresearch/code-proof</link>
       <guid isPermaLink="false">urn:sha256:01b30520aff315e1e94d4ce1121ddb50d42ff7a9387e9e59064716419c9c6527</guid>
       <pubDate>Wed, 16 Dec 2026 05:57:28 +0000</pubDate>
-      <description>18ブックマーク / You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your se</description>
+      <description>19ブックマーク / You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your se</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/14b334291731e1871d4cd6279a43a6326aecd4be/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fopengraph.githubassets.com%2F17b1b43b65a9a1b007d5d5f995fbf0d777b797a860ebeef3cbb0ceb6cffdf220%2Ffacebookresearch%2Fcode-proof" />
     </item>
     <item>
-      <title>Paco - コピペが快適になるMacのクリップボード管理アプリ</title>
-      <link>https://paco.tools/ja</link>
-      <guid isPermaLink="false">urn:sha256:ab807263f044810798c47cab9e877945ef3409ceccc4008e63b065ea7b270845</guid>
-      <pubDate>Tue, 15 Dec 2026 11:27:40 +0000</pubDate>
-      <description>289ブックマーク / ダウンロードPacoはmacOSでのみ利用できますダウンロードリンクをコピーコピーしましたmacOS 26〜 · Apple silicon</description>
+      <title>知識差で価値を出す仕事がAIにとって代わられ、経験や人間関係、思考力が重要になった結果、夜型やリモートが不利になってきている - きしだのHatena</title>
+      <link>https://nowokay.hatenablog.com/entry/2026/12/20/003534</link>
+      <guid isPermaLink="false">urn:sha256:d08c64bcfeecd309f409a571314e4b14f7034d71fb4d4894a2c5d07be9373f2a</guid>
+      <pubDate>Sun, 20 Dec 2026 00:58:40 +0000</pubDate>
+      <description>5ブックマーク / 人より多い知識や進んだ知識で価値を出していた仕事がAIにとって代わられて、経験や人間関係、体力、思考力、行動力で価値をださないといけなくなった結果、即時性が重要で、朝おきれないとかリモートがどんどん不利になっているのを感じる。 人より多い知識や進んだ知識、つまり情報の非対称性というやつが、AIによって均質化して、それだけでは価値を出しにくくなってる。 そのかわりに、経験や人間関係、体力、思考力で価値を出す必要がでてる。 知識によって価値</description>
       <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/d9876a6ccb8dad0c549082dfcaff279777502579/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fpaco.tools%2Fogp.jpg" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/83dfbb022719d5146f529843a0b79e18fbd7d67e/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F8e323008b0e9f5441a401feb221d1bf61938aba8%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fn%252Fnowokay%252F20261220%252F20261220003512.png" />
     </item>
     <item>
       <title>AIエージェントが知ったかぶりをしないように、世界モデルを作った - NTT docomo Business Engineers' Blog</title>
@@ -272,24 +281,6 @@
       <description>72ブックマーク / 運用を自律化するには、AIエージェントが操作の結果を事前に試せる「運用対象の動かせるコピー」が必要だと考えています。 この記事では、そのコピーである世界モデルをどう作り、何に答えさせているのかを紹介します。 全2回の連載の1回目です。 はじめに AIエージェントに運用を任せるときの3つの壁 世界モデルの層とエージェントの層を分ける 主張を消さずに溜める LLMを使わずに計算する What-if：作業の前に、実機に触れずに試す 分からない</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/815e45260b3148a89b93cd2fffe7cb81999d8be5/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2Fd1907a4750a889db530d536b2403f443c65cf668%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252FN%252FNTTCom%252F20261202%252F20261202134725.png" />
-    </item>
-    <item>
-      <title>AI導入で新たな業務が発生して忙しいのだが。 - Everything you've ever Dreamed</title>
-      <link>https://delete-all.hatenablog.com/entry/2026/12/18/214500</link>
-      <guid isPermaLink="false">urn:sha256:f77fe2e4757eec905aa0944fed09b1dd70ca17d55162ce1f3ed1c7cbdbf40731</guid>
-      <pubDate>Fri, 18 Dec 2026 18:55:27 +0000</pubDate>
-      <description>32ブックマーク / 僕は給食会社の営業部長、給食事業と食品事業と飲食店コンサル事業の新規開発営業が主な仕事だ。世の中にはAIによって仕事が奪われると戦々恐々としている人がいる。僕は営業ノルマから解放される！やったー！次はシニア向けのホストでもやろうかしらーと嬉々としていたけれども、いっこうに仕事が減らない。否、増えている。今月は近年過去最高クラスの面談数だ。定年にむけて仕事量を緩やかに減らしていきたいのに何が起きたのか。僕の知らぬところで未来からAIを抹殺</description>
-      <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/57f99a96b6b1c4cc9ed22ee2d61b142dcd336b67/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fogimage.blog.st-hatena.com%2F12921228815713059486%2F14729835035357021170%2F1797597900" />
-    </item>
-    <item>
-      <title>AIツールをガンガン使って研究する（2026年版） - 実践的倫理学</title>
-      <link>https://practical-ethics.hatenablog.jp/entry/2026/12/18/005407</link>
-      <guid isPermaLink="false">urn:sha256:61af9c967cd15eca747196302f02d11078006586c95f0c5519cb526806055d20</guid>
-      <pubDate>Fri, 18 Dec 2026 18:55:27 +0000</pubDate>
-      <description>32ブックマーク / この記事は、生成AIアドベントカレンダー2026の18日目の記事である。また、本記事はタイポ修正を除きすべて人間の手で書かれている。 本記事ではAIをガンガン使って研究している私のAI環境を紹介する（「ガンガン研究する」ではない）。昨年の12月も同様の記事を書いた。（昨年と大幅に状況が変わった様子がよくわかると思う。） practical-ethics.hatenablog.jp なお、私は主に哲学研究をしつつ、AI for Philo</description>
-      <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/134281a2b0328e38204f07baae6409e954bb7b5a/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fogimage.blog.st-hatena.com%2F6802418398316806448%2F14729835035356323950%2F1797553504" />
     </item>
   </channel>
 </rss>
