@@ -7,11 +7,56 @@
     <language>ja</language>
     <generator>PersonalHatenaRSS</generator>
     <item>
+      <title>『バッチアプリケーション設計の原則』を読んだ - Magnolia Tech</title>
+      <link>https://blog.magnolia.tech/entry/2026/12/20/212548</link>
+      <guid isPermaLink="false">urn:sha256:920a49eb6cc1f031797c40e53deae5db9ddcd58b18a2145a547e606e58389f43</guid>
+      <pubDate>Mon, 21 Dec 2026 05:41:58 +0000</pubDate>
+      <description>164ブックマーク / バッチアプリケーション設計の原則──大量データを確実に処理するための「信頼性」と「性能効率性」の両立 作者:林 優一郎技術評論社Amazon タイトルを見た瞬間に注文してしまった。 割とノウハウが外に出なくて、各システム固有のノウハウとして語られがちなバッチ処理の設計が体形立ててまとまった1冊。 どの章も上手く整理されているのだけど、特に第7章と、第11章は業務システムのバッチ設計の最も大事なノウハウが詰まっているので絶対にこの手の設計</description>
+      <category>プログラミング</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/13db6008b7264733eb5e7b5afc0f26c49b06c90b/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2Feae4573ce3e7a0626762d79e6ab5891942279634%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fm.media-amazon.com%252Fimages%252FI%252F41%252BeFeTq%252B-L._SL500_.jpg" />
+    </item>
+    <item>
+      <title>オンコールの一次対応を、AIに任せることにした｜PagerDutyとDevin Botsで作った仕組み - kickflow Tech Blog</title>
+      <link>https://tech.kickflow.co.jp/entry/2026/12/21/121409</link>
+      <guid isPermaLink="false">urn:sha256:57670b4c6231a479a2da2e8f384f1bb6ea07cd069da98e151d479e9f492a83dc</guid>
+      <pubDate>Mon, 21 Dec 2026 15:24:14 +0000</pubDate>
+      <description>34ブックマーク / こんにちは。2026年7月にkickflowに入社した、エンジニアのpesoです。 前回は「DHHに会いに行って、初心者に戻ることにした」で、AIエージェントが書いたコードを人間はどこまで読むのかを考えました。今回は、本番のアラートをどこまでAIに任せるかの話です。 2026年12月16日から、本番のアラートでPagerDutyが鳴ったとき、まずAIが受けて調べ、オンコールの当番を呼ぶかどうかを決める仕組みを動かし始めました。Devin</description>
+      <category>プログラミング</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/3a517587bda804af67de550f9520457263f1394f/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F3afa388572a9a3f07a916633e6ce659422c161e9%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fk%252Fkickflow%252F20261217%252F20261217152249.png" />
+    </item>
+    <item>
+      <title>マネジメントなんもわからん。だから毎日740件のチャットを読んでいる。 - ブログ - 株式会社JADE</title>
+      <link>https://blog.ja.dev/entry/blog/2026/12/21/management-reading-chats</link>
+      <guid isPermaLink="false">urn:sha256:9798d838b7405870c95a1a0636e5dac5967e1f72c80b93bfc3066da18f0f47c4</guid>
+      <pubDate>Mon, 21 Dec 2026 15:24:14 +0000</pubDate>
+      <description>56ブックマーク / はじめに はじめまして、こんにちは、こんばんは。コンサルタントの小坂です。 この記事は JADE Advent Calendar 2026 の21日目の記事です。 去年のアドベントカレンダーでは自分のキャリアを振り返る記事を書きました。よかったらあわせてご覧ください。 blog.ja.dev 今年は何を書こうかなぁと思案している中で、例えば「私なりのAI活用」のような今っぽいテーマもあるな、と思ったのですが、そろそろAIに関しては食傷気</description>
+      <category>プログラミング</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/a0aa909a92fadbdc23d70daa520bc30bb9be48d6/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F2a49d4b3bec42b0a8e401702de57041b9ec3667c%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fc%252Fcorpjadev%252F20261219%252F20261219170653.jpg" />
+    </item>
+    <item>
+      <title>JetBrainsが統合開発環境（IDE）戦略を大転換 ～新製品「JetBrains Focus」を来年提供へ／人とAIエージェントが協働する環境へ。IDEをヘッドレスで動かす「IDE CLI」も開発中</title>
+      <link>https://forest.watch.impress.co.jp/docs/news/2166511.html</link>
+      <guid isPermaLink="false">urn:sha256:8d1502b9c01a99111c59ebb2385f838728a42cd773af70d79584cf1cca8c18ea</guid>
+      <pubDate>Mon, 21 Dec 2026 15:24:14 +0000</pubDate>
+      <description>16ブックマーク</description>
+      <category>プログラミング</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/071d9516e529f398cf653e6e614e207a8fee7886/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fforest.watch.impress.co.jp%2Fimg%2Fwf%2Flist%2F2166%2F511%2Fjetbrains.jpg" />
+    </item>
+    <item>
+      <title>自作 MCP サーバーをデバッグしよう ~Claude Desktop の開発者ツールで MCP Apps を調査！~ - Nature Engineering Blog</title>
+      <link>https://engineering.nature.global/entry/mcp-apps-debugging</link>
+      <guid isPermaLink="false">urn:sha256:06736be40d575bcfce3aebd8fdf1cfe81559a9b281356e8c73dea67613907a2f</guid>
+      <pubDate>Mon, 21 Dec 2026 15:24:14 +0000</pubDate>
+      <description>16ブックマーク / Nature ソフトウェアエンジニアの桒山です。MCP Apps を作っていますか？ 本記事では、Claude Desktop の開発者ツールで MCP Apps の UI について調べる方法を紹介します。 前回の記事で紹介した el-mcp-server の実装中に遭遇した、私の実装ミスによるバグを具体例に説明します。 前回のおさらい MCP Apps は、MCP サーバーが用意した UI（HTML）を、Claude Desktop </description>
+      <category>プログラミング</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/2ac2907ad6f8d8f2e4f4bd49e7e20fb8ef0b6951/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fogimage.blog.st-hatena.com%2F26006613715829553%2F14729835035356520075%2F1797851105" />
+    </item>
+    <item>
       <title>Anthropic が発表した新言語 Rattle が気になったので覗いてみた</title>
       <link>https://zenn.dev/suzuki_hoge/articles/2026-12-rattle-789368b8d8c061</link>
       <guid isPermaLink="false">urn:sha256:e87abb2b688accb3572479f09ccb65839072e748d6e9222e445f7bc188c09981</guid>
       <pubDate>Mon, 21 Dec 2026 05:41:58 +0000</pubDate>
-      <description>105ブックマーク / ミライトデザイン Advent Calendar です。 投稿日になってやっと「なに書こうかなぁ」なんて考えながらパソコン点けたら、Anthropic が新しい言語を作ったというポストがありました。 なんだかしらんがおもしろそう。 X 眺めてみたら大体こんな感じ。 Rust は死んだ！ ビルドが超速いのを目指しているらしい！ 数学的にバグがないことを AnTT で証明するらしい！ なるほど。なにもわからん。だからなに。 ふわふわしたこと</description>
+      <description>121ブックマーク / ミライトデザイン Advent Calendar です。 投稿日になってやっと「なに書こうかなぁ」なんて考えながらパソコン点けたら、Anthropic が新しい言語を作ったというポストがありました。 なんだかしらんがおもしろそう。 X 眺めてみたら大体こんな感じ。 Rust は死んだ！ ビルドが超速いのを目指しているらしい！ 数学的にバグがないことを AnTT で証明するらしい！ なるほど。なにもわからん。だからなに。 ふわふわしたこと</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/f3ddb263b0d959121e1c95ca8ad8c69e930383c5/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--kPEDxXpP--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3AAnthropic%252520%2525E3%252581%25258C%2525E7%252599%2525BA%2525E8%2525A1%2525A8%2525E3%252581%252597%2525E3%252581%25259F%2525E6%252596%2525B0%2525E8%2525A8%252580%2525E8%2525AA%25259E%252520Rattle%252520%2525E3%252581%25258C%2525E6%2525B0%252597%2525E3%252581%2525AB%2525E3%252581%2525AA%2525E3%252581%2525A3%2525E3%252581%25259F%2525E3%252581%2525AE%2525E3%252581%2525A7%2525E8%2525A6%252597%2525E3%252581%252584%2525E3%252581%2525A6%2525E3%252581%2525BF%2525E3%252581%25259F%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_37%3A%2525E3%252581%2525BB%2525E3%252581%252592%2525E3%252581%252595%2525E3%252582%252593%252Cx_203%252Cy_121%2Fg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzNlMDU2Mzg4YjAuanBlZw%3D%3D%252Cr_max%252Cw_90%252Cx_87%252Cy_95%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
     </item>
@@ -20,26 +65,9 @@
       <link>https://www.publickey1.jp/blog/26/state_of_java_script_2026ai.html</link>
       <guid isPermaLink="false">urn:sha256:aca0825c914dba8a55ad13a06c15f53c58fceadfbd46176ef981445ac6670ffc</guid>
       <pubDate>Sun, 20 Dec 2026 23:35:12 +0000</pubDate>
-      <description>55ブックマーク / 「State of JavaScript 2026」発表。AIがコーディングする時代にフレームワークを選択する意味が薄れてきたのか？ State of JavaScriptは、JavaScriptに関する最大級の調査結果ですが、昨年の回答者が約1万2000人だったのに対して、今回は大幅に減少して約2600人となっています。 本調査の主催者であるSacha Greif氏はこの調査の冒頭で次のように書いています。 In a world wh</description>
+      <description>64ブックマーク / 「State of JavaScript 2026」発表。AIがコーディングする時代にフレームワークを選択する意味が薄れてきたのか？ State of JavaScriptは、JavaScriptに関する最大級の調査結果ですが、昨年の回答者が約1万2000人だったのに対して、今回は大幅に減少して約2600人となっています。 本調査の主催者であるSacha Greif氏はこの調査の冒頭で次のように書いています。 In a world wh</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/0d44b8ed153ff000277d30dad55d40555886b285/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.publickey1.jp%2F2026%2Fstateofjavascript2026-01.png" />
-    </item>
-    <item>
-      <title>Semantic Versioning is Dead</title>
-      <link>https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html</link>
-      <guid isPermaLink="false">urn:sha256:d94dee246e04ed1742cd392f8487d76d47a5e45aac705f95495e27ba144f89f3</guid>
-      <pubDate>Mon, 21 Dec 2026 05:41:58 +0000</pubDate>
-      <description>53ブックマーク / Semantic Versioning is Dead 2026-12-18 Semantic Versioning ("SemVer") has been pretty good to us. As practiced over the past decade or so, SemVer is a set of practices to communicate to end users "what's in the box" and </description>
-      <category>プログラミング</category>
-    </item>
-    <item>
-      <title>仕様検証に使う形式言語を比較してみた（Z3 / Quint / Alloy / Lean 4 ほか全17種）</title>
-      <link>https://zenn.dev/neko3cs/articles/formal-spec-verification-tools-comparison</link>
-      <guid isPermaLink="false">urn:sha256:4aed8e0aefe4eb9c7a48464a838ebd675c3baf0f652d2b7eeadc03145d120bf9</guid>
-      <pubDate>Sun, 20 Dec 2026 14:33:16 +0000</pubDate>
-      <description>159ブックマーク / はじめに 先日、DSLを仕様の正本にする流れが「MDAと同じ轍」に見えていたけど、話を聞いて見方が変わったという記事を書きました。その最後で、「まずは食わず嫌いをやめて、QuintやLean 4といった周辺の動きも少しずつ追いかけてみようと思います」と書いています。 その続きとして、仕様検証の文脈でよく名前が挙がる形式言語や検証ツールを比較してみました。Geminiと壁打ちして使い分けを整理しつつ、同じ題材を17種類のツールで書き比べて</description>
-      <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/f2b46c5d11c4eddbd24394a0a9ce4690e5efeb1b/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--hS2zhNbp--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3A%2525E4%2525BB%252595%2525E6%2525A7%252598%2525E6%2525A4%25259C%2525E8%2525A8%2525BC%2525E3%252581%2525AB%2525E4%2525BD%2525BF%2525E3%252581%252586%2525E5%2525BD%2525A2%2525E5%2525BC%25258F%2525E8%2525A8%252580%2525E8%2525AA%25259E%2525E3%252582%252592%2525E6%2525AF%252594%2525E8%2525BC%252583%2525E3%252581%252597%2525E3%252581%2525A6%2525E3%252581%2525BF%2525E3%252581%25259F%2525EF%2525BC%252588Z3%252520%25252F%252520Quint%252520%25252F%252520Alloy%252520%25252F%252520Lean%2525204%252520%2525E3%252581%2525BB%2525E3%252581%25258B%2525E5%252585%2525A817%2525E7%2525A8%2525AE%2525EF%2525BC%252589%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_37%3Aneko3cs%252Cx_203%252Cy_121%2Fg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzQzNzM0NmNjNmMuanBlZw%3D%3D%252Cr_max%252Cw_90%252Cx_87%252Cy_95%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
     </item>
     <item>
       <title>I put macOS on top of Windows 11 and now I get why people love Macs</title>
@@ -51,13 +79,30 @@
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/0991ed25d1f9ab76a4cdd698ec11baad0fd4b55e/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fstatic0.makeuseofimages.com%2Fwordpress%2Fwp-content%2Fuploads%2Fwm%2F2026%2F12%2Fasus-vivobook-macos-desktop-dock-settings.jpg%3Fw%3D1600%26h%3D900%26fit%3Dcrop" />
     </item>
     <item>
+      <title>Semantic Versioning is Dead</title>
+      <link>https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html</link>
+      <guid isPermaLink="false">urn:sha256:d94dee246e04ed1742cd392f8487d76d47a5e45aac705f95495e27ba144f89f3</guid>
+      <pubDate>Mon, 21 Dec 2026 05:41:58 +0000</pubDate>
+      <description>61ブックマーク / Semantic Versioning is Dead 2026-12-18 Semantic Versioning ("SemVer") has been pretty good to us. As practiced over the past decade or so, SemVer is a set of practices to communicate to end users "what's in the box" and </description>
+      <category>プログラミング</category>
+    </item>
+    <item>
+      <title>仕様検証に使う形式言語を比較してみた（Z3 / Quint / Alloy / Lean 4 ほか全17種）</title>
+      <link>https://zenn.dev/neko3cs/articles/formal-spec-verification-tools-comparison</link>
+      <guid isPermaLink="false">urn:sha256:4aed8e0aefe4eb9c7a48464a838ebd675c3baf0f652d2b7eeadc03145d120bf9</guid>
+      <pubDate>Sun, 20 Dec 2026 14:33:16 +0000</pubDate>
+      <description>163ブックマーク / はじめに 先日、DSLを仕様の正本にする流れが「MDAと同じ轍」に見えていたけど、話を聞いて見方が変わったという記事を書きました。その最後で、「まずは食わず嫌いをやめて、QuintやLean 4といった周辺の動きも少しずつ追いかけてみようと思います」と書いています。 その続きとして、仕様検証の文脈でよく名前が挙がる形式言語や検証ツールを比較してみました。Geminiと壁打ちして使い分けを整理しつつ、同じ題材を17種類のツールで書き比べて</description>
+      <category>プログラミング</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/f2b46c5d11c4eddbd24394a0a9ce4690e5efeb1b/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--hS2zhNbp--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3A%2525E4%2525BB%252595%2525E6%2525A7%252598%2525E6%2525A4%25259C%2525E8%2525A8%2525BC%2525E3%252581%2525AB%2525E4%2525BD%2525BF%2525E3%252581%252586%2525E5%2525BD%2525A2%2525E5%2525BC%25258F%2525E8%2525A8%252580%2525E8%2525AA%25259E%2525E3%252582%252592%2525E6%2525AF%252594%2525E8%2525BC%252583%2525E3%252581%252597%2525E3%252581%2525A6%2525E3%252581%2525BF%2525E3%252581%25259F%2525EF%2525BC%252588Z3%252520%25252F%252520Quint%252520%25252F%252520Alloy%252520%25252F%252520Lean%2525204%252520%2525E3%252581%2525BB%2525E3%252581%25258B%2525E5%252585%2525A817%2525E7%2525A8%2525AE%2525EF%2525BC%252589%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_37%3Aneko3cs%252Cx_203%252Cy_121%2Fg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzQzNzM0NmNjNmMuanBlZw%3D%3D%252Cr_max%252Cw_90%252Cx_87%252Cy_95%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
+    </item>
+    <item>
       <title>GitHub - githubnext/pdd-kit: PDD Kit makes formal verification practical for software engineers by giving coding agents the skills and tools to specify, prove, and ship verified software.</title>
       <link>https://github.com/githubnext/pdd-kit</link>
       <guid isPermaLink="false">urn:sha256:37b5f59ade9b6ca7db1733cda8ab8cf17eec0d9859065ee2a1fdf19e992aac37</guid>
       <pubDate>Sun, 20 Dec 2026 08:11:54 +0000</pubDate>
       <description>18ブックマーク / PDD Kit is built with PDD Kit. Install · Example · How it works · Supported languages · Supported agents Proof-Driven Development Kit (PDD Kit) gives your coding agent skills and tools for formal verification. Your agent</description>
       <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/28cbb28bfa256be68e583177231419e9745af98b/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fopengraph.githubassets.com%2Fbaf1ca46da29a818909f10e40e19798796cb8993e044eef42f36006dece9e256%2Fgithubnext%2Fpdd-kit" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/a362b4158c2524c486d10f1f5922bd252c279db7/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fopengraph.githubassets.com%2F3ca437680cc9f01d44288743fbe5b911769c436b791fd1eb9948a4765e867dac%2Fgithubnext%2Fpdd-kit" />
     </item>
     <item>
       <title>Google、アクセス制御などに使う式言語「CEL」のスキル集を紹介 ——CEL Skills v0.5.0で式の最適化と形式検証に対応 | gihyo.jp</title>
@@ -73,7 +118,7 @@
       <link>https://speakerdeck.com/watany/ai-kudou-kaihatsu-o-shikou-kara-jissen-he-agentic-coding-no-tsugi-ni-kuru-mono</link>
       <guid isPermaLink="false">urn:sha256:c6206b5ab8078431f0aed3a0cb26c87025e3cea7e22fae15dc4ee8999cdf99af</guid>
       <pubDate>Sun, 20 Dec 2026 08:11:54 +0000</pubDate>
-      <description>95ブックマーク / About Me 渡邉 洋平(watany) • • • • 所属：NTTテクノクロス株式会社 AWS Ambassadors(2024〜) JAWS-UG東京(AWSコミュニティ) 運営 寄稿：CodeZine ◦ 仕様駆動開発への期待と誤解 2026年5月2日（土）発売 https://www.sbcr.jp/product/4815636593/ 2 スピーチで頻出の説話 - アル‧ゴア⽒（2007年) - &gt; (私訳)アフリカの</description>
+      <description>96ブックマーク / About Me 渡邉 洋平(watany) • • • • 所属：NTTテクノクロス株式会社 AWS Ambassadors(2024〜) JAWS-UG東京(AWSコミュニティ) 運営 寄稿：CodeZine ◦ 仕様駆動開発への期待と誤解 2026年5月2日（土）発売 https://www.sbcr.jp/product/4815636593/ 2 スピーチで頻出の説話 - アル‧ゴア⽒（2007年) - &gt; (私訳)アフリカの</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/e49784663ef7bde2b5b5846b149e0076552a85f2/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Ffiles.speakerdeck.com%2Fpresentations%2F34f78ffa8c1943eb99e0644ac873cc71%2Fslide_0.jpg%3F41814203" />
     </item>
@@ -82,7 +127,7 @@
       <link>https://gihyo.jp/article/2026/12/pdd-kit-mit-license</link>
       <guid isPermaLink="false">urn:sha256:0851117f2f95a53d98669b8e21c72b99accdbe7cb5b507df7f80c8ec32fb53fb</guid>
       <pubDate>Sun, 20 Dec 2026 08:11:54 +0000</pubDate>
-      <description>27ブックマーク / GitHub Next⁠⁠、形式検証を支援する「PDD Kit」をMITライセンスで公開 ――コードが仕様どおりに動くことをAIエージェントが証明し⁠⁠、仕様が開発者の意図に沿っているかも確認 GitHub Nextは2026年12月18日、コードの形式検証を支援する「Proof-Driven Development Kit（PDD Kit）」のソースコードをMITライセンスで公開した[1]。PDD Kitは、GitHub NextとM</description>
+      <description>28ブックマーク / GitHub Next⁠⁠、形式検証を支援する「PDD Kit」をMITライセンスで公開 ――コードが仕様どおりに動くことをAIエージェントが証明し⁠⁠、仕様が開発者の意図に沿っているかも確認 GitHub Nextは2026年12月18日、コードの形式検証を支援する「Proof-Driven Development Kit（PDD Kit）」のソースコードをMITライセンスで公開した[1]。PDD Kitは、GitHub NextとM</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/3484b441565de1e9dce1d2c06263775384d30de5/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fgihyo.jp%2Fassets%2Fimages%2Farticle%2F2026%2F12%2Fpdd-kit-mit-license%2Fpdd-kit.png" />
     </item>
@@ -91,16 +136,34 @@
       <link>https://gfx.hatenablog.com/entry/2026/12/19/224758</link>
       <guid isPermaLink="false">urn:sha256:b5d97ea6ea6fb01f214fe4dc6e6476ec1754acfa953522ba7e9ac6a1a4d7c200</guid>
       <pubDate>Sun, 20 Dec 2026 00:58:40 +0000</pubDate>
-      <description>27ブックマーク / 「agentic coding 時代のプログラミング言語」を目指して Wado を作り始めて、一年ほどになります。Wado は 100% agentic coding で作っています。コンパイラも標準ライブラリも、書いているのは Anthropic の LLM です。コンパイラは 50 万行、Wado で書いたコードも 50 万行ほどになりました。最近は、Wado 製のツールである Windrow を仕事でも使い始めています。 そんな折</description>
+      <description>28ブックマーク / 「agentic coding 時代のプログラミング言語」を目指して Wado を作り始めて、一年ほどになります。Wado は 100% agentic coding で作っています。コンパイラも標準ライブラリも、書いているのは Anthropic の LLM です。コンパイラは 50 万行、Wado で書いたコードも 50 万行ほどになりました。最近は、Wado 製のツールである Windrow を仕事でも使い始めています。 そんな折</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/940360dec9f837d91652432419621766e888d4eb/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fogimage.blog.st-hatena.com%2F13208692334729887881%2F14729835035357524041%2F1797688917" />
+    </item>
+    <item>
+      <title>なぜAI駆動開発の実戦派は一周回って「ビルドなし・Vanilla JS」を選ぶのか──仕様は固めて実装は引き算するGoogle本国流の最適解 - Qiita</title>
+      <link>https://qiita.com/Pulsar-K/items/8e34d397088a9caf2d05</link>
+      <guid isPermaLink="false">urn:sha256:449db07a3b6fd6bd0fcadb4c0fbd8797ccf02eb131239abacb6866dbee40e3c9</guid>
+      <pubDate>Sat, 19 Dec 2026 17:06:16 +0000</pubDate>
+      <description>37ブックマーク / この記事自体を証明する「依存ゼロ・ビルドゼロ（単一 index.html 6KB）」の比較シミュレータ： https://npulsar-droid.github.io/qiita-advent-media-2026/nobuild_vanilla_js_lab/ はじめに：5億トークンの実戦と、Google本国の「引き算トレンド」の交差点 私は今年、Google のエージェント統合開発環境 Antigravity（直近2週間のメインセ</description>
+      <category>プログラミング</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/349e9eb01fbb3a9269a030e14817a5d7929b9b69/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fqiita-user-contents.imgix.net%252Fhttps%25253A%25252F%25252Fcdn.qiita.com%25252Fassets%25252Fpublic%25252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%253Fixlib%253Drb-4.1.1%2526w%253D1200%2526blend64%253DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmF2YXRhcnMuZ2l0aHVidXNlcmNvbnRlbnQuY29tJTJGdSUyRjI2OTM1OTYwOCUzRnYlM0Q0P2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz1kMjU5YTRjZjZkMmZhYmI4ZDM5N2Q5Y2E2Yjc3Yjk0Nw%2526blend-x%253D120%2526blend-y%253D467%2526blend-w%253D82%2526blend-h%253D82%2526blend-mode%253Dnormal%2526s%253D8f4b372addb150d6ac1c94317ce551cb%3Fixlib%3Drb-4.1.1%26w%3D1200%26fm%3Djpg%26mark64%3DaHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgxJUFBJUUzJTgxJTlDQUklRTklQTclODYlRTUlOEIlOTUlRTklOTYlOEIlRTclOTklQkElRTMlODElQUUlRTUlQUUlOUYlRTYlODglQTYlRTYlQjQlQkUlRTMlODElQUYlRTQlQjglODAlRTUlOTElQTglRTUlOUIlOUUlRTMlODElQTMlRTMlODElQTYlRTMlODAlOEMlRTMlODMlOTMlRTMlODMlQUIlRTMlODMlODklRTMlODElQUElRTMlODElOTclRTMlODMlQkJWYW5pbGxhJTIwSlMlRTMlODAlOEQlRTMlODIlOTIlRTklODElQjglRTMlODElQjYlRTMlODElQUUlRTMlODElOEIlRTIlOTQlODAlRTIlOTQlODAlRTQlQkIlOTUlRTYlQTclOTglRTMlODElQUYlRTUlOUIlQkElRTMlODIlODElRTMlODElQTYlRTUlQUUlOUYlRTglQTMlODUlRTMlODElQUYlRTUlQkMlOTUlRTMlODElOEQlRTIlODAlQTYmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz0yMjBhNjEzNWNhNzM5NmIwNzcwMDA2YmJmYWVkYmM5ZQ%26mark-x%3D120%26mark-y%3D112%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBQdWxzYXItSyZ0eHQtY29sb3I9JTIzM0EzQzNDJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPWMyODJlYWE1NWUyZmZjMjExMmMzYTllZDg5OWVkYzMx%26blend-x%3D242%26blend-y%3D480%26blend-w%3D838%26blend-h%3D46%26blend-fit%3Dcrop%26blend-crop%3Dleft%252Cbottom%26blend-mode%3Dnormal%26s%3Dd674d537e7daae0fe22e7c24171cc569" />
+    </item>
+    <item>
+      <title>Leanで証明されたアプリケーションを作りたい | κeenのHappy Hacκing Blog</title>
+      <link>https://keens.github.io/blog/2026/12/19/leandeshoumeisaretaapurike_shonwotsukuritai/</link>
+      <guid isPermaLink="false">urn:sha256:b7de3240e48fa152f238667634dee5c39770ae43ca60d791bd46ff1d58c5295a</guid>
+      <pubDate>Sat, 19 Dec 2026 17:06:16 +0000</pubDate>
+      <description>46ブックマーク / κeenです。最近はvibe codingで定理証明をするのが流行ってるらしいですね。どうやらLLMのおかげで定理証明のコストを踏み倒せるとか、なんなら示したい定理自体もLLMが書いてくれるから人間はやりたいことを書くだけでいいとか。本当だったら夢がありますね。一つ、試してみましょう。 目指すのはEnd to Endと言うか、完成したプログラムに入力を与えると求めた出力が得られることを証明したアプリケーションです。軽くWebアプリケーシ</description>
+      <category>プログラミング</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/9d5eda83de1f76eb71fc248f9fc1cb2b7a5a9c0e/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fkeens.github.io%2Fimages%2Fogp%2Fpost%2FLeandeshoumeisaretaapurike_shonwotsukuritai.png" />
     </item>
     <item>
       <title>「史上最大のコンピューター基盤の刷新」が始まった Anthropicが新言語を公開 - AI新聞</title>
       <link>https://exawizards.com/column/ai-trend/news-12-19-2026/</link>
       <guid isPermaLink="false">urn:sha256:83ff42722aa0e2ab82b4a80c4da26113d8ccfb6c1145d20f3e0e4dbabe27c749</guid>
       <pubDate>Sat, 19 Dec 2026 12:09:26 +0000</pubDate>
-      <description>270ブックマーク / 米AI開発大手のAnthropicが、新しいプログラミング言語「Rattle」を公開した。AIがプログラムの大半を書く時代を想定したものだ。 米ベンチャーキャピタルのAndreessen Horowitz（a16z）でインフラ分野の投資を統括するMartin Casado氏は、これを受けて「あらゆるものを作り直す時が来た」とXに投稿した。 AIは既に、人間が使ってきた言語でプログラムを書ける。なぜ今、プログラミング言語そのものを作り直す</description>
+      <description>272ブックマーク / 米AI開発大手のAnthropicが、新しいプログラミング言語「Rattle」を公開した。AIがプログラムの大半を書く時代を想定したものだ。 米ベンチャーキャピタルのAndreessen Horowitz（a16z）でインフラ分野の投資を統括するMartin Casado氏は、これを受けて「あらゆるものを作り直す時が来た」とXに投稿した。 AIは既に、人間が使ってきた言語でプログラムを書ける。なぜ今、プログラミング言語そのものを作り直す</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/58aecf2805aa28a361d0227eead1a6d1eaba0667/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fexawizards.com%2Fcolumn%2Fwp-content%2Fuploads%2F2026%2F12%2F%25E3%2582%25B9%25E3%2582%25AF%25E3%2583%25AA%25E3%2583%25BC%25E3%2583%25B3%25E3%2582%25B7%25E3%2583%25A7%25E3%2583%2583%25E3%2583%2588-2026-12-19-9.29.08-1024x569.png" />
     </item>
@@ -109,7 +172,7 @@
       <link>https://gihyo.jp/article/2026/12/rattle-research-preview</link>
       <guid isPermaLink="false">urn:sha256:d23308369fb4a527297cf3f4971b12e3d53b1157a98eef0a7103281df27e353b</guid>
       <pubDate>Sat, 19 Dec 2026 12:09:26 +0000</pubDate>
-      <description>48ブックマーク / Anthropic⁠⁠、プログラミング言語「Rattle」を研究プレビューとして公開 ――x86-64版Linux向け実行ファイルの動作まで形式検証 Anthropicは、プログラミング言語「Rattle」の研究プレビューをGitHubで公開した。Rattleでは、x86-64版Linux向けに生成した実行ファイルが、開発者の定めた仕様通りに動くことを数学的に証明できる。 証明には、x86-64プロセッサーとLinuxの動作を表すモデル</description>
+      <description>49ブックマーク / Anthropic⁠⁠、プログラミング言語「Rattle」を研究プレビューとして公開 ――x86-64版Linux向け実行ファイルの動作まで形式検証 Anthropicは、プログラミング言語「Rattle」の研究プレビューをGitHubで公開した。Rattleでは、x86-64版Linux向けに生成した実行ファイルが、開発者の定めた仕様通りに動くことを数学的に証明できる。 証明には、x86-64プロセッサーとLinuxの動作を表すモデル</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/14bfdf9859a5d0b5d19061f3c3cfffad38b68e91/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fgihyo.jp%2Fassets%2Fimages%2Farticle%2F2026%2F12%2Frattle-research-preview%2Frattle.png" />
     </item>
@@ -118,7 +181,7 @@
       <link>https://dev.classmethod.jp/articles/why-shared-ai-skills-go-unused/</link>
       <guid isPermaLink="false">urn:sha256:5824e4e30a4cb90d4ffe048936a2bcd5a682110364d10f323633b123104c0369</guid>
       <pubDate>Sat, 19 Dec 2026 12:09:26 +0000</pubDate>
-      <description>239ブックマーク / 共有されたスキル、使っていますか？ 私の職場では最近、Claude Code などの AI エージェントの「スキル（SKILL.md）」を作って共有しようという動きがあります。 しかし共有用のリポジトリやプラグインを用意してスキルを集めてみても、ほとんど使われていないように感じます。私がチームに共有したスキルも使われている様子はありませんし、他の人が共有してくれたスキルも結局私は使っていません。 他の会社ではどうなのかなと思っていたので</description>
+      <description>242ブックマーク / 共有されたスキル、使っていますか？ 私の職場では最近、Claude Code などの AI エージェントの「スキル（SKILL.md）」を作って共有しようという動きがあります。 しかし共有用のリポジトリやプラグインを用意してスキルを集めてみても、ほとんど使われていないように感じます。私がチームに共有したスキルも使われている様子はありませんし、他の人が共有してくれたスキルも結局私は使っていません。 他の会社ではどうなのかなと思っていたので</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/53cf78d1cd766c15571e03257ad690612c6528ab/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fdevio2024-media.developers.io%2Fimage%2Fupload%2Ff_auto%2Cq_auto%2Fc_limit%2Cw_1200%2Fv1797295123%2Feyecatch%2Fmkafoiorcparqn2mcrxd.jpg" />
     </item>
@@ -136,7 +199,7 @@
       <link>https://techblog.goinc.jp/entry/2026/12/20/090000</link>
       <guid isPermaLink="false">urn:sha256:43030481924c0b6fb2444a57a915da5be0f8aa280cbaa2b384d257bb0cb9e92e</guid>
       <pubDate>Fri, 18 Dec 2026 23:42:57 +0000</pubDate>
-      <description>48ブックマーク / こんにちは！タクシーアプリ『GO』のiOS版を開発している和尚です。 GO Tech Blogでは初めまして！ さっそくですが、今回はアプリ内のデバッグ機能をCodexやClaude CodeといったAIエージェントから操作できるようにした話を書いていきたいと思います。 この記事で話したいこと ここ一年の開発プロセスの変わりようには、私も正直驚いています。日々ついていくのに必死です…。 この記事を読んでくださっている人間の皆さま、そして</description>
+      <description>50ブックマーク / こんにちは！タクシーアプリ『GO』のiOS版を開発している和尚です。 GO Tech Blogでは初めまして！ さっそくですが、今回はアプリ内のデバッグ機能をCodexやClaude CodeといったAIエージェントから操作できるようにした話を書いていきたいと思います。 この記事で話したいこと ここ一年の開発プロセスの変わりようには、私も正直驚いています。日々ついていくのに必死です…。 この記事を読んでくださっている人間の皆さま、そして</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/bde79e0ada81fdc84fde8345114d5c0bba6d29a1/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F2288068ee181e4b45f86a2195fcd251fedfe80e6%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fg%252Fgo_dev%252F20261216%252F20261216104331.jpg" />
     </item>
@@ -145,16 +208,16 @@
       <link>https://github.com/anthropics/rattle</link>
       <guid isPermaLink="false">urn:sha256:496e24f305498e1dfd3c23283372674d294e76b9eb9da37dc1812961157e1c95</guid>
       <pubDate>Fri, 18 Dec 2026 23:42:57 +0000</pubDate>
-      <description>188ブックマーク / Rattle is a Rust-like, dependently-typed language with the following goals: Correctness: Rattle enables end-to-end verification of general-purpose programs, all the way down to their executable's bytes running on the tar</description>
+      <description>189ブックマーク / Rattle is a Rust-like, dependently-typed language with the following goals: Correctness: Rattle enables end-to-end verification of general-purpose programs, all the way down to their executable's bytes running on the tar</description>
       <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/b5a24e91bb74de60e949c48db2461b8511a42aa6/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fopengraph.githubassets.com%2Ffe47b75c64d94ebbc9d2c9bdc292a77c2b54852e24925a5957f39b78ff4c0f7d%2Fanthropics%2Frattle" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/767321a6478cc753cf00c2198b47290dd4a392ac/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fopengraph.githubassets.com%2F127c8058fda853146c542da00125bec0a0c57ea35f9e0360ac44e246c185dbdb%2Fanthropics%2Frattle" />
     </item>
     <item>
       <title>AI駆動開発の認知負荷を下げるために自分がやっている工夫</title>
       <link>https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips</link>
       <guid isPermaLink="false">urn:sha256:4c3e7800dc562681d5594fbbf5e0643e61baf0a249566233903882f1ba38552c</guid>
       <pubDate>Fri, 18 Dec 2026 12:46:59 +0000</pubDate>
-      <description>52ブックマーク / はじめに こんにちは。今回は、AIを使ってソフトウェア開発を進める中で増え続ける「認知負荷」をどう下げているか、自分が実践している工夫や考え方について書いてみます。 この記事で想定しているのは、次のような開発現場です。 扱う情報の8割くらいがAIによって生成されており、人間が直接読むにはつらい量と粒度になっている タスクが常に100個ほど溜まっており、複数の実装やレビュー依頼を並列でさばかなければならない こうした「情報過多」かつ「高並</description>
+      <description>53ブックマーク / はじめに こんにちは。今回は、AIを使ってソフトウェア開発を進める中で増え続ける「認知負荷」をどう下げているか、自分が実践している工夫や考え方について書いてみます。 この記事で想定しているのは、次のような開発現場です。 扱う情報の8割くらいがAIによって生成されており、人間が直接読むにはつらい量と粒度になっている タスクが常に100個ほど溜まっており、複数の実装やレビュー依頼を並列でさばかなければならない こうした「情報過多」かつ「高並</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/8fd70575ecf6d9584d530e86376daf0ee5c5ddce/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--8NflF98B--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3AAI%2525E9%2525A7%252586%2525E5%25258B%252595%2525E9%252596%25258B%2525E7%252599%2525BA%2525E3%252581%2525AE%2525E8%2525AA%25258D%2525E7%25259F%2525A5%2525E8%2525B2%2525A0%2525E8%25258D%2525B7%2525E3%252582%252592%2525E4%2525B8%25258B%2525E3%252581%252592%2525E3%252582%25258B%2525E3%252581%25259F%2525E3%252582%252581%2525E3%252581%2525AB%2525E8%252587%2525AA%2525E5%252588%252586%2525E3%252581%25258C%2525E3%252582%252584%2525E3%252581%2525A3%2525E3%252581%2525A6%2525E3%252581%252584%2525E3%252582%25258B%2525E5%2525B7%2525A5%2525E5%2525A4%2525AB%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_37%3Achoimake%252Cx_203%252Cy_121%2Fg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2MwYTQzYjhhZjUuanBlZw%3D%3D%252Cr_max%252Cw_90%252Cx_87%252Cy_95%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
     </item>
@@ -189,7 +252,7 @@
       <link>https://tellme.tokyo/post/2026/12/16/rex/</link>
       <guid isPermaLink="false">urn:sha256:920191e0403e574b7225bd618f50f707e4089b5ce1967421b90facbf5eb872e3</guid>
       <pubDate>Thu, 17 Dec 2026 19:01:52 +0000</pubDate>
-      <description>205ブックマーク / Rex 自体は、waitlist に登録して public testing の頃から触ってはいた。ただ、その頃の印象は「ちょっと見た目が良くて便利なターミナル」くらいだった。それが変わったのは、12月3日に iPhone と iPad のアプリが 1.0 として出てから。 今回の記事では、Rex に移行して良かったところと、気になったところを書いてみる。 Rex はあくまでターミナル 最近は、Orca、Paseo、T3 Code のよう</description>
+      <description>206ブックマーク / Rex 自体は、waitlist に登録して public testing の頃から触ってはいた。ただ、その頃の印象は「ちょっと見た目が良くて便利なターミナル」くらいだった。それが変わったのは、12月3日に iPhone と iPad のアプリが 1.0 として出てから。 今回の記事では、Rex に移行して良かったところと、気になったところを書いてみる。 Rex はあくまでターミナル 最近は、Orca、Paseo、T3 Code のよう</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/f93f32fe43e8368fafd1823198bd73867dc831fb/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Ftellme.tokyo%2Fog.png" />
     </item>
@@ -203,103 +266,31 @@
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/4d1c1f5873644673ea92cce866c59ecbe8036926/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fclaude.dev%2Fblog%2Frethinking-claude-code-best-practices%2Fog.png" />
     </item>
     <item>
-      <title>ComfyUI開発企業が初の独自開発モデル「Comfy Tatami」を公開、3DCGやゲーム制作に役立つPBRマテリアルをローカルで生成可能</title>
-      <link>https://gigazine.net/news/20261217-comfy-tatami/</link>
-      <guid isPermaLink="false">urn:sha256:6fc0c815b5b20614e25a4eb69f56791b3ae74e8899bd2feac32845183ae78d43</guid>
-      <pubDate>Thu, 17 Dec 2026 13:06:57 +0000</pubDate>
-      <description>19ブックマーク / 画像生成AIや動画生成AIの実行アプリとして人気を集めているComfyUIの開発企業が、同社初の独自開発モデル「Comfy Tatami」を2026年12月16日に公開しました。Comfy Tatamiはテキストや画像を入力してPBRマテリアルを生成することができます。 Comfy Tatami — PBR material estimation in ComfyUI https://comfy.org/comfy-tatami/ In</description>
+      <title>旧iOSで「三井住友銀行アプリ」利用者が被害にあった不正送金についてまとめてみた - piyolog</title>
+      <link>https://piyolog.hatenadiary.jp/entry/2026/12/21/160920</link>
+      <guid isPermaLink="false">urn:sha256:b5bb433004fa2d322cd00f7c8005ef8c3fbdb4146a8cbbccc1dc08e239179060</guid>
+      <pubDate>Mon, 21 Dec 2026 15:24:14 +0000</pubDate>
+      <description>126ブックマーク / 2026年12月19日、三井住友銀行のアプリが何者かに不正操作され、兵庫県内の会社員の口座から預金が引き出されたと報じられました。ここでは関連する情報をまとめます。 更新を尋ねる表示の後に操作不能 兵庫県内に住む40代の会社員によると、2026年12月17日夜、自身のスマートフォンで三井住友銀行アプリの画面をタップすると更新を尋ねる表示が出た。「はい」を押した後、しばらくして操作不能となった。取引明細では普通預金から4回にわたり出金され</description>
       <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/ed46fcc9425267cdd5209027b1319ce8b652b3c0/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fi.gzn.jp%2Fimg%2F2026%2F12%2F17%2Fcomfy-tatami%2F00.png" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/633c1aa960f96ee79654f3e95055cd477e5dae97/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2Fc72bc2ea86f8e81352e77ffda6b2e95b573a6acc%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fp%252Fpiyokango%252F20261221%252F20261221160604.png" />
     </item>
     <item>
-      <title>Software Factoryも形式検証も必要ありません</title>
-      <link>https://shuymn.me/posts/2026-12-17-rethinking-software-factory</link>
-      <guid isPermaLink="false">urn:sha256:acc88d21a89deaf88375dc5439aaf6648c4b64262f968029ae4f30d656730835</guid>
-      <pubDate>Thu, 17 Dec 2026 13:06:57 +0000</pubDate>
-      <description>69ブックマーク / 最近、開発ループ全体をクラウド基盤やハーネスで自律化する「Software Factory」や、LLMが書くコードの正しさを機械的に保証しようという形式検証の話題をよく目にする。どちらも個々の技術としては面白いのだが、今のソフトウェアエンジニアリング全体がこぞってそちらへ向かっている空気にはどうも納得がいっていない。解こうとしている問題の設定自体がズレているように見えるからだ。 このモヤモヤを考えていたとき、Programming as</description>
+      <title>新規案件のQAバグを半減させた「不具合の可視化」と「AIによるqa-reviewワークフロー」の実践録 - freee Developers Hub</title>
+      <link>https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day_21</link>
+      <guid isPermaLink="false">urn:sha256:50985ca7dbcf7026e90172794be185b2955ae29b2d8f99082c4214dfb4638f25</guid>
+      <pubDate>Mon, 21 Dec 2026 15:24:14 +0000</pubDate>
+      <description>13ブックマーク / はじめに こんにちは！freeeでQAエンジニアをしている菅野ゆりかです。 新規案件や大型機能の立ち上げ期は、複数の開発チームが並行して画面や機能の開発を進めるため、QAフェーズに入ったタイミングでバグが集中し、QAの起票コストとエンジニアの修正・手戻りコストが膨らみがちです。 私たちのチームでも立ち上げ期、まさにこの「手戻りの多さ」が大きな課題になっていました。 しかし、問題は「実装のバグ」だけではありませんでした。 テストケースのレ</description>
       <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/0ea1839823c8ca1f6de1b9217cfc05409b5fdc4b/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fshuymn.me%2Fog%2Fja%2F2026-12-17-rethinking-software-factory-998cfc89.png" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/abeb0d93398df37c4625b7e2efdaf7a06c361d09/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fogimage.blog.st-hatena.com%2F10328749687206057058%2F14729835035341378859%2F1797814803" />
     </item>
     <item>
-      <title>AIを活用した政府情報システム開発の実践的な指針「AI駆動開発実践ガイドブック」を公表します｜デジタル庁</title>
-      <link>https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79</link>
-      <guid isPermaLink="false">urn:sha256:b530d3e278b58d5dcb8e321341b96f4587000a72a5dbfa823ca7163de854346e</guid>
-      <pubDate>Thu, 17 Dec 2026 05:53:51 +0000</pubDate>
-      <description>394ブックマーク / ホームプレスルームAIを活用した政府情報システム開発の実践的な指針「AI駆動開発実践ガイドブック」を公表します AIを活用した政府情報システム開発の実践的な指針「AI駆動開発実践ガイドブック」を公表します 公開日：2026年12月17日 デジタル庁は、AIを活用して政府情報システムを開発するための実践的な指針として、「AI駆動開発実践ガイドブック」（DS-930）を、デジタル社会推進標準ガイドライン群の一つとして公表します。AIに開発作</description>
+      <title>2026年版 私がAIエージェントと協働しながら集中する方法 - じゃあ、おうちで学べる</title>
+      <link>https://syu-m-5151.hatenablog.com/entry/2026/12/20/142543</link>
+      <guid isPermaLink="false">urn:sha256:aaea3067d2e03910ad661b13ca027c8f7b52c28dce207be05eb7d96e71cb6af4</guid>
+      <pubDate>Mon, 21 Dec 2026 15:24:14 +0000</pubDate>
+      <description>6ブックマーク / 慣れた 一年前、2025年版をこう書き出した。 AIエージェントを使い始めてから、30分も集中が持たない。いや、10分だろうか。 syu-m-5151.hatenablog.com この記事は集中を取り戻すまでの話だった。作業しながら自分を観察し、気が逸れた瞬間に「あ、今逸れた」と気づいて戻る。これをひたすら続けて、「ポモドーロの25分間、集中が途切れることはほとんどない」と書けるところまで来たのである。 それから一年たった。人間とは慣</description>
       <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/ac2910a03395cfc03933ad75bc7565b84763c9e2/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.digital.go.jp%2Fthemes%2Fcustom%2Fgov_theme_da_2023%2Fassets%2Fimages%2Fogp.png" />
-    </item>
-    <item>
-      <title>30年以上の時を越えた『エストポリス伝記 I&amp;II』復刻の舞台裏──2年かけて契約関係をクリア、遠方の倉庫からのソースコード発掘、そしてエムツー解析班が難解なデータを解読するまでの記録</title>
-      <link>https://news.denfaminicogamer.jp/interview/261217e</link>
-      <guid isPermaLink="false">urn:sha256:2d47c453a7791a0eaf9d9006b5684a287202b065059bc9ee5c8c512295bbdd10</guid>
-      <pubDate>Thu, 17 Dec 2026 05:53:51 +0000</pubDate>
-      <description>80ブックマーク / 取材の席に広げられたのは、色褪せた紙資料だった──。 いまから35年前、当時20代半ばだった若きクリエイター・宮田正英氏が綴った『エストポリス伝記』の企画書である。 そこには、シリーズを3部作として作る構想も記されていた。 1993年に『1』、1995年に『2』が、スーパーファミコン用のRPGとしてタイトーから発売される。しかし物語を締めくくるはずだった3作目は、開発の途中で発売元の日本フレックスが突然倒産し、そのまま幻の作品となった。</description>
-      <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/cd1352b2226e702b7fbcd6cb051c9bd783299564/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fnews.denfaminicogamer.jp%2Fwp-content%2Fuploads%2F2027%2F12%2F03202c29a1cd4997000073967fa7c38b.jpg" />
-    </item>
-    <item>
-      <title>[みんなのケータイ]なぜライターは自分用のテキストエディタを作るのか。それは茨の道だというのに</title>
-      <link>https://k-tai.watch.impress.co.jp/docs/column/minna/2164566.html</link>
-      <guid isPermaLink="false">urn:sha256:ab29c2af7db297575dcb0cbd0437bc8b85faefb3c0d2bb31b74e9a1895296868</guid>
-      <pubDate>Thu, 17 Dec 2026 00:05:50 +0000</pubDate>
-      <description>59ブックマーク</description>
-      <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/5c53f3f8bb8fe07d623652835d03564277a1571e/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fk-tai.watch.impress.co.jp%2Fimg%2Fktw%2Flist%2F2164%2F566%2F001.jpg" />
-    </item>
-    <item>
-      <title>AIエージェント時代を生き延びるために自分がやっていること - 渋谷駅前で働くデータサイエンティストのブログ</title>
-      <link>https://tjo.hatenablog.com/entry/2026/12/16/180000</link>
-      <guid isPermaLink="false">urn:sha256:7fbf25e234bd4364a358b027a8a96141a8b72352025710fa097a41d8f8bcfccc</guid>
-      <pubDate>Wed, 16 Dec 2026 17:15:09 +0000</pubDate>
-      <description>111ブックマーク / 今回の記事ですが、当初は「AIエージェント時代にデータサイエンティストはいかにして生き延びるべきか」みたいな総花的なテーマにしようかと考えていました。ところが、 AIエージェント時代において「〇〇（専門的な職種）は失業する・しない」という大雑把な議論はもはや意味をなさない気がしているので、今後は「俺は失業する・しない」とか「お前は失業する・しない」とか「俺は失業しないために〇〇をしている」みたいな議論をした方がまだ何ぼか建設的なのではと</description>
-      <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/f95d26fb116a2111054378438aba7f1aa08a7f23/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F6e435bf5364adca497cf6167471db2d8ef3aea57%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252FT%252FTJO%252F20261215%252F20261215003028.jpg" />
-    </item>
-    <item>
-      <title>プログラミング経験ゼロの税理士がAIで業務ツール自作 待っていたのは月100時間の“保守地獄” ……一体何が起きた？</title>
-      <link>https://www.itmedia.co.jp/news/article/2612/16/2000004051/2</link>
-      <guid isPermaLink="false">urn:sha256:53fc123269bcabf735a373c31371609990a15afe886f466fa131cda6cbd2e324</guid>
-      <pubDate>Wed, 16 Dec 2026 17:15:09 +0000</pubDate>
-      <description>37ブックマーク / 不具合連発で疲弊――稼働後に待っていた「保守地獄」 鈴木氏は、深夜も、家族と出かける休日も、Claude Codeに指示を出し続けた。米OpenAIの「Codex」にもコードを見せ、Claude Codeの修正案について意見を求めた。鈴木氏の印象では、Claude Codeは「良くも悪くもおせっかい」で、Codexは「比較的愚直に取り組む」という。それぞれの特性を踏まえ、場面に応じて使い分けた。 試作の出来がよく、実務向けに仕上げるのも</description>
-      <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/d77ea37eec7440dc92406d87f06eee39f9516e40/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.itmedia.co.jp%2Fnews%2Farticle%2Fogp%2F2612%2F16%2F2000004051%2F10014808%2F2048" />
-    </item>
-    <item>
-      <title>AI ですぐ作れる時代こそ、「どうすれば楽に作れるか」から考える - Speee DEVELOPER BLOG</title>
-      <link>https://tech.speee.jp/entry/think-requirements-before-ai-builds</link>
-      <guid isPermaLink="false">urn:sha256:7766c194f888436d0e0d259052f18dae6a591db31e2d8c169f2fae543d2fa76a</guid>
-      <pubDate>Mon, 21 Dec 2026 05:41:58 +0000</pubDate>
-      <description>47ブックマーク / ※この記事は、2026 Speee Advent Calendar 21日目の記事です。昨日の記事はこちら はじめに こんにちは、DX 事業本部でエンジニアをしている 22 新卒の高島です。去年のアドベントカレンダーでは、R&amp;D を地に足をつけて進めるやり方について書きました。 今年はその一歩先で、新しい機能を本番に入れて価値が出るかを確かめたり、検証を早めるためにビジネスメンバーの業務を軽くしたりと、仮説検証のための開発に多く関わりま</description>
-      <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/39ac5f022967b6f89ed893357d9b702a2aa01e40/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fogimage.blog.st-hatena.com%2F6653586347153657344%2F14729835035356314585%2F1797820202" />
-    </item>
-    <item>
-      <title>朝会の議事録をAIに読ませたら、案件の8割が「実装とレビュー」だった話 - Tabelog Tech Blog</title>
-      <link>https://tech-blog.tabelog.com/entry/advent-calendar-20261221</link>
-      <guid isPermaLink="false">urn:sha256:17161c75ad29ba949b8e7760152baffc2ce4164e8a6afdbc53e1e17017e97d71</guid>
-      <pubDate>Mon, 21 Dec 2026 05:41:58 +0000</pubDate>
-      <description>27ブックマーク / はじめに この記事は 食べログアドベントカレンダー2026 の21日目の記事です。 こんにちは。 食べログカンパニー 開発本部 新規事業開発部 求人チームでチームリーダーをしている@itayaです。 今回は、AIと朝会の議事録を組み合わせて、案件の振り返りをより具体化した事例をご紹介します。 はじめに 振り返りの解像度が低い問題 うまくいかない案件、多いですよね ダメだった3つの方法 1. メンバーにヒアリングする 2. Asanaに全</description>
-      <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/8606ee473ea8bb7f04738bbc3aaf9e538a7f5771/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F8a3d0132afcabade1d8d668ba5697287513eff09%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Ft%252Ftabelog_tech_blog%252F20261211%252F20261211105634.png" />
-    </item>
-    <item>
-      <title>50歳を迎える古参ソフトウェアエンジニアの生きる道 - CADDi Tech Blog</title>
-      <link>https://caddi.tech/2026/12/21/090010</link>
-      <guid isPermaLink="false">urn:sha256:f45283ba7b5fe70754b9bc586b3cbb64e0e2be5dd3387b18d68f0267d9a12956</guid>
-      <pubDate>Mon, 21 Dec 2026 05:41:58 +0000</pubDate>
-      <description>5ブックマーク / Control Plane部の小森 (@littleforest12)です。 こちらはCADDi Advent Calendar 2026の21日目の記事です。 目次 1. はじめに：気がつけば50歳 2. この1年の振り返り 3. プロジェクトの成功を目指す 個人による成果の限界 品質責任者として取り組んだこと 4. ベテランの武器は「理想と現実のギャップを埋める力」 事例1: テストレベルの境界定義 事例2: 不具合管理 5. それ</description>
-      <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/634fbeb7ffaa83b4b22dd5f4b3e66c4169e848fd/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2Fbeb266cff6fb13f703a528ce9509b8ff087f50ff%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fc%252Fcaddi-tech%252F20261221%252F20261221090011.png" />
-    </item>
-    <item>
-      <title>【修正版リリース済み】mackerel-agent のプラグイン用一時ディレクトリに関する脆弱性のお知らせ - Mackerel ブログ #mackerelio</title>
-      <link>https://mackerel.io/ja/blog/entry/announcement/20261221</link>
-      <guid isPermaLink="false">urn:sha256:7d60da98431df3decda577067882a555daed2accd0d6bf92a516b95084260066</guid>
-      <pubDate>Mon, 21 Dec 2026 05:41:58 +0000</pubDate>
-      <description>4ブックマーク / いつもMackerelをご利用いただき、ありがとうございます。 Mackerelが提供しているエージェントmackerel-agentのLinux版パッケージに、以下の脆弱性があることが判明しました。 本脆弱性は、mackerel-agent v0.89.0で修正しています。お手数をおかけいたしますが、最新版へのバージョンアップをお願いいたします。すぐにバージョンアップできない場合の回避策もあわせてご案内します。 ご利用の皆さまにはご心</description>
-      <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/c898cadd6d98dd5d2d2d48a505ee96193a901c28/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2Fed8f3bdd4a71098eb269a0adc12029d4255de351%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fm%252Fmackerelio%252F20261218%252F20261218171020.png" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/f9302a28d93b6e0e35a2e7c780842189de7f928d/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fogimage.blog.st-hatena.com%2F8454420450094081900%2F14729835035357816009%2F1797837874" />
     </item>
   </channel>
 </rss>
