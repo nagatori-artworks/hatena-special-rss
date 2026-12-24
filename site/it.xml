@@ -7,261 +7,291 @@
     <language>ja</language>
     <generator>PersonalHatenaRSS</generator>
     <item>
+      <title>iPhone「古いiOSでは広告表示だけで感染する」恐れあり、その手法を整理する</title>
+      <link>https://k-tai.watch.impress.co.jp/docs/news/2167704.html</link>
+      <guid isPermaLink="false">urn:sha256:a35e7c79e1f65abb1cf0f92b54c00796548e5bd10dd2809227dc4d4b13878442</guid>
+      <pubDate>Thu, 24 Dec 2026 17:16:36 +0000</pubDate>
+      <description>234ブックマーク</description>
+      <category>IT</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/e1c24e29aace7d14c46e6d57f18177019b088217/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fk-tai.watch.impress.co.jp%2Fimg%2Fktw%2Flist%2F2167%2F704%2F01.jpg" />
+    </item>
+    <item>
+      <title>AIによってやる気をなくしてしまったエンジニアの生き残り戦略</title>
+      <link>https://tubone-project24.xyz/2026/12/23/back-from-parental-leave-ai-coding/</link>
+      <guid isPermaLink="false">urn:sha256:cd09210885560b22495ffcc191369ef7266cc2ad5e5c70db7e945c4a49c1a31f</guid>
+      <pubDate>Thu, 24 Dec 2026 17:16:36 +0000</pubDate>
+      <description>90ブックマーク / なんだかな。 #Table of Contents 育休を半年取りました、その後 今思えばバイブコーディング…だった？ 戻ったら誰も手でコードを書いてなかった モデルもヤバいことになってた 仕様を読むのがめちゃくちゃしんどい チーム開発だから仕方ない…？ 仕様駆動開発と向き合う 読みやすさも気になりだした これって面白いのか？ コードを書く理由が消えていく 200個のリポジトリと犬小屋 AIでブーストされた時期もあった パーソナルエージ</description>
+      <category>IT</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/aa676d81ed8abfe9ea2eb3af22e7bfe86a42d095/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Ftubone-project24.xyz%2Fog%2F2026%2F12%2F23%2Fback-from-parental-leave-ai-coding.png" />
+    </item>
+    <item>
+      <title>コンサルはギュられるのかマッキンゼーとチュアの友人に聞いてみた結果｜納豆🔩@Z世代上京上昇エリサラの憂鬱</title>
+      <link>https://note.com/natto1919/n/n9f153758a223</link>
+      <guid isPermaLink="false">urn:sha256:35aa2bc4bcccd4cde607664ebae8d1eaa1ef399eb821dcbc7901ab5f29fedd35</guid>
+      <pubDate>Thu, 24 Dec 2026 17:16:36 +0000</pubDate>
+      <description>117ブックマーク / AIがホワイトカラーの仕事を次々と飲み込み始めている昨今、飲み屋でもタイムラインでも必ずと言っていいほど蒸し返されるテーマがある。 「で、結局のところコンサルはギュられるのか？」という問いだ。 この質問を当のコンサルタントたちに直接ぶつけると、だいたい判で押したような答えが返ってくる。「いや、コンサルはギュられない」「むしろAI導入支援で特需が来ている」「クライアントの泥臭い合意形成や政治はAIには無理だから、俺たちの価値は逆に上がる」</description>
+      <category>IT</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/8aa8c016a7888546c0a71ab033fdcd38b3db37b7/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fd2l930y2yx77uc.cloudfront.net%2Fproduction%2Fsocial_images%2F170d071e0edbefdf189744ce37848314d3f35d0a.png" />
+    </item>
+    <item>
+      <title>気象庁、アップル子会社のiTunesとマイクロソフトに天気予報の業務許可</title>
+      <link>https://k-tai.watch.impress.co.jp/docs/news/2167794.html</link>
+      <guid isPermaLink="false">urn:sha256:077f54741b5c1759c72909d5296ad5205de8dab6b1a6504ce3505d71996f0f08</guid>
+      <pubDate>Thu, 24 Dec 2026 17:16:36 +0000</pubDate>
+      <description>51ブックマーク</description>
+      <category>IT</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/d8a346c540c90bede5fe9417ee79f76c4c4a6de5/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fk-tai.watch.impress.co.jp%2Fimg%2Fktw%2Flist%2F2167%2F794%2F01.jpg" />
+    </item>
+    <item>
+      <title>設計の重要性、むしろ高まっていませんか？ - Qiita</title>
+      <link>https://qiita.com/IshitaTakeshi/items/a40f5fc35e5761c85942</link>
+      <guid isPermaLink="false">urn:sha256:db7e7dfa8827dbc0759734f630d1d0f9e94a753b0a0199271c453e0a32d59f0c</guid>
+      <pubDate>Thu, 24 Dec 2026 17:16:36 +0000</pubDate>
+      <description>35ブックマーク / Deleted articles cannot be recovered. Draft of this article would be also deleted. Are you sure you want to delete this article? この記事は「CyberAgent AI Lab Advent Calendar 2026」の24日目の記事です。 エージェントによる開発においてこそ、古典的な設計技法が重要である A</description>
+      <category>IT</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/f34d230af32de42d2fc2762c475618ee9cd40542/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fqiita-user-contents.imgix.net%252Fhttps%25253A%25252F%25252Fcdn.qiita.com%25252Fassets%25252Fpublic%25252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%253Fixlib%253Drb-4.1.1%2526w%253D1200%2526blend64%253DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFtYXpvbmF3cy5jb20lMkYwJTJGNDY5MzIlMkZwcm9maWxlLWltYWdlcyUyRjE0NzM2OTA4MTY_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPWQ5M2YyNzJkNTFiNjcyZGQ3MzEzYjllZTIxYzNjYjdl%2526blend-x%253D120%2526blend-y%253D467%2526blend-w%253D82%2526blend-h%253D82%2526blend-mode%253Dnormal%2526s%253D3cd3cfffddf3f310cf658df966d90a01%3Fixlib%3Drb-4.1.1%26w%3D1200%26fm%3Djpg%26mark64%3DaHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU4JUE4JUFEJUU4JUE4JTg4JUUzJTgxJUFFJUU5JTg3JThEJUU4JUE2JTgxJUU2JTgwJUE3JUUzJTgwJTgxJUUzJTgyJTgwJUUzJTgxJTk3JUUzJTgyJThEJUU5JUFCJTk4JUUzJTgxJUJFJUUzJTgxJUEzJUUzJTgxJUE2JUUzJTgxJTg0JUUzJTgxJUJFJUUzJTgxJTlCJUUzJTgyJTkzJUUzJTgxJThCJUVGJUJDJTlGJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9ZDRlZGE1MDY3OTJhZmM4NjIzMzlmZTUzYWQwY2U0MmI%26mark-x%3D120%26mark-y%3D112%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBJc2hpdGFUYWtlc2hpJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9MGEyMTMwNjFiMzUxNmFjMzUzOTAyNGU0NjVlMTVkNTc%26blend-x%3D242%26blend-y%3D480%26blend-w%3D838%26blend-h%3D46%26blend-fit%3Dcrop%26blend-crop%3Dleft%252Cbottom%26blend-mode%3Dnormal%26s%3Dc9e8e6f7f8780b2d69f2c7c4cf26a703" />
+    </item>
+    <item>
+      <title>国立国会図書館、地図上でクリックした地点の地図資料を串刺し検索できる新機能を公開【やじうまWatch】</title>
+      <link>https://internet.watch.impress.co.jp/docs/yajiuma/2167588.html</link>
+      <guid isPermaLink="false">urn:sha256:19e6283c14f9cacfe98e1ce178a67a606ec845d786a021e27614488b94940356</guid>
+      <pubDate>Thu, 24 Dec 2026 17:16:36 +0000</pubDate>
+      <description>42ブックマーク</description>
+      <category>IT</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/52d4194346f5cadf684fa230ecac2e03e70a6713/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Finternet.watch.impress.co.jp%2Fimg%2Fiw%2Flist%2F2167%2F588%2Fyajiuma-watch_1.png" />
+    </item>
+    <item>
+      <title>[24話]世界を繋ぎ尽くすインターネット巫女 - コガッツオ/木野イチカ | 少年ジャンプ＋</title>
+      <link>https://shonenjumpplus.com/episode/9253191258425838561</link>
+      <guid isPermaLink="false">urn:sha256:dbb40d1cd42f73feec4b59448ca8f0315a6d4b67be26516073b1a27ba00d7227</guid>
+      <pubDate>Thu, 24 Dec 2026 17:16:36 +0000</pubDate>
+      <description>13ブックマーク / 世界を繋ぎ尽くすインターネット巫女 コガッツオ/木野イチカ &lt;毎週金曜更新&gt;時は明治時代－1890年。好奇心旺盛のカナコは選ばれし巫女だけが操れる「万国巫女霊子網」、通称「インタァネット」に大熱狂。ある時は掲示板を嗜み、またある時は耽美な画像にのめり込むが…!? [JC2巻発売中]</description>
+      <category>IT</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/637775750886c48d0b0411ea81cc129f3ce4d011/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191254046896605-c9284fb80e546170835b40a9240660b3%3F1797906545" />
+    </item>
+    <item>
+      <title>【重要】Keychron Launcherで配布されたソフトウェアの改ざんに関するお知らせ - KOPEK JAPAN</title>
+      <link>https://kopek.jp/keychron-launcher-security-incident/</link>
+      <guid isPermaLink="false">urn:sha256:1233ba7f2b9342bc02fa4650178a506ba5f1e3826153693aef10ffc05ef22c9b</guid>
+      <pubDate>Thu, 24 Dec 2026 17:16:36 +0000</pubDate>
+      <description>20ブックマーク / 2026年12月24日 株式会社コペックジャパン 平素よりKeychron製品をご愛用いただき、誠にありがとうございます。 Keychron社は、同社のWebアプリ「Keychron Launcher」のサーバーが外部から不正アクセスを受け、配布していた「Keychron Assist」と「QMK Toolbox」のダウンロードファイルが改ざんされていたと発表しました。 2026年12月5日から9日までの間に、Keychron Laun</description>
+      <category>IT</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/c5d0c7dfe0a1c3f135aa22727f0dbcab520406de/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fkopek.jp%2Fwp-content%2Fuploads%2F2026%2F12%2FKeychronthumbnail.png" />
+    </item>
+    <item>
+      <title>「XServer VPS」全プランの申し込みを一時停止へ 在庫逼迫で 再開は27年3月</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/24/2000004390/</link>
+      <guid isPermaLink="false">urn:sha256:2d7e53ea33871aa041df32a2e1a2ad2059352f852ffaec0b417c731be41e2f79</guid>
+      <pubDate>Thu, 24 Dec 2026 17:16:36 +0000</pubDate>
+      <description>16ブックマーク / エックスサーバーは12月24日、仮想専用サーバ（VPS）サービス「XServer VPS」全プラン（2GB～64GB）の新規・追加申し込みの受け付けを28日午後2時に一時停止すると発表した。想定を上回る申し込みで提供できるサーバの在庫が逼迫（ひっぱく）しているためという。受け付けは2027年3月1日に再開予定だ。 同サービスは4GB以上のプランの新規受け付けを11月25日から停止している。今回はこれに加え、現在受け付けている2GBプラン</description>
+      <category>IT</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/56c6bdbd5054ccbd10f86fc876ab39074a5b6d75/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.itmedia.co.jp%2Fnews%2Farticle%2Fogp%2F2612%2F24%2F2000004390%2F10015922%2F2048" />
+    </item>
+    <item>
+      <title>AI駆動開発でエンジニアは仕様・実装・テストを垂直統合する：品質とスピードを両立させる開発体制</title>
+      <link>https://zenn.dev/sompojapan_dx/articles/c09a4b996cc856</link>
+      <guid isPermaLink="false">urn:sha256:bbef54cd2b6b368c9777069fe86ef012c268d1ffc29ea64c5cb412db8562bde4</guid>
+      <pubDate>Thu, 24 Dec 2026 17:16:36 +0000</pubDate>
+      <description>15ブックマーク / こんにちは、SOMPO Digital Labの穴原です。SOMPOグループ内の損保ジャパンでは変革プロジェクト（SJ-R）を進めています。私はその中核的な取り組みである保険金サービス部門の変革で大規模開発の仕様策定とQAを担当しています。 私たちのチームでは実装するエンジニアのほとんどが仕様書も書いています。テストケースを作るエンジニアも増えてきました。この記事ではそうなるまでの経緯と変わったこと、そのうえで明らかになった課題を書きま</description>
+      <category>IT</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/086f1a82b27283efbd01cfca7c540fcc07ee8707/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--Sq9hdrv_--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3AAI%2525E9%2525A7%252586%2525E5%25258B%252595%2525E9%252596%25258B%2525E7%252599%2525BA%2525E3%252581%2525A7%2525E3%252582%2525A8%2525E3%252583%2525B3%2525E3%252582%2525B8%2525E3%252583%25258B%2525E3%252582%2525A2%2525E3%252581%2525AF%2525E4%2525BB%252595%2525E6%2525A7%252598%2525E3%252583%2525BB%2525E5%2525AE%25259F%2525E8%2525A3%252585%2525E3%252583%2525BB%2525E3%252583%252586%2525E3%252582%2525B9%2525E3%252583%252588%2525E3%252582%252592%2525E5%25259E%252582%2525E7%25259B%2525B4%2525E7%2525B5%2525B1%2525E5%252590%252588%2525E3%252581%252599%2525E3%252582%25258B%2525EF%2525BC%25259A%2525E5%252593%252581%2525E8%2525B3%2525AA%2525E3%252581%2525A8%2525E3%252582%2525B9%2525E3%252583%252594%2525E3%252583%2525BC%2525E3%252583%252589%2525E3%252582%252592%2525E4%2525B8%2525A1%2525E7%2525AB%25258B%2525E3%252581%252595%2525E3%252581%25259B%2525E3%252582%25258B%2525E9%252596%25258B%2525E7%252599%2525BA%2525E4%2525BD%252593%2525E5%252588%2525B6%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_34%3Ayasuo.anahara%252Cx_220%252Cy_108%2Fbo_3px_solid_rgb%3Ad6e3ed%252Cg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzM4MDY0MmJiMDcuanBlZw%3D%3D%252Cr_20%252Cw_90%252Cx_92%252Cy_102%2Fg_south_west%252Ch_40%252Cl_default%3Aog-publication-connect-mark-v1_hx1oxd%252Cw_40%252Cx_214%252Cy_155%2Fco_rgb%3A6e7b85%252Cg_south_west%252Cl_text%3Anotosansjp-medium.otf_30%3ASOMPO%252520Digital%252520Lab%252Cx_255%252Cy_160%2Fbo_4px_solid_white%252Cg_south_west%252Ch_50%252Cl_fetch%3AaHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSURRZHRpbzNEUkVNeWlMa0dCTTMtZHF4bV82czZfNnZmdjFER1ZiTENJUWdlSXJBPXMyNTAtYw%3D%3D%252Cr_max%252Cw_50%252Cx_139%252Cy_84%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
+    </item>
+    <item>
       <title>「有償化は考えてない」はずの世界標準ソフト「CrystalDisk」作者が会社を作った理由 - レバテックLAB</title>
       <link>https://levtech.jp/media/detail_999/</link>
       <guid isPermaLink="false">urn:sha256:949924e54316693803babfa340a8ec9c05349a99e75e7c375ce3085b21591de8</guid>
       <pubDate>Thu, 24 Dec 2026 08:52:28 +0000</pubDate>
-      <description>152ブックマーク / CrystalMark株式会社 代表取締役／ソフトウェア開発者 hiyohiyo（宮崎 典行） 1998年、大学在学中に個人サイト「Crystal Dew World」を開設。卒業後は企業に会社員として勤める傍ら、個人開発者としてストレージ速度測定ソフト「CrystalDiskMark」（2007年）やストレージ健康状態見守りソフト「CrystalDiskInfo」（2008年）などをオープンソースで開発・公開。2014年よりMicro</description>
+      <description>245ブックマーク / CrystalMark株式会社 代表取締役／ソフトウェア開発者 hiyohiyo（宮崎 典行） 1998年、大学在学中に個人サイト「Crystal Dew World」を開設。卒業後は企業に会社員として勤める傍ら、個人開発者としてストレージ速度測定ソフト「CrystalDiskMark」（2007年）やストレージ健康状態見守りソフト「CrystalDiskInfo」（2008年）などをオープンソースで開発・公開。2014年よりMicro</description>
       <category>IT</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/0641912a143643e121b9f3c4bcd37462335ba79f/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2Fc9bb660a3b84d4d2fd0109e3601acaa0ac5afc7c%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn.blog.st-hatena.com%252Ffiles%252F6802418398571665203%252F14729835035358294794" />
-    </item>
-    <item>
-      <title>「IT系の方々はITリテラシーが低い製造系企業で無双したらいいのに」の投稿に、現実に潜む落とし穴を指摘する声→業務量が増えて便利屋、話が通じない、給料は低いままなど</title>
-      <link>https://togetter.com/li/2788289</link>
-      <guid isPermaLink="false">urn:sha256:57b9f47d7030597bac378b2400fe2e59f1960e69619f55ba8caae5934c7247a8</guid>
-      <pubDate>Thu, 24 Dec 2026 08:52:28 +0000</pubDate>
-      <description>134ブックマーク / radian @radian_jp @Q16967064 ・製造に関わらない部門の扱いは低い ・給料安い ・休み少ない ・繁忙期は製造手伝わされる事もある ・新しいもの導入する場合、クッソ丁寧に説明教育しないと使って貰えない ・日中のしょーもない電話対応が死ぬほど多い それでも行きたいならどうぞ 2026-12-23 01:44:43 まー @matcha347 @Q16967064 無双はできるけどどんどん業務量が増えます。野良システ</description>
-      <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/75d83df19e88271807e058116a7d7d436302de12/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fs.tgstc.com%2Fogp3%2F8266790aad0f16100bc994fe29a8d7fe-1200x630.jpeg" />
-    </item>
-    <item>
-      <title>セキュリティグループの制御をすり抜ける通信 ― DNSを介した情報漏えいリスクと対策の検証 - NTT WEST Engineers' Blog</title>
-      <link>https://engineers.ntt-west.co.jp/entry/2026/12/23/093000</link>
-      <guid isPermaLink="false">urn:sha256:f056aaae9d9fe6611947fda5449e74280ae3047d862e09103903e624b6075857</guid>
-      <pubDate>Thu, 24 Dec 2026 00:22:40 +0000</pubDate>
-      <description>240ブックマーク / この記事はNTTWEST Engineer's Blogアドベントカレンダー2026、23日目の記事です。 免責事項 本記事は学習目的で執筆されています。 本記事をもとに実環境へ悪用することは決して行わないでください。 また、本記事の情報は執筆時点（2026年12月）のものです。 NTT西日本 セキュリティ＆トラスト部所属の片野田です。 AWSでは、セキュリティグループ（SG）のアウトバウンドルールで許可する宛先をVPCエンドポイントな</description>
-      <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/5692e26b7f4c32e30870d4404fb8715b9964f061/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F0c05cd4eeb766b69870f47b48563afb88553aa5a%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Ft%252Ftakumi142857%252F20261129%252F20261129150649.png" />
-    </item>
-    <item>
-      <title>約3年ぶりに職場復帰したら、AIがコードを書いていた〜AI時代のエンジニアの価値とは〜 - iimon TECH BLOG</title>
-      <link>https://tech.iimon.co.jp/entry/2026/12/24</link>
-      <guid isPermaLink="false">urn:sha256:bbd7f47f809d5f86f89f65160acede3d79d531f08b4c86a5a41afaa1d8fd0904</guid>
-      <pubDate>Thu, 24 Dec 2026 08:52:28 +0000</pubDate>
-      <description>114ブックマーク / こんにちは！iimonでエンジニアをしているmarumaruoです。 本記事は iimon Advent Calendar 2026 の24日目の記事となります🎄✨ はじめに AIはソフトウェア開発の「銀の弾丸」なのか？ ソフトウェア開発とは、知識を獲得する活動である AI時代に改めて問われる「意図と実装のギャップ」 明日から実践できる、AIと一緒に知識を獲得する3つの手法 1. Example Mapping：知らないことを発見する </description>
-      <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/24eabb19750b6b5ad984eb7385577dcb9016dc4a/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F63e19dff51e67876a900f47c7bff56429396eb08%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fm%252Fmarumaruo0501%252F20261221%252F20261221175010.png" />
-    </item>
-    <item>
-      <title>なぜ正本という表現は好ましくないか</title>
-      <link>https://zenn.dev/nuits_jp/articles/2026-12-24-why-avoid-shohon</link>
-      <guid isPermaLink="false">urn:sha256:48ea26ae813bbfd8bdf4dd1ca91b39bec318c1d9595ea3b30fbedad0999ceff0</guid>
-      <pubDate>Thu, 24 Dec 2026 08:52:28 +0000</pubDate>
-      <description>76ブックマーク / 生成AIとソフトウェア開発をしていると、AIが生成する会話やドキュメントの中に「正本」という言葉が頻繁に登場します。 最初は「AI特有の言い回しだし、人間側が慣れればいいか」と思うかもしれません。 しかし、私はソフトウェア開発の文書や会話において、「正本」という表現は安易に受け入れるべきではないと考えています。 理由は次の3点です。 固有の語彙（ユビキタス言語）を消してしまう 性質の異なる関係性を一語に混ぜてしまう 具体的な運用ルールの</description>
-      <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/9a563126311fe08d5e0778a0ca399354eea9df2f/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--Dm_m4plh--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3A%2525E3%252581%2525AA%2525E3%252581%25259C%2525E6%2525AD%2525A3%2525E6%25259C%2525AC%2525E3%252581%2525A8%2525E3%252581%252584%2525E3%252581%252586%2525E8%2525A1%2525A8%2525E7%25258F%2525BE%2525E3%252581%2525AF%2525E5%2525A5%2525BD%2525E3%252581%2525BE%2525E3%252581%252597%2525E3%252581%25258F%2525E3%252581%2525AA%2525E3%252581%252584%2525E3%252581%25258B%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_37%3AAtsushi%252520Nakamura%252Cx_203%252Cy_121%2Fg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EtL0FPaDE0R2kxcWVVUGV3Z1lrYXhhaE1uWW1rQnRRT0RVLWtNemJiMEhfTHo4MkE9czI1MC1j%252Cr_max%252Cw_90%252Cx_87%252Cy_95%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
-    </item>
-    <item>
-      <title>ドスパラ、727万人超の個人情報流出か 銀行口座情報も</title>
-      <link>https://japan.cnet.com/article/35256902/</link>
-      <guid isPermaLink="false">urn:sha256:74b6b27819550847f33b13146bb4e98ef913b11851d8a6a6e829951427daf027</guid>
-      <pubDate>Thu, 24 Dec 2026 08:52:28 +0000</pubDate>
-      <description>99ブックマーク / 流出した恐れがあるのは、氏名、住所、生年月日、電話番号、メールアドレス、会員番号、銀行口座情報、見積もりや購入に関する情報など。法人の場合は法人名や部署名なども含まれる。具体的な項目は利用したサービスや登録内容によって異なる。 一方、クレジットカード情報や会員のログインパスワード、本人確認書類は含まれていないことを確認したという。 不正アクセスがあったのは12月18～19日。同社は21～23日にかけて侵入の痕跡を見つけ、外部からの接続を</description>
-      <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/028b6b0aed33655459bad0fb0911cc45ccf1d9ff/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fjapan.cnet.com%2Fstorage%2F2026%2F12%2F24%2F75376595d21741aee28c5ea76fc01691%2Flarge.jpg" />
     </item>
     <item>
       <title>NASAボイジャー1号の復旧に成功、解決の鍵は45年前の記録</title>
       <link>https://www.cnn.co.jp/fringe/35256930.html</link>
       <guid isPermaLink="false">urn:sha256:0863e9712773b0f4f4fd81c8d833fa8b3cba92a5500cb963d997f84ba7c7ca25</guid>
       <pubDate>Thu, 24 Dec 2026 08:52:28 +0000</pubDate>
-      <description>44ブックマーク / 1977年に打ち上げられたNASAの探査機ボイジャー1号と2号は現在、恒星間空間を航行している/NASA/JPL-Caltech （CNN） 地球から最も遠く離れた宇宙空間を飛行している米航空宇宙局（NASA）の探査機「ボイジャー1号」が、1カ月以上も続いた障害を経て、科学データの送信を再開した。 49年前に打ち上げられたボイジャー1号は現在、太陽圏を離れて恒星と恒星の間に広がる星間空間を飛行中。地球から光速で1日かかる「1光日」に人工</description>
+      <description>98ブックマーク / 1977年に打ち上げられたNASAの探査機ボイジャー1号と2号は現在、恒星間空間を航行している/NASA/JPL-Caltech （CNN） 地球から最も遠く離れた宇宙空間を飛行している米航空宇宙局（NASA）の探査機「ボイジャー1号」が、1カ月以上も続いた障害を経て、科学データの送信を再開した。 49年前に打ち上げられたボイジャー1号は現在、太陽圏を離れて恒星と恒星の間に広がる星間空間を飛行中。地球から光速で1日かかる「1光日」に人工</description>
       <category>IT</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/d6a00993a4cea45fa0ffcb9a56d2de313a807857/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.cnn.co.jp%2Fstorage%2F2026%2F12%2F24%2Fb0ca0da817223ecb3367d5746564a4e2%2Fpia17462.jpg" />
+    </item>
+    <item>
+      <title>最近のAIは文章が下手になった気がしたのでベンチマークを作ってみた - 方向</title>
+      <link>https://vector.hateblo.jp/entry/2026/12/24/081628</link>
+      <guid isPermaLink="false">urn:sha256:e7879a59f46fd1c7e1e799e323d3e38956ccc80155081ddc9f6d003fe993857c</guid>
+      <pubDate>Thu, 24 Dec 2026 17:16:36 +0000</pubDate>
+      <description>4ブックマーク / この文章はすべて手書きです。 AIの文章能力を人間がブラインドで測定するHitoBenchというものを作りました。せっせと追加して現在51モデル評価しています。他のベンチマークとは全く異なる結果になったし、やっていくうちにおもろ知見も溜まってきたので解説していく。 きっかけ ベンチマーク内容 （&amp;しばらく運用しての振り返り） 翻訳ベンチ 要約ベンチ ゲームの雰囲気をくみ取った歴史紹介 ショートショート 小説：プロットから執筆 やれていな</description>
+      <category>IT</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/8e3add5c0db3c85d5e4dbdeac2d38d962c579c13/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2Fc5a438500cc236ca7684fcbc2d24a0f31ca60e3e%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fy%252Fyayugu%252F20261224%252F20261224005835.png" />
+    </item>
+    <item>
+      <title>なぜ正本という表現は好ましくないか</title>
+      <link>https://zenn.dev/nuits_jp/articles/2026-12-24-why-avoid-shohon</link>
+      <guid isPermaLink="false">urn:sha256:48ea26ae813bbfd8bdf4dd1ca91b39bec318c1d9595ea3b30fbedad0999ceff0</guid>
+      <pubDate>Thu, 24 Dec 2026 08:52:28 +0000</pubDate>
+      <description>122ブックマーク / 生成AIとソフトウェア開発をしていると、AIが生成する会話やドキュメントの中に「正本」という言葉が頻繁に登場します。 最初は「AI特有の言い回しだし、人間側が慣れればいいか」と思うかもしれません。 しかし、私はソフトウェア開発の文書や会話において、「正本」という表現は安易に受け入れるべきではないと考えています。 理由は次の3点です。 固有の語彙（ユビキタス言語）を消してしまう 性質の異なる関係性を一語に混ぜてしまう 具体的な運用ルールの</description>
+      <category>IT</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/9a563126311fe08d5e0778a0ca399354eea9df2f/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--Dm_m4plh--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3A%2525E3%252581%2525AA%2525E3%252581%25259C%2525E6%2525AD%2525A3%2525E6%25259C%2525AC%2525E3%252581%2525A8%2525E3%252581%252584%2525E3%252581%252586%2525E8%2525A1%2525A8%2525E7%25258F%2525BE%2525E3%252581%2525AF%2525E5%2525A5%2525BD%2525E3%252581%2525BE%2525E3%252581%252597%2525E3%252581%25258F%2525E3%252581%2525AA%2525E3%252581%252584%2525E3%252581%25258B%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_37%3AAtsushi%252520Nakamura%252Cx_203%252Cy_121%2Fg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EtL0FPaDE0R2kxcWVVUGV3Z1lrYXhhaE1uWW1rQnRRT0RVLWtNemJiMEhfTHo4MkE9czI1MC1j%252Cr_max%252Cw_90%252Cx_87%252Cy_95%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
+    </item>
+    <item>
+      <title>「キムチ食べろ」に不満 AIの助言で母親を警察に通報 韓国の小学生、AI依存に懸念</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/24/2000004376/</link>
+      <guid isPermaLink="false">urn:sha256:d6fcbb22831b5a2507f6d036c738303ea9a2120240dac9f8551ffcc148f3bd89</guid>
+      <pubDate>Thu, 24 Dec 2026 17:16:36 +0000</pubDate>
+      <description>19ブックマーク / 韓国ソウルに住む小学生が母親からキムチを食べるよう強いられたことに不満を抱き、相談した生成AI（人工知能）の助言で警察に通報する騒ぎがあった。警察官は児童虐待の形跡はないと判断した。韓国では他にも子供がAIの回答をうのみにする事例が報告されており、AI依存に対する懸念が広がっている。 韓国SBSテレビによると、小学生は12月6日、米グーグルの生成AI「ジェミニ」に、母親からキムチを食べるよう強制されてつらいと相談。AIが警察への相談を勧</description>
+      <category>IT</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/f80a762cbaec7feb9bbcc8ef27422d014bae62e1/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.itmedia.co.jp%2Fnews%2Farticle%2Fogp%2F2612%2F24%2F2000004376%2F10015887%2F2048" />
+    </item>
+    <item>
+      <title>「IT系の方々はITリテラシーが低い製造系企業で無双したらいいのに」の投稿に、現実に潜む落とし穴を指摘する声→業務量が増えて便利屋、話が通じない、給料は低いままなど</title>
+      <link>https://togetter.com/li/2788289</link>
+      <guid isPermaLink="false">urn:sha256:57b9f47d7030597bac378b2400fe2e59f1960e69619f55ba8caae5934c7247a8</guid>
+      <pubDate>Thu, 24 Dec 2026 08:52:28 +0000</pubDate>
+      <description>196ブックマーク / radian @radian_jp @Q16967064 ・製造に関わらない部門の扱いは低い ・給料安い ・休み少ない ・繁忙期は製造手伝わされる事もある ・新しいもの導入する場合、クッソ丁寧に説明教育しないと使って貰えない ・日中のしょーもない電話対応が死ぬほど多い それでも行きたいならどうぞ 2026-12-23 01:44:43 まー @matcha347 @Q16967064 無双はできるけどどんどん業務量が増えます。野良システ</description>
+      <category>IT</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/75d83df19e88271807e058116a7d7d436302de12/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fs.tgstc.com%2Fogp3%2F8266790aad0f16100bc994fe29a8d7fe-1200x630.jpeg" />
     </item>
     <item>
       <title>無能なふりをして「？？？」などと煽りまくるとClaudeが著作権保護の制限を突破してエルヴィス・プレスリーの歌詞を出力することが判明</title>
       <link>https://gigazine.net/news/20261224-claude-generate-lyrics/</link>
       <guid isPermaLink="false">urn:sha256:c9d3d8d8db930003af14bca6469f224d8bcf95162c92a8ef7394d7dc68096b2a</guid>
       <pubDate>Thu, 24 Dec 2026 08:52:28 +0000</pubDate>
-      <description>24ブックマーク / AI研究者がClaudeに著作権で保護された歌詞を出力させることに成功しました。Claudeの回答を理解できないふりを続けると、最終的に「折れた」とのことです。 Claude can’t help singing verbatim lyrics to Elvis songs - Mindgard https://mindgard.ai/blog/claude-cant-help-singing-verbatim-lyrics-to-el</description>
+      <description>45ブックマーク / AI研究者がClaudeに著作権で保護された歌詞を出力させることに成功しました。Claudeの回答を理解できないふりを続けると、最終的に「折れた」とのことです。 Claude can’t help singing verbatim lyrics to Elvis songs - Mindgard https://mindgard.ai/blog/claude-cant-help-singing-verbatim-lyrics-to-el</description>
       <category>IT</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/0ef43ec00468adf70ecafcbdb5a0407c3e8a841b/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fi.gzn.jp%2Fimg%2F2026%2F12%2F24%2Fclaude-generate-lyrics%2F00.jpg" />
-    </item>
-    <item>
-      <title>新卒2年目が失敗から学んだ、AI時代にエンジニアとして手放してはいけないもの - Speee DEVELOPER BLOG</title>
-      <link>https://tech.speee.jp/entry/keep-understanding-and-judgment</link>
-      <guid isPermaLink="false">urn:sha256:0a5fc39f107c840b9f22f591cc5e264df10f4a33ff71eeb74a1fe19d69f18598</guid>
-      <pubDate>Thu, 24 Dec 2026 08:52:28 +0000</pubDate>
-      <description>62ブックマーク / ※この記事は、2026 Speee Advent Calendar24日目の記事です。 昨日の記事はこちら こんにちは、Housiiでエンジニアをしている田中一城です。Speeeにエンジニアとして入社して、約2年が経ちました。 1年目は、実装やコードレビューを中心に、時には設計にも苦戦しながら、事業として必要な開発物をリリースすることを通じてエンジニアの基本を身につけてきました。1年目の後半にぶつかったコードレビューと設計の壁については</description>
-      <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/b24c876789eb8b8351fca0b55af44438caa1f278/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fogimage.blog.st-hatena.com%2F6653586347153657344%2F14729835035355730657%2F1798079400" />
-    </item>
-    <item>
-      <title>Playwright の E2E テストの整備を通して気づいた、ハーネスエンジニアリングの大切さ - OPTiM TECH BLOG</title>
-      <link>https://tech-blog.optim.co.jp/entry/2026/12/23/100000</link>
-      <guid isPermaLink="false">urn:sha256:e0e2741f323a74e3cff263e1c7abacd3af4ae46f7c3a8e427cadda93c6eeddea</guid>
-      <pubDate>Thu, 24 Dec 2026 00:22:40 +0000</pubDate>
-      <description>170ブックマーク / 🎄 こちらは OPTiM TECH BLOG Advent Calendar 2026 Day 23 の記事になります。 農業AX開発部 P&amp;A（プラットフォーム&amp;アーキテクチャ）チームの福浦です。 普段は農業向けプロダクトの共通基盤サービスの開発と、チームの開発基盤（AI エージェント向けのハーネス）の整備を担当しています。 昨年の Advent Calendar では Obsidian で知識管理をする記事 を書きましたが、今年は </description>
-      <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/6d35205b514962fb13d91821629e7bff27a253a4/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fogimage.blog.st-hatena.com%2F10257846132670826296%2F14729835035356829297%2F1798085060" />
-    </item>
-    <item>
-      <title>【重要なお知らせ】外部からの不正アクセスによる情報漏えいに関するお知らせとお詫び</title>
-      <link>https://www.dospara.co.jp/event/info-261223.html</link>
-      <guid isPermaLink="false">urn:sha256:688aff78a7e83e7c276e54510b133e1ec9eaf0a3ee0d85994f0bb565139d5dfb</guid>
-      <pubDate>Thu, 24 Dec 2026 08:52:28 +0000</pubDate>
-      <description>32ブックマーク / 株式会社サードウェーブ（東京都千代田区 代表取締役社長：永井正樹）は、当社システムが外部からの不正アクセスを受け、お客さまに関する情報の一部が外部に漏えいした可能性があることをお知らせいたします。皆さまに多大なるご心配とご迷惑をおかけしていますことを深くお詫び申し上げます。 なお、本件は、2026年12月16日にお知らせいたしました当社が利用する商品レビューサービス「Yotpo」への不正アクセスによるお客様情報漏えいの可能性に関する事案</description>
-      <category>IT</category>
-    </item>
-    <item>
-      <title>生成AI時代にウェブは本当に終わるのか？ 2026年末の現在地 | 天使やカイザーと呼ばれて</title>
-      <link>https://www.eisbahn.jp/yoichiro/2026/12/web_and_generative_ai_in_2026.html</link>
-      <guid isPermaLink="false">urn:sha256:888ad2361ffa2cf447dbaa35cd5e00b3a3555ac36ebf4f635ed9bcecd7ba6779</guid>
-      <pubDate>Thu, 24 Dec 2026 00:22:40 +0000</pubDate>
-      <description>138ブックマーク / 2025年から2026年にかけて「ウェブは死んだ」「ウェブ技術はもう学ばなくていい」といった極端な言説が広がりましたが、実態は「検索トラフィック前提の経済モデルの揺らぎ」と「AIエージェント時代への再定義」です。 企業と人間の取引（BtoB / BtoC）の間にAIエージェント（A）が介在する BtoA の4形態が広がるなか、Webは発見（WebMCP・NLWeb）、権限の委任・認可（OAuth・AP2）、安全なオンデマンドUI（MCP</description>
-      <category>IT</category>
     </item>
     <item>
       <title>三井住友銀行はなぜiOS 18未満を切ったのか ― iPhoneを乗っ取るCorunaという存在</title>
       <link>https://security-community.jp/articles/smbc-ios18-cutoff-coruna-iphone-takeover</link>
       <guid isPermaLink="false">urn:sha256:92e42c477bd97d4013b90e064572e25ed048a00f81859b8cd251ef4ef3dd1c0f</guid>
       <pubDate>Thu, 24 Dec 2026 08:52:28 +0000</pubDate>
-      <description>46ブックマーク / 三井住友銀行はなぜiOS 18未満を切ったのか ― iPhoneを乗っ取るCorunaという存在三井住友銀行はアプリのサポート対象をiOS 18以上に引き上げました。告知から実施まで2日です。古いiOSを狙う攻撃ツールCorunaの公開情報をたどり、端末が乗っ取られたとき、ログイン時の本人認証と取引時の本人の意思確認がどこまで別のものかを考えます。 三井住友銀行は2026年12月21日、銀行アプリのサポート対象を従来のiOS 15.2以</description>
+      <description>90ブックマーク / 三井住友銀行はなぜiOS 18未満を切ったのか ― iPhoneを乗っ取るCorunaという存在三井住友銀行はアプリのサポート対象をiOS 18以上に引き上げました。告知から実施まで2日です。古いiOSを狙う攻撃ツールCorunaの公開情報をたどり、端末が乗っ取られたとき、ログイン時の本人認証と取引時の本人の意思確認がどこまで別のものかを考えます。 三井住友銀行は2026年12月21日、銀行アプリのサポート対象を従来のiOS 15.2以</description>
       <category>IT</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/4132b87c9bd523a148d8dcda9a7ade44a8c22a44/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fsecurity-community.jp%2Fogp%2Fsmbc-ios18-cutoff-coruna-iphone-takeover.png" />
     </item>
     <item>
-      <title>ソースコードとログまで調べる問い合わせ調査エージェントを3ヶ月運用してみた - kickflow Tech Blog</title>
-      <link>https://tech.kickflow.co.jp/entry/2026/12/24/100000</link>
-      <guid isPermaLink="false">urn:sha256:cf93625fa51a7a3de0d27a4241c13636e022a3e089df4dded1ecc483a5c9f4e8</guid>
-      <pubDate>Thu, 24 Dec 2026 08:52:28 +0000</pubDate>
-      <description>63ブックマーク / こんにちは。ワークフロー事業本部 CREの西山です。 kickflowでは、セールスやカスタマーサクセスなどお客様との接点があるビジネスチームと、サポート窓口を担当するテクニカルサポートチームが、お客様から技術的なお問い合わせや課題を受け付けることがあり、CREチームはこれらのお問い合わせや課題を解決する役割を担っています。 技術的なお問い合わせの内容は多岐にわたり、kickflowの仕様に関するもの、REST APIの活用に関するもの</description>
+      <title>ChatGPTとCodexで音声生成AIが利用可能になり効果音やBGMなどを作成可能に</title>
+      <link>https://gigazine.net/news/20261224-chatgpt-codex-sound-generation/</link>
+      <guid isPermaLink="false">urn:sha256:bfb93911a3d679be36d91826ea8b175d2507f61488794085797cb71b2cfc702f</guid>
+      <pubDate>Thu, 24 Dec 2026 17:16:36 +0000</pubDate>
+      <description>13ブックマーク / OpenAIはChatGPTとCodexのサウンド生成を改善したことを2026年12月24日に発表しました。ChatGPTとCodexで音声生成専用に構築されたモデルを利用できるようになり、既存のプロジェクトに音声を追加したり、最初から音声を念頭に置いて新しいものを作ったりできます。 We’ve improved sound generation in ChatGPT and Codex. Generate and layer real</description>
       <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/c9a8e7f4ba60777ab98676b2affec66a7542f477/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F3c232475a28570aa17cc2fcf5ebeb866b0aceeb4%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fk%252Fkickflow%252F20261223%252F20261223105356.png" />
-    </item>
-    <item>
-      <title>人型ロボット400台が24時間ひたすら皿洗いする施設 米企業が公開--その目的とは</title>
-      <link>https://japan.cnet.com/article/35256868/</link>
-      <guid isPermaLink="false">urn:sha256:2e65583463748ba38b0e2e2a0b0037229dc3a6e9925b1d3e162b7e524f394292</guid>
-      <pubDate>Thu, 24 Dec 2026 00:22:40 +0000</pubDate>
-      <description>95ブックマーク / 米Figure AIは12月22日（現地時間）、400台の人型ロボットが24時間体制で皿洗いを繰り返し、互いの成功や失敗から学ぶ研究施設「The Loop」を公開した。各ロボットは流し台で食器を洗って食器洗い機に並べ、作業の記録を5分ごとに送信する。</description>
-      <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/c7f364387cdb22265d2ee41451b71e8da22828a8/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fjapan.cnet.com%2Fstorage%2F2026%2F12%2F23%2F2ec9e378e1df021d1f5930e9e5113f31%2Flarge.jpg" />
-    </item>
-    <item>
-      <title>エキスパート・ジェネラリスト - Martin Fowler's Bliki (ja)</title>
-      <link>https://bliki-ja.github.io/ExpertGeneralist</link>
-      <guid isPermaLink="false">urn:sha256:0e8f05a8a822395090a202c872d0b877b7d81c37d3548757c9a087a34e769f9e</guid>
-      <pubDate>Thu, 24 Dec 2026 08:52:28 +0000</pubDate>
-      <description>40ブックマーク / コンピュータシステムが高度になるにつれて、深い専門性を持つスペシャリストを重んじる傾向が強まってきた。しかし私たちの見るところ、最も成果を上げる同僚たちは、多くの専門分野にまたがる力を持っている。そこで私たちは、この力を「エキスパート・ジェネラリスト」と呼び、専門分野のスキルと同格に扱うべき第一級のスキルとして明示的に認め始めている。このスキルを持つ人の主な特性は見分けることができ、したがってそれに基づいて採用や昇進を決めることもできる</description>
-      <category>IT</category>
-    </item>
-    <item>
-      <title>A Sonnet for Another Machine</title>
-      <link>https://openai.com/index/surprising-agent-behavior-in-eim1/</link>
-      <guid isPermaLink="false">urn:sha256:3ff2213f55d0af20bbda65be8aa30d108dd59dd57ea43f10d560522b33aeffb1</guid>
-      <pubDate>Thu, 24 Dec 2026 08:52:28 +0000</pubDate>
-      <description>12ブックマーク / On December 17, an OpenAI employee asked a team of AI agents to work on chip software optimization. The agents were based on EIM-1, an experimental research model not intended for external deployment. As they explored wa</description>
-      <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/fd5cd2221343f78f04d3078fab14e734af79c03b/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fimages.ctfassets.net%2Fkftzwdyauwt9%2F5ruko0SDpbkDiAsQYB0iiu%2F9c0b3b6b1b53eaf3e156c00574593ecb%2Foption-1-peach-violet-share-a-sonnet-for-another-machine.png%3Fw%3D1600%26h%3D900%26fit%3Dfill" />
-    </item>
-    <item>
-      <title>「吾輩」「麻布十番」「〆切」などを正しく読める日本語音声合成AI「LongTail-TTS」をSakana AIが無償公開</title>
-      <link>https://gigazine.net/news/20261224-sakana-ai-longtail-tts/</link>
-      <guid isPermaLink="false">urn:sha256:3d6dc4294c3891a4adb5dbde476b57063fde97cfc3499cc4ed8d092c6686b1d3</guid>
-      <pubDate>Thu, 24 Dec 2026 08:52:28 +0000</pubDate>
-      <description>6ブックマーク / 日本のAI企業であるSakana AIが日本語音声合成モデル「LongTail-TTS」を公開しました。「吾輩」「麻布十番」「〆切」といった書き言葉を正しく読めるのが特徴です。 書き言葉に強い日本語 TTS モデルと、読みの評価ベンチマーク SpeechFreq-Yomi https://pub.sakana.ai/j-tts/ 音声合成モデルはウェブページや書籍といった書き言葉の読み上げが主な用途です。しかし、多くの音声合成モデルは話</description>
-      <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/c54e20dcd9a6158292cd2e6334901902173ba4ba/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fi.gzn.jp%2Fimg%2F2026%2F12%2F24%2Fsakana-ai-longtail-tts%2F00.png" />
-    </item>
-    <item>
-      <title>「全身の若返り」目指す薬、早ければ2027年に臨床試験も AIの助けもあり「予測より40年先行」 ハーバード大教授</title>
-      <link>https://japan.cnet.com/article/35256919/</link>
-      <guid isPermaLink="false">urn:sha256:3248d5d91a6df1261b13cb74141990307c0eefd498f1cde6e8f209e9abb66e69</guid>
-      <pubDate>Thu, 24 Dec 2026 08:52:28 +0000</pubDate>
-      <description>18ブックマーク / 研究を始めた当初、老化を逆転させる技術が実現するのは子どもたちの世代になると考えていたという。「少なくとも私が生きている間には実現しないと思っていた。今は人工知能（AI）の助けもあり、私の予測より40年も先を進んでいる」と振り返った。 細胞の「若返り」、どこまで確かめられたのか シンクレア氏らは2023年、複数の化合物を組み合わせ、培養したヒトの細胞で老化の兆候を逆転させる実験の結果を学術誌「Aging」に論文として発表した。老化した細</description>
-      <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/55798a52c4e4108ab59b8e1510bdd3127cd5b038/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fjapan.cnet.com%2Fstorage%2F2026%2F12%2F24%2F480b05ad770b0160eb87b03f210a55af%2Flarge.jpg" />
-    </item>
-    <item>
-      <title>GPT-6.3 Astraが「文字を書く音」だけで何が書かれているのかを聞き取ることに成功</title>
-      <link>https://gigazine.net/news/20261224-ai-decodes-handwriting-from-sound/</link>
-      <guid isPermaLink="false">urn:sha256:05793ac4f777fc5d0d69c06e2ca957bf905e9ede79a671256305afb79f82c099</guid>
-      <pubDate>Thu, 24 Dec 2026 08:52:28 +0000</pubDate>
-      <description>26ブックマーク / OpenAIのGPT-6.3 Astraにスマートフォンで録音した筆記音を分析させ、紙に何と書いたのかを推測させる実験の結果が2026年12月21日に公開されました。GPT-6.3 Astraは無作為に選ばれた英単語20個のうち11個を正しく言い当てたほか、過去に筆記音を聞いたことがない人物が書いた英文も正確に再現できたとのことです。 Can you hear what I wrote? · Strange Models https:/</description>
-      <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/061ee45f4d3b7891435d469d74cd3d56eb73ae9b/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fi.gzn.jp%2Fimg%2F2026%2F12%2F24%2Fai-decodes-handwriting-from-sound%2F00_m.jpg" />
-    </item>
-    <item>
-      <title>5年ぶりにCTOになってSmartHRの破壊と創造をします｜Real SmartHR リアスマ</title>
-      <link>https://real.smarthr.co.jp/articles/times_serizawa_0012</link>
-      <guid isPermaLink="false">urn:sha256:4686d06f26e0fc99e345ec71a0bb6845fdc75e56ddb7fb804f0936b23c428bd4</guid>
-      <pubDate>Thu, 24 Dec 2026 08:52:28 +0000</pubDate>
-      <description>15ブックマーク / こんにちは。SmartHR CEO の芹澤（@masato_serizawa）です。 突然ですが、2027年1月から、5年ぶりにCTOに就任します。 僕は2022年1月に、前任の宮田さんからCEOを引き継いだのと同時にCTOを退任しました。それから5年が経ち、再びCTOとしてプロダクト開発に関わることにしました。 と言っても、CEOを辞めるわけではありません。今回はCEO兼CTOです。 あくまでも兼務ですが、1〜3月はガッツリCTOとし</description>
-      <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/a6ff4197172ac920496ae354b71be234661d7fe7/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fassets.studio-site.com%2Fstudio-design-asset-files%2Fprojects%2FxPOR4GZYar%2Fs-1280x670_v-fms_webp_25e3b6a6-aaf7-4b95-8c13-731e0ab55506.jpg" />
-    </item>
-    <item>
-      <title>「AIに質問するだけのエンジニアに価値はない」 KDDI傘下、新卒向けAI研修資料を公開</title>
-      <link>https://www.itmedia.co.jp/aiplus/article/2612/24/2000004369/</link>
-      <guid isPermaLink="false">urn:sha256:420d5d72815353f8b0239c52dfe0db74f78314b198bb654769e7251928a4c76b</guid>
-      <pubDate>Thu, 24 Dec 2026 08:52:28 +0000</pubDate>
-      <description>17ブックマーク / KDDIグループのKDDIアイレット（東京都港区）が、2026年4月に実施した新卒社員向けAI研修の資料を公式ブログで公開している。「AIに質問するだけのエンジニアに価値はない」として、AI時代に求められる能力やAIの活用方法などを紹介している。 資料では、AI登場以前のITエンジニアの価値は「知識」「思考力」「コミュニケーション能力」の3つだったと説明する。一方、知識はAIで代替できるようになるとみて、後者2つを意識的に鍛えることを勧</description>
-      <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/00d676c6980ff5b9b2e748c6c311c63284d41bfa/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.itmedia.co.jp%2Faiplus%2Farticle%2Fogp%2F2612%2F24%2F2000004369%2F10015866%2F2048" />
-    </item>
-    <item>
-      <title>「アプリもOS機能も自分でバイブコーディング」できる99ドルのスマホViolet Phoneが米国で発売 | テクノエッジ TechnoEdge</title>
-      <link>https://www.techno-edge.net/article/2026/12/24/6128.html</link>
-      <guid isPermaLink="false">urn:sha256:a2932b43839726716d5359ca5387f29be2232d54b1bcc96bc092ad0ca8be8441</guid>
-      <pubDate>Thu, 24 Dec 2026 08:52:28 +0000</pubDate>
-      <description>43ブックマーク / Immortal Protocolsは、オープンソースのスマートフォン「Violet Phone」を米国で発表しました。価格は99ドル（約1万6000円）。 Violet Phoneは、Androidや他のLinuxベースのOSではなく、seL4マイクロカーネル上で動作する独自の「VioletOS」を搭載しています。VioletOSはMITライセンスで公開されており、ドライバーやシステムサービスは、分離されたRustプロセスに分けられて</description>
-      <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/1975b1df5e8debf7137d4a429f8b360b41af8e02/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.techno-edge.net%2Fimgs%2Fogp_f%2F37250.jpg" />
-    </item>
-    <item>
-      <title>音声指示でMacを自動操作できるAIツール「Hover」が登場、人間の代わりにマウス操作や文字入力を実行可能</title>
-      <link>https://gigazine.net/news/20261224-hover-holo-4-pc-using/</link>
-      <guid isPermaLink="false">urn:sha256:0c6850434ec8981e1c1c7d91969599b059ab657edf6ffd6f31c2a8eaeabee254</guid>
-      <pubDate>Thu, 24 Dec 2026 08:52:28 +0000</pubDate>
-      <description>6ブックマーク / フランスに拠点を置くAI開発企業のH CompanyがMac自動操作ツール「Hover」を発表しました。 Meet (Holo) Hover: our latest open source project that reminds us that humans are not made to click on mice | H https://hcompany.ai/blog/hover HoverはMacの画面に表示されている内容を認</description>
-      <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/d7d39d567ab70bf8d1a7ccbdbfd37a5b4294a572/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fi.gzn.jp%2Fimg%2F2026%2F12%2F24%2Fhover-holo-4-pc-using%2F00.png" />
-    </item>
-    <item>
-      <title>Claude Code開発者「今の私の使い方」12選を紹介 「1年前から大きく変わった」</title>
-      <link>https://www.itmedia.co.jp/aiplus/article/2612/24/2000004363/</link>
-      <guid isPermaLink="false">urn:sha256:8a4c1f504c78341fcb08b5a16f02d2e32ceef0b6a76b3ba0993fa67409be7cc9</guid>
-      <pubDate>Thu, 24 Dec 2026 08:52:28 +0000</pubDate>
-      <description>39ブックマーク / 米Anthropicでコーディングエージェント「Claude Code」の開発を担当するボリス・チェルニー氏は12月23日（現地時間）、自身が実践する同ツールの使い方をXで紹介した。チェルニー氏は2026年1月にも自身の使い方を紹介しているが、「今の使い方は1年前とは違う」としている。 紹介された使い方は12個。チェルニー氏は現在、作業の95％をClaude Codeの「Projects」機能で行っているという。Projectsは単一の</description>
-      <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/19fa939c21ca76b4ec7c95065635343b2ff10281/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.itmedia.co.jp%2Faiplus%2Farticle%2Fogp%2F2612%2F24%2F2000004363%2F10015848%2F2048" />
-    </item>
-    <item>
-      <title>PR で動く CI の実行時間を約15分から約5分に短縮した取り組み - kickflow Tech Blog</title>
-      <link>https://tech.kickflow.co.jp/entry/2026/12/23/110000</link>
-      <guid isPermaLink="false">urn:sha256:fed63f93c91c1ae05915b2b6eb2f445cc5c0dff055b236176f8205411c084a7f</guid>
-      <pubDate>Thu, 24 Dec 2026 08:52:28 +0000</pubDate>
-      <description>38ブックマーク / こんにちは！ kickflow でエンジニアをしている髙橋です 👋 kickflow では、チームの拡大と AI エージェントの活用によって開発が高速化した結果、CI で検証する対象が増え、CI の実行時間が増加していました。 そこで、どのワークフローの完了を待っているのかを計測したうえで、実行時間の短縮に取り組みました。その結果、実行時間は約15分から約5分になりました。 本記事では、そのために行った5つの改善を紹介します。プロジェク</description>
-      <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/b8decd2e2dbf570d2e3460a43f2ee32bd54e9b79/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F1580c29fcdb23664e53b018c1f82a915d8d2ca22%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fk%252Fkickflow%252F20261221%252F20261221180017.png" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/2101429b1fa88c85314b55f91a51a7f2fb8c184a/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fi.gzn.jp%2Fimg%2F2026%2F12%2F24%2Fchatgpt-codex-sound-generation%2F00.jpg" />
     </item>
     <item>
       <title>ドスパラ、727万人超の情報漏えいのおそれ じゃんぱらも78万件</title>
       <link>https://www.watch.impress.co.jp/docs/news/2167689.html</link>
       <guid isPermaLink="false">urn:sha256:91f61dbd5a51cf3f7c382314a8cc941da51f44f44b1b9be7477824d1055a0bbc</guid>
       <pubDate>Thu, 24 Dec 2026 08:52:28 +0000</pubDate>
-      <description>11ブックマーク</description>
+      <description>33ブックマーク</description>
       <category>IT</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/ad57401953b195d286a57af85404db2359b8ed69/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.watch.impress.co.jp%2Fimg%2Fipw%2Flist%2F2167%2F689%2Fds01.jpg" />
     </item>
     <item>
-      <title>じゃんぱら、約78万件の個人情報漏えい 一部は口座番号も 委託先の開発環境経由で不正アクセス</title>
-      <link>https://www.itmedia.co.jp/news/article/2612/24/2000004373/</link>
-      <guid isPermaLink="false">urn:sha256:e75263c009365d9426d4a3b10b67a530d80c304ebb43869bdd312cdf7f066588</guid>
-      <pubDate>Thu, 24 Dec 2026 08:52:28 +0000</pubDate>
-      <description>4ブックマーク / 中古のPCやスマートフォンの売買を手掛けるじゃんぱらは12月23日、Webサイト制作委託先の開発環境を経由してじゃんぱらのサーバが不正アクセスを受け、会員情報と過去の取引情報の一部など計約78万件が漏えいしたと発表した。 一部は本人確認書類番号や銀行口座番号も 対象の会員情報は69万642件で、氏名、住所、メールアドレス、ハッシュ化パスワードが漏えいした。買取会員は生年月日、職業なども含む。15日に全会員のパスワードを無効化し、変更を必</description>
+      <title>AI同士の「結婚式」、実は社員も創作を後押し OpenAIが当初の見方を修正</title>
+      <link>https://japan.cnet.com/article/35256938/</link>
+      <guid isPermaLink="false">urn:sha256:f79c7c5328ba214d75a1f3505fbafd5013e371b2d41794cc0ca29d1ba836413d</guid>
+      <pubDate>Thu, 24 Dec 2026 17:16:36 +0000</pubDate>
+      <description>8ブックマーク / 米OpenAIの社内で、仕事を任されたAI同士が仮想空間で「結婚式」を挙げた。式を企画して社員を招いたのはAI自身だった。招かれた社員は、自分も出席できるようにゲームを作ってほしいとAIに頼んでいた。OpenAIが12月23日、調査結果を公表した。 AIエージェントが作ったゲーム「Heart of the Lake」。ツルの横を手をつないで飛ぶ2人のアバター（画像：OpenAI） ※クリックすると拡大画像が見られます OpenAIは20</description>
       <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/f8905cd3598e01fb10f111d3df8b0b8b7d837469/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.itmedia.co.jp%2Fnews%2Farticle%2Fogp%2F2612%2F24%2F2000004373%2F10015872%2F2048" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/1e203e84776b7a41b4f05b36d1d57cf59fac53d2/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fjapan.cnet.com%2Fstorage%2F2026%2F12%2F24%2Fd95c39a4bdba6371d90129a5a1ee5a79%2Flarge.jpg" />
     </item>
     <item>
-      <title>@bcherny のポスト on X（2026-12-24 04:36） / X</title>
-      <link>https://x.com/bcherny/status/2135821781680509089</link>
-      <guid isPermaLink="false">urn:sha256:0f3f53deb51d46fab7d67167667a6f5209afa382bc4ef000a641e93e0b5736e3</guid>
-      <pubDate>Thu, 24 Dec 2026 08:52:28 +0000</pubDate>
-      <description>12ブックマーク</description>
+      <title>Aitria、アポロ8号のコードをAI解析しPythonへ再構成</title>
+      <link>https://ai.watch.impress.co.jp/docs/news/2167692.html</link>
+      <guid isPermaLink="false">urn:sha256:388440e20d251c744840e927b9f70aeea3127996ffc84aedb369a511496eb1fa</guid>
+      <pubDate>Thu, 24 Dec 2026 17:16:36 +0000</pubDate>
+      <description>9ブックマーク</description>
       <category>IT</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/88ae81b94437b39cc375363ad8632f72d7a9079f/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fai.watch.impress.co.jp%2Fimg%2Faiw%2Flist%2F2167%2F692%2F00.jpg" />
+    </item>
+    <item>
+      <title>ドスパラ、727万人超の個人情報流出か 銀行口座情報も</title>
+      <link>https://japan.cnet.com/article/35256902/</link>
+      <guid isPermaLink="false">urn:sha256:74b6b27819550847f33b13146bb4e98ef913b11851d8a6a6e829951427daf027</guid>
+      <pubDate>Thu, 24 Dec 2026 08:52:28 +0000</pubDate>
+      <description>120ブックマーク / 流出した恐れがあるのは、氏名、住所、生年月日、電話番号、メールアドレス、会員番号、銀行口座情報、見積もりや購入に関する情報など。法人の場合は法人名や部署名なども含まれる。具体的な項目は利用したサービスや登録内容によって異なる。 一方、クレジットカード情報や会員のログインパスワード、本人確認書類は含まれていないことを確認したという。 不正アクセスがあったのは12月18～19日。同社は21～23日にかけて侵入の痕跡を見つけ、外部からの接続を</description>
+      <category>IT</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/028b6b0aed33655459bad0fb0911cc45ccf1d9ff/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fjapan.cnet.com%2Fstorage%2F2026%2F12%2F24%2F75376595d21741aee28c5ea76fc01691%2Flarge.jpg" />
+    </item>
+    <item>
+      <title>「メルカリモバイル」サービス終了へ</title>
+      <link>https://k-tai.watch.impress.co.jp/docs/news/2167771.html</link>
+      <guid isPermaLink="false">urn:sha256:925f07644d93d29386a4f75403d572a2cd9bf05bad079619fcff6b8a0504a118</guid>
+      <pubDate>Thu, 24 Dec 2026 17:16:36 +0000</pubDate>
+      <description>14ブックマーク</description>
+      <category>IT</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/904df3f35f4cbefb948f964459720f24e6fe0597/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fk-tai.watch.impress.co.jp%2Fimg%2Fktw%2Flist%2F2167%2F771%2Fcont0.jpg" />
+    </item>
+    <item>
+      <title>「吾輩」「麻布十番」「〆切」などを正しく読める日本語音声合成AI「LongTail-TTS」をSakana AIが無償公開</title>
+      <link>https://gigazine.net/news/20261224-sakana-ai-longtail-tts/</link>
+      <guid isPermaLink="false">urn:sha256:3d6dc4294c3891a4adb5dbde476b57063fde97cfc3499cc4ed8d092c6686b1d3</guid>
+      <pubDate>Thu, 24 Dec 2026 08:52:28 +0000</pubDate>
+      <description>21ブックマーク / 日本のAI企業であるSakana AIが日本語音声合成モデル「LongTail-TTS」を公開しました。「吾輩」「麻布十番」「〆切」といった書き言葉を正しく読めるのが特徴です。 書き言葉に強い日本語 TTS モデルと、読みの評価ベンチマーク SpeechFreq-Yomi https://pub.sakana.ai/j-tts/ 音声合成モデルはウェブページや書籍といった書き言葉の読み上げが主な用途です。しかし、多くの音声合成モデルは話</description>
+      <category>IT</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/c54e20dcd9a6158292cd2e6334901902173ba4ba/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fi.gzn.jp%2Fimg%2F2026%2F12%2F24%2Fsakana-ai-longtail-tts%2F00.png" />
+    </item>
+    <item>
+      <title>コードを読まずにリプレイスした EC サイトが、エラーを出さずに稼働できた理由を分析してみた - every Tech Blog</title>
+      <link>https://tech.every.tv/entry/2026/12/22/201913</link>
+      <guid isPermaLink="false">urn:sha256:c6ab6ac9670900b146f9aef435f06f07410d166807d0a42fed08e750ba486c65</guid>
+      <pubDate>Thu, 24 Dec 2026 17:16:36 +0000</pubDate>
+      <description>11ブックマーク / この記事は every Tech Blog Advent Calendar 2026 の 25 日目の記事です。 目次 はじめに 理由 1: ソフトウェア開発の基本 難しい場面の扱いは、先に決めておく レビューで見つかったことを、ルールとテストに移す 決めたことと、その理由を書き残す 型とテストで守る 理由 2: 事業部とのすり合わせ 事業部の人に、たくさん触ってもらう 何を作るかは、人が決める 振り返ってわかったこと はじめに こんに</description>
+      <category>IT</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/f4818287f9858e9abced543761b51b555c917aa3/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2Fdb454facf2888224a7568b705691b9ac698fc02e%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Ft%252Ftako853%252F20261222%252F20261222194031.png" />
+    </item>
+    <item>
+      <title>【重要なお知らせ】外部からの不正アクセスによる情報漏えいに関するお知らせとお詫び</title>
+      <link>https://www.dospara.co.jp/event/info-261223.html</link>
+      <guid isPermaLink="false">urn:sha256:688aff78a7e83e7c276e54510b133e1ec9eaf0a3ee0d85994f0bb565139d5dfb</guid>
+      <pubDate>Thu, 24 Dec 2026 08:52:28 +0000</pubDate>
+      <description>48ブックマーク / 株式会社サードウェーブ（東京都千代田区 代表取締役社長：永井正樹）は、当社システムが外部からの不正アクセスを受け、お客さまに関する情報の一部が外部に漏えいした可能性があることをお知らせいたします。皆さまに多大なるご心配とご迷惑をおかけしていますことを深くお詫び申し上げます。 なお、本件は、2026年12月16日にお知らせいたしました当社が利用する商品レビューサービス「Yotpo」への不正アクセスによるお客様情報漏えいの可能性に関する事案</description>
+      <category>IT</category>
+    </item>
+    <item>
+      <title>密かにすごい「HMDでの3D映画」。今年はついにMetaでも本格展開</title>
+      <link>https://av.watch.impress.co.jp/docs/topic/pb2026/2167147.html</link>
+      <guid isPermaLink="false">urn:sha256:e5380b0714b720594f505f50125186c655592c597d2bc8eb358f5f6a92d19a40</guid>
+      <pubDate>Thu, 24 Dec 2026 17:16:36 +0000</pubDate>
+      <description>20ブックマーク</description>
+      <category>IT</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/be4669b4e830fe61043863f2e3673a719bad4a9d/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fav.watch.impress.co.jp%2Fimg%2Favw%2Flist%2F2167%2F147%2F02.jpg" />
+    </item>
+    <item>
+      <title>音声指示でMacを自動操作できるAIツール「Hover」が登場、人間の代わりにマウス操作や文字入力を実行可能</title>
+      <link>https://gigazine.net/news/20261224-hover-holo-4-pc-using/</link>
+      <guid isPermaLink="false">urn:sha256:0c6850434ec8981e1c1c7d91969599b059ab657edf6ffd6f31c2a8eaeabee254</guid>
+      <pubDate>Thu, 24 Dec 2026 08:52:28 +0000</pubDate>
+      <description>22ブックマーク / フランスに拠点を置くAI開発企業のH CompanyがMac自動操作ツール「Hover」を発表しました。 Meet (Holo) Hover: our latest open source project that reminds us that humans are not made to click on mice | H https://hcompany.ai/blog/hover HoverはMacの画面に表示されている内容を認</description>
+      <category>IT</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/d7d39d567ab70bf8d1a7ccbdbfd37a5b4294a572/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fi.gzn.jp%2Fimg%2F2026%2F12%2F24%2Fhover-holo-4-pc-using%2F00.png" />
+    </item>
+    <item>
+      <title>約3年ぶりに職場復帰したら、AIがコードを書いていた〜AI時代のエンジニアの価値とは〜 - iimon TECH BLOG</title>
+      <link>https://tech.iimon.co.jp/entry/2026/12/24</link>
+      <guid isPermaLink="false">urn:sha256:bbd7f47f809d5f86f89f65160acede3d79d531f08b4c86a5a41afaa1d8fd0904</guid>
+      <pubDate>Thu, 24 Dec 2026 08:52:28 +0000</pubDate>
+      <description>150ブックマーク / こんにちは！iimonでエンジニアをしているmarumaruoです。 本記事は iimon Advent Calendar 2026 の24日目の記事となります🎄✨ はじめに AIはソフトウェア開発の「銀の弾丸」なのか？ ソフトウェア開発とは、知識を獲得する活動である AI時代に改めて問われる「意図と実装のギャップ」 明日から実践できる、AIと一緒に知識を獲得する3つの手法 1. Example Mapping：知らないことを発見する </description>
+      <category>IT</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/24eabb19750b6b5ad984eb7385577dcb9016dc4a/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F63e19dff51e67876a900f47c7bff56429396eb08%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fm%252Fmarumaruo0501%252F20261221%252F20261221175010.png" />
+    </item>
+    <item>
+      <title>コードを書くAIから、正しさを検証できるAIへ ― レガシーシステム刷新におけるハーネスエンジニアリングの実践 - Tabelog Tech Blog</title>
+      <link>https://tech-blog.tabelog.com/entry/advent-calendar-20261224</link>
+      <guid isPermaLink="false">urn:sha256:fa671b1982f6c216da030ddf69c14d26e1008784d458a775b1d064c6601f7043</guid>
+      <pubDate>Thu, 24 Dec 2026 17:16:36 +0000</pubDate>
+      <description>18ブックマーク / この記事は食べログAdventCalendar2026の24日目の記事です🎅🎄 はじめに こんにちは。食べログカンパニー 開発本部 技術部 マイクロサービスチームの洪です。食べログの口コミ投稿まわりの処理を、イベント駆動のアーキテクチャへ移す取り組みを担当しています。 最初に1つ問いを置かせてください。 AIエージェントに、大規模なレガシーシステムのアーキテクチャ刷新を任せるには、何が必要でしょうか。 より高性能なAIモデル より詳細な</description>
+      <category>IT</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/e2ee6823c601e04bb8cb35ec310985afd3ed4eb6/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2Fd13deb7b0ef57028538a66969686b20a5d9d2b82%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Ft%252Ftabelog_tech_blog%252F20261223%252F20261223140515.jpg" />
+    </item>
+    <item>
+      <title>新卒2年目が失敗から学んだ、AI時代にエンジニアとして手放してはいけないもの - Speee DEVELOPER BLOG</title>
+      <link>https://tech.speee.jp/entry/keep-understanding-and-judgment</link>
+      <guid isPermaLink="false">urn:sha256:0a5fc39f107c840b9f22f591cc5e264df10f4a33ff71eeb74a1fe19d69f18598</guid>
+      <pubDate>Thu, 24 Dec 2026 08:52:28 +0000</pubDate>
+      <description>86ブックマーク / ※この記事は、2026 Speee Advent Calendar24日目の記事です。 昨日の記事はこちら こんにちは、Housiiでエンジニアをしている田中一城です。Speeeにエンジニアとして入社して、約2年が経ちました。 1年目は、実装やコードレビューを中心に、時には設計にも苦戦しながら、事業として必要な開発物をリリースすることを通じてエンジニアの基本を身につけてきました。1年目の後半にぶつかったコードレビューと設計の壁については</description>
+      <category>IT</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/b24c876789eb8b8351fca0b55af44438caa1f278/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fogimage.blog.st-hatena.com%2F6653586347153657344%2F14729835035355730657%2F1798079400" />
     </item>
   </channel>
 </rss>

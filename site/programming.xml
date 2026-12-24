@@ -7,20 +7,29 @@
     <language>ja</language>
     <generator>PersonalHatenaRSS</generator>
     <item>
-      <title>Playwright の E2E テストの整備を通して気づいた、ハーネスエンジニアリングの大切さ - OPTiM TECH BLOG</title>
-      <link>https://tech-blog.optim.co.jp/entry/2026/12/23/100000</link>
-      <guid isPermaLink="false">urn:sha256:e0e2741f323a74e3cff263e1c7abacd3af4ae46f7c3a8e427cadda93c6eeddea</guid>
-      <pubDate>Thu, 24 Dec 2026 00:22:40 +0000</pubDate>
-      <description>170ブックマーク / 🎄 こちらは OPTiM TECH BLOG Advent Calendar 2026 Day 23 の記事になります。 農業AX開発部 P&amp;A（プラットフォーム&amp;アーキテクチャ）チームの福浦です。 普段は農業向けプロダクトの共通基盤サービスの開発と、チームの開発基盤（AI エージェント向けのハーネス）の整備を担当しています。 昨年の Advent Calendar では Obsidian で知識管理をする記事 を書きましたが、今年は </description>
+      <title>360万行規模のコードでも変更チェックが約0.2秒で済む高速プログラミング言語「Blood」</title>
+      <link>https://gigazine.net/news/20261224-blood-language/</link>
+      <guid isPermaLink="false">urn:sha256:1b54791f00822a91caca50ce83ce6f28fdac960cc8ba33bc6929bd6186d1d0c3</guid>
+      <pubDate>Thu, 24 Dec 2026 17:16:36 +0000</pubDate>
+      <description>21ブックマーク / 高速な動作と開発のしやすさを両立させたオープンソースのプログラミング言語「Blood」が公開されています。Bloodはコードの変更チェックやテストを高速に実行できるほか、デスクトップアプリやウェブアプリの開発に必要なライブラリも豊富に備えています。 Blood: a stupidly fast language for building anything https://blood-lang.org/ GitHub - anomalyc</description>
       <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/6d35205b514962fb13d91821629e7bff27a253a4/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fogimage.blog.st-hatena.com%2F10257846132670826296%2F14729835035356829297%2F1798085060" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/1df30640f0068265001c1283fd73b62f6655c778/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fi.gzn.jp%2Fimg%2F2026%2F12%2F24%2Fblood-language%2F00.png" />
     </item>
     <item>
-      <title>生成AI時代にウェブは本当に終わるのか？ 2026年末の現在地 | 天使やカイザーと呼ばれて</title>
-      <link>https://www.eisbahn.jp/yoichiro/2026/12/web_and_generative_ai_in_2026.html</link>
-      <guid isPermaLink="false">urn:sha256:888ad2361ffa2cf447dbaa35cd5e00b3a3555ac36ebf4f635ed9bcecd7ba6779</guid>
-      <pubDate>Thu, 24 Dec 2026 00:22:40 +0000</pubDate>
-      <description>138ブックマーク / 2025年から2026年にかけて「ウェブは死んだ」「ウェブ技術はもう学ばなくていい」といった極端な言説が広がりましたが、実態は「検索トラフィック前提の経済モデルの揺らぎ」と「AIエージェント時代への再定義」です。 企業と人間の取引（BtoB / BtoC）の間にAIエージェント（A）が介在する BtoA の4形態が広がるなか、Webは発見（WebMCP・NLWeb）、権限の委任・認可（OAuth・AP2）、安全なオンデマンドUI（MCP</description>
+      <title>Aitria、アポロ8号のコードをAI解析しPythonへ再構成</title>
+      <link>https://ai.watch.impress.co.jp/docs/news/2167692.html</link>
+      <guid isPermaLink="false">urn:sha256:388440e20d251c744840e927b9f70aeea3127996ffc84aedb369a511496eb1fa</guid>
+      <pubDate>Thu, 24 Dec 2026 17:16:36 +0000</pubDate>
+      <description>9ブックマーク</description>
+      <category>プログラミング</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/88ae81b94437b39cc375363ad8632f72d7a9079f/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fai.watch.impress.co.jp%2Fimg%2Faiw%2Flist%2F2167%2F692%2F00.jpg" />
+    </item>
+    <item>
+      <title>エキスパート・ジェネラリスト - Martin Fowler's Bliki (ja)</title>
+      <link>https://bliki-ja.github.io/ExpertGeneralist</link>
+      <guid isPermaLink="false">urn:sha256:0e8f05a8a822395090a202c872d0b877b7d81c37d3548757c9a087a34e769f9e</guid>
+      <pubDate>Thu, 24 Dec 2026 08:52:28 +0000</pubDate>
+      <description>63ブックマーク / コンピュータシステムが高度になるにつれて、深い専門性を持つスペシャリストを重んじる傾向が強まってきた。しかし私たちの見るところ、最も成果を上げる同僚たちは、多くの専門分野にまたがる力を持っている。そこで私たちは、この力を「エキスパート・ジェネラリスト」と呼び、専門分野のスキルと同格に扱うべき第一級のスキルとして明示的に認め始めている。このスキルを持つ人の主な特性は見分けることができ、したがってそれに基づいて採用や昇進を決めることもできる</description>
       <category>プログラミング</category>
     </item>
     <item>
@@ -28,16 +37,25 @@
       <link>https://tech.kickflow.co.jp/entry/2026/12/24/100000</link>
       <guid isPermaLink="false">urn:sha256:cf93625fa51a7a3de0d27a4241c13636e022a3e089df4dded1ecc483a5c9f4e8</guid>
       <pubDate>Thu, 24 Dec 2026 08:52:28 +0000</pubDate>
-      <description>63ブックマーク / こんにちは。ワークフロー事業本部 CREの西山です。 kickflowでは、セールスやカスタマーサクセスなどお客様との接点があるビジネスチームと、サポート窓口を担当するテクニカルサポートチームが、お客様から技術的なお問い合わせや課題を受け付けることがあり、CREチームはこれらのお問い合わせや課題を解決する役割を担っています。 技術的なお問い合わせの内容は多岐にわたり、kickflowの仕様に関するもの、REST APIの活用に関するもの</description>
+      <description>80ブックマーク / こんにちは。ワークフロー事業本部 CREの西山です。 kickflowでは、セールスやカスタマーサクセスなどお客様との接点があるビジネスチームと、サポート窓口を担当するテクニカルサポートチームが、お客様から技術的なお問い合わせや課題を受け付けることがあり、CREチームはこれらのお問い合わせや課題を解決する役割を担っています。 技術的なお問い合わせの内容は多岐にわたり、kickflowの仕様に関するもの、REST APIの活用に関するもの</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/c9a8e7f4ba60777ab98676b2affec66a7542f477/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F3c232475a28570aa17cc2fcf5ebeb866b0aceeb4%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fk%252Fkickflow%252F20261223%252F20261223105356.png" />
+    </item>
+    <item>
+      <title>じゃんぱら、約78万件の個人情報漏えい 一部は口座番号も 委託先の開発環境経由で不正アクセス</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/24/2000004373/</link>
+      <guid isPermaLink="false">urn:sha256:e75263c009365d9426d4a3b10b67a530d80c304ebb43869bdd312cdf7f066588</guid>
+      <pubDate>Thu, 24 Dec 2026 08:52:28 +0000</pubDate>
+      <description>10ブックマーク / 中古のPCやスマートフォンの売買を手掛けるじゃんぱらは12月23日、Webサイト制作委託先の開発環境を経由してじゃんぱらのサーバが不正アクセスを受け、会員情報と過去の取引情報の一部など計約78万件が漏えいしたと発表した。 一部は本人確認書類番号や銀行口座番号も 対象の会員情報は69万642件で、氏名、住所、メールアドレス、ハッシュ化パスワードが漏えいした。買取会員は生年月日、職業なども含む。15日に全会員のパスワードを無効化し、変更を必</description>
+      <category>プログラミング</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/f8905cd3598e01fb10f111d3df8b0b8b7d837469/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.itmedia.co.jp%2Fnews%2Farticle%2Fogp%2F2612%2F24%2F2000004373%2F10015872%2F2048" />
     </item>
     <item>
       <title>GPT-6.3 Astraが「文字を書く音」だけで何が書かれているのかを聞き取ることに成功</title>
       <link>https://gigazine.net/news/20261224-ai-decodes-handwriting-from-sound/</link>
       <guid isPermaLink="false">urn:sha256:05793ac4f777fc5d0d69c06e2ca957bf905e9ede79a671256305afb79f82c099</guid>
       <pubDate>Thu, 24 Dec 2026 08:52:28 +0000</pubDate>
-      <description>26ブックマーク / OpenAIのGPT-6.3 Astraにスマートフォンで録音した筆記音を分析させ、紙に何と書いたのかを推測させる実験の結果が2026年12月21日に公開されました。GPT-6.3 Astraは無作為に選ばれた英単語20個のうち11個を正しく言い当てたほか、過去に筆記音を聞いたことがない人物が書いた英文も正確に再現できたとのことです。 Can you hear what I wrote? · Strange Models https:/</description>
+      <description>31ブックマーク / OpenAIのGPT-6.3 Astraにスマートフォンで録音した筆記音を分析させ、紙に何と書いたのかを推測させる実験の結果が2026年12月21日に公開されました。GPT-6.3 Astraは無作為に選ばれた英単語20個のうち11個を正しく言い当てたほか、過去に筆記音を聞いたことがない人物が書いた英文も正確に再現できたとのことです。 Can you hear what I wrote? · Strange Models https:/</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/061ee45f4d3b7891435d469d74cd3d56eb73ae9b/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fi.gzn.jp%2Fimg%2F2026%2F12%2F24%2Fai-decodes-handwriting-from-sound%2F00_m.jpg" />
     </item>
@@ -46,34 +64,34 @@
       <link>https://www.techno-edge.net/article/2026/12/24/6128.html</link>
       <guid isPermaLink="false">urn:sha256:a2932b43839726716d5359ca5387f29be2232d54b1bcc96bc092ad0ca8be8441</guid>
       <pubDate>Thu, 24 Dec 2026 08:52:28 +0000</pubDate>
-      <description>43ブックマーク / Immortal Protocolsは、オープンソースのスマートフォン「Violet Phone」を米国で発表しました。価格は99ドル（約1万6000円）。 Violet Phoneは、Androidや他のLinuxベースのOSではなく、seL4マイクロカーネル上で動作する独自の「VioletOS」を搭載しています。VioletOSはMITライセンスで公開されており、ドライバーやシステムサービスは、分離されたRustプロセスに分けられて</description>
+      <description>44ブックマーク / Immortal Protocolsは、オープンソースのスマートフォン「Violet Phone」を米国で発表しました。価格は99ドル（約1万6000円）。 Violet Phoneは、Androidや他のLinuxベースのOSではなく、seL4マイクロカーネル上で動作する独自の「VioletOS」を搭載しています。VioletOSはMITライセンスで公開されており、ドライバーやシステムサービスは、分離されたRustプロセスに分けられて</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/1975b1df5e8debf7137d4a429f8b360b41af8e02/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.techno-edge.net%2Fimgs%2Fogp_f%2F37250.jpg" />
-    </item>
-    <item>
-      <title>じゃんぱら、約78万件の個人情報漏えい 一部は口座番号も 委託先の開発環境経由で不正アクセス</title>
-      <link>https://www.itmedia.co.jp/news/article/2612/24/2000004373/</link>
-      <guid isPermaLink="false">urn:sha256:e75263c009365d9426d4a3b10b67a530d80c304ebb43869bdd312cdf7f066588</guid>
-      <pubDate>Thu, 24 Dec 2026 08:52:28 +0000</pubDate>
-      <description>4ブックマーク / 中古のPCやスマートフォンの売買を手掛けるじゃんぱらは12月23日、Webサイト制作委託先の開発環境を経由してじゃんぱらのサーバが不正アクセスを受け、会員情報と過去の取引情報の一部など計約78万件が漏えいしたと発表した。 一部は本人確認書類番号や銀行口座番号も 対象の会員情報は69万642件で、氏名、住所、メールアドレス、ハッシュ化パスワードが漏えいした。買取会員は生年月日、職業なども含む。15日に全会員のパスワードを無効化し、変更を必</description>
-      <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/f8905cd3598e01fb10f111d3df8b0b8b7d837469/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.itmedia.co.jp%2Fnews%2Farticle%2Fogp%2F2612%2F24%2F2000004373%2F10015872%2F2048" />
     </item>
     <item>
       <title>「ミリシタ」開発環境に不正アクセス、最大約50万アカウントの情報漏えい 課金履歴など</title>
       <link>https://www.itmedia.co.jp/news/article/2612/24/2000004359/</link>
       <guid isPermaLink="false">urn:sha256:1ca960832a71e0cc35c2200ef00b71cf844ac3c4e9fd807a9f93a9b453d24755</guid>
       <pubDate>Thu, 24 Dec 2026 00:22:40 +0000</pubDate>
-      <description>43ブックマーク / バンダイナムコエンターテインメントは12月23日、スマートフォン向けゲームアプリ「アイドルマスター ミリオンライブ！ シアターデイズ」の開発環境が不正アクセスを受け、課金履歴など一部の顧客に関する情報が漏えいしたと発表した。対象のアカウント件数は、現時点で最大約50万件。氏名、住所などの情報は含まない。 漏えいを確認した情報は、バンダイナムコIDのアカウントを管理するための識別番号、ゲームアカウントを管理するための識別番号、課金に関する</description>
+      <description>48ブックマーク / バンダイナムコエンターテインメントは12月23日、スマートフォン向けゲームアプリ「アイドルマスター ミリオンライブ！ シアターデイズ」の開発環境が不正アクセスを受け、課金履歴など一部の顧客に関する情報が漏えいしたと発表した。対象のアカウント件数は、現時点で最大約50万件。氏名、住所などの情報は含まない。 漏えいを確認した情報は、バンダイナムコIDのアカウントを管理するための識別番号、ゲームアカウントを管理するための識別番号、課金に関する</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/3449ba0fffdd3725d5c235096c07826d26851a38/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.itmedia.co.jp%2Fnews%2Farticle%2Fogp%2F2612%2F24%2F2000004359%2F10015831%2F2048" />
+    </item>
+    <item>
+      <title>Playwright の E2E テストの整備を通して気づいた、ハーネスエンジニアリングの大切さ - OPTiM TECH BLOG</title>
+      <link>https://tech-blog.optim.co.jp/entry/2026/12/23/100000</link>
+      <guid isPermaLink="false">urn:sha256:e0e2741f323a74e3cff263e1c7abacd3af4ae46f7c3a8e427cadda93c6eeddea</guid>
+      <pubDate>Thu, 24 Dec 2026 00:22:40 +0000</pubDate>
+      <description>185ブックマーク / 🎄 こちらは OPTiM TECH BLOG Advent Calendar 2026 Day 23 の記事になります。 農業AX開発部 P&amp;A（プラットフォーム&amp;アーキテクチャ）チームの福浦です。 普段は農業向けプロダクトの共通基盤サービスの開発と、チームの開発基盤（AI エージェント向けのハーネス）の整備を担当しています。 昨年の Advent Calendar では Obsidian で知識管理をする記事 を書きましたが、今年は </description>
+      <category>プログラミング</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/6d35205b514962fb13d91821629e7bff27a253a4/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fogimage.blog.st-hatena.com%2F10257846132670826296%2F14729835035356829297%2F1798085060" />
     </item>
     <item>
       <title>git worktree friendly なローカル開発環境を構築した話</title>
       <link>https://zenn.dev/knowledgework/articles/0cca970794f91c</link>
       <guid isPermaLink="false">urn:sha256:e69e6b11a5315a78e986bf3737feacd9edb86ae820408fdd7eeecfc8e22bfb01</guid>
       <pubDate>Thu, 24 Dec 2026 00:22:40 +0000</pubDate>
-      <description>44ブックマーク / この記事は KNOWLEDGE WORK Advent Calendar 2026の17日目の記事です。 ナレッジワークでは、複数のプロダクトを 1 つのモノレポで開発しています。プロダクトは多数のマイクロサービスで構成されていて、1 つの機能を確かめるにも複数のサービスを起動する必要があります。これまではローカルだけで開発を完結させにくく、動作確認の多くを、クラウド上にある共有の開発環境で行っていました。 そこで、開発生産性を倍増させ</description>
+      <description>46ブックマーク / この記事は KNOWLEDGE WORK Advent Calendar 2026の17日目の記事です。 ナレッジワークでは、複数のプロダクトを 1 つのモノレポで開発しています。プロダクトは多数のマイクロサービスで構成されていて、1 つの機能を確かめるにも複数のサービスを起動する必要があります。これまではローカルだけで開発を完結させにくく、動作確認の多くを、クラウド上にある共有の開発環境で行っていました。 そこで、開発生産性を倍増させ</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/a5b34f49e19415a975e91fab5acb48793a3a1ecc/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--B_fTzkv_--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3Agit%252520worktree%252520friendly%252520%2525E3%252581%2525AA%2525E3%252583%2525AD%2525E3%252583%2525BC%2525E3%252582%2525AB%2525E3%252583%2525AB%2525E9%252596%25258B%2525E7%252599%2525BA%2525E7%252592%2525B0%2525E5%2525A2%252583%2525E3%252582%252592%2525E6%2525A7%25258B%2525E7%2525AF%252589%2525E3%252581%252597%2525E3%252581%25259F%2525E8%2525A9%2525B1%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_34%3Aaita%252Cx_220%252Cy_108%2Fbo_3px_solid_rgb%3Ad6e3ed%252Cg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2E4MWZhOWNhZmYuanBlZw%3D%3D%252Cr_20%252Cw_90%252Cx_92%252Cy_102%2Fg_south_west%252Ch_34%252Cl_default%3Aog-publication-pro-mark-xcosax%252Cw_34%252Cx_217%252Cy_158%2Fco_rgb%3A6e7b85%252Cg_south_west%252Cl_text%3Anotosansjp-medium.otf_30%3A%2525E6%2525A0%2525AA%2525E5%2525BC%25258F%2525E4%2525BC%25259A%2525E7%2525A4%2525BE%2525E3%252583%25258A%2525E3%252583%2525AC%2525E3%252583%252583%2525E3%252582%2525B8%2525E3%252583%2525AF%2525E3%252583%2525BC%2525E3%252582%2525AF%252Cx_255%252Cy_160%2Fbo_4px_solid_white%252Cg_south_west%252Ch_50%252Cl_fetch%3AaHR0cHM6Ly96ZW5uLWRldi5naXRodWIuaW8vZGVmYXVsdC1hdmF0YXJzL2RhcmsvYS5wbmc%3D%252Cr_max%252Cw_50%252Cx_139%252Cy_84%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
     </item>
@@ -82,43 +100,43 @@
       <link>https://blogs.networld.co.jp/entry/2026/12/22/162514</link>
       <guid isPermaLink="false">urn:sha256:e40c8e4efb5b36a232a41c376eb5b7b0864bb9b0d00de675096ba8af9227d3d6</guid>
       <pubDate>Wed, 23 Dec 2026 11:29:37 +0000</pubDate>
-      <description>216ブックマーク / こんにちは、ネットワールドの海野です。 サーバーや仮想化、クラウドサービスを担当してきたインフラエンジニアの視点で、Cloudflare がどのような技術で構成されているかを整理しました。 なお、前提として私自身はネットワークの専門家ではありません。 この記事では、Cloudflare の公式ドキュメントの説明なのか、手元の環境で検証・確認した内容なのかが分かるように記載していきます。 また、本記事は2026年12月22日時点の情報に基</description>
+      <description>221ブックマーク / こんにちは、ネットワールドの海野です。 サーバーや仮想化、クラウドサービスを担当してきたインフラエンジニアの視点で、Cloudflare がどのような技術で構成されているかを整理しました。 なお、前提として私自身はネットワークの専門家ではありません。 この記事では、Cloudflare の公式ドキュメントの説明なのか、手元の環境で検証・確認した内容なのかが分かるように記載していきます。 また、本記事は2026年12月22日時点の情報に基</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/1dc98b4365ae381837006d3d4671f56f0bb8ed71/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F7c45a73021be6b50923d39f1627f6433190c598f%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fn%252Fnetworld-blog%252F20261222%252F20261222162557.png" />
     </item>
     <item>
-      <title>https://forest.watch.impress.co.jp/docs/news/2166753.html</title>
+      <title>「Excel」で業務フロー図を作成できる無償ツール「ADDT」がv7.0に ～BPMN版を追加／フロー図の自動生成を強化、「Office 2024」「Microsoft 365」アプリに対応</title>
       <link>https://forest.watch.impress.co.jp/docs/news/2166753.html</link>
       <guid isPermaLink="false">urn:sha256:af1c6bb5fdb4a71f3d57c336c21116657790e408c4ad454fbb783ae7d0bc761f</guid>
       <pubDate>Wed, 23 Dec 2026 18:59:50 +0000</pubDate>
-      <description>83ブックマーク</description>
+      <description>86ブックマーク</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/ca6a94caf1d44c91f3089aea7496bdf5ace973b7/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fforest.watch.impress.co.jp%2Fimg%2Fwf%2Flist%2F2166%2F753%2Fimage1.png" />
-    </item>
-    <item>
-      <title>さてエンジニアというものが吹っ飛んだわけだが｜だいち | GENSHI AI</title>
-      <link>https://note.com/ikora/n/n690011fc49a1</link>
-      <guid isPermaLink="false">urn:sha256:81598d7c341c1b0cf58771a1399151d2e958a52584c57c880c692c11b082aab1</guid>
-      <pubDate>Wed, 23 Dec 2026 11:29:37 +0000</pubDate>
-      <description>393ブックマーク / エンジニアリングそのものが死んだわけではありません。自然言語によるプログラミングは、かつてないほど活発です。 しかし、その一方で、エンジニアという職業を成立させていた様々な前提が、凄まじい勢いで崩壊し始めています。 1. 採用現場の地獄：ハーバードとインド工科大からの「AI Slop」これは何も空想で語ってるわけではありません。 すでに採用市場には、残酷なほど明確に変化が表れています。 米ベンチャーキャピタル・SignalFireの20</description>
-      <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/2e857167dab661a48bbe29b0c967c35051e8af2f/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fd2l930y2yx77uc.cloudfront.net%2Fproduction%2Fsocial_images%2F6ceea554bbc19a5188e37db2b12c92457c84047a.png" />
     </item>
     <item>
       <title>技術者倫理のないバイブコーダー増えすぎじゃないですか？？ - Qiita</title>
       <link>https://qiita.com/Michinosuke/items/beec25c79b2183e32cb9</link>
       <guid isPermaLink="false">urn:sha256:258db278e791f08428f767eefa43528e93e751a12013080e2cfadf9147ca576b</guid>
       <pubDate>Wed, 23 Dec 2026 11:29:37 +0000</pubDate>
-      <description>102ブックマーク / 最近、X には「AI で作ってみた系」が毎日流れてきて、楽しい時代が来たな〜と思います。 一方で、倫理的にどうなんだろうという個人開発プロダクトも頻繁に目にするようになってきました。 「これからはこういう時代なのかな....」と諦念を抱きつつ、みんなはどう思ってるんだろうと気になってるので、叩き台として言語化してみることにしました。 個人開発者、すごく増えてますよね 体感として皆さんもわかるところだと思いますが、一応データを見てみます。</description>
+      <description>104ブックマーク / 最近、X には「AI で作ってみた系」が毎日流れてきて、楽しい時代が来たな〜と思います。 一方で、倫理的にどうなんだろうという個人開発プロダクトも頻繁に目にするようになってきました。 「これからはこういう時代なのかな....」と諦念を抱きつつ、みんなはどう思ってるんだろうと気になってるので、叩き台として言語化してみることにしました。 個人開発者、すごく増えてますよね 体感として皆さんもわかるところだと思いますが、一応データを見てみます。</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/e07ae8a2b81e466659f8201da6d562a0bf615216/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fqiita-user-contents.imgix.net%252Fhttps%25253A%25252F%25252Fcdn.qiita.com%25252Fassets%25252Fpublic%25252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%253Fixlib%253Drb-4.1.1%2526w%253D1200%2526blend64%253DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFtYXpvbmF3cy5jb20lMkYwJTJGMjI3NzkxJTJGcHJvZmlsZS1pbWFnZXMlMkYxNTUwNDUzNDEwP2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz0zNDNiYjc4YjNhNjdkNTUyNmJhNzZhNmEyMWUwYjViZg%2526blend-x%253D120%2526blend-y%253D467%2526blend-w%253D82%2526blend-h%253D82%2526blend-mode%253Dnormal%2526s%253D5ecd17431dfeabc4d71180a86f816725%3Fixlib%3Drb-4.1.1%26w%3D1200%26fm%3Djpg%26mark64%3DaHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU2JThBJTgwJUU4JUExJTkzJUU4JTgwJTg1JUU1JTgwJUFCJUU3JTkwJTg2JUUzJTgxJUFFJUUzJTgxJUFBJUUzJTgxJTg0JUUzJTgzJTkwJUUzJTgyJUE0JUUzJTgzJTk2JUUzJTgyJUIzJUUzJTgzJUJDJUUzJTgzJTgwJUUzJTgzJUJDJUU1JUEyJTk3JUUzJTgxJTg4JUUzJTgxJTk5JUUzJTgxJThFJUUzJTgxJTk4JUUzJTgyJTgzJUUzJTgxJUFBJUUzJTgxJTg0JUUzJTgxJUE3JUUzJTgxJTk5JUUzJTgxJThCJUVGJUJDJTlGJUVGJUJDJTlGJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9NzBhNGViYjMwM2Q3OWM3ZWIxOTI1MDc5ZjQwYmYwNWQ%26mark-x%3D120%26mark-y%3D112%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBNaWNoaW5vc3VrZSZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPWVjNDFlNjBkZWNmZmM2OGY2NzhhZWFhZGFmZGUyYzVj%26blend-x%3D242%26blend-y%3D480%26blend-w%3D838%26blend-h%3D46%26blend-fit%3Dcrop%26blend-crop%3Dleft%252Cbottom%26blend-mode%3Dnormal%26s%3D123956ccfa8e2eeba3e9f1186f9a5b5e" />
+    </item>
+    <item>
+      <title>さてエンジニアというものが吹っ飛んだわけだが｜だいち | GENSHI AI</title>
+      <link>https://note.com/ikora/n/n690011fc49a1</link>
+      <guid isPermaLink="false">urn:sha256:81598d7c341c1b0cf58771a1399151d2e958a52584c57c880c692c11b082aab1</guid>
+      <pubDate>Wed, 23 Dec 2026 11:29:37 +0000</pubDate>
+      <description>397ブックマーク / エンジニアリングそのものが死んだわけではありません。自然言語によるプログラミングは、かつてないほど活発です。 しかし、その一方で、エンジニアという職業を成立させていた様々な前提が、凄まじい勢いで崩壊し始めています。 1. 採用現場の地獄：ハーバードとインド工科大からの「AI Slop」これは何も空想で語ってるわけではありません。 すでに採用市場には、残酷なほど明確に変化が表れています。 米ベンチャーキャピタル・SignalFireの20</description>
+      <category>プログラミング</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/2e857167dab661a48bbe29b0c967c35051e8af2f/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fd2l930y2yx77uc.cloudfront.net%2Fproduction%2Fsocial_images%2F6ceea554bbc19a5188e37db2b12c92457c84047a.png" />
     </item>
     <item>
       <title>さようならRails</title>
       <link>https://zenn.dev/iototaku/articles/deb065a8ddb58a</link>
       <guid isPermaLink="false">urn:sha256:37810a6916ede035ce521ef97f8c5f84bd655abd5bf967ac0bb3db17cdcdbea8</guid>
       <pubDate>Wed, 23 Dec 2026 11:29:37 +0000</pubDate>
-      <description>66ブックマーク / TL;DR 13年間Railsで動かしてきた落し物ドットコムを、Codexに頼んでGoに書き換えた。 全面移行を指示してから本番で動くまでに約2時間半程度しかかからず、画面デザインの軽微な不具合も翌日までに解消された。 Webもバックグラウンド処理も、Fargateの最小構成（0.25 vCPU、512 MiB）のタスク1つに収まった。CPUとメモリの割り当てはともに80%減り、Savings Plansの単価で月に約4,570円分の削</description>
+      <description>68ブックマーク / TL;DR 13年間Railsで動かしてきた落し物ドットコムを、Codexに頼んでGoに書き換えた。 全面移行を指示してから本番で動くまでに約2時間半程度しかかからず、画面デザインの軽微な不具合も翌日までに解消された。 Webもバックグラウンド処理も、Fargateの最小構成（0.25 vCPU、512 MiB）のタスク1つに収まった。CPUとメモリの割り当てはともに80%減り、Savings Plansの単価で月に約4,570円分の削</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/abef3b7d535ffbe0c6fd5d16fb291c00a07e065e/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--y8Q9nxPq--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_66%3A%2525E3%252581%252595%2525E3%252582%252588%2525E3%252581%252586%2525E3%252581%2525AA%2525E3%252582%252589Rails%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_37%3Aiototaku%252Cx_203%252Cy_121%2Fg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzMzNjU1OWRkMDcuanBlZw%3D%3D%252Cr_max%252Cw_90%252Cx_87%252Cy_95%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
     </item>
@@ -127,7 +145,7 @@
       <link>https://japan.cnet.com/article/35256810/</link>
       <guid isPermaLink="false">urn:sha256:33a79c291a25b6756034d02561ae175136093954243e8ff80751ebd295859c6c</guid>
       <pubDate>Wed, 23 Dec 2026 02:21:56 +0000</pubDate>
-      <description>33ブックマーク / デンキヤギは12月22日、ChatGPTなどのAIに「Excel方眼紙」の記入内容を項目ごとに読み取らせるスキルを無償公開したと発表した。日本語の帳票を扱う「yagisan-reports for Agents」のテクニカルプレビュー版に含まれ、2027年6月30日まで利用できる。</description>
+      <description>35ブックマーク / デンキヤギは12月22日、ChatGPTなどのAIに「Excel方眼紙」の記入内容を項目ごとに読み取らせるスキルを無償公開したと発表した。日本語の帳票を扱う「yagisan-reports for Agents」のテクニカルプレビュー版に含まれ、2027年6月30日まで利用できる。</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/771c76adc48794778dd72aa1c3152056c7456364/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fjapan.cnet.com%2Fstorage%2F2026%2F12%2F22%2F0bd2bf7ab662642ec072e078558c3c82%2Flarge.jpg" />
     </item>
@@ -141,15 +159,6 @@
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/33464747d06e3076bb4e9ca7728993a498546ad6/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fi.gzn.jp%2Fimg%2F2026%2F12%2F22%2Fopenai-gpt-6-2-cyber%2F00.png" />
     </item>
     <item>
-      <title>AIスキル共有サイト「skills.sh」で悪性スキルが大量配布される ～機密データ窃取の恐れ／人気スキルと同じ名称、不自然なインストール数でランキング上位を独占</title>
-      <link>https://forest.watch.impress.co.jp/docs/news/2167074.html</link>
-      <guid isPermaLink="false">urn:sha256:9ee47a6920b2fb9cf4dcf8fd7c8549211ab23571b7528c44c19f1bde01bbdc4b</guid>
-      <pubDate>Tue, 22 Dec 2026 15:53:18 +0000</pubDate>
-      <description>133ブックマーク</description>
-      <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/647e55512e54da5376470950bf997ab66619e74e/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fforest.watch.impress.co.jp%2Fimg%2Fwf%2Flist%2F2167%2F074%2Fimage1.png" />
-    </item>
-    <item>
       <title>「Claude Opus 5.6」発表、プログラミング試験で「GPT-6.3 Astra」超え</title>
       <link>https://japan.cnet.com/article/35256747/</link>
       <guid isPermaLink="false">urn:sha256:63ea19bb88c77eafea732fcb25be5b85fef8dcdb6532a4b95d16c79e92512393</guid>
@@ -157,6 +166,15 @@
       <description>6ブックマーク / 米Anthropicは12月21日（現地時間）、プログラミングや複雑な図表の読み取りに強いAIモデル「Claude Opus 5.6」を発表した。同社が公表したプログラミングの性能試験で、米OpenAIの「GPT-6.3 Astra」や米Googleの「Gemini 4 Neon」を上回った。無料版の標準モデルには、同時に発表した「Claude Sonnet 5.6」を採用した。 Anthropicが公表した5モデルの性能比較。個別に注</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/db455173de6b31750d315ad36425af2f5525d77c/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fjapan.cnet.com%2Fstorage%2F2026%2F12%2F22%2F49808a00f5b9a76b4c01622050178065%2Flarge.jpg" />
+    </item>
+    <item>
+      <title>AIスキル共有サイト「skills.sh」で悪性スキルが大量配布される ～機密データ窃取の恐れ【12月24日追記】／人気スキルと同じ名称、不自然なインストール数でランキング上位を独占</title>
+      <link>https://forest.watch.impress.co.jp/docs/news/2167074.html</link>
+      <guid isPermaLink="false">urn:sha256:9ee47a6920b2fb9cf4dcf8fd7c8549211ab23571b7528c44c19f1bde01bbdc4b</guid>
+      <pubDate>Tue, 22 Dec 2026 15:53:18 +0000</pubDate>
+      <description>134ブックマーク</description>
+      <category>プログラミング</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/647e55512e54da5376470950bf997ab66619e74e/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fforest.watch.impress.co.jp%2Fimg%2Fwf%2Flist%2F2167%2F074%2Fimage1.png" />
     </item>
     <item>
       <title>来年もソフトウェア開発を続けますか？ AIで職を離れる人、残って役割を変える人、燃え尽きを訴える人</title>
@@ -235,7 +253,7 @@
       <link>https://engineering.nature.global/entry/mcp-apps-debugging</link>
       <guid isPermaLink="false">urn:sha256:06736be40d575bcfce3aebd8fdf1cfe81559a9b281356e8c73dea67613907a2f</guid>
       <pubDate>Mon, 21 Dec 2026 15:24:14 +0000</pubDate>
-      <description>18ブックマーク / Nature ソフトウェアエンジニアの桒山です。MCP Apps を作っていますか？ 本記事では、Claude Desktop の開発者ツールで MCP Apps の UI について調べる方法を紹介します。 前回の記事で紹介した el-mcp-server の実装中に遭遇した、私の実装ミスによるバグを具体例に説明します。 前回のおさらい MCP Apps は、MCP サーバーが用意した UI（HTML）を、Claude Desktop </description>
+      <description>19ブックマーク / Nature ソフトウェアエンジニアの桒山です。MCP Apps を作っていますか？ 本記事では、Claude Desktop の開発者ツールで MCP Apps の UI について調べる方法を紹介します。 前回の記事で紹介した el-mcp-server の実装中に遭遇した、私の実装ミスによるバグを具体例に説明します。 前回のおさらい MCP Apps は、MCP サーバーが用意した UI（HTML）を、Claude Desktop </description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/2ac2907ad6f8d8f2e4f4bd49e7e20fb8ef0b6951/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fogimage.blog.st-hatena.com%2F26006613715829553%2F14729835035356520075%2F1797851105" />
     </item>
@@ -249,47 +267,38 @@
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/3a517587bda804af67de550f9520457263f1394f/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F3afa388572a9a3f07a916633e6ce659422c161e9%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fk%252Fkickflow%252F20261217%252F20261217152249.png" />
     </item>
     <item>
-      <title>マネジメントなんもわからん。だから毎日740件のチャットを読んでいる。 - ブログ - 株式会社JADE</title>
-      <link>https://blog.ja.dev/entry/blog/2026/12/21/management-reading-chats</link>
-      <guid isPermaLink="false">urn:sha256:9798d838b7405870c95a1a0636e5dac5967e1f72c80b93bfc3066da18f0f47c4</guid>
-      <pubDate>Mon, 21 Dec 2026 15:24:14 +0000</pubDate>
-      <description>61ブックマーク / はじめに はじめまして、こんにちは、こんばんは。コンサルタントの小坂です。 この記事は JADE Advent Calendar 2026 の21日目の記事です。 去年のアドベントカレンダーでは自分のキャリアを振り返る記事を書きました。よかったらあわせてご覧ください。 blog.ja.dev 今年は何を書こうかなぁと思案している中で、例えば「私なりのAI活用」のような今っぽいテーマもあるな、と思ったのですが、そろそろAIに関しては食傷気</description>
+      <title>最近のAIは文章が下手になった気がしたのでベンチマークを作ってみた - 方向</title>
+      <link>https://vector.hateblo.jp/entry/2026/12/24/081628</link>
+      <guid isPermaLink="false">urn:sha256:e7879a59f46fd1c7e1e799e323d3e38956ccc80155081ddc9f6d003fe993857c</guid>
+      <pubDate>Thu, 24 Dec 2026 17:16:36 +0000</pubDate>
+      <description>4ブックマーク / この文章はすべて手書きです。 AIの文章能力を人間がブラインドで測定するHitoBenchというものを作りました。せっせと追加して現在51モデル評価しています。他のベンチマークとは全く異なる結果になったし、やっていくうちにおもろ知見も溜まってきたので解説していく。 きっかけ ベンチマーク内容 （&amp;しばらく運用しての振り返り） 翻訳ベンチ 要約ベンチ ゲームの雰囲気をくみ取った歴史紹介 ショートショート 小説：プロットから執筆 やれていな</description>
       <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/a0aa909a92fadbdc23d70daa520bc30bb9be48d6/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F2a49d4b3bec42b0a8e401702de57041b9ec3667c%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fc%252Fcorpjadev%252F20261219%252F20261219170653.jpg" />
-    </item>
-    <item>
-      <title>『バッチアプリケーション設計の原則』を読んだ - Magnolia Tech</title>
-      <link>https://blog.magnolia.tech/entry/2026/12/20/212548</link>
-      <guid isPermaLink="false">urn:sha256:920a49eb6cc1f031797c40e53deae5db9ddcd58b18a2145a547e606e58389f43</guid>
-      <pubDate>Mon, 21 Dec 2026 05:41:58 +0000</pubDate>
-      <description>179ブックマーク / バッチアプリケーション設計の原則──大量データを確実に処理するための「信頼性」と「性能効率性」の両立 作者:林 優一郎技術評論社Amazon タイトルを見た瞬間に注文してしまった。 割とノウハウが外に出なくて、各システム固有のノウハウとして語られがちなバッチ処理の設計が体形立ててまとまった1冊。 どの章も上手く整理されているのだけど、特に第7章と、第11章は業務システムのバッチ設計の最も大事なノウハウが詰まっているので絶対にこの手の設計</description>
-      <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/13db6008b7264733eb5e7b5afc0f26c49b06c90b/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2Feae4573ce3e7a0626762d79e6ab5891942279634%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fm.media-amazon.com%252Fimages%252FI%252F41%252BeFeTq%252B-L._SL500_.jpg" />
-    </item>
-    <item>
-      <title>セキュリティグループの制御をすり抜ける通信 ― DNSを介した情報漏えいリスクと対策の検証 - NTT WEST Engineers' Blog</title>
-      <link>https://engineers.ntt-west.co.jp/entry/2026/12/23/093000</link>
-      <guid isPermaLink="false">urn:sha256:f056aaae9d9fe6611947fda5449e74280ae3047d862e09103903e624b6075857</guid>
-      <pubDate>Thu, 24 Dec 2026 00:22:40 +0000</pubDate>
-      <description>239ブックマーク / この記事はNTTWEST Engineer's Blogアドベントカレンダー2026、23日目の記事です。 免責事項 本記事は学習目的で執筆されています。 本記事をもとに実環境へ悪用することは決して行わないでください。 また、本記事の情報は執筆時点（2026年12月）のものです。 NTT西日本 セキュリティ＆トラスト部所属の片野田です。 AWSでは、セキュリティグループ（SG）のアウトバウンドルールで許可する宛先をVPCエンドポイントな</description>
-      <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/5692e26b7f4c32e30870d4404fb8715b9964f061/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F0c05cd4eeb766b69870f47b48563afb88553aa5a%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Ft%252Ftakumi142857%252F20261129%252F20261129150649.png" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/8e3add5c0db3c85d5e4dbdeac2d38d962c579c13/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2Fc5a438500cc236ca7684fcbc2d24a0f31ca60e3e%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fy%252Fyayugu%252F20261224%252F20261224005835.png" />
     </item>
     <item>
       <title>約3年ぶりに職場復帰したら、AIがコードを書いていた〜AI時代のエンジニアの価値とは〜 - iimon TECH BLOG</title>
       <link>https://tech.iimon.co.jp/entry/2026/12/24</link>
       <guid isPermaLink="false">urn:sha256:bbd7f47f809d5f86f89f65160acede3d79d531f08b4c86a5a41afaa1d8fd0904</guid>
       <pubDate>Thu, 24 Dec 2026 08:52:28 +0000</pubDate>
-      <description>112ブックマーク / こんにちは！iimonでエンジニアをしているmarumaruoです。 本記事は iimon Advent Calendar 2026 の24日目の記事となります🎄✨ はじめに AIはソフトウェア開発の「銀の弾丸」なのか？ ソフトウェア開発とは、知識を獲得する活動である AI時代に改めて問われる「意図と実装のギャップ」 明日から実践できる、AIと一緒に知識を獲得する3つの手法 1. Example Mapping：知らないことを発見する </description>
+      <description>150ブックマーク / こんにちは！iimonでエンジニアをしているmarumaruoです。 本記事は iimon Advent Calendar 2026 の24日目の記事となります🎄✨ はじめに AIはソフトウェア開発の「銀の弾丸」なのか？ ソフトウェア開発とは、知識を獲得する活動である AI時代に改めて問われる「意図と実装のギャップ」 明日から実践できる、AIと一緒に知識を獲得する3つの手法 1. Example Mapping：知らないことを発見する </description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/24eabb19750b6b5ad984eb7385577dcb9016dc4a/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F63e19dff51e67876a900f47c7bff56429396eb08%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fm%252Fmarumaruo0501%252F20261221%252F20261221175010.png" />
+    </item>
+    <item>
+      <title>コードを書くAIから、正しさを検証できるAIへ ― レガシーシステム刷新におけるハーネスエンジニアリングの実践 - Tabelog Tech Blog</title>
+      <link>https://tech-blog.tabelog.com/entry/advent-calendar-20261224</link>
+      <guid isPermaLink="false">urn:sha256:fa671b1982f6c216da030ddf69c14d26e1008784d458a775b1d064c6601f7043</guid>
+      <pubDate>Thu, 24 Dec 2026 17:16:36 +0000</pubDate>
+      <description>18ブックマーク / この記事は食べログAdventCalendar2026の24日目の記事です🎅🎄 はじめに こんにちは。食べログカンパニー 開発本部 技術部 マイクロサービスチームの洪です。食べログの口コミ投稿まわりの処理を、イベント駆動のアーキテクチャへ移す取り組みを担当しています。 最初に1つ問いを置かせてください。 AIエージェントに、大規模なレガシーシステムのアーキテクチャ刷新を任せるには、何が必要でしょうか。 より高性能なAIモデル より詳細な</description>
+      <category>プログラミング</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/e2ee6823c601e04bb8cb35ec310985afd3ed4eb6/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2Fd13deb7b0ef57028538a66969686b20a5d9d2b82%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Ft%252Ftabelog_tech_blog%252F20261223%252F20261223140515.jpg" />
     </item>
     <item>
       <title>新卒2年目が失敗から学んだ、AI時代にエンジニアとして手放してはいけないもの - Speee DEVELOPER BLOG</title>
       <link>https://tech.speee.jp/entry/keep-understanding-and-judgment</link>
       <guid isPermaLink="false">urn:sha256:0a5fc39f107c840b9f22f591cc5e264df10f4a33ff71eeb74a1fe19d69f18598</guid>
       <pubDate>Thu, 24 Dec 2026 08:52:28 +0000</pubDate>
-      <description>61ブックマーク / ※この記事は、2026 Speee Advent Calendar24日目の記事です。 昨日の記事はこちら こんにちは、Housiiでエンジニアをしている田中一城です。Speeeにエンジニアとして入社して、約2年が経ちました。 1年目は、実装やコードレビューを中心に、時には設計にも苦戦しながら、事業として必要な開発物をリリースすることを通じてエンジニアの基本を身につけてきました。1年目の後半にぶつかったコードレビューと設計の壁については</description>
+      <description>86ブックマーク / ※この記事は、2026 Speee Advent Calendar24日目の記事です。 昨日の記事はこちら こんにちは、Housiiでエンジニアをしている田中一城です。Speeeにエンジニアとして入社して、約2年が経ちました。 1年目は、実装やコードレビューを中心に、時には設計にも苦戦しながら、事業として必要な開発物をリリースすることを通じてエンジニアの基本を身につけてきました。1年目の後半にぶつかったコードレビューと設計の壁については</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/b24c876789eb8b8351fca0b55af44438caa1f278/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fogimage.blog.st-hatena.com%2F6653586347153657344%2F14729835035355730657%2F1798079400" />
     </item>
