@@ -7,29 +7,64 @@
     <language>ja</language>
     <generator>PersonalHatenaRSS</generator>
     <item>
+      <title>生成AI時代にウェブは本当に終わるのか？ 2026年末の現在地 | 天使やカイザーと呼ばれて</title>
+      <link>https://www.eisbahn.jp/yoichiro/2026/12/web_and_generative_ai_in_2026.html</link>
+      <guid isPermaLink="false">urn:sha256:888ad2361ffa2cf447dbaa35cd5e00b3a3555ac36ebf4f635ed9bcecd7ba6779</guid>
+      <pubDate>Thu, 24 Dec 2026 00:22:40 +0000</pubDate>
+      <description>43ブックマーク / 2025年から2026年にかけて「ウェブは死んだ」「ウェブ技術はもう学ばなくていい」といった極端な言説が広がりましたが、実態は「検索トラフィック前提の経済モデルの揺らぎ」と「AIエージェント時代への再定義」です。 企業と人間の取引（BtoB / BtoC）の間にAIエージェント（A）が介在する BtoA の4形態が広がるなか、Webは発見（WebMCP・NLWeb）、権限の委任・認可（OAuth・AP2）、安全なオンデマンドUI（MCP</description>
+      <category>プログラミング</category>
+    </item>
+    <item>
+      <title>git worktree friendly なローカル開発環境を構築した話</title>
+      <link>https://zenn.dev/knowledgework/articles/0cca970794f91c</link>
+      <guid isPermaLink="false">urn:sha256:e69e6b11a5315a78e986bf3737feacd9edb86ae820408fdd7eeecfc8e22bfb01</guid>
+      <pubDate>Thu, 24 Dec 2026 00:22:40 +0000</pubDate>
+      <description>17ブックマーク / この記事は KNOWLEDGE WORK Advent Calendar 2026の17日目の記事です。 ナレッジワークでは、複数のプロダクトを 1 つのモノレポで開発しています。プロダクトは多数のマイクロサービスで構成されていて、1 つの機能を確かめるにも複数のサービスを起動する必要があります。これまではローカルだけで開発を完結させにくく、動作確認の多くを、クラウド上にある共有の開発環境で行っていました。 そこで、開発生産性を倍増させ</description>
+      <category>プログラミング</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/a5b34f49e19415a975e91fab5acb48793a3a1ecc/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--B_fTzkv_--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3Agit%252520worktree%252520friendly%252520%2525E3%252581%2525AA%2525E3%252583%2525AD%2525E3%252583%2525BC%2525E3%252582%2525AB%2525E3%252583%2525AB%2525E9%252596%25258B%2525E7%252599%2525BA%2525E7%252592%2525B0%2525E5%2525A2%252583%2525E3%252582%252592%2525E6%2525A7%25258B%2525E7%2525AF%252589%2525E3%252581%252597%2525E3%252581%25259F%2525E8%2525A9%2525B1%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_34%3Aaita%252Cx_220%252Cy_108%2Fbo_3px_solid_rgb%3Ad6e3ed%252Cg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2E4MWZhOWNhZmYuanBlZw%3D%3D%252Cr_20%252Cw_90%252Cx_92%252Cy_102%2Fg_south_west%252Ch_34%252Cl_default%3Aog-publication-pro-mark-xcosax%252Cw_34%252Cx_217%252Cy_158%2Fco_rgb%3A6e7b85%252Cg_south_west%252Cl_text%3Anotosansjp-medium.otf_30%3A%2525E6%2525A0%2525AA%2525E5%2525BC%25258F%2525E4%2525BC%25259A%2525E7%2525A4%2525BE%2525E3%252583%25258A%2525E3%252583%2525AC%2525E3%252583%252583%2525E3%252582%2525B8%2525E3%252583%2525AF%2525E3%252583%2525BC%2525E3%252582%2525AF%252Cx_255%252Cy_160%2Fbo_4px_solid_white%252Cg_south_west%252Ch_50%252Cl_fetch%3AaHR0cHM6Ly96ZW5uLWRldi5naXRodWIuaW8vZGVmYXVsdC1hdmF0YXJzL2RhcmsvYS5wbmc%3D%252Cr_max%252Cw_50%252Cx_139%252Cy_84%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
+    </item>
+    <item>
+      <title>インフラエンジニアのためのCloudflare入門 - ネットワールド らぼ</title>
+      <link>https://blogs.networld.co.jp/entry/2026/12/22/162514</link>
+      <guid isPermaLink="false">urn:sha256:e40c8e4efb5b36a232a41c376eb5b7b0864bb9b0d00de675096ba8af9227d3d6</guid>
+      <pubDate>Wed, 23 Dec 2026 11:29:37 +0000</pubDate>
+      <description>180ブックマーク / こんにちは、ネットワールドの海野です。 サーバーや仮想化、AWS を中心に担当してきたインフラエンジニアの視点で、Cloudflare がどのような技術で構成されているかを整理しました。 なお、前提として私自身はネットワークの専門家ではありません。 この記事では、Cloudflare の公式ドキュメントの説明なのか、手元の環境で検証・確認した内容なのかが分かるように記載していきます。 また、本記事は2026年12月22日時点の情報に基づ</description>
+      <category>プログラミング</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/1dc98b4365ae381837006d3d4671f56f0bb8ed71/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F7c45a73021be6b50923d39f1627f6433190c598f%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fn%252Fnetworld-blog%252F20261222%252F20261222162557.png" />
+    </item>
+    <item>
+      <title>「ミリシタ」開発環境に不正アクセス、最大約50万アカウントの情報漏えい 課金履歴など</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/24/2000004359/</link>
+      <guid isPermaLink="false">urn:sha256:1ca960832a71e0cc35c2200ef00b71cf844ac3c4e9fd807a9f93a9b453d24755</guid>
+      <pubDate>Thu, 24 Dec 2026 00:22:40 +0000</pubDate>
+      <description>11ブックマーク / バンダイナムコエンターテインメントは12月23日、スマートフォン向けゲームアプリ「アイドルマスター ミリオンライブ！ シアターデイズ」の開発環境が不正アクセスを受け、課金履歴など一部の顧客に関する情報が漏えいしたと発表した。対象のアカウント件数は、現時点で最大約50万件。氏名、住所などの情報は含まない。 漏えいを確認した情報は、バンダイナムコIDのアカウントを管理するための識別番号、ゲームアカウントを管理するための識別番号、課金に関する</description>
+      <category>プログラミング</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/3449ba0fffdd3725d5c235096c07826d26851a38/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.itmedia.co.jp%2Fnews%2Farticle%2Fogp%2F2612%2F24%2F2000004359%2F10015831%2F2048" />
+    </item>
+    <item>
+      <title>https://forest.watch.impress.co.jp/docs/news/2166753.html</title>
+      <link>https://forest.watch.impress.co.jp/docs/news/2166753.html</link>
+      <guid isPermaLink="false">urn:sha256:af1c6bb5fdb4a71f3d57c336c21116657790e408c4ad454fbb783ae7d0bc761f</guid>
+      <pubDate>Wed, 23 Dec 2026 18:59:50 +0000</pubDate>
+      <description>75ブックマーク</description>
+      <category>プログラミング</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/ca6a94caf1d44c91f3089aea7496bdf5ace973b7/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fforest.watch.impress.co.jp%2Fimg%2Fwf%2Flist%2F2166%2F753%2Fimage1.png" />
+    </item>
+    <item>
       <title>さてエンジニアというものが吹っ飛んだわけだが｜だいち | GENSHI AI</title>
       <link>https://note.com/ikora/n/n690011fc49a1</link>
       <guid isPermaLink="false">urn:sha256:81598d7c341c1b0cf58771a1399151d2e958a52584c57c880c692c11b082aab1</guid>
       <pubDate>Wed, 23 Dec 2026 11:29:37 +0000</pubDate>
-      <description>357ブックマーク / エンジニアリングそのものが死んだわけではありません。自然言語によるプログラミングは、かつてないほど活発です。 しかし、その一方で、エンジニアという職業を成立させていた様々な前提が、凄まじい勢いで崩壊し始めています。 1. 採用現場の地獄：ハーバードとインド工科大からの「AI Slop」これは何も空想で語ってるわけではありません。 すでに採用市場には、残酷なほど明確に変化が表れています。 米ベンチャーキャピタル・SignalFireの20</description>
+      <description>382ブックマーク / エンジニアリングそのものが死んだわけではありません。自然言語によるプログラミングは、かつてないほど活発です。 しかし、その一方で、エンジニアという職業を成立させていた様々な前提が、凄まじい勢いで崩壊し始めています。 1. 採用現場の地獄：ハーバードとインド工科大からの「AI Slop」これは何も空想で語ってるわけではありません。 すでに採用市場には、残酷なほど明確に変化が表れています。 米ベンチャーキャピタル・SignalFireの20</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/2e857167dab661a48bbe29b0c967c35051e8af2f/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fd2l930y2yx77uc.cloudfront.net%2Fproduction%2Fsocial_images%2F6ceea554bbc19a5188e37db2b12c92457c84047a.png" />
-    </item>
-    <item>
-      <title>「Excel」で業務フロー図を作成できる無償ツール「ADDT」がv7.0に ～BPMN版を追加／フロー図の自動生成を強化、「Office 2024」「Microsoft 365」アプリに対応</title>
-      <link>https://forest.watch.impress.co.jp/docs/news/2166753.html</link>
-      <guid isPermaLink="false">urn:sha256:af1c6bb5fdb4a71f3d57c336c21116657790e408c4ad454fbb783ae7d0bc761f</guid>
-      <pubDate>Wed, 23 Dec 2026 18:59:50 +0000</pubDate>
-      <description>38ブックマーク</description>
-      <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/ca6a94caf1d44c91f3089aea7496bdf5ace973b7/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fforest.watch.impress.co.jp%2Fimg%2Fwf%2Flist%2F2166%2F753%2Fimage1.png" />
     </item>
     <item>
       <title>技術者倫理のないバイブコーダー増えすぎじゃないですか？？ - Qiita</title>
       <link>https://qiita.com/Michinosuke/items/beec25c79b2183e32cb9</link>
       <guid isPermaLink="false">urn:sha256:258db278e791f08428f767eefa43528e93e751a12013080e2cfadf9147ca576b</guid>
       <pubDate>Wed, 23 Dec 2026 11:29:37 +0000</pubDate>
-      <description>88ブックマーク / 最近、X には「AI で作ってみた系」が毎日流れてきて、楽しい時代が来たな〜と思います。 一方で、倫理的にどうなんだろうという個人開発プロダクトも頻繁に目にするようになってきました。 「これからはこういう時代なのかな....」と諦念を抱きつつ、みんなはどう思ってるんだろうと気になってるので、叩き台として言語化してみることにしました。 個人開発者、すごく増えてますよね 体感として皆さんもわかるところだと思いますが、一応データを見てみます。</description>
+      <description>96ブックマーク / 最近、X には「AI で作ってみた系」が毎日流れてきて、楽しい時代が来たな〜と思います。 一方で、倫理的にどうなんだろうという個人開発プロダクトも頻繁に目にするようになってきました。 「これからはこういう時代なのかな....」と諦念を抱きつつ、みんなはどう思ってるんだろうと気になってるので、叩き台として言語化してみることにしました。 個人開発者、すごく増えてますよね 体感として皆さんもわかるところだと思いますが、一応データを見てみます。</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/e07ae8a2b81e466659f8201da6d562a0bf615216/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fqiita-user-contents.imgix.net%252Fhttps%25253A%25252F%25252Fcdn.qiita.com%25252Fassets%25252Fpublic%25252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%253Fixlib%253Drb-4.1.1%2526w%253D1200%2526blend64%253DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFtYXpvbmF3cy5jb20lMkYwJTJGMjI3NzkxJTJGcHJvZmlsZS1pbWFnZXMlMkYxNTUwNDUzNDEwP2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz0zNDNiYjc4YjNhNjdkNTUyNmJhNzZhNmEyMWUwYjViZg%2526blend-x%253D120%2526blend-y%253D467%2526blend-w%253D82%2526blend-h%253D82%2526blend-mode%253Dnormal%2526s%253D5ecd17431dfeabc4d71180a86f816725%3Fixlib%3Drb-4.1.1%26w%3D1200%26fm%3Djpg%26mark64%3DaHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU2JThBJTgwJUU4JUExJTkzJUU4JTgwJTg1JUU1JTgwJUFCJUU3JTkwJTg2JUUzJTgxJUFFJUUzJTgxJUFBJUUzJTgxJTg0JUUzJTgzJTkwJUUzJTgyJUE0JUUzJTgzJTk2JUUzJTgyJUIzJUUzJTgzJUJDJUUzJTgzJTgwJUUzJTgzJUJDJUU1JUEyJTk3JUUzJTgxJTg4JUUzJTgxJTk5JUUzJTgxJThFJUUzJTgxJTk4JUUzJTgyJTgzJUUzJTgxJUFBJUUzJTgxJTg0JUUzJTgxJUE3JUUzJTgxJTk5JUUzJTgxJThCJUVGJUJDJTlGJUVGJUJDJTlGJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9NzBhNGViYjMwM2Q3OWM3ZWIxOTI1MDc5ZjQwYmYwNWQ%26mark-x%3D120%26mark-y%3D112%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBNaWNoaW5vc3VrZSZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPWVjNDFlNjBkZWNmZmM2OGY2NzhhZWFhZGFmZGUyYzVj%26blend-x%3D242%26blend-y%3D480%26blend-w%3D838%26blend-h%3D46%26blend-fit%3Dcrop%26blend-crop%3Dleft%252Cbottom%26blend-mode%3Dnormal%26s%3D123956ccfa8e2eeba3e9f1186f9a5b5e" />
     </item>
@@ -47,7 +82,7 @@
       <link>https://japan.cnet.com/article/35256810/</link>
       <guid isPermaLink="false">urn:sha256:33a79c291a25b6756034d02561ae175136093954243e8ff80751ebd295859c6c</guid>
       <pubDate>Wed, 23 Dec 2026 02:21:56 +0000</pubDate>
-      <description>32ブックマーク / デンキヤギは12月22日、ChatGPTなどのAIに「Excel方眼紙」の記入内容を項目ごとに読み取らせるスキルを無償公開したと発表した。日本語の帳票を扱う「yagisan-reports for Agents」のテクニカルプレビュー版に含まれ、2027年6月30日まで利用できる。</description>
+      <description>33ブックマーク / デンキヤギは12月22日、ChatGPTなどのAIに「Excel方眼紙」の記入内容を項目ごとに読み取らせるスキルを無償公開したと発表した。日本語の帳票を扱う「yagisan-reports for Agents」のテクニカルプレビュー版に含まれ、2027年6月30日まで利用できる。</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/771c76adc48794778dd72aa1c3152056c7456364/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fjapan.cnet.com%2Fstorage%2F2026%2F12%2F22%2F0bd2bf7ab662642ec072e078558c3c82%2Flarge.jpg" />
     </item>
@@ -128,7 +163,7 @@
       <link>https://github.com/the-shop/mitnc</link>
       <guid isPermaLink="false">urn:sha256:da8a37e0b4973d676edf9203c70b6eb98438f5370e02e56e89734f58f47f52b8</guid>
       <pubDate>Mon, 21 Dec 2026 23:01:55 +0000</pubDate>
-      <description>10ブックマーク / Permissive MIT-style terms for everyone — except Anthropic, PBC. MITNC-1.0 grants MIT-style permissions to copy, modify, merge, publish, distribute, sublicense, and sell software, research, prose, benchmarks, and other w</description>
+      <description>11ブックマーク / Permissive MIT-style terms for everyone — except Anthropic, PBC. MITNC-1.0 grants MIT-style permissions to copy, modify, merge, publish, distribute, sublicense, and sell software, research, prose, benchmarks, and other w</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/82a4748491654cb74ff3321f2d74c9ac82ebe392/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fopengraph.githubassets.com%2F269a8ff223406f6884bec6a9d774e734a23288ea1bd9072c1e201f4a37c9a1a0%2Fthe-shop%2Fmitnc" />
     </item>
@@ -231,76 +266,31 @@
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/f2b46c5d11c4eddbd24394a0a9ce4690e5efeb1b/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--hS2zhNbp--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3A%2525E4%2525BB%252595%2525E6%2525A7%252598%2525E6%2525A4%25259C%2525E8%2525A8%2525BC%2525E3%252581%2525AB%2525E4%2525BD%2525BF%2525E3%252581%252586%2525E5%2525BD%2525A2%2525E5%2525BC%25258F%2525E8%2525A8%252580%2525E8%2525AA%25259E%2525E3%252582%252592%2525E6%2525AF%252594%2525E8%2525BC%252583%2525E3%252581%252597%2525E3%252581%2525A6%2525E3%252581%2525BF%2525E3%252581%25259F%2525EF%2525BC%252588Z3%252520%25252F%252520Quint%252520%25252F%252520Alloy%252520%25252F%252520Lean%2525204%252520%2525E3%252581%2525BB%2525E3%252581%25258B%2525E5%252585%2525A817%2525E7%2525A8%2525AE%2525EF%2525BC%252589%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_37%3Aneko3cs%252Cx_203%252Cy_121%2Fg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzQzNzM0NmNjNmMuanBlZw%3D%3D%252Cr_max%252Cw_90%252Cx_87%252Cy_95%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
     </item>
     <item>
-      <title>GitHub - githubnext/pdd-kit: PDD Kit makes formal verification practical for software engineers by giving coding agents the skills and tools to specify, prove, and ship verified software.</title>
-      <link>https://github.com/githubnext/pdd-kit</link>
-      <guid isPermaLink="false">urn:sha256:37b5f59ade9b6ca7db1733cda8ab8cf17eec0d9859065ee2a1fdf19e992aac37</guid>
-      <pubDate>Sun, 20 Dec 2026 08:11:54 +0000</pubDate>
-      <description>18ブックマーク / PDD Kit is built with PDD Kit. Install · Example · How it works · Supported languages · Supported agents Proof-Driven Development Kit (PDD Kit) gives your coding agent skills and tools for formal verification. Your agent</description>
+      <title>Playwright の E2E テストの整備を通して気づいた、ハーネスエンジニアリングの大切さ - OPTiM TECH BLOG</title>
+      <link>https://tech-blog.optim.co.jp/entry/2026/12/23/100000</link>
+      <guid isPermaLink="false">urn:sha256:e0e2741f323a74e3cff263e1c7abacd3af4ae46f7c3a8e427cadda93c6eeddea</guid>
+      <pubDate>Thu, 24 Dec 2026 00:22:40 +0000</pubDate>
+      <description>77ブックマーク / 🎄 こちらは OPTiM TECH BLOG Advent Calendar 2026 Day 23 の記事になります。 農業AX開発部 P&amp;A（プラットフォーム&amp;アーキテクチャ）チームの福浦です。 普段は農業向けプロダクトの共通基盤サービスの開発と、チームの開発基盤（AI エージェント向けのハーネス）の整備を担当しています。 昨年の Advent Calendar では Obsidian で知識管理をする記事 を書きましたが、今年は </description>
       <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/cd73c45695ea1456ce71992686a39eb2b2c2ea3b/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fopengraph.githubassets.com%2Fc3cbabf33245bcab71113aca23ced797baf142a2c9e9920dafc089cc21aa165a%2Fgithubnext%2Fpdd-kit" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/e5aca9b8c62e6373b1625c67e4c1de655fb0082b/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fogimage.blog.st-hatena.com%2F10257846132670826296%2F14729835035356829297%2F1797987609" />
     </item>
     <item>
-      <title>Google、アクセス制御などに使う式言語「CEL」のスキル集を紹介 ——CEL Skills v0.5.0で式の最適化と形式検証に対応 | gihyo.jp</title>
-      <link>https://gihyo.jp/article/2026/12/cel-skills</link>
-      <guid isPermaLink="false">urn:sha256:d3e1e68eb3b50395d4742c48e788e5142f21aa3fa0e5c202e9cf397907fcabe7</guid>
-      <pubDate>Sun, 20 Dec 2026 08:11:54 +0000</pubDate>
-      <description>43ブックマーク / Google⁠⁠、アクセス制御などに使う式言語「CEL」のスキル集を紹介 —⁠—CEL Skills v0.5.0で式の最適化と形式検証に対応 Googleは2026年12月16日、Open Sourceブログで、式言語「CEL」のスキルとツールをAIエージェント向けにまとめた「CEL Skills」を紹介した。同日リリースのv0.5.0では、CEL式の最適化と形式検証を行うスキル「cel-optimize」が追加された。 Google</description>
+      <title>セキュリティグループの制御をすり抜ける通信 ― DNSを介した情報漏えいリスクと対策の検証 - NTT WEST Engineers' Blog</title>
+      <link>https://engineers.ntt-west.co.jp/entry/2026/12/23/093000</link>
+      <guid isPermaLink="false">urn:sha256:f056aaae9d9fe6611947fda5449e74280ae3047d862e09103903e624b6075857</guid>
+      <pubDate>Thu, 24 Dec 2026 00:22:40 +0000</pubDate>
+      <description>64ブックマーク / この記事はNTTWEST Engineer's Blogアドベントカレンダー2026、23日目の記事です。 免責事項 本記事は学習目的で執筆されています。 本記事をもとに実環境へ悪用することは決して行わないでください。 また、本記事の情報は執筆時点（2026年12月）のものです。 NTT西日本 セキュリティ＆トラスト部所属の片野田です。 AWSでは、セキュリティグループ（SG）のアウトバウンドルールで許可する宛先をVPCエンドポイントな</description>
       <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/d7915142b71cf0f2cd0aada7f2bc01d919a9de92/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fgihyo.jp%2Fassets%2Fimages%2Farticle%2F2026%2F12%2Fcel-skills%2Fcell-skills.png" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/5692e26b7f4c32e30870d4404fb8715b9964f061/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F0c05cd4eeb766b69870f47b48563afb88553aa5a%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Ft%252Ftakumi142857%252F20261129%252F20261129150649.png" />
     </item>
     <item>
-      <title>What Comes After Agentic Coding</title>
-      <link>https://speakerdeck.com/watany/ai-kudou-kaihatsu-o-shikou-kara-jissen-he-agentic-coding-no-tsugi-ni-kuru-mono</link>
-      <guid isPermaLink="false">urn:sha256:c6206b5ab8078431f0aed3a0cb26c87025e3cea7e22fae15dc4ee8999cdf99af</guid>
-      <pubDate>Sun, 20 Dec 2026 08:11:54 +0000</pubDate>
-      <description>100ブックマーク / About Me 渡邉 洋平(watany) • • • • 所属：NTTテクノクロス株式会社 AWS Ambassadors(2024〜) JAWS-UG東京(AWSコミュニティ) 運営 寄稿：CodeZine ◦ 仕様駆動開発への期待と誤解 2026年5月2日（土）発売 https://www.sbcr.jp/product/4815636593/ 2 スピーチで頻出の説話 - アル‧ゴア⽒（2007年) - &gt; (私訳)アフリカの</description>
-      <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/e49784663ef7bde2b5b5846b149e0076552a85f2/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Ffiles.speakerdeck.com%2Fpresentations%2F34f78ffa8c1943eb99e0644ac873cc71%2Fslide_0.jpg%3F41814203" />
-    </item>
-    <item>
-      <title>GitHub Next、形式検証を支援する「PDD Kit」をMITライセンスで公開 ――コードが仕様どおりに動くことをAIエージェントが証明し、仕様が開発者の意図に沿っているかも確認 | gihyo.jp</title>
-      <link>https://gihyo.jp/article/2026/12/pdd-kit-mit-license</link>
-      <guid isPermaLink="false">urn:sha256:0851117f2f95a53d98669b8e21c72b99accdbe7cb5b507df7f80c8ec32fb53fb</guid>
-      <pubDate>Sun, 20 Dec 2026 08:11:54 +0000</pubDate>
-      <description>29ブックマーク / GitHub Next⁠⁠、形式検証を支援する「PDD Kit」をMITライセンスで公開 ――コードが仕様どおりに動くことをAIエージェントが証明し⁠⁠、仕様が開発者の意図に沿っているかも確認 GitHub Nextは2026年12月18日、コードの形式検証を支援する「Proof-Driven Development Kit（PDD Kit）」のソースコードをMITライセンスで公開した[1]。PDD Kitは、GitHub NextとM</description>
-      <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/3484b441565de1e9dce1d2c06263775384d30de5/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fgihyo.jp%2Fassets%2Fimages%2Farticle%2F2026%2F12%2Fpdd-kit-mit-license%2Fpdd-kit.png" />
-    </item>
-    <item>
-      <title>インフラエンジニアのためのCloudflare入門 - ネットワールド らぼ</title>
-      <link>https://blogs.networld.co.jp/entry/2026/12/22/162514</link>
-      <guid isPermaLink="false">urn:sha256:e40c8e4efb5b36a232a41c376eb5b7b0864bb9b0d00de675096ba8af9227d3d6</guid>
+      <title>どの年より爆速で過ぎた2026年。AIによって疲れたけどこれからも楽しくやっていけそう - ブログ - 株式会社JADE</title>
+      <link>https://blog.ja.dev/entry/blog/2026/12/23/fastest-year-with-ai</link>
+      <guid isPermaLink="false">urn:sha256:f0f30e28e3e8fc65cc6bd76d62e9b3d13d0e49eba5263714d8ad4af2d5377ab1</guid>
       <pubDate>Wed, 23 Dec 2026 11:29:37 +0000</pubDate>
-      <description>101ブックマーク / こんにちは、ネットワールドの海野です。 サーバーや仮想化、AWS を中心に担当してきたインフラエンジニアの視点で、Cloudflare がどのような技術で構成されているかを整理しました。 なお、前提として私自身はネットワークの専門家ではありません。 この記事では、Cloudflare の公式ドキュメントの説明なのか、手元の環境で検証・確認した内容なのかが分かるように記載していきます。 また、本記事は2026年12月22日時点の情報に基づ</description>
+      <description>11ブックマーク / おはようございます、JADEの小西です。この記事はJADE Advent Calendar 2026 の23日めの記事です。 2026年がそろそろ終わるらしいのですが、僕としては、これまでのどんな年よりも早く過ぎた感触があります。人生で何の節目もない年なのに早かったです。 そう感じるのは、間違いなくAIの影響が大きいです。 2026年の前半は、コンサルティング業務の大半はAI化できるのではないか、採用計画はどうするべきか、などを考えまし</description>
       <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/1dc98b4365ae381837006d3d4671f56f0bb8ed71/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F7c45a73021be6b50923d39f1627f6433190c598f%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fn%252Fnetworld-blog%252F20261222%252F20261222162557.png" />
-    </item>
-    <item>
-      <title>AIによるブラックボックステストで品質は保てるのか？ 業務で使って見えた、人とAIの役割分担 - RAKUS Developers Blog | ラクス エンジニアブログ</title>
-      <link>https://tech-blog.rakus.co.jp/entry/20261223/ai-blackbox-test</link>
-      <guid isPermaLink="false">urn:sha256:acb4ff38ef2e36c7e5e97bdb2fcfdb0e7730d7b4de34a4f7edb5642327dd597e</guid>
-      <pubDate>Wed, 23 Dec 2026 11:29:37 +0000</pubDate>
-      <description>29ブックマーク / はじめに こんにちは。楽楽販売で機能開発に取り組んでいるomegumiです。 最近、楽楽販売では、Claude CodeとPlaywright CLIを使って、一部のブラックボックステストを自動化しました。 実際のプロジェクトで検証してみると、画面操作をAIに任せること自体はできても、テスト結果を人と同じように判定させることには難しさがありました。ただ、AIに任せる範囲と人に残す範囲を整理することで、実用的な仕組みに近づけることができま</description>
-      <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/135841b6b11f3aa7fb3bf45e52e4f6de6f559d9a/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2Fee966726e2ea247a72802e3655ce3703a68b3b63%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Ft%252Ftech-rakus%252F20261221%252F20261221134451.png" />
-    </item>
-    <item>
-      <title>Apple、iOS 26のセキュリティアップデートを終了した模様 - こぼねみ</title>
-      <link>https://www.kobonemi.com/entry/2026/12/23/iOS-26-Updates</link>
-      <guid isPermaLink="false">urn:sha256:f0fc9cd5b7db88d9efd3803b608759996a697b0ee86b7ce49401bb5dbade08cb</guid>
-      <pubDate>Wed, 23 Dec 2026 18:59:50 +0000</pubDate>
-      <description>9ブックマーク / AppleはiPhone向けとなるiOS 26のセキュリティアップデートを終了したようだとしてMacRumorsが伝えています。 iPhoneでiOS 26を使用している場合、最新のセキュリティ修正プログラムを入手するには、iOS 27にアップグレードする必要があります。 iOS 26Appleは日本時間12月22日、iPhone 11以降の機種向けにiOS 27.3.1を、iPhone XS、iPhone XS Max、iPhone </description>
-      <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/886910b823f9fcaf412d3f082779ead735a32a73/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F424f57861152328557c92627ca6f4dc69543ba93%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fk%252Fkobonemi%252F20250610%252F20250610081547.png" />
-    </item>
-    <item>
-      <title>年末年始の不正アクセス防止を理由とするサービス計画停止についてまとめてみた - piyolog</title>
-      <link>https://piyolog.hatenadiary.jp/entry/2026/12/23/103620</link>
-      <guid isPermaLink="false">urn:sha256:dc0394e887fa91a22cec2b533a0b551d52429e9290f0e0095e3dde6eaeb415d7</guid>
-      <pubDate>Wed, 23 Dec 2026 02:21:56 +0000</pubDate>
-      <description>112ブックマーク / 2026年11月以降、不正アクセスの防止などを理由に年末年始のサービスを停止する告知が国内の企業や大学、自治体などから相次いでいます。ここでは関連する情報をまとめます。 10月の注意喚起で不要な公開機能の停止を提示 10月7日から9日にかけて、個人情報保護委員会、JPCERT/CC、国家サイバー統括室、IPAは国内組織で相次ぐ不正アクセスを受けた注意喚起などを公表(出典: 5, 6, 7, 8)。 piyolog.hatenadiary</description>
-      <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/c13d3a8b5525120dde62fc1b4f627405628be7f5/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F5167ded1eb37a0c41b9d0aa63fbd9dfa813100ae%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fp%252Fpiyokango%252F20261223%252F20261223102739.png" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/52a7ae2b216259df4641ea1829f30d8c2a67f5ac/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2Fe83ce513b4f1046086e61293836eefedff4ae810%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fc%252Fcorpjadev%252F20261221%252F20261221170003.png" />
     </item>
   </channel>
 </rss>
