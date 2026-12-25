@@ -7,22 +7,22 @@
     <language>ja</language>
     <generator>PersonalHatenaRSS</generator>
     <item>
-      <title>2026年末、AI コーディング環境の現在地</title>
-      <link>https://zenn.dev/route06/articles/ada3490bde22a4</link>
-      <guid isPermaLink="false">urn:sha256:3e0c08f23b228b0d55d5053593259420db723bd847e399ce99bb3c99870a41e6</guid>
-      <pubDate>Thu, 24 Dec 2026 22:56:01 +0000</pubDate>
-      <description>445ブックマーク / 2026年もたくさんのツールを試しました。AI コーディングのワークフローも作っては捨ての繰り返しでした。移り変わりが目まぐるしくて陳腐化も早いのですが、魚拓のつもりで2026年末の自分の AI コーディング環境を残しておきます。 ターミナルは Rex Rex は tmux のようにサーバー上にセッションを残しておける機能をアプリ標準に組み込んでくれています。専用のキーバインドを覚えたり、アタッチやデタッチを意識したりしなくても、普段の</description>
+      <title>ローカル開発環境をDependabotで安全に更新する | おそらくはそれさえも平凡な日々</title>
+      <link>https://songmu.jp/riji/entry/2026-12-25-local-dev-updates-with-dependabot.html</link>
+      <guid isPermaLink="false">urn:sha256:6839b6ec26d86266d94ca60effb83278580e7f065f4ce64abdc52af5e9f40dfb</guid>
+      <pubDate>Fri, 25 Dec 2026 19:50:36 +0000</pubDate>
+      <description>14ブックマーク / tl;dr サプライチェーン攻撃が怖いので、vimやzshのプラグインをNix Flakesで管理し、DependabotとAgentic Workflowを使って差分をレビューした上で更新するようにした Gitリポジトリで提供されるプラグインシステムのリスク 開発ツール、例えば、vimやzsh等のプラグインはGitリポジトリで提供する形態がこれまで多くとられてきました。これは、分散型ＳＣＭである点を上手く活かした手法です。Gitを使え</description>
       <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/510349f8244ba1bc5594bd988cd9afe2eda08fb5/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--I1k04RRt--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3A2026%2525E5%2525B9%2525B4%2525E6%25259C%2525AB%2525E3%252580%252581AI%252520%2525E3%252582%2525B3%2525E3%252583%2525BC%2525E3%252583%252587%2525E3%252582%2525A3%2525E3%252583%2525B3%2525E3%252582%2525B0%2525E7%252592%2525B0%2525E5%2525A2%252583%2525E3%252581%2525AE%2525E7%25258F%2525BE%2525E5%25259C%2525A8%2525E5%25259C%2525B0%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_34%3A%2525E3%252582%2525B6%2525E3%252582%2525B6%252Cx_220%252Cy_108%2Fbo_3px_solid_rgb%3Ad6e3ed%252Cg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzlkNTRlMGJjMjguanBlZw%3D%3D%252Cr_20%252Cw_90%252Cx_92%252Cy_102%2Fco_rgb%3A6e7b85%252Cg_south_west%252Cl_text%3Anotosansjp-medium.otf_30%3AROUTE06%252520Tech%252520Blog%252Cx_220%252Cy_160%2Fbo_4px_solid_white%252Cg_south_west%252Ch_50%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzMyMDY5ZWMwZTUuanBlZw%3D%3D%252Cr_max%252Cw_50%252Cx_139%252Cy_84%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/44299e8dc7fee036b681d83803413474c20a567d/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fi.gyazo.com%2F1cfe8900d4ccce182cd2c3cf6d769e2c.png" />
     </item>
     <item>
-      <title>Claude Code のハーネスは、作り込んでも固執しない：自作から公式の Projects に寄せた話 - ホワイトヘルスケア - テックブログ</title>
-      <link>https://techblog.whitehealthcare.co.jp/entry/2026/12/24/234802</link>
-      <guid isPermaLink="false">urn:sha256:e34673f180e66c3183b86f36d9ef03a30be4df39af31f6a843108136b0043796</guid>
-      <pubDate>Thu, 24 Dec 2026 22:56:01 +0000</pubDate>
-      <description>203ブックマーク / こんにちは！ホワイトヘルスケアの石田です。 2026年12月24日、Claude Code を作った Boris Cherny さんが、今の自分の使い方を X に投稿して大バズりしていました。その 1 つ目が、これです。 I do 95% of my work in Projects 作業の 95% は Projects、と。最初に思ったのは「ですよね」でした。 というのも、X で価値のある情報を継続して発信している人たちを追っていると</description>
+      <title>Go 1.28 で答えが変わる、小さな変更の詰め合わせ</title>
+      <link>https://zenn.dev/mattn/articles/162d0bfd272384</link>
+      <guid isPermaLink="false">urn:sha256:8d6f257f03213e148614e00a7291129ddfd9da91b253df60fd9ca44d3c27c20f</guid>
+      <pubDate>Fri, 25 Dec 2026 19:50:36 +0000</pubDate>
+      <description>7ブックマーク / はじめに この記事は Go Advent Calendar 2026 の 25 日目の記事です。 Go 1.28 のリリースノートの下書きに、こんな 1 行がありました。 When Unquote is applied to a string containing a single-quoted rune literal, it now correctly returns the rune's UTF-8 encoding, even </description>
       <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/f6ad8eb33ec7725db1c5022d2b39bcabb3218d68/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F762f5431d32f1dfee8b13e51d2fd1578b75ab0ac%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fi%252Fishida_whc%252F20261224%252F20261224213201.png" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/b0376688da8ff4b5623317d4b7e1a18827478640/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--S59LM6-f--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3AGo%2525201.28%252520%2525E3%252581%2525A7%2525E7%2525AD%252594%2525E3%252581%252588%2525E3%252581%25258C%2525E5%2525A4%252589%2525E3%252582%25258F%2525E3%252582%25258B%2525E3%252580%252581%2525E5%2525B0%25258F%2525E3%252581%252595%2525E3%252581%2525AA%2525E5%2525A4%252589%2525E6%25259B%2525B4%2525E3%252581%2525AE%2525E8%2525A9%2525B0%2525E3%252582%252581%2525E5%252590%252588%2525E3%252582%25258F%2525E3%252581%25259B%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_37%3Amattn%252Cx_203%252Cy_121%2Fg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2IwYjA3ZWIzODAuanBlZw%3D%3D%252Cr_max%252Cw_90%252Cx_87%252Cy_95%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
     </item>
     <item>
       <title>AIで実装が速くなるほど、確認が詰まる ── AI前提の開発環境にTiDBを選んだ理由</title>
@@ -38,7 +38,7 @@
       <link>https://note.com/atamagaokashii/n/nfb7607c9ea81</link>
       <guid isPermaLink="false">urn:sha256:17532d72d1fa53aa03590a1763b9796183334dd136029d05b253536fbd6dcf12</guid>
       <pubDate>Fri, 25 Dec 2026 13:48:42 +0000</pubDate>
-      <description>8ブックマーク / オタク・ADHD・数学修士（社会不適合者三題噺） の頭ヶ丘しいです。 頭ヶ丘しい Advent Calendar 4 本目の記事です。 社会不適合者のわたくしですが、2026 年に新卒入社し、毎日元気に Claude とおしゃべりすることで毎月決まった数のどんぐりを支給されています。 AI 駆動開発全盛の時代に SIer に入った未経験スパイス枠のペーペーがどういう感じに生きてるのか、何を考えているのかのよもやま話をします。 飲み会楽し</description>
+      <description>10ブックマーク / オタク・ADHD・数学修士（社会不適合者三題噺） の頭ヶ丘しいです。 頭ヶ丘しい Advent Calendar 4 本目の記事です。 社会不適合者のわたくしですが、2026 年に新卒入社し、毎日元気に Claude とおしゃべりすることで毎月決まった数のどんぐりを支給されています。 AI 駆動開発全盛の時代に SIer に入った未経験スパイス枠のペーペーがどういう感じに生きてるのか、何を考えているのかのよもやま話をします。 飲み会楽し</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/ea6452911b340c769a6286e719afa43027aee5dc/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fd2l930y2yx77uc.cloudfront.net%2Fproduction%2Fsocial_images%2F35e27d0cf1222362b0612e01695708f599b24b6d.png" />
     </item>
@@ -52,6 +52,24 @@
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/ddcdb16f96ead2117dc6ba7b873a20f5b4e19e81/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F7681a9763ca5f88664076fff2434a394043d33de%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fk%252Fkaminashi-developer%252F20261224%252F20261224143714.png" />
     </item>
     <item>
+      <title>2026年末、AI コーディング環境の現在地</title>
+      <link>https://zenn.dev/route06/articles/ada3490bde22a4</link>
+      <guid isPermaLink="false">urn:sha256:3e0c08f23b228b0d55d5053593259420db723bd847e399ce99bb3c99870a41e6</guid>
+      <pubDate>Thu, 24 Dec 2026 22:56:01 +0000</pubDate>
+      <description>450ブックマーク / 2026年もたくさんのツールを試しました。AI コーディングのワークフローも作っては捨ての繰り返しでした。移り変わりが目まぐるしくて陳腐化も早いのですが、魚拓のつもりで2026年末の自分の AI コーディング環境を残しておきます。 ターミナルは Rex Rex は tmux のようにサーバー上にセッションを残しておける機能をアプリ標準に組み込んでくれています。専用のキーバインドを覚えたり、アタッチやデタッチを意識したりしなくても、普段の</description>
+      <category>プログラミング</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/510349f8244ba1bc5594bd988cd9afe2eda08fb5/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--I1k04RRt--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3A2026%2525E5%2525B9%2525B4%2525E6%25259C%2525AB%2525E3%252580%252581AI%252520%2525E3%252582%2525B3%2525E3%252583%2525BC%2525E3%252583%252587%2525E3%252582%2525A3%2525E3%252583%2525B3%2525E3%252582%2525B0%2525E7%252592%2525B0%2525E5%2525A2%252583%2525E3%252581%2525AE%2525E7%25258F%2525BE%2525E5%25259C%2525A8%2525E5%25259C%2525B0%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_34%3A%2525E3%252582%2525B6%2525E3%252582%2525B6%252Cx_220%252Cy_108%2Fbo_3px_solid_rgb%3Ad6e3ed%252Cg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzlkNTRlMGJjMjguanBlZw%3D%3D%252Cr_20%252Cw_90%252Cx_92%252Cy_102%2Fco_rgb%3A6e7b85%252Cg_south_west%252Cl_text%3Anotosansjp-medium.otf_30%3AROUTE06%252520Tech%252520Blog%252Cx_220%252Cy_160%2Fbo_4px_solid_white%252Cg_south_west%252Ch_50%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzMyMDY5ZWMwZTUuanBlZw%3D%3D%252Cr_max%252Cw_50%252Cx_139%252Cy_84%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
+    </item>
+    <item>
+      <title>Claude Code のハーネスは、作り込んでも固執しない：自作から公式の Projects に寄せた話 - ホワイトヘルスケア - テックブログ</title>
+      <link>https://techblog.whitehealthcare.co.jp/entry/2026/12/24/234802</link>
+      <guid isPermaLink="false">urn:sha256:e34673f180e66c3183b86f36d9ef03a30be4df39af31f6a843108136b0043796</guid>
+      <pubDate>Thu, 24 Dec 2026 22:56:01 +0000</pubDate>
+      <description>213ブックマーク / こんにちは！ホワイトヘルスケアの石田です。 2026年12月24日、Claude Code を作った Boris Cherny さんが、今の自分の使い方を X に投稿して大バズりしていました。その 1 つ目が、これです。 I do 95% of my work in Projects 作業の 95% は Projects、と。最初に思ったのは「ですよね」でした。 というのも、X で価値のある情報を継続して発信している人たちを追っていると</description>
+      <category>プログラミング</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/f6ad8eb33ec7725db1c5022d2b39bcabb3218d68/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F762f5431d32f1dfee8b13e51d2fd1578b75ab0ac%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fi%252Fishida_whc%252F20261224%252F20261224213201.png" />
+    </item>
+    <item>
       <title>設計の重要性、むしろ高まっていませんか？ - Qiita</title>
       <link>https://qiita.com/IshitaTakeshi/items/a40f5fc35e5761c85942</link>
       <guid isPermaLink="false">urn:sha256:db7e7dfa8827dbc0759734f630d1d0f9e94a753b0a0199271c453e0a32d59f0c</guid>
@@ -59,15 +77,6 @@
       <description>98ブックマーク / Deleted articles cannot be recovered. Draft of this article would be also deleted. Are you sure you want to delete this article? この記事は「CyberAgent AI Lab Advent Calendar 2026」の24日目の記事です。 エージェントによる開発においてこそ、古典的な設計技法が重要である A</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/f34d230af32de42d2fc2762c475618ee9cd40542/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fqiita-user-contents.imgix.net%252Fhttps%25253A%25252F%25252Fcdn.qiita.com%25252Fassets%25252Fpublic%25252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%253Fixlib%253Drb-4.1.1%2526w%253D1200%2526blend64%253DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFtYXpvbmF3cy5jb20lMkYwJTJGNDY5MzIlMkZwcm9maWxlLWltYWdlcyUyRjE0NzM2OTA4MTY_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPWQ5M2YyNzJkNTFiNjcyZGQ3MzEzYjllZTIxYzNjYjdl%2526blend-x%253D120%2526blend-y%253D467%2526blend-w%253D82%2526blend-h%253D82%2526blend-mode%253Dnormal%2526s%253D3cd3cfffddf3f310cf658df966d90a01%3Fixlib%3Drb-4.1.1%26w%3D1200%26fm%3Djpg%26mark64%3DaHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU4JUE4JUFEJUU4JUE4JTg4JUUzJTgxJUFFJUU5JTg3JThEJUU4JUE2JTgxJUU2JTgwJUE3JUUzJTgwJTgxJUUzJTgyJTgwJUUzJTgxJTk3JUUzJTgyJThEJUU5JUFCJTk4JUUzJTgxJUJFJUUzJTgxJUEzJUUzJTgxJUE2JUUzJTgxJTg0JUUzJTgxJUJFJUUzJTgxJTlCJUUzJTgyJTkzJUUzJTgxJThCJUVGJUJDJTlGJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9ZDRlZGE1MDY3OTJhZmM4NjIzMzlmZTUzYWQwY2U0MmI%26mark-x%3D120%26mark-y%3D112%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBJc2hpdGFUYWtlc2hpJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9MGEyMTMwNjFiMzUxNmFjMzUzOTAyNGU0NjVlMTVkNTc%26blend-x%3D242%26blend-y%3D480%26blend-w%3D838%26blend-h%3D46%26blend-fit%3Dcrop%26blend-crop%3Dleft%252Cbottom%26blend-mode%3Dnormal%26s%3Dc9e8e6f7f8780b2d69f2c7c4cf26a703" />
-    </item>
-    <item>
-      <title>老舗・無償の定番PDF加工ソフト「pdf_as」がメジャー更新、Rust/Tauri 2で全面刷新／OCR、MCPサーバー機能も拡充、デザインもモダンに</title>
-      <link>https://forest.watch.impress.co.jp/docs/news/2167512.html</link>
-      <guid isPermaLink="false">urn:sha256:5a92fcd19982bfd1653cd0688b18ef6ce27191661c9541b4196d1abcacac04a3</guid>
-      <pubDate>Thu, 24 Dec 2026 22:56:01 +0000</pubDate>
-      <description>27ブックマーク</description>
-      <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/7161d30f4bea094b1ed8ab8d81aaf3c565738e97/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fforest.watch.impress.co.jp%2Fimg%2Fwf%2Flist%2F2167%2F512%2Fpdf_as.jpg" />
     </item>
     <item>
       <title>Aitria、アポロ8号のコードをAI解析しPythonへ再構成</title>
@@ -88,13 +97,13 @@
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/864013ba316493e271b0ff1dd0abc073bb162130/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Finternet.watch.impress.co.jp%2Fimg%2Fiw%2Flist%2F2167%2F590%2Fyajiuma-watch_4.png" />
     </item>
     <item>
-      <title>360万行規模のコードでも変更チェックが約0.2秒で済む高速プログラミング言語「Blood」</title>
-      <link>https://gigazine.net/news/20261224-blood-language/</link>
-      <guid isPermaLink="false">urn:sha256:1b54791f00822a91caca50ce83ce6f28fdac960cc8ba33bc6929bd6186d1d0c3</guid>
-      <pubDate>Thu, 24 Dec 2026 17:16:36 +0000</pubDate>
-      <description>38ブックマーク / 高速な動作と開発のしやすさを両立させたオープンソースのプログラミング言語「Blood」が公開されています。Bloodはコードの変更チェックやテストを高速に実行できるほか、デスクトップアプリやウェブアプリの開発に必要なライブラリも豊富に備えています。 Blood: a stupidly fast language for building anything https://blood-lang.org/ GitHub - anomalyc</description>
+      <title>老舗・無償の定番PDF加工ソフト「pdf_as」がメジャー更新、Rust/Tauri 2で全面刷新／OCR、MCPサーバー機能も拡充、デザインもモダンに</title>
+      <link>https://forest.watch.impress.co.jp/docs/news/2167512.html</link>
+      <guid isPermaLink="false">urn:sha256:5a92fcd19982bfd1653cd0688b18ef6ce27191661c9541b4196d1abcacac04a3</guid>
+      <pubDate>Thu, 24 Dec 2026 22:56:01 +0000</pubDate>
+      <description>28ブックマーク</description>
       <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/1df30640f0068265001c1283fd73b62f6655c778/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fi.gzn.jp%2Fimg%2F2026%2F12%2F24%2Fblood-language%2F00.png" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/7161d30f4bea094b1ed8ab8d81aaf3c565738e97/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fforest.watch.impress.co.jp%2Fimg%2Fwf%2Flist%2F2167%2F512%2Fpdf_as.jpg" />
     </item>
     <item>
       <title>GPT-6.3 Astraが「文字を書く音」だけで何が書かれているのかを聞き取ることに成功</title>
@@ -106,11 +115,20 @@
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/061ee45f4d3b7891435d469d74cd3d56eb73ae9b/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fi.gzn.jp%2Fimg%2F2026%2F12%2F24%2Fai-decodes-handwriting-from-sound%2F00_m.jpg" />
     </item>
     <item>
+      <title>360万行規模のコードでも変更チェックが約0.2秒で済む高速プログラミング言語「Blood」</title>
+      <link>https://gigazine.net/news/20261224-blood-language/</link>
+      <guid isPermaLink="false">urn:sha256:1b54791f00822a91caca50ce83ce6f28fdac960cc8ba33bc6929bd6186d1d0c3</guid>
+      <pubDate>Thu, 24 Dec 2026 17:16:36 +0000</pubDate>
+      <description>38ブックマーク / 高速な動作と開発のしやすさを両立させたオープンソースのプログラミング言語「Blood」が公開されています。Bloodはコードの変更チェックやテストを高速に実行できるほか、デスクトップアプリやウェブアプリの開発に必要なライブラリも豊富に備えています。 Blood: a stupidly fast language for building anything https://blood-lang.org/ GitHub - anomalyc</description>
+      <category>プログラミング</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/1df30640f0068265001c1283fd73b62f6655c778/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fi.gzn.jp%2Fimg%2F2026%2F12%2F24%2Fblood-language%2F00.png" />
+    </item>
+    <item>
       <title>「アプリもOS機能も自分でバイブコーディング」できる99ドルのスマホViolet Phoneが米国で発売 | テクノエッジ TechnoEdge</title>
       <link>https://www.techno-edge.net/article/2026/12/24/6128.html</link>
       <guid isPermaLink="false">urn:sha256:a2932b43839726716d5359ca5387f29be2232d54b1bcc96bc092ad0ca8be8441</guid>
       <pubDate>Thu, 24 Dec 2026 08:52:28 +0000</pubDate>
-      <description>44ブックマーク / Immortal Protocolsは、オープンソースのスマートフォン「Violet Phone」を米国で発表しました。価格は99ドル（約1万6000円）。 Violet Phoneは、Androidや他のLinuxベースのOSではなく、seL4マイクロカーネル上で動作する独自の「VioletOS」を搭載しています。VioletOSはMITライセンスで公開されており、ドライバーやシステムサービスは、分離されたRustプロセスに分けられて</description>
+      <description>46ブックマーク / Immortal Protocolsは、オープンソースのスマートフォン「Violet Phone」を米国で発表しました。価格は99ドル（約1万6000円）。 Violet Phoneは、Androidや他のLinuxベースのOSではなく、seL4マイクロカーネル上で動作する独自の「VioletOS」を搭載しています。VioletOSはMITライセンスで公開されており、ドライバーやシステムサービスは、分離されたRustプロセスに分けられて</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/1975b1df5e8debf7137d4a429f8b360b41af8e02/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.techno-edge.net%2Fimgs%2Fogp_f%2F37250.jpg" />
     </item>
@@ -136,7 +154,7 @@
       <link>https://tech.kickflow.co.jp/entry/2026/12/24/100000</link>
       <guid isPermaLink="false">urn:sha256:cf93625fa51a7a3de0d27a4241c13636e022a3e089df4dded1ecc483a5c9f4e8</guid>
       <pubDate>Thu, 24 Dec 2026 08:52:28 +0000</pubDate>
-      <description>82ブックマーク / こんにちは。ワークフロー事業本部 CREの西山です。 kickflowでは、セールスやカスタマーサクセスなどお客様との接点があるビジネスチームと、サポート窓口を担当するテクニカルサポートチームが、お客様から技術的なお問い合わせや課題を受け付けることがあり、CREチームはこれらのお問い合わせや課題を解決する役割を担っています。 技術的なお問い合わせの内容は多岐にわたり、kickflowの仕様に関するもの、REST APIの活用に関するもの</description>
+      <description>83ブックマーク / こんにちは。ワークフロー事業本部 CREの西山です。 kickflowでは、セールスやカスタマーサクセスなどお客様との接点があるビジネスチームと、サポート窓口を担当するテクニカルサポートチームが、お客様から技術的なお問い合わせや課題を受け付けることがあり、CREチームはこれらのお問い合わせや課題を解決する役割を担っています。 技術的なお問い合わせの内容は多岐にわたり、kickflowの仕様に関するもの、REST APIの活用に関するもの</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/c9a8e7f4ba60777ab98676b2affec66a7542f477/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F3c232475a28570aa17cc2fcf5ebeb866b0aceeb4%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fk%252Fkickflow%252F20261223%252F20261223105356.png" />
     </item>
@@ -163,12 +181,12 @@
       <link>https://tech-blog.optim.co.jp/entry/2026/12/23/100000</link>
       <guid isPermaLink="false">urn:sha256:e0e2741f323a74e3cff263e1c7abacd3af4ae46f7c3a8e427cadda93c6eeddea</guid>
       <pubDate>Thu, 24 Dec 2026 00:22:40 +0000</pubDate>
-      <description>190ブックマーク / 🎄 こちらは OPTiM TECH BLOG Advent Calendar 2026 Day 23 の記事になります。 農業AX開発部 P&amp;A（プラットフォーム&amp;アーキテクチャ）チームの福浦です。 普段は農業向けプロダクトの共通基盤サービスの開発と、チームの開発基盤（AI エージェント向けのハーネス）の整備を担当しています。 昨年の Advent Calendar では Obsidian で知識管理をする記事 を書きましたが、今年は </description>
+      <description>191ブックマーク / 🎄 こちらは OPTiM TECH BLOG Advent Calendar 2026 Day 23 の記事になります。 農業AX開発部 P&amp;A（プラットフォーム&amp;アーキテクチャ）チームの福浦です。 普段は農業向けプロダクトの共通基盤サービスの開発と、チームの開発基盤（AI エージェント向けのハーネス）の整備を担当しています。 昨年の Advent Calendar では Obsidian で知識管理をする記事 を書きましたが、今年は </description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/6d35205b514962fb13d91821629e7bff27a253a4/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fogimage.blog.st-hatena.com%2F10257846132670826296%2F14729835035356829297%2F1798085060" />
     </item>
     <item>
-      <title>「Excel」で業務フロー図を作成できる無償ツール「ADDT」がv7.0に ～BPMN版を追加／フロー図の自動生成を強化、「Office 2024」「Microsoft 365」アプリに対応</title>
+      <title>「Excel」で業務フロー図を作成できる無償ツール「ADDT」がv7.0に ～BPMN版を追加【12月25日追記】／フロー図の自動生成を強化、「Office 2024」「Microsoft 365」アプリに対応</title>
       <link>https://forest.watch.impress.co.jp/docs/news/2166753.html</link>
       <guid isPermaLink="false">urn:sha256:af1c6bb5fdb4a71f3d57c336c21116657790e408c4ad454fbb783ae7d0bc761f</guid>
       <pubDate>Wed, 23 Dec 2026 18:59:50 +0000</pubDate>
@@ -181,7 +199,7 @@
       <link>https://blogs.networld.co.jp/entry/2026/12/22/162514</link>
       <guid isPermaLink="false">urn:sha256:e40c8e4efb5b36a232a41c376eb5b7b0864bb9b0d00de675096ba8af9227d3d6</guid>
       <pubDate>Wed, 23 Dec 2026 11:29:37 +0000</pubDate>
-      <description>222ブックマーク / こんにちは、ネットワールドの海野です。 サーバーや仮想化、クラウドサービスを担当してきたインフラエンジニアの視点で、Cloudflare がどのような技術で構成されているかを整理しました。 なお、前提として私自身はネットワークの専門家ではありません。 この記事では、Cloudflare の公式ドキュメントの説明なのか、手元の環境で検証・確認した内容なのかが分かるように記載していきます。 また、本記事は2026年12月22日時点の情報に基</description>
+      <description>224ブックマーク / こんにちは、ネットワールドの海野です。 サーバーや仮想化、クラウドサービスを担当してきたインフラエンジニアの視点で、Cloudflare がどのような技術で構成されているかを整理しました。 なお、前提として私自身はネットワークの専門家ではありません。 この記事では、Cloudflare の公式ドキュメントの説明なのか、手元の環境で検証・確認した内容なのかが分かるように記載していきます。 また、本記事は2026年12月22日時点の情報に基</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/1dc98b4365ae381837006d3d4671f56f0bb8ed71/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F7c45a73021be6b50923d39f1627f6433190c598f%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fn%252Fnetworld-blog%252F20261222%252F20261222162557.png" />
     </item>
@@ -190,7 +208,7 @@
       <link>https://qiita.com/Michinosuke/items/beec25c79b2183e32cb9</link>
       <guid isPermaLink="false">urn:sha256:258db278e791f08428f767eefa43528e93e751a12013080e2cfadf9147ca576b</guid>
       <pubDate>Wed, 23 Dec 2026 11:29:37 +0000</pubDate>
-      <description>109ブックマーク / 最近、X には「AI で作ってみた系」が毎日流れてきて、楽しい時代が来たな〜と思います。 一方で、倫理的にどうなんだろうという個人開発プロダクトも頻繁に目にするようになってきました。 「これからはこういう時代なのかな....」と諦念を抱きつつ、みんなはどう思ってるんだろうと気になってるので、叩き台として言語化してみることにしました。 個人開発者、すごく増えてますよね 体感として皆さんもわかるところだと思いますが、一応データを見てみます。</description>
+      <description>110ブックマーク / 最近、X には「AI で作ってみた系」が毎日流れてきて、楽しい時代が来たな〜と思います。 一方で、倫理的にどうなんだろうという個人開発プロダクトも頻繁に目にするようになってきました。 「これからはこういう時代なのかな....」と諦念を抱きつつ、みんなはどう思ってるんだろうと気になってるので、叩き台として言語化してみることにしました。 個人開発者、すごく増えてますよね 体感として皆さんもわかるところだと思いますが、一応データを見てみます。</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/e07ae8a2b81e466659f8201da6d562a0bf615216/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fqiita-user-contents.imgix.net%252Fhttps%25253A%25252F%25252Fcdn.qiita.com%25252Fassets%25252Fpublic%25252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%253Fixlib%253Drb-4.1.1%2526w%253D1200%2526blend64%253DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFtYXpvbmF3cy5jb20lMkYwJTJGMjI3NzkxJTJGcHJvZmlsZS1pbWFnZXMlMkYxNTUwNDUzNDEwP2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz0zNDNiYjc4YjNhNjdkNTUyNmJhNzZhNmEyMWUwYjViZg%2526blend-x%253D120%2526blend-y%253D467%2526blend-w%253D82%2526blend-h%253D82%2526blend-mode%253Dnormal%2526s%253D5ecd17431dfeabc4d71180a86f816725%3Fixlib%3Drb-4.1.1%26w%3D1200%26fm%3Djpg%26mark64%3DaHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU2JThBJTgwJUU4JUExJTkzJUU4JTgwJTg1JUU1JTgwJUFCJUU3JTkwJTg2JUUzJTgxJUFFJUUzJTgxJUFBJUUzJTgxJTg0JUUzJTgzJTkwJUUzJTgyJUE0JUUzJTgzJTk2JUUzJTgyJUIzJUUzJTgzJUJDJUUzJTgzJTgwJUUzJTgzJUJDJUU1JUEyJTk3JUUzJTgxJTg4JUUzJTgxJTk5JUUzJTgxJThFJUUzJTgxJTk4JUUzJTgyJTgzJUUzJTgxJUFBJUUzJTgxJTg0JUUzJTgxJUE3JUUzJTgxJTk5JUUzJTgxJThCJUVGJUJDJTlGJUVGJUJDJTlGJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9NzBhNGViYjMwM2Q3OWM3ZWIxOTI1MDc5ZjQwYmYwNWQ%26mark-x%3D120%26mark-y%3D112%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBNaWNoaW5vc3VrZSZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPWVjNDFlNjBkZWNmZmM2OGY2NzhhZWFhZGFmZGUyYzVj%26blend-x%3D242%26blend-y%3D480%26blend-w%3D838%26blend-h%3D46%26blend-fit%3Dcrop%26blend-crop%3Dleft%252Cbottom%26blend-mode%3Dnormal%26s%3D123956ccfa8e2eeba3e9f1186f9a5b5e" />
     </item>
@@ -199,7 +217,7 @@
       <link>https://note.com/ikora/n/n690011fc49a1</link>
       <guid isPermaLink="false">urn:sha256:81598d7c341c1b0cf58771a1399151d2e958a52584c57c880c692c11b082aab1</guid>
       <pubDate>Wed, 23 Dec 2026 11:29:37 +0000</pubDate>
-      <description>404ブックマーク / エンジニアリングそのものが死んだわけではありません。自然言語によるプログラミングは、かつてないほど活発です。 しかし、その一方で、エンジニアという職業を成立させていた様々な前提が、凄まじい勢いで崩壊し始めています。 1. 採用現場の地獄：ハーバードとインド工科大からの「AI Slop」これは何も空想で語ってるわけではありません。 すでに採用市場には、残酷なほど明確に変化が表れています。 米ベンチャーキャピタル・SignalFireの20</description>
+      <description>408ブックマーク / エンジニアリングそのものが死んだわけではありません。自然言語によるプログラミングは、かつてないほど活発です。 しかし、その一方で、エンジニアという職業を成立させていた様々な前提が、凄まじい勢いで崩壊し始めています。 1. 採用現場の地獄：ハーバードとインド工科大からの「AI Slop」これは何も空想で語ってるわけではありません。 すでに採用市場には、残酷なほど明確に変化が表れています。 米ベンチャーキャピタル・SignalFireの20</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/2e857167dab661a48bbe29b0c967c35051e8af2f/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fd2l930y2yx77uc.cloudfront.net%2Fproduction%2Fsocial_images%2F6ceea554bbc19a5188e37db2b12c92457c84047a.png" />
     </item>
@@ -217,7 +235,7 @@
       <link>https://japan.cnet.com/article/35256810/</link>
       <guid isPermaLink="false">urn:sha256:33a79c291a25b6756034d02561ae175136093954243e8ff80751ebd295859c6c</guid>
       <pubDate>Wed, 23 Dec 2026 02:21:56 +0000</pubDate>
-      <description>36ブックマーク / デンキヤギは12月22日、ChatGPTなどのAIに「Excel方眼紙」の記入内容を項目ごとに読み取らせるスキルを無償公開したと発表した。日本語の帳票を扱う「yagisan-reports for Agents」のテクニカルプレビュー版に含まれ、2027年6月30日まで利用できる。</description>
+      <description>37ブックマーク / デンキヤギは12月22日、ChatGPTなどのAIに「Excel方眼紙」の記入内容を項目ごとに読み取らせるスキルを無償公開したと発表した。日本語の帳票を扱う「yagisan-reports for Agents」のテクニカルプレビュー版に含まれ、2027年6月30日まで利用できる。</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/771c76adc48794778dd72aa1c3152056c7456364/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fjapan.cnet.com%2Fstorage%2F2026%2F12%2F22%2F0bd2bf7ab662642ec072e078558c3c82%2Flarge.jpg" />
     </item>
@@ -249,58 +267,40 @@
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/647e55512e54da5376470950bf997ab66619e74e/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fforest.watch.impress.co.jp%2Fimg%2Fwf%2Flist%2F2167%2F074%2Fimage1.png" />
     </item>
     <item>
-      <title>来年もソフトウェア開発を続けますか？ AIで職を離れる人、残って役割を変える人、燃え尽きを訴える人</title>
-      <link>https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news014.html</link>
-      <guid isPermaLink="false">urn:sha256:311026d9b4ba484cd60e26a949b212fe8339ed32dfeec3e39bc25c8b7707f719</guid>
-      <pubDate>Tue, 22 Dec 2026 15:53:18 +0000</pubDate>
-      <description>41ブックマーク / 来年もソフトウェア開発を続けますか？ AIで職を離れる人、残って役割を変える人、燃え尽きを訴える人：Deep Insider Brief ― 技術の“今”にひと言コメント 2026年12月、開発者が自身の進路や仕事の疲れについてつづった文章が、国内外で相次いで注目を集めた。職を離れる人、残って役割を変える人、開発を続けながらも疲れを感じている人。こうした3つのパターンと、それぞれに寄せられた数百件の反応を整理し、来年に向けて自分に問い掛</description>
-      <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/aa312f48c62e02a43f897e6605566a98d307d820/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fimage.itmedia.co.jp%2Fait%2Farticles%2F2612%2F22%2Fcover_news014.jpg" />
-    </item>
-    <item>
-      <title>歌いながら鍵盤を弾けば、自分の声で6声コーラスに！bs-16iの開発者が20年以上の構想を形にした「bs-v」</title>
-      <link>https://www.dtmstation.com/archives/82785.html</link>
-      <guid isPermaLink="false">urn:sha256:469141d349f7503fd0a674ccd2bb18395771abf3128fee2fb196bc86dccdd1a4</guid>
-      <pubDate>Tue, 22 Dec 2026 06:44:52 +0000</pubDate>
-      <description>28ブックマーク / iOSのスタンダード音源ともいえるGM/GS互換のソフトシンセ「bs-16i」の開発者として知られるbismark(@_bismark)さんが、新たなAudio Units（AUv3）プラグイン「bs-v」をリリースしました。これはマイクで歌った声に対し、MIDIで指定したノートの音程でハモリ音をリアルタイムに生成してくれるというボーカルハーモニー・プラグイン。iPhone、iPad、そしてApple Silicon搭載のMacで動作す</description>
-      <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/acc6c7f4e3a1bf6f7d10fb81a605516988041a24/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.dtmstation.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fe035defa8c68f2e3c86ae7ee9db6af21.png" />
-    </item>
-    <item>
       <title>BFFに頼らずセキュアにAccess Tokenを管理したい - クロスマート Tech Blog</title>
       <link>https://xmart-techblog.hatenablog.com/entry/2026/12/25/110138</link>
       <guid isPermaLink="false">urn:sha256:27a8186e947c94189a0e821104541da1c660104101a418624f1cc0779aebd2a4</guid>
       <pubDate>Fri, 25 Dec 2026 13:48:42 +0000</pubDate>
-      <description>30ブックマーク / こんにちは、基盤チームの往蔵です。 基盤チームでは現在、マルチプロダクトでのユーザーのログインの体験を改善すること等を目的として認証基盤の開発を行なっております。 今回、Access Token、Refresh Tokenをどのように管理するかの観点で意思決定を行なったので、それについての紹介をしようと思います。 背景 Access TokenとRefresh Tokenとは Access Token（以下、AT）とRefresh To</description>
+      <description>61ブックマーク / こんにちは、基盤チームの往蔵です。 基盤チームでは現在、マルチプロダクトでのユーザーのログインの体験を改善すること等を目的として認証基盤の開発を行なっております。 今回、Access Token、Refresh Tokenをどのように管理するかの観点で意思決定を行なったので、それについての紹介をしようと思います。 背景 Access TokenとRefresh Tokenとは Access Token（以下、AT）とRefresh To</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/b0b53b6d6281182bc0d8e5ded22da52d9c80dd9a/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2Fbe82748ae3ce77de063b10da8cffc13c75be3ec9%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fx%252Fxmart_techblog%252F20261225%252F20261225112034.png" />
     </item>
     <item>
-      <title>AI 駆動開発の時代に、アジャイルソフトウェア開発宣言を読み直す🎄── サンタさん、そのおもちゃ本当に欲しかったものですか？ - ぐるなびをちょっと良くするエンジニアブログ</title>
-      <link>https://developers.gnavi.co.jp/entry/agile-manifesto-ai-driven-development/</link>
-      <guid isPermaLink="false">urn:sha256:fc9ee5e93967f7ba7bc9e7d2d178bc51f0013cec1bc7961419c72b7594a059eb</guid>
-      <pubDate>Fri, 25 Dec 2026 06:00:44 +0000</pubDate>
-      <description>55ブックマーク / メリークリスマス🎄 Platform Service Dev Group の村田です。 アドベントカレンダー 25 日目、大トリを担当します。 AI エージェントがよくできたコードを一晩で書いてくれる今、アジャイルソフトウェア開発宣言を読み直してみました。 DDD（ドメイン駆動設計、Domain-Driven Design）やクリーンアーキテクチャの本質である「ビジネスとの対話」が、なぜ今こそ大事になるのかを、レガシーシステムのリプレイ</description>
+      <title>食べログ開発本部の2026年振り返り ― 食べログなりのAIエージェント駆動開発を模索した1年 - Tabelog Tech Blog</title>
+      <link>https://tech-blog.tabelog.com/entry/advent-calendar-20261225</link>
+      <guid isPermaLink="false">urn:sha256:0d2ee8c83686db891facd9efe0b0b30cca69251e61b347d502fcd072c06e8322</guid>
+      <pubDate>Fri, 25 Dec 2026 19:50:36 +0000</pubDate>
+      <description>9ブックマーク / はじめに この記事は 食べログ Advent Calendar 2026 の25日目、最終日の記事です。 改めまして、食べログカンパニー 開発本部長の月澤です。今年の1月に入社して、もうすぐ1年になります。 前職では建設系のスタートアップで働いており、CTOとして5年間開発チームを率いてきました。色々一区切りということで一番最初に僕が採用した優秀なエンジニアにCTOをバトンタッチし、昨年12月に役員を退任して食べログに来た経緯があります</description>
       <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/87ae7d2451e65273161544030e344a0dc0dc90be/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F97542ab38e7be33b8fc66469ae034e0c596e5820%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fg%252Fgnavi_developers%252F20261224%252F20261224152725.png" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/3a4bd82972dd2f4c4aa241043a599ebc6800713f/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2Fd1058ed8ee86dca8288793cf5978b530f892a436%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Ft%252Ftabelog_tech_blog%252F20261224%252F20261224150147.jpg" />
+    </item>
+    <item>
+      <title>復旧や対策の後に再び攻撃にあったインシデント事例についてまとめてみた - piyolog</title>
+      <link>https://piyolog.hatenadiary.jp/entry/2026/12/25/173726</link>
+      <guid isPermaLink="false">urn:sha256:4ac7ed83ef4829a63646b2709f4782f8267936b0d2ebcd3802abdd85de12559d</guid>
+      <pubDate>Fri, 25 Dec 2026 19:50:36 +0000</pubDate>
+      <description>11ブックマーク / 2026年9月以降、不正アクセスを受けた組織が復旧や対策の後、あるいは対応の途中で改めて被害を公表する事例が相次いでいます。ここでは関連する情報をまとめます。 対策後や対応中にも被害を公表した組織 対象は2026年9月以降に公表された事案で、復旧や対策の後、または対応の途中で改めて不正アクセスが起きたか検知された事例から21組織を取り上げる。*1 当事者が一連の事案と説明するものや不審なアクセスの検知にとどまるものも含むため、21組織の</description>
+      <category>プログラミング</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/aefbf379b01819613f38dc0fa306770eaac57d27/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F241dbeb024caf1cddd7bb4d9b704c2ca720fb6ec%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fp%252Fpiyokango%252F20261225%252F20261225172455.png" />
     </item>
     <item>
       <title>GitHub上に残る「ARTEX」の複製と派生版についてまとめてみた - piyolog</title>
       <link>https://piyolog.hatenadiary.jp/entry/2026/12/25/154345</link>
       <guid isPermaLink="false">urn:sha256:d0d0501c46ecd47d68851da2a1f9e1d3248ba69cd3eb824a5128cdaa8370bb40</guid>
       <pubDate>Fri, 25 Dec 2026 13:48:42 +0000</pubDate>
-      <description>25ブックマーク / 2026年10月8日、AIペネトレーションテストツール「ARTEX」の開発者は悪用を受けて非公開にすると表明しましたが、GitHub上にはその後も多数の複製と派生版が残っています。複製にはバックドア入りのDockerイメージを参照するものがあり、派生版では脆弱性の公表も続いています。ここでは関連する情報をまとめます。 閉鎖後も増えたフォーク piyolog.hatenadiary.jp 本家のリポジトリAutumn-27/ARTEXは1</description>
+      <description>29ブックマーク / 2026年10月8日、AIペネトレーションテストツール「ARTEX」の開発者は悪用を受けて非公開にすると表明しましたが、GitHub上にはその後も多数の複製と派生版が残っています。複製にはバックドア入りのDockerイメージを参照するものがあり、派生版では脆弱性の公表も続いています。ここでは関連する情報をまとめます。 閉鎖後も増えたフォーク piyolog.hatenadiary.jp 本家のリポジトリAutumn-27/ARTEXは1</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/2ce24c7e4fe6e693d405c5ce0a3afad9fd0201a7/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F712f2b27e671880f678934589ec5e9b65cbe0715%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fp%252Fpiyokango%252F20261225%252F20261225151538.png" />
-    </item>
-    <item>
-      <title>AIで速くなるほど、一人ひとりが「なぜやるのか」を自分の言葉で語れる組織かが問われる - Speee DEVELOPER BLOG</title>
-      <link>https://tech.speee.jp/entry/explain-why-in-own-words</link>
-      <guid isPermaLink="false">urn:sha256:116cda85d4f18f623c1bcf26a5cfcb87a4593d4b0679aeccd44985c855871fbd</guid>
-      <pubDate>Fri, 25 Dec 2026 06:00:44 +0000</pubDate>
-      <description>78ブックマーク / ※この記事は、2026 Speee Advent Calendar25日目の記事です。 昨日の記事はこちら こんにちは。デジタルトランスフォーメーション事業本部（以下、DX事業本部）の石井です。 最近、Elad Gil氏のAI 10X acceleration in 2027を読みました。AIを使う人同士でも、今後数年で仕事の進み方に大きな差が出るとElad Gil氏は予想しています。大半の人が線形に伸びる一方で、AIを前提に新しいやり</description>
-      <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/39a3d0778fdc4e3e3c9e9a087888aea3a051ddbf/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fogimage.blog.st-hatena.com%2F6653586347153657344%2F14729835035358059401%2F1798182527" />
     </item>
   </channel>
 </rss>
