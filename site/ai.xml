@@ -11,225 +11,189 @@
       <link>https://forbesjapan.com/articles/detail/109990</link>
       <guid isPermaLink="false">urn:sha256:5b1c1c9b4af50010be885cf8ad32c5d2a9afa24f4fbd34028d61253c408a4ca3</guid>
       <pubDate>Sat, 26 Dec 2026 13:04:47 +0000</pubDate>
-      <description>142ブックマーク / あなたはLinkedInの専門家やキャリアコーチが勧めることを文字通りすべて実践してきた。 人工知能（AI）の応用スキルを習得し、仕事でChatGPTやClaudeを使いこなせるようになった。自分が眠っている間も働いてくれるAIエージェントのチームを管理する方法を知っている。自分の職務に関連するAIの認定資格も取得した。さらには従来のやり方を根本から見直し、業務プロセスを再設計した。以前は3営業日かかっていた仕事を、3時間で完了できるよ</description>
+      <description>329ブックマーク / あなたはLinkedInの専門家やキャリアコーチが勧めることを文字通りすべて実践してきた。 人工知能（AI）の応用スキルを習得し、仕事でChatGPTやClaudeを使いこなせるようになった。自分が眠っている間も働いてくれるAIエージェントのチームを管理する方法を知っている。自分の職務に関連するAIの認定資格も取得した。さらには従来のやり方を根本から見直し、業務プロセスを再設計した。以前は3営業日かかっていた仕事を、3時間で完了できるよ</description>
       <category>AI・機械学習</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/7ce3ada983a13bebc6e7ff9117691a687b51c086/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fimages.forbesjapan.com%2Fmedia%2Farticle%2F109990%2Fimages%2Fmain_image_cb17e1103c8bf597a8c0a8f41e04b95a7e755bb4.jpg" />
-    </item>
-    <item>
-      <title>デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった</title>
-      <link>https://zenn.dev/gixo/articles/ai-digital-design-system</link>
-      <guid isPermaLink="false">urn:sha256:59b5b4b4dbc3b89a1b84acd454a79a0c7a18de8cdefc566356fec68645f2bd49</guid>
-      <pubDate>Sat, 26 Dec 2026 05:54:22 +0000</pubDate>
-      <description>223ブックマーク / デジタル庁デザインシステムは、2026年12月4日時点のサイト（v2.18.3）で確認しています。β版のため、内容は随時更新されます。 はじめに 色はとても曖昧なもので、RGB の微妙な違いは見た目でなかなか気づけず、感覚的なところがあります。そのため、頼む側の指示は「もう少し濃く」「もう少し淡く」と抽象的になりがちで、それが続くと最後には「センスに任せます」となることもあります。 作る側なりに色を検討して見せても「なんか違う」と言われ</description>
-      <category>AI・機械学習</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/c93b26e412f75b20eb69460dd44aaa662c6ce901/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--tXeXB6u7--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3A%2525E3%252583%252587%2525E3%252582%2525B8%2525E3%252582%2525BF%2525E3%252583%2525AB%2525E5%2525BA%252581%2525E3%252583%252587%2525E3%252582%2525B6%2525E3%252582%2525A4%2525E3%252583%2525B3%2525E3%252582%2525B7%2525E3%252582%2525B9%2525E3%252583%252586%2525E3%252583%2525A0%2525E3%252582%252592%252520Claude%252520%2525E3%252581%2525AB%2525E6%2525B8%2525A1%2525E3%252581%252597%2525E3%252581%25259F%2525E3%252582%252589%2525E3%252580%252581%2525E8%252589%2525B2%2525E3%252582%252592%2525E5%252590%25258D%2525E5%252589%25258D%2525E3%252581%2525A7%2525E8%2525A9%2525B1%2525E3%252581%25259B%2525E3%252582%25258B%2525E3%252582%252588%2525E3%252581%252586%2525E3%252581%2525AB%2525E3%252581%2525AA%2525E3%252581%2525A3%2525E3%252581%25259F%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_34%3AKazuya%252520Hirao%252Cx_220%252Cy_108%2Fbo_3px_solid_rgb%3Ad6e3ed%252Cg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzVkYTBiZjE4NjMuanBlZw%3D%3D%252Cr_20%252Cw_90%252Cx_92%252Cy_102%2Fco_rgb%3A6e7b85%252Cg_south_west%252Cl_text%3Anotosansjp-medium.otf_30%3A%2525E6%2525A0%2525AA%2525E5%2525BC%25258F%2525E4%2525BC%25259A%2525E7%2525A4%2525BE%2525E3%252582%2525AE%2525E3%252583%252583%2525E3%252582%2525AF%2525E3%252582%2525B9%252Cx_220%252Cy_160%2Fbo_4px_solid_white%252Cg_south_west%252Ch_50%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzgxYWI3ODA3MTAuanBlZw%3D%3D%252Cr_max%252Cw_50%252Cx_139%252Cy_84%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
     </item>
     <item>
       <title>Meta Muse Gadgets｜ESP32やRaspberry PiでAIエージェント用デバイスを自作できるオープンソースSDK - TALPKEYBOARD BLOG</title>
       <link>https://www.talpkeyboard.com/entry/meta-muse-gadgets-open-source-esp32-raspberry-pi-ai</link>
       <guid isPermaLink="false">urn:sha256:204b4914021c8db46d6d8927cd164c69455ab9bf33dff6ba182011bcd8f6803b</guid>
       <pubDate>Sat, 26 Dec 2026 13:04:47 +0000</pubDate>
-      <description>40ブックマーク / https://gadgets.muse.ai/ Metaが、パーソナルAIエージェント「Muse」と連携するデバイスを自作するためのプロジェクト「Muse Gadgets」を公開しています。 ESP32搭載ボードやRaspberry Piなどの既存ハードウェアを利用し、Museと接続できるAIデバイスを製作するためのSDKとファームウェアが提供されています。 ディスプレイ、マイク、スピーカー、ボタン、センサーなどを組み合わせ、用途に合</description>
+      <description>102ブックマーク / https://gadgets.muse.ai/ Metaが、パーソナルAIエージェント「Muse」と連携するデバイスを自作するためのプロジェクト「Muse Gadgets」を公開しています。 ESP32搭載ボードやRaspberry Piなどの既存ハードウェアを利用し、Museと接続できるAIデバイスを製作するためのSDKとファームウェアが提供されています。 ディスプレイ、マイク、スピーカー、ボタン、センサーなどを組み合わせ、用途に合</description>
       <category>AI・機械学習</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/dc0d2908cfcbff93d19690b14d0421a952fb9e59/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F67ad253d10ba745df5340aadabfd56cb08a3c49e%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252FT%252FTALPKEYBOARD%252F20261226%252F20261226123754.png" />
-    </item>
-    <item>
-      <title>AIに出力してもらった『クマのぬいぐるみの型紙』から、本当にクマちゃんができあがるのか試してみた（結果あり）「予測で終わらず実践してみたのがえらい」</title>
-      <link>https://togetter.com/li/2789917</link>
-      <guid isPermaLink="false">urn:sha256:39261154cc20bbbee2c9b6382587989c0fba25086419ec0bbd755775e04e4e92</guid>
-      <pubDate>Sat, 26 Dec 2026 13:04:47 +0000</pubDate>
-      <description>32ブックマーク / AIに出力してもらった『クマのぬいぐるみの型紙』から、本当にクマちゃんができあがるのか試してみた（結果あり）「予測で終わらず実践してみたのがえらい」</description>
-      <category>AI・機械学習</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/7bea8cdb3ef511c56738c416ad2f4a981e05b8da/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fs.tgstc.com%2Fogp3%2F00736142cb9a6587b04be2c084427ce7-1200x630.jpeg" />
-    </item>
-    <item>
-      <title>AI 時代のソフトウェアエンジニアの生き方と学び方</title>
-      <link>https://zenn.dev/knowledgework/articles/5ac6eb1e8ad4b2</link>
-      <guid isPermaLink="false">urn:sha256:a1523105e8b4de6365bf4aaf790ece039fedaea74a6c11d67f7995d84a4c9589</guid>
-      <pubDate>Sat, 26 Dec 2026 13:04:47 +0000</pubDate>
-      <description>33ブックマーク / ※この記事は、KNOWLEDGE WORK Advent Calendar の 12/25 分の記事になります。 mayah です。ナレッジワークでは CTO をしています。直近はプロダクト全体のセキュリティ対策ばかりしています。 さて、この 1、2 年で、ソフトウェアエンジニアの仕事の進め方は大きく変わり、コードの多くは AI が書くようになりました。1、2 年前はなかなか信頼できなかった AI 生成のコードもかなりの部分は信頼できる</description>
-      <category>AI・機械学習</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/75b17bf80da0dee90f238c6e45b9f716c7bfa9e6/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--cBlikAM9--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3AAI%252520%2525E6%252599%252582%2525E4%2525BB%2525A3%2525E3%252581%2525AE%2525E3%252582%2525BD%2525E3%252583%252595%2525E3%252583%252588%2525E3%252582%2525A6%2525E3%252582%2525A7%2525E3%252582%2525A2%2525E3%252582%2525A8%2525E3%252583%2525B3%2525E3%252582%2525B8%2525E3%252583%25258B%2525E3%252582%2525A2%2525E3%252581%2525AE%2525E7%252594%25259F%2525E3%252581%25258D%2525E6%252596%2525B9%2525E3%252581%2525A8%2525E5%2525AD%2525A6%2525E3%252581%2525B3%2525E6%252596%2525B9%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_34%3Amayah%252Cx_220%252Cy_108%2Fbo_3px_solid_rgb%3Ad6e3ed%252Cg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2E4MWZhOWNhZmYuanBlZw%3D%3D%252Cr_20%252Cw_90%252Cx_92%252Cy_102%2Fg_south_west%252Ch_34%252Cl_default%3Aog-publication-pro-mark-xcosax%252Cw_34%252Cx_217%252Cy_158%2Fco_rgb%3A6e7b85%252Cg_south_west%252Cl_text%3Anotosansjp-medium.otf_30%3A%2525E6%2525A0%2525AA%2525E5%2525BC%25258F%2525E4%2525BC%25259A%2525E7%2525A4%2525BE%2525E3%252583%25258A%2525E3%252583%2525AC%2525E3%252583%252583%2525E3%252582%2525B8%2525E3%252583%2525AF%2525E3%252583%2525BC%2525E3%252582%2525AF%252Cx_255%252Cy_160%2Fbo_4px_solid_white%252Cg_south_west%252Ch_50%252Cl_fetch%3AaHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUFjSFR0ZHBLWi11cXl4S0RXdTNiNUxjaWM3TjBKVWRwRlNYeEc2NWl3OVI1SjA9czk2LWM%3D%252Cr_max%252Cw_50%252Cx_139%252Cy_84%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
-    </item>
-    <item>
-      <title>2026年に買ってよかったものをたくさん紹介 - 941::blog</title>
-      <link>https://blog.kushii.net/archives/2026/12/26/143404</link>
-      <guid isPermaLink="false">urn:sha256:916f3a03d6e371c5a994f80e375529f5c9cec9fc24436f7514d546042429b86c</guid>
-      <pubDate>Sat, 26 Dec 2026 13:04:47 +0000</pubDate>
-      <description>48ブックマーク / 今年はそんなに買ってないんじゃないかと思いながらAmazonの購入履歴とかを見てたら、わりとあったので紹介。 去年の分を見返したら沢山ブックマークが付いていたけど、Amazonアフィリエイトとはてブの表示はやめたのでコメントは読めません。 生活家電・雑貨 ガジェット関連 パソコン・タブレット関連 エンタメ その他 欲しいもの 生活家電・雑貨 電子レンジでゆでたまごを作るやつ。3個のを持っていたけど4人家族なので買い増しした。 曙産業 レ</description>
-      <category>AI・機械学習</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/0b9f43002be54179add50c93f4e99727bbf5e840/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F181fe0c1305cb26ce9324f32265c83b3d36e20d9%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fm.media-amazon.com%252Fimages%252FI%252F41p8Z4%252BHlhL._SL500_.jpg" />
-    </item>
-    <item>
-      <title>Claude Projectがアップデートされたので、改めて入門してみた：概要と使い方</title>
-      <link>https://zenn.dev/gemcook/articles/claude-projects-intro</link>
-      <guid isPermaLink="false">urn:sha256:97f6504c2a7fee17df027cd876389f577aaadfa6e11f484116469601ae7726d8</guid>
-      <pubDate>Sat, 26 Dec 2026 13:04:47 +0000</pubDate>
-      <description>101ブックマーク / はじめに 2026年9月17日に Claude Project がアップデートされました。僕も普段から、個人開発している ToDo アプリのタスクを全部そのまま投げるくらいヘビーユースしています。概要と使い方、実際にサンプルのアプリを作った手順と感想をシェアします。 触っていて感じたのは、作業の振り分けや進捗管理を Claude がよしなにやってくれる機能になっているということです。 Claude のプロジェクト機能をまだ使ったことがな</description>
-      <category>AI・機械学習</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/15e90e4b179680d3bef0911901350cdadade07c2/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--We3nuKY4--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3AClaude%252520Project%2525E3%252581%25258C%2525E3%252582%2525A2%2525E3%252583%252583%2525E3%252583%252597%2525E3%252583%252587%2525E3%252583%2525BC%2525E3%252583%252588%2525E3%252581%252595%2525E3%252582%25258C%2525E3%252581%25259F%2525E3%252581%2525AE%2525E3%252581%2525A7%2525E3%252580%252581%2525E6%252594%2525B9%2525E3%252582%252581%2525E3%252581%2525A6%2525E5%252585%2525A5%2525E9%252596%252580%2525E3%252581%252597%2525E3%252581%2525A6%2525E3%252581%2525BF%2525E3%252581%25259F%2525EF%2525BC%25259A%2525E6%2525A6%252582%2525E8%2525A6%252581%2525E3%252581%2525A8%2525E4%2525BD%2525BF%2525E3%252581%252584%2525E6%252596%2525B9%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_34%3A%2525E3%252582%2525B9%2525E3%252583%25258A%2525E3%252582%2525AC%2525E3%252582%2525AF%252Cx_220%252Cy_108%2Fbo_3px_solid_rgb%3Ad6e3ed%252Cg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzQyYzJiNzVlZTIuanBlZw%3D%3D%252Cr_20%252Cw_90%252Cx_92%252Cy_102%2Fg_south_west%252Ch_34%252Cl_default%3Aog-publication-pro-mark-xcosax%252Cw_34%252Cx_217%252Cy_158%2Fco_rgb%3A6e7b85%252Cg_south_west%252Cl_text%3Anotosansjp-medium.otf_30%3AGemcook%252520Tech%252520Blog%252Cx_255%252Cy_160%2Fbo_4px_solid_white%252Cg_south_west%252Ch_50%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzJkNDhmZDc4ZTYuanBlZw%3D%3D%252Cr_max%252Cw_50%252Cx_139%252Cy_84%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
-    </item>
-    <item>
-      <title>ダークファクトリーを作るためのメンタルモデルと実装例</title>
-      <link>https://zenn.dev/ito/articles/a1631a5b666a67</link>
-      <guid isPermaLink="false">urn:sha256:a2e454f5d15b4ecb83637ec21b9886814ef8e5f52ff23e96ce52ff54af51ce3d</guid>
-      <pubDate>Sat, 26 Dec 2026 05:54:22 +0000</pubDate>
-      <description>47ブックマーク / ソフトウェアファクトリーというハイプ 今年の後半戦はソフトウェアファクトリーという概念が流行りました。 何をやっているのか詳しくは知らないが、イケてる企業はこぞって自社の独自ファクトリーを作っている、DevinのようなSaaSではダメらしい。 Lauren Tan（通称 poteto）氏が言う事には、導入したら全自動でいい感じのプロダクトが完成する銀の弾丸があるわけじゃない、ソフトウェアエンジニアリングから逃げるな、AIがゴミを吐き出さ</description>
-      <category>AI・機械学習</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/20a25129a9d5c0ac21666249880d2b5542bbf199/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--fuuC2gG8--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3A%2525E3%252583%252580%2525E3%252583%2525BC%2525E3%252582%2525AF%2525E3%252583%252595%2525E3%252582%2525A1%2525E3%252582%2525AF%2525E3%252583%252588%2525E3%252583%2525AA%2525E3%252583%2525BC%2525E3%252582%252592%2525E4%2525BD%25259C%2525E3%252582%25258B%2525E3%252581%25259F%2525E3%252582%252581%2525E3%252581%2525AE%2525E3%252583%2525A1%2525E3%252583%2525B3%2525E3%252582%2525BF%2525E3%252583%2525AB%2525E3%252583%2525A2%2525E3%252583%252587%2525E3%252583%2525AB%2525E3%252581%2525A8%2525E5%2525AE%25259F%2525E8%2525A3%252585%2525E4%2525BE%25258B%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_37%3Aito%252Cx_203%252Cy_121%2Fg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzkwNDM1OTMzYzMuanBlZw%3D%3D%252Cr_max%252Cw_90%252Cx_87%252Cy_95%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
-    </item>
-    <item>
-      <title>Googleフォトは使いにくい──ありがたいけどね。</title>
-      <link>https://ascii.jp/elem/000/004/464/4464599/</link>
-      <guid isPermaLink="false">urn:sha256:0ef9fa1d4aa997d72f4e4f3068d0af937bd3ae2e8e2d823117df791a9a4e17a6</guid>
-      <pubDate>Sat, 26 Dec 2026 13:04:47 +0000</pubDate>
-      <description>16ブックマーク / 写真を扱うための「机」がなくなってしまった Googleフォトというのは、実に有り難いサービスである。ところが、そこにある写真を使って何か仕事をしようとすると、これが意外なほど使いにくいことがある。 Googleフォトの写真一覧から、写真を直接ドラッグ＆ドロップしてXに投稿したい。noteの原稿に貼り込みたい。そんなことが、すんなりとはできない。拡大表示して画像をコピーしてXでペースすればできるが、ちょっと手間である。 仕事に関係する写</description>
-      <category>AI・機械学習</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/5518db9fe1e49aaaf56551b9d5b40022d260afa2/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fascii.jp%2Fimg%2F2026%2F12%2F25%2F4571219%2Fxl%2F45670c4600c8c00d.png%3F20200122" />
-    </item>
-    <item>
-      <title>俺の飯のタネだったマルウェア解析の仕事はもうAIに奪われた気がする - 切られたしっぽ</title>
-      <link>https://migawari-iv.hatenablog.com/entry/2026/12/25/213021</link>
-      <guid isPermaLink="false">urn:sha256:9412ca46d9d9d8ec612112a900ca82c0761449358eb40dadcb15af64a7e0f258</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-      <description>272ブックマーク / TL;DR マルウェアアナリストの仕事はフォレンジックをすることではなくAIが安心してフォレンジックできるような環境を作ることになった ハーネスとか頑張って組み立てなくてもお金積んでモデルの力で殴るだけでリバースエンジニアリングは十分できるし、サービス契約することや人件費考えると全然安い TL;DR はじめに Flare-On Challenge ってなんぞ?? Flare-On Challenge 13 Writeup 1. FLAr</description>
-      <category>AI・機械学習</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/6f48ac6a94eca16963f7192980f04ae7efad5a83/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fogimage.blog.st-hatena.com%2F4207112889909922669%2F14729835035358568368%2F1798201821" />
-    </item>
-    <item>
-      <title>Tenstorrent p150a向け・超高速推論エンジン「RapidTT」公開のご案内</title>
-      <link>https://drednauts.com/news/rapidtt.html</link>
-      <guid isPermaLink="false">urn:sha256:f1f7a8a542af26928844c524abf7e433a8a09ebf8b36446281d332df85395229</guid>
-      <pubDate>Sat, 26 Dec 2026 13:04:47 +0000</pubDate>
-      <description>9ブックマーク / ※2026年12月25日調査。p150aはメーカー直販価格1,399米ドルを1ドル約161.82円で換算（送料・輸入消費税等を除く）。RTX 5090およびR9700は国内販売店の新品販売価格例、V100は国内中古成約・販売例。V100はNVLinkに対応するSXM2版ではなくPCIe版。消費電力は公称値。 価格の出典：Tenstorrent公式直販、ドスパラ、Yahoo!フリマ、メルカリShops、日本銀行。 (tenstorrent</description>
-      <category>AI・機械学習</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/1f01d272b009e5a57d37885630d447168c1ac783/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fdrednauts.com%2Fassets%2Fogp.png" />
-    </item>
-    <item>
-      <title>AIの日本語は、単語より文の組み立てから直す。yomiyasu作者が語る推敲の設計 - Findy Media</title>
-      <link>https://findy-code.io/media/articles/chotto-wakaru-ainihongo</link>
-      <guid isPermaLink="false">urn:sha256:4e48788dbc96cb1a3624e4461e829aa8ba6cbb16452eccc3ad6acc5666bab755</guid>
-      <pubDate>Sat, 26 Dec 2026 05:54:22 +0000</pubDate>
-      <description>57ブックマーク / その技術・ドメインの真の魅力と奥深さを探求する連載シリーズ「私は〇〇チョットワカル」。今回は「AIの日本語」をテーマに、AIが書いた文章を読みやすく、かつ意味を変えずに直すための考え方と仕組みを掘り下げていきます。 解説するのは、大賀愛一郎（@oga_aiichiro）さん。株式会社ALGO ARTISでソフトウェアエンジニアとして働きながら、AIが書いた日本語を推敲するエージェントスキル「yomiyasu（よみやす）」を開発・公開して</description>
-      <category>AI・機械学習</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/2b0995fb43e7e356e54ae4c1b22de201116b39fa/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fstorage.findy-code.io%2Fstorage%2Fblobs%2Fproxy%2FeyJfcmFpbHMiOnsiZGF0YSI6MTQ2MTYyLCJwdXIiOiJibG9iX2lkIn19--34ab423850426aff95eb44fd3847d1319e9a393e%2Fyomiyasu%25E5%25A4%25A7%25E8%25B3%2580%25E3%2581%2595%25E3%2582%2593_%25E3%2583%25AC%25E3%2583%2592%25E3%2582%2599%25E3%2583%25A5%25E3%2583%25BC%25E6%25B8%2588.png" />
     </item>
     <item>
       <title>16GBのMacBook Air、19.5GBのAIが4.8GBで動く。毎秒102トークン、無料で使える</title>
       <link>https://gori.me/macbookair/174212</link>
       <guid isPermaLink="false">urn:sha256:5f0f623aa7cef4b1d740b7e10d3e7f9308abc9a6199397aeb40b3fcbb804c828</guid>
       <pubDate>Sat, 26 Dec 2026 13:04:47 +0000</pubDate>
-      <description>6ブックマーク / この記事で話していること 先に目を通しておくと、本文が読みやすくなるらしいです💡 Fermion Researchの「Neutrino-2」は、19.5GBのAIを4.8GBに縮め、16GBのM5 MacBook Airで毎秒最大102.1トークンで動くとしている9つの試験の平均は86.97%で公式版の98.8%。M3以降のMacに最適化され、M1・M2では速さが落ちる（数字はすべて作者の測定）4.8GBで動くとはいえ、AIを結構使うな</description>
+      <description>56ブックマーク / この記事で話していること 先に目を通しておくと、本文が読みやすくなるらしいです💡 Fermion Researchの「Neutrino-2」は、19.5GBのAIを4.8GBに縮め、16GBのM5 MacBook Airで毎秒最大102.1トークンで動くとしている9つの試験の平均は86.97%で公式版の98.8%。M3以降のMacに最適化され、M1・M2では速さが落ちる（数字はすべて作者の測定）4.8GBで動くとはいえ、AIを結構使うな</description>
       <category>AI・機械学習</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/d24af64665dcaede50abf460a2c8c2def7011ba2/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fgori.me%2Fuploads%2F2026%2F08%2Fdaniel-romero-AW3Bqveb24w-unsplash.jpg" />
+    </item>
+    <item>
+      <title>AI 時代のソフトウェアエンジニアの生き方と学び方</title>
+      <link>https://zenn.dev/knowledgework/articles/5ac6eb1e8ad4b2</link>
+      <guid isPermaLink="false">urn:sha256:a1523105e8b4de6365bf4aaf790ece039fedaea74a6c11d67f7995d84a4c9589</guid>
+      <pubDate>Sat, 26 Dec 2026 13:04:47 +0000</pubDate>
+      <description>77ブックマーク / ※この記事は、KNOWLEDGE WORK Advent Calendar の 12/25 分の記事になります。 mayah です。ナレッジワークでは CTO をしています。直近はプロダクト全体のセキュリティ対策ばかりしています。 さて、この 1、2 年で、ソフトウェアエンジニアの仕事の進め方は大きく変わり、コードの多くは AI が書くようになりました。1、2 年前はなかなか信頼できなかった AI 生成のコードもかなりの部分は信頼できる</description>
+      <category>AI・機械学習</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/75b17bf80da0dee90f238c6e45b9f716c7bfa9e6/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--cBlikAM9--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3AAI%252520%2525E6%252599%252582%2525E4%2525BB%2525A3%2525E3%252581%2525AE%2525E3%252582%2525BD%2525E3%252583%252595%2525E3%252583%252588%2525E3%252582%2525A6%2525E3%252582%2525A7%2525E3%252582%2525A2%2525E3%252582%2525A8%2525E3%252583%2525B3%2525E3%252582%2525B8%2525E3%252583%25258B%2525E3%252582%2525A2%2525E3%252581%2525AE%2525E7%252594%25259F%2525E3%252581%25258D%2525E6%252596%2525B9%2525E3%252581%2525A8%2525E5%2525AD%2525A6%2525E3%252581%2525B3%2525E6%252596%2525B9%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_34%3Amayah%252Cx_220%252Cy_108%2Fbo_3px_solid_rgb%3Ad6e3ed%252Cg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2E4MWZhOWNhZmYuanBlZw%3D%3D%252Cr_20%252Cw_90%252Cx_92%252Cy_102%2Fg_south_west%252Ch_34%252Cl_default%3Aog-publication-pro-mark-xcosax%252Cw_34%252Cx_217%252Cy_158%2Fco_rgb%3A6e7b85%252Cg_south_west%252Cl_text%3Anotosansjp-medium.otf_30%3A%2525E6%2525A0%2525AA%2525E5%2525BC%25258F%2525E4%2525BC%25259A%2525E7%2525A4%2525BE%2525E3%252583%25258A%2525E3%252583%2525AC%2525E3%252583%252583%2525E3%252582%2525B8%2525E3%252583%2525AF%2525E3%252583%2525BC%2525E3%252582%2525AF%252Cx_255%252Cy_160%2Fbo_4px_solid_white%252Cg_south_west%252Ch_50%252Cl_fetch%3AaHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUFjSFR0ZHBLWi11cXl4S0RXdTNiNUxjaWM3TjBKVWRwRlNYeEc2NWl3OVI1SjA9czk2LWM%3D%252Cr_max%252Cw_50%252Cx_139%252Cy_84%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
+    </item>
+    <item>
+      <title>私はMuseと生きていく</title>
+      <link>https://zenn.dev/k1ch/articles/muse-life-2026</link>
+      <guid isPermaLink="false">urn:sha256:f9d5bdb8f4ee339d140ce8ca61f3f725a66aadb520f5cfbd76fcbe9befd1cae4</guid>
+      <pubDate>Sat, 26 Dec 2026 18:52:35 +0000</pubDate>
+      <description>15ブックマーク / こんにちは。豆腐14期 情報科のぼいど（@k1h_tech）です。 豆腐アドカレ2026老害板 24日目の記事です。すばる君からご指名があったので書きました。 ちなみに、この記事の枠を取ったのも自分ではありません。12月20日に蔵王温泉を歩いていたとき、普段使っているAIに「アドカレ空いてるとこ入れといて、カレンダーにも入れといて」と投げたら、12月24日に「何か書きます（仮）」で登録されていました。せっかくなので、そのAIと暮らし始め</description>
+      <category>AI・機械学習</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/a357b1f5febb910d41c61b7a47d7b10cec7505ee/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--zQOuoPKO--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3A%2525E7%2525A7%252581%2525E3%252581%2525AFMuse%2525E3%252581%2525A8%2525E7%252594%25259F%2525E3%252581%25258D%2525E3%252581%2525A6%2525E3%252581%252584%2525E3%252581%25258F%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_37%3A%2525E3%252581%2525BC%2525E3%252581%252584%2525E3%252581%2525A9%252Cx_203%252Cy_121%2Fg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2E0ZWJlMjEyMWIuanBlZw%3D%3D%252Cr_max%252Cw_90%252Cx_87%252Cy_95%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
+    </item>
+    <item>
+      <title>さくらのAI Engineで学ぶナレッジグラフとオントロジー</title>
+      <link>https://zenn.dev/sakura_internet/articles/40f1f3884c0d59</link>
+      <guid isPermaLink="false">urn:sha256:b2e4cb22cd67c469c34288f31dd386bea099086562591cc03d4e066b1deee029</guid>
+      <pubDate>Sat, 26 Dec 2026 18:52:35 +0000</pubDate>
+      <description>22ブックマーク / はじめに 社内文書をLLMに答えさせる仕組みとして、RAGはすっかり定番になりました。一方で、実際に作ってみると「文書には書いてあるのに答えられない」という場面に出会います。特に、複数の文書にまたがる質問や、帳票・申請書を対象にした質問でよく起こります。 この記事では、その原因を整理したうえで、対策の一つであるナレッジグラフと、その設計図にあたるオントロジーを解説します。前半が概念の解説、後半がハンズオンです。 おさらい：ベクトル検索型</description>
+      <category>AI・機械学習</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/25c47a221f8fe21634e0bd24dae7ee3771bb8bdf/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--y5Lh2-Kt--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3A%2525E3%252581%252595%2525E3%252581%25258F%2525E3%252582%252589%2525E3%252581%2525AEAI%252520Engine%2525E3%252581%2525A7%2525E5%2525AD%2525A6%2525E3%252581%2525B6%2525E3%252583%25258A%2525E3%252583%2525AC%2525E3%252583%252583%2525E3%252582%2525B8%2525E3%252582%2525B0%2525E3%252583%2525A9%2525E3%252583%252595%2525E3%252581%2525A8%2525E3%252582%2525AA%2525E3%252583%2525B3%2525E3%252583%252588%2525E3%252583%2525AD%2525E3%252582%2525B8%2525E3%252583%2525BC%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_34%3Akameoncloud%252Cx_220%252Cy_108%2Fbo_3px_solid_rgb%3Ad6e3ed%252Cg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzk3OWNmNDVjZDQuanBlZw%3D%3D%252Cr_20%252Cw_90%252Cx_92%252Cy_102%2Fco_rgb%3A6e7b85%252Cg_south_west%252Cl_text%3Anotosansjp-medium.otf_30%3A%2525E3%252581%252595%2525E3%252581%25258F%2525E3%252582%252589%2525E3%252582%2525A4%2525E3%252583%2525B3%2525E3%252582%2525BF%2525E3%252583%2525BC%2525E3%252583%25258D%2525E3%252583%252583%2525E3%252583%252588%2525E6%2525A0%2525AA%2525E5%2525BC%25258F%2525E4%2525BC%25259A%2525E7%2525A4%2525BE%252Cx_220%252Cy_160%2Fbo_4px_solid_white%252Cg_south_west%252Ch_50%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2MxY2ViMjdlZDcuanBlZw%3D%3D%252Cr_max%252Cw_50%252Cx_139%252Cy_84%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
+    </item>
+    <item>
+      <title>AIに出力してもらった『クマのぬいぐるみの型紙』から、本当にクマちゃんができあがるのか試してみた（結果あり）「予測で終わらず実践してみたのがえらい」</title>
+      <link>https://togetter.com/li/2789917</link>
+      <guid isPermaLink="false">urn:sha256:39261154cc20bbbee2c9b6382587989c0fba25086419ec0bbd755775e04e4e92</guid>
+      <pubDate>Sat, 26 Dec 2026 13:04:47 +0000</pubDate>
+      <description>53ブックマーク / AIに出力してもらった『クマのぬいぐるみの型紙』から、本当にクマちゃんができあがるのか試してみた（結果あり）「予測で終わらず実践してみたのがえらい」</description>
+      <category>AI・機械学習</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/7bea8cdb3ef511c56738c416ad2f4a981e05b8da/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fs.tgstc.com%2Fogp3%2F00736142cb9a6587b04be2c084427ce7-1200x630.jpeg" />
     </item>
     <item>
       <title>GitHub - GoogleCloudPlatform/knowledge-compiler: Give AI coding agents persistent, local memory across sessions: compile decks, PDFs, docs, and chats into an OKF v0.3 Markdown wiki and 3D WebGL graph.</title>
       <link>https://github.com/GoogleCloudPlatform/knowledge-compiler</link>
       <guid isPermaLink="false">urn:sha256:6ca65f4090a675e72dd884b04ae5041389ecd1a2406737af81f03bc5774ddba6</guid>
       <pubDate>Sat, 26 Dec 2026 13:04:47 +0000</pubDate>
-      <description>14ブックマーク / You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your se</description>
+      <description>46ブックマーク / You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your se</description>
       <category>AI・機械学習</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/049c8da5367184a7ed18986ce77b369939446c75/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Frepository-images.githubusercontent.com%2F1445864628%2F837a9dfd-72f3-46e7-9acd-f7015f3dfd8d" />
     </item>
     <item>
-      <title>Exner 日本語入力</title>
-      <link>https://exner.jp/</link>
-      <guid isPermaLink="false">urn:sha256:2d52a731007633e2efd49663d41be35abe5e21d29bc90b7ef68a7f4abb586162</guid>
+      <title>デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった</title>
+      <link>https://zenn.dev/gixo/articles/ai-digital-design-system</link>
+      <guid isPermaLink="false">urn:sha256:59b5b4b4dbc3b89a1b84acd454a79a0c7a18de8cdefc566356fec68645f2bd49</guid>
       <pubDate>Sat, 26 Dec 2026 05:54:22 +0000</pubDate>
-      <description>74ブックマーク / Windows 10 / 11、macOS 13 以降（Apple Silicon）、Linux（Ubuntu / Debian 等） AI変換で、スムーズな日本語入力体験 たとえば「あう」。人と会う約束なのか、服の相性なのか—— その前に書いた言葉を手がかりに、何度も選び直す手間なく自然な変換を一番上に表示します。</description>
+      <description>263ブックマーク / デジタル庁デザインシステムは、2026年12月4日時点のサイト（v2.18.3）で確認しています。β版のため、内容は随時更新されます。 はじめに 色はとても曖昧なもので、RGB の微妙な違いは見た目でなかなか気づけず、感覚的なところがあります。そのため、頼む側の指示は「もう少し濃く」「もう少し淡く」と抽象的になりがちで、それが続くと最後には「センスに任せます」となることもあります。 作る側なりに色を検討して見せても「なんか違う」と言われ</description>
       <category>AI・機械学習</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/a06f76689faa26db90f43ab74aa477b1df8c7a18/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fexner.jp%2Fog.png%3Fv%3D2" />
-    </item>
-    <item>
-      <title>[AI]現行システム調査隊 ～仕様書を超えた謎のシステム～</title>
-      <link>https://www.nicovideo.jp/watch/sm47211674</link>
-      <guid isPermaLink="false">urn:sha256:81ce3677bfb4a006fcc54816cb693d47e853c0b454e282fb0fb2bd0240f233aa</guid>
-      <pubDate>Sat, 26 Dec 2026 13:04:47 +0000</pubDate>
-      <description>10ブックマーク / 令和X年度、ひとりの理論派が教科書を置いた。その男が率いる調査隊の目的はただ一つ。既存の仕様書では説明できない未知のシステム、現行システムの全容を解明することである。調査隊の帰任は、現在まで確認されていない。引き継ぎ資料も、見つかっていない。本映像は、庁舎の共有フォルダの奥深く、「最終版_修正_v3」と名付けられたフォルダから発見された番組主題歌である。――現行システムは君の想像を超える。本家：https://www.nicovideo</description>
-      <category>AI・機械学習</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/3294d7b20c4e755ff4408681e9b0f69b77fa533e/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fnicovideo.cdn.nimg.jp%2Fthumbnails%2F47211674%2F47211674.70148956" />
-    </item>
-    <item>
-      <title>【GitHub Copilot】GitHubでここまでできる！HTML機能を活用して、人が見やすい開発フローを生み出そう - APC 技術ブログ</title>
-      <link>https://techblog.ap-com.co.jp/entry/2026/12/25/175147</link>
-      <guid isPermaLink="false">urn:sha256:f1090ddab49623560bade72db77b9224caead5706f56abce981d7851ebbab178</guid>
-      <pubDate>Sat, 26 Dec 2026 13:04:47 +0000</pubDate>
-      <description>10ブックマーク / はじめに この記事を書くきっかけ 前提事項 ターミナルで長い情報を確認するのは大変 Copilot CLIの会話をHTMLで見返す 調査結果をHTMLのレポートで読む IssueやPull RequestでもHTMLを共有する Issue artifacts Pull Request artifacts HTMLの活用で開発フローはどう変わる？ 1. 個人で調査し、内容を確認する 2. Issueで着手前の認識を揃える 3. Pull </description>
-      <category>AI・機械学習</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/5682f1b19c586145b6e4c60e9ae909d2c9899729/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2Fb6da0f8543ae097261f7edbce921da55780a4167%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Ft%252Ft_aoki%252F20261225%252F20261225173944.png" />
-    </item>
-    <item>
-      <title>AI機能は未搭載の無料・オープンソースのペイントソフト「Ink Studio」、ver2.3.0がリリース。macOSにベータ対応｜ゲームメーカーズ</title>
-      <link>https://gamemakers.jp/article/2026_12_25_155492/</link>
-      <guid isPermaLink="false">urn:sha256:6032a80a026525b7b76e07d9052647d33d480efdc5be9606c322c3802c3a9811</guid>
-      <pubDate>Sat, 26 Dec 2026 13:04:47 +0000</pubDate>
-      <description>21ブックマーク / 無料・オープンソースのペイントツール「Ink Studio」、バージョン2.3.0にアップデート AI機能は未搭載。日本語・英語・スペイン語をサポートしている Windows、Linuxに対応し、このたびmacOS版がベータ提供を開始。11種の新規フィルターなども追加 2026年12月23日（現地時間）、イラストや2Dアニメーション制作に対応するオープンソースのペイントツール「Ink Studio」のバージョン2.3.0がリリースされま</description>
-      <category>AI・機械学習</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/b9923937afc85312e1e3b7ce5ef11389257a24d4/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fgamemakers.jp%2Fcms%2Fwp-content%2Fuploads%2F2026%2F12%2F3ae6769b965c67a47875d0c1b2a5807d.jpg" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/c93b26e412f75b20eb69460dd44aaa662c6ce901/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--tXeXB6u7--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3A%2525E3%252583%252587%2525E3%252582%2525B8%2525E3%252582%2525BF%2525E3%252583%2525AB%2525E5%2525BA%252581%2525E3%252583%252587%2525E3%252582%2525B6%2525E3%252582%2525A4%2525E3%252583%2525B3%2525E3%252582%2525B7%2525E3%252582%2525B9%2525E3%252583%252586%2525E3%252583%2525A0%2525E3%252582%252592%252520Claude%252520%2525E3%252581%2525AB%2525E6%2525B8%2525A1%2525E3%252581%252597%2525E3%252581%25259F%2525E3%252582%252589%2525E3%252580%252581%2525E8%252589%2525B2%2525E3%252582%252592%2525E5%252590%25258D%2525E5%252589%25258D%2525E3%252581%2525A7%2525E8%2525A9%2525B1%2525E3%252581%25259B%2525E3%252582%25258B%2525E3%252582%252588%2525E3%252581%252586%2525E3%252581%2525AB%2525E3%252581%2525AA%2525E3%252581%2525A3%2525E3%252581%25259F%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_34%3AKazuya%252520Hirao%252Cx_220%252Cy_108%2Fbo_3px_solid_rgb%3Ad6e3ed%252Cg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzVkYTBiZjE4NjMuanBlZw%3D%3D%252Cr_20%252Cw_90%252Cx_92%252Cy_102%2Fco_rgb%3A6e7b85%252Cg_south_west%252Cl_text%3Anotosansjp-medium.otf_30%3A%2525E6%2525A0%2525AA%2525E5%2525BC%25258F%2525E4%2525BC%25259A%2525E7%2525A4%2525BE%2525E3%252582%2525AE%2525E3%252583%252583%2525E3%252582%2525AF%2525E3%252582%2525B9%252Cx_220%252Cy_160%2Fbo_4px_solid_white%252Cg_south_west%252Ch_50%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzgxYWI3ODA3MTAuanBlZw%3D%3D%252Cr_max%252Cw_50%252Cx_139%252Cy_84%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
     </item>
     <item>
       <title>GitHub - openai/openai-live-esp32: Experimental Live API SDK for ESP32-S3 with a Waveshare voice app. Not officially supported by OpenAI.</title>
       <link>https://github.com/openai/openai-live-esp32</link>
       <guid isPermaLink="false">urn:sha256:2617684ef1136bc527f8a0a87c10d6126c36c323d91b79e2ffc78db2d549e473</guid>
       <pubDate>Sat, 26 Dec 2026 13:04:47 +0000</pubDate>
-      <description>7ブックマーク / Experimental project. Not officially supported by OpenAI. This is a proof of concept, with no stability guarantees or support commitment. Build a voice assistant with the OpenAI Live API on supported ESP32 boards. The pr</description>
+      <description>27ブックマーク / Experimental project. Not officially supported by OpenAI. This is a proof of concept, with no stability guarantees or support commitment. Build a voice assistant with the OpenAI Live API on supported ESP32 boards. The pr</description>
       <category>AI・機械学習</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/4d559834787103ccc63241eef78ef5e3d07e7be1/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fopengraph.githubassets.com%2Fef1751a09263ea39c8f1c5b6280d14072722ea8afe2b68c0b402d865c6264721%2Fopenai%2Fopenai-live-esp32" />
-    </item>
-    <item>
-      <title>Self-evolving Company - 企業の再帰的自己改善｜福島良典 | LayerX</title>
-      <link>https://note.com/fukkyy/n/n23f67018410f</link>
-      <guid isPermaLink="false">urn:sha256:3a38dcfb3ad8431633ae1720761b12ef7b44ea573ca7113f0f6490035fdf1dbc</guid>
-      <pubDate>Sat, 26 Dec 2026 05:54:22 +0000</pubDate>
-      <description>38ブックマーク / どうも、すべての経済活動を、デジタル化したい福島です。 年末恒例になりました、未来予測+来年の意気込みシリーズです。2021年末は「SaaS+Fintech」、2022年末は「コンパウンドスタートアップ」、2023年末は「AX(AI Transformation)」、2024年末は「AI Agent(AIエージェント)」、2025年末は「Ambient Agent」でした。 今年のキーワードは「企業の再帰的自己改善」です。 いまAIの世</description>
-      <category>AI・機械学習</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/acbe3675f1c215140d440be250ab9c462bf7ed79/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fassets.st-note.com%2Fproduction%2Fuploads%2Fimages%2F355385892%2Frectangle_large_type_2_9720d9800ad01681314f52b9e3d79b3c.png%3Ffit%3Dbounds%26quality%3D85%26width%3D1280" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/2d21b58630377b89fb1e18c1d692782ebc0a7cae/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fopengraph.githubassets.com%2F782825d30aeb0733a8867854751dc9010613910cad0cff693725f54f131f8ece%2Fopenai%2Fopenai-live-esp32" />
     </item>
     <item>
       <title>「ブラありとブラなし」生成AIに「おっぱいの物理演算したい」と質問したら「実測」を求められたので、本格的に解析した人の投稿が興味深い</title>
       <link>https://togetter.com/li/2789920</link>
       <guid isPermaLink="false">urn:sha256:5ed615e3e3e840912257d90c519fac5eb9ab769cd2a35e95853b204d4c999772</guid>
       <pubDate>Sat, 26 Dec 2026 13:04:47 +0000</pubDate>
-      <description>5ブックマーク / るー @ru__ru__ru__ru 夜、雑にOpus5.6に「おっぱいの物理演算したいからFEMするよ」って投げてたら、雑な解析してくれてた。クオリティ足りないよ！ ​それは良いんだけど、アウトプット読んでたら 「歩きのずれ：胸を1000cm³まで大きくしても2.8cmで、実測に届きません。」 だって。 ​ちょっ！待って！ 『実測』だと…… pic.x.com/nucswpYTXK 2026-12-25 07:12:47 るー @ru</description>
+      <description>30ブックマーク / るー @ru__ru__ru__ru 夜、雑にOpus5.6に「おっぱいの物理演算したいからFEMするよ」って投げてたら、雑な解析してくれてた。クオリティ足りないよ！ ​それは良いんだけど、アウトプット読んでたら 「歩きのずれ：胸を1000cm³まで大きくしても2.8cmで、実測に届きません。」 だって。 ​ちょっ！待って！ 『実測』だと…… pic.x.com/nucswpYTXK 2026-12-25 07:12:47 るー @ru</description>
       <category>AI・機械学習</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/bebfab2a23d9d29358fa0ab710cc14300f708999/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fs.tgstc.com%2Fogp3%2F7a1f19613a653f38f33412fb67438c04-1200x630.jpeg" />
+    </item>
+    <item>
+      <title>2026年に買ってよかったものをたくさん紹介 - 941::blog</title>
+      <link>https://blog.kushii.net/archives/2026/12/26/143404</link>
+      <guid isPermaLink="false">urn:sha256:916f3a03d6e371c5a994f80e375529f5c9cec9fc24436f7514d546042429b86c</guid>
+      <pubDate>Sat, 26 Dec 2026 13:04:47 +0000</pubDate>
+      <description>66ブックマーク / 今年はそんなに買ってないんじゃないかと思いながらAmazonの購入履歴とかを見てたら、わりとあったので紹介。 去年の分を見返したら沢山ブックマークが付いていたけど、Amazonアフィリエイトとはてブの表示はやめたのでブコメは読めません。 生活家電・雑貨 ガジェット関連 パソコン・タブレット関連 エンタメ その他 欲しいもの 生活家電・雑貨 電子レンジでゆでたまごを作るやつ。3個のを持っていたけど4人家族なので買い増しした。 曙産業 レン</description>
+      <category>AI・機械学習</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/0b9f43002be54179add50c93f4e99727bbf5e840/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F181fe0c1305cb26ce9324f32265c83b3d36e20d9%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fm.media-amazon.com%252Fimages%252FI%252F41p8Z4%252BHlhL._SL500_.jpg" />
+    </item>
+    <item>
+      <title>Tenstorrent p150a向け・超高速推論エンジン「RapidTT」公開のご案内</title>
+      <link>https://drednauts.com/news/rapidtt.html</link>
+      <guid isPermaLink="false">urn:sha256:f1f7a8a542af26928844c524abf7e433a8a09ebf8b36446281d332df85395229</guid>
+      <pubDate>Sat, 26 Dec 2026 13:04:47 +0000</pubDate>
+      <description>23ブックマーク / ※2026年12月25日調査。p150aはメーカー直販価格1,399米ドルを1ドル約161.82円で換算（送料・輸入消費税等を除く）。RTX 5090およびR9700は国内販売店の新品販売価格例、V100は国内中古成約・販売例。V100はNVLinkに対応するSXM2版ではなくPCIe版。消費電力は公称値。 価格の出典：Tenstorrent公式直販、ドスパラ、Yahoo!フリマ、メルカリShops、日本銀行。 (tenstorrent</description>
+      <category>AI・機械学習</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/1f01d272b009e5a57d37885630d447168c1ac783/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fdrednauts.com%2Fassets%2Fogp.png" />
+    </item>
+    <item>
+      <title>Googleフォトは使いにくい──ありがたいけどね。</title>
+      <link>https://ascii.jp/elem/000/004/464/4464599/</link>
+      <guid isPermaLink="false">urn:sha256:0ef9fa1d4aa997d72f4e4f3068d0af937bd3ae2e8e2d823117df791a9a4e17a6</guid>
+      <pubDate>Sat, 26 Dec 2026 13:04:47 +0000</pubDate>
+      <description>25ブックマーク / 写真を扱うための「机」がなくなってしまった Googleフォトというのは、実に有り難いサービスである。ところが、そこにある写真を使って何か仕事をしようとすると、これが意外なほど使いにくいことがある。 Googleフォトの写真一覧から、写真を直接ドラッグ＆ドロップしてXに投稿したい。noteの原稿に貼り込みたい。そんなことが、すんなりとはできない。拡大表示して画像をコピーしてXでペースすればできるが、ちょっと手間である。 仕事に関係する写</description>
+      <category>AI・機械学習</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/5518db9fe1e49aaaf56551b9d5b40022d260afa2/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fascii.jp%2Fimg%2F2026%2F12%2F25%2F4571219%2Fxl%2F45670c4600c8c00d.png%3F20200122" />
+    </item>
+    <item>
+      <title>[AI]現行システム調査隊 ～仕様書を超えた謎のシステム～</title>
+      <link>https://www.nicovideo.jp/watch/sm47211674</link>
+      <guid isPermaLink="false">urn:sha256:81ce3677bfb4a006fcc54816cb693d47e853c0b454e282fb0fb2bd0240f233aa</guid>
+      <pubDate>Sat, 26 Dec 2026 13:04:47 +0000</pubDate>
+      <description>16ブックマーク / 令和X年度、ひとりの理論派が教科書を置いた。その男が率いる調査隊の目的はただ一つ。既存の仕様書では説明できない未知のシステム、現行システムの全容を解明することである。調査隊の帰任は、現在まで確認されていない。引き継ぎ資料も、見つかっていない。本映像は、庁舎の共有フォルダの奥深く、「最終版_修正_v3」と名付けられたフォルダから発見された番組主題歌である。――現行システムは君の想像を超える。本家：https://www.nicovideo</description>
+      <category>AI・機械学習</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/3294d7b20c4e755ff4408681e9b0f69b77fa533e/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fnicovideo.cdn.nimg.jp%2Fthumbnails%2F47211674%2F47211674.70148956" />
+    </item>
+    <item>
+      <title>Claude Projectがアップデートされたので、改めて入門してみた：概要と使い方</title>
+      <link>https://zenn.dev/gemcook/articles/claude-projects-intro</link>
+      <guid isPermaLink="false">urn:sha256:97f6504c2a7fee17df027cd876389f577aaadfa6e11f484116469601ae7726d8</guid>
+      <pubDate>Sat, 26 Dec 2026 13:04:47 +0000</pubDate>
+      <description>122ブックマーク / はじめに 2026年9月17日に Claude Project がアップデートされました。僕も普段から、個人開発している ToDo アプリのタスクを全部そのまま投げるくらいヘビーユースしています。概要と使い方、実際にサンプルのアプリを作った手順と感想をシェアします。 触っていて感じたのは、作業の振り分けや進捗管理を Claude がよしなにやってくれる機能になっているということです。 Claude のプロジェクト機能をまだ使ったことがな</description>
+      <category>AI・機械学習</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/15e90e4b179680d3bef0911901350cdadade07c2/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--We3nuKY4--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3AClaude%252520Project%2525E3%252581%25258C%2525E3%252582%2525A2%2525E3%252583%252583%2525E3%252583%252597%2525E3%252583%252587%2525E3%252583%2525BC%2525E3%252583%252588%2525E3%252581%252595%2525E3%252582%25258C%2525E3%252581%25259F%2525E3%252581%2525AE%2525E3%252581%2525A7%2525E3%252580%252581%2525E6%252594%2525B9%2525E3%252582%252581%2525E3%252581%2525A6%2525E5%252585%2525A5%2525E9%252596%252580%2525E3%252581%252597%2525E3%252581%2525A6%2525E3%252581%2525BF%2525E3%252581%25259F%2525EF%2525BC%25259A%2525E6%2525A6%252582%2525E8%2525A6%252581%2525E3%252581%2525A8%2525E4%2525BD%2525BF%2525E3%252581%252584%2525E6%252596%2525B9%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_34%3A%2525E3%252582%2525B9%2525E3%252583%25258A%2525E3%252582%2525AC%2525E3%252582%2525AF%252Cx_220%252Cy_108%2Fbo_3px_solid_rgb%3Ad6e3ed%252Cg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzQyYzJiNzVlZTIuanBlZw%3D%3D%252Cr_20%252Cw_90%252Cx_92%252Cy_102%2Fg_south_west%252Ch_34%252Cl_default%3Aog-publication-pro-mark-xcosax%252Cw_34%252Cx_217%252Cy_158%2Fco_rgb%3A6e7b85%252Cg_south_west%252Cl_text%3Anotosansjp-medium.otf_30%3AGemcook%252520Tech%252520Blog%252Cx_255%252Cy_160%2Fbo_4px_solid_white%252Cg_south_west%252Ch_50%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzJkNDhmZDc4ZTYuanBlZw%3D%3D%252Cr_max%252Cw_50%252Cx_139%252Cy_84%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
+    </item>
+    <item>
+      <title>【GitHub Copilot】GitHubでここまでできる！HTML機能を活用して、人が見やすい開発フローを生み出そう - APC 技術ブログ</title>
+      <link>https://techblog.ap-com.co.jp/entry/2026/12/25/175147</link>
+      <guid isPermaLink="false">urn:sha256:f1090ddab49623560bade72db77b9224caead5706f56abce981d7851ebbab178</guid>
+      <pubDate>Sat, 26 Dec 2026 13:04:47 +0000</pubDate>
+      <description>15ブックマーク / はじめに この記事を書くきっかけ 前提事項 ターミナルで長い情報を確認するのは大変 Copilot CLIの会話をHTMLで見返す 調査結果をHTMLのレポートで読む IssueやPull RequestでもHTMLを共有する Issue artifacts Pull Request artifacts HTMLの活用で開発フローはどう変わる？ 1. 個人で調査し、内容を確認する 2. Issueで着手前の認識を揃える 3. Pull </description>
+      <category>AI・機械学習</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/5682f1b19c586145b6e4c60e9ae909d2c9899729/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2Fb6da0f8543ae097261f7edbce921da55780a4167%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Ft%252Ft_aoki%252F20261225%252F20261225173944.png" />
+    </item>
+    <item>
+      <title>AIの日本語は、単語より文の組み立てから直す。yomiyasu作者が語る推敲の設計 - Findy Media</title>
+      <link>https://findy-code.io/media/articles/chotto-wakaru-ainihongo</link>
+      <guid isPermaLink="false">urn:sha256:4e48788dbc96cb1a3624e4461e829aa8ba6cbb16452eccc3ad6acc5666bab755</guid>
+      <pubDate>Sat, 26 Dec 2026 05:54:22 +0000</pubDate>
+      <description>68ブックマーク / その技術・ドメインの真の魅力と奥深さを探求する連載シリーズ「私は〇〇チョットワカル」。今回は「AIの日本語」をテーマに、AIが書いた文章を読みやすく、かつ意味を変えずに直すための考え方と仕組みを掘り下げていきます。 解説するのは、大賀愛一郎（@oga_aiichiro）さん。株式会社ALGO ARTISでソフトウェアエンジニアとして働きながら、AIが書いた日本語を推敲するエージェントスキル「yomiyasu（よみやす）」を開発・公開して</description>
+      <category>AI・機械学習</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/2b0995fb43e7e356e54ae4c1b22de201116b39fa/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fstorage.findy-code.io%2Fstorage%2Fblobs%2Fproxy%2FeyJfcmFpbHMiOnsiZGF0YSI6MTQ2MTYyLCJwdXIiOiJibG9iX2lkIn19--34ab423850426aff95eb44fd3847d1319e9a393e%2Fyomiyasu%25E5%25A4%25A7%25E8%25B3%2580%25E3%2581%2595%25E3%2582%2593_%25E3%2583%25AC%25E3%2583%2592%25E3%2582%2599%25E3%2583%25A5%25E3%2583%25BC%25E6%25B8%2588.png" />
     </item>
     <item>
       <title>なぜ「Muse」にハマるのか ChatGPTに飽きた人も使い続ける3つの理由 (1/6)</title>
       <link>https://ascii.jp/elem/000/004/461/4461974/</link>
       <guid isPermaLink="false">urn:sha256:e8691f54a64ed56f20d20cb91e20238bee5c17a359a1930118bbac48694e1f6c</guid>
       <pubDate>Sat, 26 Dec 2026 13:04:47 +0000</pubDate>
-      <description>21ブックマーク / Metaが10月23日に日本でのサービスを開始したパーソナルAIエージェント「Muse」は大きな支持を集め、12月20日の時点で、App StoreとGoogle Playの無料アプリランキングでそろって1位に入っている。ひと足先に9月から提供が始まった北米でも約6週間で1000万人以上が使い始めたと発表されている。 筆者のまわりでもITオタクはもちろんのこと、「自分には関係ない」とこれまでAIを遠ざけてきたような人たちがこぞってMus</description>
+      <description>31ブックマーク / Metaが10月23日に日本でのサービスを開始したパーソナルAIエージェント「Muse」は大きな支持を集め、12月20日の時点で、App StoreとGoogle Playの無料アプリランキングでそろって1位に入っている。ひと足先に9月から提供が始まった北米でも約6週間で1000万人以上が使い始めたと発表されている。 筆者のまわりでもITオタクはもちろんのこと、「自分には関係ない」とこれまでAIを遠ざけてきたような人たちがこぞってMus</description>
       <category>AI・機械学習</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/cee76d815f336783cab3494aea28477dbe742a15/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fascii.jp%2Fimg%2F2026%2F12%2F18%2F4567641%2Fxl%2F1b57afa16a3399d2.png%3F20200122" />
     </item>
     <item>
-      <title>神はChatGPT Plusユーザーだった</title>
-      <link>https://anond.hatelabo.jp/20261225184750</link>
-      <guid isPermaLink="false">urn:sha256:6cebeb0767e31d49700ef7684faf9bd99b2103033fe95614cddb3a4fe5d4a426</guid>
-      <pubDate>Sat, 26 Dec 2026 05:54:22 +0000</pubDate>
-      <description>56ブックマーク / 最新の研究では神が天地創造に6日間を要したのはプランがChatGPT Plusであり頻繁に5時間上限に引っかかっていたからで、7日目には週の上限に達しており作業が出来なかっただけであるとする説が最も有力です。 この説に従えば、創世記の記述にある数々の謎が合理的に説明できる。 第一日「光あれ」：まず動作確認を兼ねて最小構成で実装。 第二日「天と水を分ける」：インフラストラクチャーの構築。 第三日「陸地と植物」：基本的な環境の実装。 第四日</description>
-      <category>AI・機械学習</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/38578e6dc5f6cd90f048513aa029b01995f10a11/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fanond.hatelabo.jp%2Fassets%2Fimages%2Fog-image-1500.gif" />
-    </item>
-    <item>
-      <title>ローマ教皇レオ14世がクリスマスのメッセージ、AI巡り「目を覚ます」必要性訴え</title>
-      <link>https://www.cnn.co.jp/world/35257046.html</link>
-      <guid isPermaLink="false">urn:sha256:2f0b5c1e446229e9531a40f564d9a9d208df56c68add8cc0b0302c2cdb134c5f</guid>
-      <pubDate>Sat, 26 Dec 2026 05:54:22 +0000</pubDate>
-      <description>15ブックマーク / ローマ（CNN） ローマ教皇レオ14世は25日、クリスマスのメッセージで、テクノロジーの進歩や国際法の軽視に対して世界が「目を覚ます」必要があると訴え、人工知能（AI）のリスクや権力の乱用に警鐘を鳴らした。 レオ14世はサンピエトロ大聖堂のバルコニーから読み上げたクリスマス恒例のメッセージ「ウルビ・エト・オルビ（ローマと全世界へ）」で、「私たちが生きる時代は目覚ましい技術の進歩を遂げる一方、あまりに多くの矛盾を抱えている。私たちの良心の</description>
-      <category>AI・機械学習</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/a562f2b5ae7094bea1f4ab94e1f0b82e2291b0cd/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.cnn.co.jp%2Fstorage%2F2026%2F12%2F26%2F116aa28cea231da62e09c28c092c551c%2Fap26359400014266.jpg" />
-    </item>
-    <item>
-      <title>3D CADも「意図をもとにAIが図面を作る」時代に、機械設計の3D CAD「SOLIDWORKS」が描く設計の未来／</title>
-      <link>https://forest.watch.impress.co.jp/docs/news/2160251.html</link>
-      <guid isPermaLink="false">urn:sha256:0ca52f8d6817beb9649318114e023e51cca025185a70a3f94697f2dbf15298a3</guid>
+      <title>AI機能は未搭載の無料・オープンソースのペイントソフト「Ink Studio」、ver2.3.0がリリース。macOSにベータ対応｜ゲームメーカーズ</title>
+      <link>https://gamemakers.jp/article/2026_12_25_155492/</link>
+      <guid isPermaLink="false">urn:sha256:6032a80a026525b7b76e07d9052647d33d480efdc5be9606c322c3802c3a9811</guid>
       <pubDate>Sat, 26 Dec 2026 13:04:47 +0000</pubDate>
-      <description>7ブックマーク</description>
+      <description>23ブックマーク / 無料・オープンソースのペイントツール「Ink Studio」、バージョン2.3.0にアップデート AI機能は未搭載。日本語・英語・スペイン語をサポートしている Windows、Linuxに対応し、このたびmacOS版がベータ提供を開始。11種の新規フィルターなども追加 2026年12月23日（現地時間）、イラストや2Dアニメーション制作に対応するオープンソースのペイントツール「Ink Studio」のバージョン2.3.0がリリースされま</description>
       <category>AI・機械学習</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/bbda4220f1ca4d7ba2d31780beac7a14167cb144/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fforest.watch.impress.co.jp%2Fimg%2Fwf%2Flist%2F2160%2F251%2Fsolidworks21.jpg" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/b9923937afc85312e1e3b7ce5ef11389257a24d4/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fgamemakers.jp%2Fcms%2Fwp-content%2Fuploads%2F2026%2F12%2F3ae6769b965c67a47875d0c1b2a5807d.jpg" />
+    </item>
+    <item>
+      <title>Exner 日本語入力</title>
+      <link>https://exner.jp/</link>
+      <guid isPermaLink="false">urn:sha256:2d52a731007633e2efd49663d41be35abe5e21d29bc90b7ef68a7f4abb586162</guid>
+      <pubDate>Sat, 26 Dec 2026 05:54:22 +0000</pubDate>
+      <description>79ブックマーク / Windows 10 / 11、macOS 13 以降（Apple Silicon）、Linux（Ubuntu / Debian 等） AI変換で、スムーズな日本語入力体験 たとえば「あう」。人と会う約束なのか、服の相性なのか—— その前に書いた言葉を手がかりに、何度も選び直す手間なく自然な変換を一番上に表示します。</description>
+      <category>AI・機械学習</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/a06f76689faa26db90f43ab74aa477b1df8c7a18/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fexner.jp%2Fog.png%3Fv%3D2" />
     </item>
     <item>
       <title>OpenAI、新プログラム「OpenAI Voyager」の第1弾としてAIモデル「GPT-Ada」の企業向け限定プレビューを発表 ——Rust製のJavaScriptエンジン「jillclimb」を2日間で試作 | gihyo.jp</title>
@@ -239,6 +203,51 @@
       <description>6ブックマーク / OpenAI⁠⁠、新プログラム「OpenAI Voyager」の第1弾としてAIモデル「GPT-Ada」の企業向け限定プレビューを発表 —⁠—Rust製のJavaScriptエンジン「jillclimb」を2日間で試作 OpenAIは2026年12月21日、企業や研究機関と連携し、AIを使って長年の課題に取り組む新プログラム「OpenAI Voyager」を発表した。第1弾として、新たなフロンティアモデル「GPT-Ada」[1]の企業向</description>
       <category>AI・機械学習</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/a632d597d58f196f49f69a1f78836b4133f0388a/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fgihyo.jp%2Fassets%2Fimages%2Farticle%2F2026%2F12%2Fgpt-ada-with-openai-voyager%2Fgpt-ada-with-openai-voyager.png" />
+    </item>
+    <item>
+      <title>3D CADも「意図をもとにAIが図面を作る」時代に、機械設計の3D CAD「SOLIDWORKS」が描く設計の未来／</title>
+      <link>https://forest.watch.impress.co.jp/docs/news/2160251.html</link>
+      <guid isPermaLink="false">urn:sha256:0ca52f8d6817beb9649318114e023e51cca025185a70a3f94697f2dbf15298a3</guid>
+      <pubDate>Sat, 26 Dec 2026 13:04:47 +0000</pubDate>
+      <description>8ブックマーク</description>
+      <category>AI・機械学習</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/bbda4220f1ca4d7ba2d31780beac7a14167cb144/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fforest.watch.impress.co.jp%2Fimg%2Fwf%2Flist%2F2160%2F251%2Fsolidworks21.jpg" />
+    </item>
+    <item>
+      <title>ローマ教皇レオ14世がクリスマスのメッセージ、AI巡り「目を覚ます」必要性訴え</title>
+      <link>https://www.cnn.co.jp/world/35257046.html</link>
+      <guid isPermaLink="false">urn:sha256:2f0b5c1e446229e9531a40f564d9a9d208df56c68add8cc0b0302c2cdb134c5f</guid>
+      <pubDate>Sat, 26 Dec 2026 05:54:22 +0000</pubDate>
+      <description>16ブックマーク / ローマ（CNN） ローマ教皇レオ14世は25日、クリスマスのメッセージで、テクノロジーの進歩や国際法の軽視に対して世界が「目を覚ます」必要があると訴え、人工知能（AI）のリスクや権力の乱用に警鐘を鳴らした。 レオ14世はサンピエトロ大聖堂のバルコニーから読み上げたクリスマス恒例のメッセージ「ウルビ・エト・オルビ（ローマと全世界へ）」で、「私たちが生きる時代は目覚ましい技術の進歩を遂げる一方、あまりに多くの矛盾を抱えている。私たちの良心の</description>
+      <category>AI・機械学習</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/a562f2b5ae7094bea1f4ab94e1f0b82e2291b0cd/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.cnn.co.jp%2Fstorage%2F2026%2F12%2F26%2F116aa28cea231da62e09c28c092c551c%2Fap26359400014266.jpg" />
+    </item>
+    <item>
+      <title>Self-evolving Company - 企業の再帰的自己改善｜福島良典 | LayerX</title>
+      <link>https://note.com/fukkyy/n/n23f67018410f</link>
+      <guid isPermaLink="false">urn:sha256:3a38dcfb3ad8431633ae1720761b12ef7b44ea573ca7113f0f6490035fdf1dbc</guid>
+      <pubDate>Sat, 26 Dec 2026 05:54:22 +0000</pubDate>
+      <description>40ブックマーク / どうも、すべての経済活動を、デジタル化したい福島です。 年末恒例になりました、未来予測+来年の意気込みシリーズです。2021年末は「SaaS+Fintech」、2022年末は「コンパウンドスタートアップ」、2023年末は「AX(AI Transformation)」、2024年末は「AI Agent(AIエージェント)」、2025年末は「Ambient Agent」でした。 今年のキーワードは「企業の再帰的自己改善」です。 いまAIの世</description>
+      <category>AI・機械学習</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/acbe3675f1c215140d440be250ab9c462bf7ed79/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fassets.st-note.com%2Fproduction%2Fuploads%2Fimages%2F355385892%2Frectangle_large_type_2_9720d9800ad01681314f52b9e3d79b3c.png%3Ffit%3Dbounds%26quality%3D85%26width%3D1280" />
+    </item>
+    <item>
+      <title>神はChatGPT Plusユーザーだった</title>
+      <link>https://anond.hatelabo.jp/20261225184750</link>
+      <guid isPermaLink="false">urn:sha256:6cebeb0767e31d49700ef7684faf9bd99b2103033fe95614cddb3a4fe5d4a426</guid>
+      <pubDate>Sat, 26 Dec 2026 05:54:22 +0000</pubDate>
+      <description>57ブックマーク / 最新の研究では神が天地創造に6日間を要したのはプランがChatGPT Plusであり頻繁に5時間上限に引っかかっていたからで、7日目には週の上限に達しており作業が出来なかっただけであるとする説が最も有力です。 この説に従えば、創世記の記述にある数々の謎が合理的に説明できる。 第一日「光あれ」：まず動作確認を兼ねて最小構成で実装。 第二日「天と水を分ける」：インフラストラクチャーの構築。 第三日「陸地と植物」：基本的な環境の実装。 第四日</description>
+      <category>AI・機械学習</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/38578e6dc5f6cd90f048513aa029b01995f10a11/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fanond.hatelabo.jp%2Fassets%2Fimages%2Fog-image-1500.gif" />
+    </item>
+    <item>
+      <title>俺の飯のタネだったマルウェア解析の仕事はもうAIに奪われた気がする - 切られたしっぽ</title>
+      <link>https://migawari-iv.hatenablog.com/entry/2026/12/25/213021</link>
+      <guid isPermaLink="false">urn:sha256:9412ca46d9d9d8ec612112a900ca82c0761449358eb40dadcb15af64a7e0f258</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+      <description>282ブックマーク / TL;DR マルウェアアナリストの仕事はフォレンジックをすることではなくAIが安心してフォレンジックできるような環境を作ることになった ハーネスとか頑張って組み立てなくてもお金積んでモデルの力で殴るだけでリバースエンジニアリングは十分できるし、サービス契約することや人件費考えると全然安い TL;DR はじめに Flare-On Challenge ってなんぞ?? Flare-On Challenge 13 Writeup 1. FLAr</description>
+      <category>AI・機械学習</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/6f48ac6a94eca16963f7192980f04ae7efad5a83/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fogimage.blog.st-hatena.com%2F4207112889909922669%2F14729835035358568368%2F1798201821" />
     </item>
     <item>
       <title>[AI] インムライオン調査隊 ～百獣を超えた謎の生命体～</title>
@@ -259,31 +268,22 @@
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/6a1a67eea6f2ce99621201168caa43f74053431b/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fi.gzn.jp%2Fimg%2F2026%2F12%2F25%2Ftencent-hy4-1-flash%2F00.png" />
     </item>
     <item>
-      <title>無料日本語IME「Exner日本語入力」がリリース、AIが直前の入力から文脈に沿った漢字を提案／かな漢字変換専用の自作AIモデルがCPUで高速動作、Windows/macOS/Linuxに対応</title>
-      <link>https://forest.watch.impress.co.jp/docs/news/2168153.html</link>
-      <guid isPermaLink="false">urn:sha256:fe387bc9a9570044e28ec6f948c8c8bdc962b006220bb34365ab5727b95ace56</guid>
+      <title>復旧や対策の後に再び攻撃にあったインシデント事例についてまとめてみた - piyolog</title>
+      <link>https://piyolog.hatenadiary.jp/entry/2026/12/25/173726</link>
+      <guid isPermaLink="false">urn:sha256:4ac7ed83ef4829a63646b2709f4782f8267936b0d2ebcd3802abdd85de12559d</guid>
       <pubDate>Fri, 25 Dec 2026 19:50:36 +0000</pubDate>
-      <description>159ブックマーク</description>
+      <description>29ブックマーク / 2026年9月以降、不正アクセスを受けた組織が復旧や対策の後、あるいは対応の途中で改めて被害を公表する事例が相次いでいます。ここでは関連する情報をまとめます。 対策後や対応中にも被害を公表した組織 対象は2026年9月以降に公表された事案で、復旧や対策の後、または対応の途中で改めて不正アクセスが起きたか検知された事例から21組織を取り上げる。*1 当事者が一連の事案と説明するものや不審なアクセスの検知にとどまるものも含むため、21組織の</description>
       <category>AI・機械学習</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/cc8bb6706cc772a77d8a4965b8b5114bdc7e0ce5/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fforest.watch.impress.co.jp%2Fimg%2Fwf%2Flist%2F2168%2F153%2Fimage1.png" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/aefbf379b01819613f38dc0fa306770eaac57d27/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F241dbeb024caf1cddd7bb4d9b704c2ca720fb6ec%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fp%252Fpiyokango%252F20261225%252F20261225172455.png" />
     </item>
     <item>
       <title>食べログ開発本部の2026年振り返り ― 食べログなりのAIエージェント駆動開発を模索した1年 - Tabelog Tech Blog</title>
       <link>https://tech-blog.tabelog.com/entry/advent-calendar-20261225</link>
       <guid isPermaLink="false">urn:sha256:0d2ee8c83686db891facd9efe0b0b30cca69251e61b347d502fcd072c06e8322</guid>
       <pubDate>Fri, 25 Dec 2026 19:50:36 +0000</pubDate>
-      <description>24ブックマーク / はじめに この記事は 食べログ Advent Calendar 2026 の25日目、最終日の記事です。 改めまして、食べログカンパニー 開発本部長の月澤です。今年の1月に入社して、もうすぐ1年になります。 前職では建設系のスタートアップで働いており、CTOとして5年間開発チームを率いてきました。色々一区切りということで一番最初に僕が採用した優秀なエンジニアにCTOをバトンタッチし、昨年12月に役員を退任して食べログに来た経緯があります</description>
+      <description>25ブックマーク / はじめに この記事は 食べログ Advent Calendar 2026 の25日目、最終日の記事です。 改めまして、食べログカンパニー 開発本部長の月澤です。今年の1月に入社して、もうすぐ1年になります。 前職では建設系のスタートアップで働いており、CTOとして5年間開発チームを率いてきました。色々一区切りということで一番最初に僕が採用した優秀なエンジニアにCTOをバトンタッチし、昨年12月に役員を退任して食べログに来た経緯があります</description>
       <category>AI・機械学習</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/3a4bd82972dd2f4c4aa241043a599ebc6800713f/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2Fd1058ed8ee86dca8288793cf5978b530f892a436%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Ft%252Ftabelog_tech_blog%252F20261224%252F20261224150147.jpg" />
-    </item>
-    <item>
-      <title>復旧や対策の後に再び攻撃にあったインシデント事例についてまとめてみた - piyolog</title>
-      <link>https://piyolog.hatenadiary.jp/entry/2026/12/25/173726</link>
-      <guid isPermaLink="false">urn:sha256:4ac7ed83ef4829a63646b2709f4782f8267936b0d2ebcd3802abdd85de12559d</guid>
-      <pubDate>Fri, 25 Dec 2026 19:50:36 +0000</pubDate>
-      <description>26ブックマーク / 2026年9月以降、不正アクセスを受けた組織が復旧や対策の後、あるいは対応の途中で改めて被害を公表する事例が相次いでいます。ここでは関連する情報をまとめます。 対策後や対応中にも被害を公表した組織 対象は2026年9月以降に公表された事案で、復旧や対策の後、または対応の途中で改めて不正アクセスが起きたか検知された事例から21組織を取り上げる。*1 当事者が一連の事案と説明するものや不審なアクセスの検知にとどまるものも含むため、21組織の</description>
-      <category>AI・機械学習</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/aefbf379b01819613f38dc0fa306770eaac57d27/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F241dbeb024caf1cddd7bb4d9b704c2ca720fb6ec%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fp%252Fpiyokango%252F20261225%252F20261225172455.png" />
     </item>
   </channel>
 </rss>
