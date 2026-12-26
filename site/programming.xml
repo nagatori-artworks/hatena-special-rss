@@ -7,38 +7,47 @@
     <language>ja</language>
     <generator>PersonalHatenaRSS</generator>
     <item>
-      <title>客「ソースコードというのは何文字あるんですか？」エンジニア「20万字くらいですかね」客「うちのライター単価は0.5%/文字なので、このシステムの適正価格は10万円ですね」</title>
-      <link>https://togetter.com/li/2789654</link>
-      <guid isPermaLink="false">urn:sha256:fc7fd75a45fbde9d4ffdabacdb85171a0570a4fbf43944a838328960a9d28062</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-      <description>96ブックマーク / あゆゆん♪ @ayu_littlewing 冗談みたいな話だけど昔、出版社相手にシステムの仕事した時 客「ソースコードというのは『何文字』あるんですか？」 エ「20万文字くらいですかね？」 客「ではうちのライター単価は0.5円/文字なのでこのシステムの適正価格は10万円ですね」 って1千万円のシステムで言われたw (数字はフィクション） x.com/akijiro009/sta… 2026-12-25 13:44:47 里見明彦(ENF</description>
-      <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/22e8e96cb6e69251b1db36e26a05ec512c9ff9af/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fs.tgstc.com%2Fogp3%2F3d43924ce664e859f9640608b3aebf37-1200x630.jpeg" />
-    </item>
-    <item>
       <title>ダークファクトリーを作るためのメンタルモデルと実装例</title>
       <link>https://zenn.dev/ito/articles/a1631a5b666a67</link>
       <guid isPermaLink="false">urn:sha256:a2e454f5d15b4ecb83637ec21b9886814ef8e5f52ff23e96ce52ff54af51ce3d</guid>
       <pubDate>Sat, 26 Dec 2026 05:54:22 +0000</pubDate>
-      <description>12ブックマーク / ソフトウェアファクトリーというハイプ 今年の後半戦はソフトウェアファクトリーという概念が流行りました。 何をやっているのか詳しくは知らないが、イケてる企業はこぞって自社の独自ファクトリーを作っている、DevinのようなSaaSではダメらしい。 Lauren Tan（通称 poteto）氏が言う事には、導入したら全自動でいい感じのプロダクトが完成する銀の弾丸があるわけじゃない、ソフトウェアエンジニアリングから逃げるな、AIがゴミを吐き出さ</description>
+      <description>47ブックマーク / ソフトウェアファクトリーというハイプ 今年の後半戦はソフトウェアファクトリーという概念が流行りました。 何をやっているのか詳しくは知らないが、イケてる企業はこぞって自社の独自ファクトリーを作っている、DevinのようなSaaSではダメらしい。 Lauren Tan（通称 poteto）氏が言う事には、導入したら全自動でいい感じのプロダクトが完成する銀の弾丸があるわけじゃない、ソフトウェアエンジニアリングから逃げるな、AIがゴミを吐き出さ</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/20a25129a9d5c0ac21666249880d2b5542bbf199/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--fuuC2gG8--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3A%2525E3%252583%252580%2525E3%252583%2525BC%2525E3%252582%2525AF%2525E3%252583%252595%2525E3%252582%2525A1%2525E3%252582%2525AF%2525E3%252583%252588%2525E3%252583%2525AA%2525E3%252583%2525BC%2525E3%252582%252592%2525E4%2525BD%25259C%2525E3%252582%25258B%2525E3%252581%25259F%2525E3%252582%252581%2525E3%252581%2525AE%2525E3%252583%2525A1%2525E3%252583%2525B3%2525E3%252582%2525BF%2525E3%252583%2525AB%2525E3%252583%2525A2%2525E3%252583%252587%2525E3%252583%2525AB%2525E3%252581%2525A8%2525E5%2525AE%25259F%2525E8%2525A3%252585%2525E4%2525BE%25258B%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_37%3Aito%252Cx_203%252Cy_121%2Fg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzkwNDM1OTMzYzMuanBlZw%3D%3D%252Cr_max%252Cw_90%252Cx_87%252Cy_95%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
+    </item>
+    <item>
+      <title>Exner 日本語入力</title>
+      <link>https://exner.jp/</link>
+      <guid isPermaLink="false">urn:sha256:2d52a731007633e2efd49663d41be35abe5e21d29bc90b7ef68a7f4abb586162</guid>
+      <pubDate>Sat, 26 Dec 2026 05:54:22 +0000</pubDate>
+      <description>74ブックマーク / Windows 10 / 11、macOS 13 以降（Apple Silicon）、Linux（Ubuntu / Debian 等） AI変換で、スムーズな日本語入力体験 たとえば「あう」。人と会う約束なのか、服の相性なのか—— その前に書いた言葉を手がかりに、何度も選び直す手間なく自然な変換を一番上に表示します。</description>
+      <category>プログラミング</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/a06f76689faa26db90f43ab74aa477b1df8c7a18/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fexner.jp%2Fog.png%3Fv%3D2" />
     </item>
     <item>
       <title>Self-evolving Company - 企業の再帰的自己改善｜福島良典 | LayerX</title>
       <link>https://note.com/fukkyy/n/n23f67018410f</link>
       <guid isPermaLink="false">urn:sha256:3a38dcfb3ad8431633ae1720761b12ef7b44ea573ca7113f0f6490035fdf1dbc</guid>
       <pubDate>Sat, 26 Dec 2026 05:54:22 +0000</pubDate>
-      <description>17ブックマーク / どうも、すべての経済活動を、デジタル化したい福島です。 年末恒例になりました、未来予測+来年の意気込みシリーズです。2021年末は「SaaS+Fintech」、2022年末は「コンパウンドスタートアップ」、2023年末は「AX(AI Transformation)」、2024年末は「AI Agent(AIエージェント)」、2025年末は「Ambient Agent」でした。 今年のキーワードは「企業の再帰的自己改善」です。 いまAIの世</description>
+      <description>38ブックマーク / どうも、すべての経済活動を、デジタル化したい福島です。 年末恒例になりました、未来予測+来年の意気込みシリーズです。2021年末は「SaaS+Fintech」、2022年末は「コンパウンドスタートアップ」、2023年末は「AX(AI Transformation)」、2024年末は「AI Agent(AIエージェント)」、2025年末は「Ambient Agent」でした。 今年のキーワードは「企業の再帰的自己改善」です。 いまAIの世</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/acbe3675f1c215140d440be250ab9c462bf7ed79/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fassets.st-note.com%2Fproduction%2Fuploads%2Fimages%2F355385892%2Frectangle_large_type_2_9720d9800ad01681314f52b9e3d79b3c.png%3Ffit%3Dbounds%26quality%3D85%26width%3D1280" />
+    </item>
+    <item>
+      <title>客「ソースコードというのは何文字あるんですか？」エンジニア「20万字くらいですかね」客「うちのライター単価は0.5%/文字なので、このシステムの適正価格は10万円ですね」</title>
+      <link>https://togetter.com/li/2789654</link>
+      <guid isPermaLink="false">urn:sha256:fc7fd75a45fbde9d4ffdabacdb85171a0570a4fbf43944a838328960a9d28062</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+      <description>123ブックマーク / あゆゆん♪ @ayu_littlewing 冗談みたいな話だけど昔、出版社相手にシステムの仕事した時 客「ソースコードというのは『何文字』あるんですか？」 エ「20万文字くらいですかね？」 客「ではうちのライター単価は0.5円/文字なのでこのシステムの適正価格は10万円ですね」 って1千万円のシステムで言われたw (数字はフィクション） x.com/akijiro009/sta… 2026-12-25 13:44:47 里見明彦(ENF</description>
+      <category>プログラミング</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/22e8e96cb6e69251b1db36e26a05ec512c9ff9af/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fs.tgstc.com%2Fogp3%2F3d43924ce664e859f9640608b3aebf37-1200x630.jpeg" />
     </item>
     <item>
       <title>「OpenCode」の開発元が新たなプログラミング言語「Blood」を公開。ガベージコレクションを使わず、Rustと同じ「所有権」でメモリを管理｜ゲームメーカーズ</title>
       <link>https://gamemakers.jp/article/2026_12_25_155332/</link>
       <guid isPermaLink="false">urn:sha256:15ffc91699d6a39dcfdd2d9e3ba6cf4c6886127d8981cd7e5d0db972a90ea259</guid>
       <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-      <description>24ブックマーク / 「OpenCode」の開発元・Anomalyが、新たなプログラミング言語「Blood」のプレアルファ版を公開 Rustと同じく、ガベージコレクションを使わずにメモリを管理。参照の有効期間をコードに明記する必要はない ネイティブコードとWebAssemblyにコンパイル可能。コンパイラや標準ライブラリもBloodで実装 Bloodは、ネイティブコードとWebAssemblyにコンパイルできるシステムプログラミング言語です。コンパイラや標準</description>
+      <description>32ブックマーク / 「OpenCode」の開発元・Anomalyが、新たなプログラミング言語「Blood」のプレアルファ版を公開 Rustと同じく、ガベージコレクションを使わずにメモリを管理。参照の有効期間をコードに明記する必要はない ネイティブコードとWebAssemblyにコンパイル可能。コンパイラや標準ライブラリもBloodで実装 Bloodは、ネイティブコードとWebAssemblyにコンパイルできるシステムプログラミング言語です。コンパイラや標準</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/e0537cfd317c571d2ae1b08a5d58a57824a24b75/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fgamemakers.jp%2Fcms%2Fwp-content%2Fuploads%2F2026%2F12%2F71b7c0d0bc4b3146907f9d08add87d33.png" />
     </item>
@@ -47,7 +56,7 @@
       <link>https://zenn.dev/mattn/articles/162d0bfd272384</link>
       <guid isPermaLink="false">urn:sha256:8d6f257f03213e148614e00a7291129ddfd9da91b253df60fd9ca44d3c27c20f</guid>
       <pubDate>Fri, 25 Dec 2026 19:50:36 +0000</pubDate>
-      <description>17ブックマーク / はじめに この記事は Go Advent Calendar 2026 の 25 日目の記事です。 Go 1.28 のリリースノートの下書きに、こんな 1 行がありました。 When Unquote is applied to a string containing a single-quoted rune literal, it now correctly returns the rune's UTF-8 encoding, even </description>
+      <description>23ブックマーク / はじめに この記事は Go Advent Calendar 2026 の 25 日目の記事です。 Go 1.28 のリリースノートの下書きに、こんな 1 行がありました。 When Unquote is applied to a string containing a single-quoted rune literal, it now correctly returns the rune's UTF-8 encoding, even </description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/b0376688da8ff4b5623317d4b7e1a18827478640/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--S59LM6-f--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3AGo%2525201.28%252520%2525E3%252581%2525A7%2525E7%2525AD%252594%2525E3%252581%252588%2525E3%252581%25258C%2525E5%2525A4%252589%2525E3%252582%25258F%2525E3%252582%25258B%2525E3%252580%252581%2525E5%2525B0%25258F%2525E3%252581%252595%2525E3%252581%2525AA%2525E5%2525A4%252589%2525E6%25259B%2525B4%2525E3%252581%2525AE%2525E8%2525A9%2525B0%2525E3%252582%252581%2525E5%252590%252588%2525E3%252582%25258F%2525E3%252581%25259B%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_37%3Amattn%252Cx_203%252Cy_121%2Fg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2IwYjA3ZWIzODAuanBlZw%3D%3D%252Cr_max%252Cw_90%252Cx_87%252Cy_95%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
     </item>
@@ -56,7 +65,7 @@
       <link>https://songmu.jp/riji/entry/2026-12-25-local-dev-updates-with-dependabot.html</link>
       <guid isPermaLink="false">urn:sha256:6839b6ec26d86266d94ca60effb83278580e7f065f4ce64abdc52af5e9f40dfb</guid>
       <pubDate>Fri, 25 Dec 2026 19:50:36 +0000</pubDate>
-      <description>29ブックマーク / tl;dr サプライチェーン攻撃が怖いので、vimやzshのプラグインをNix Flakesで管理し、DependabotとAgentic Workflowを使って差分をレビューした上で更新するようにした Gitリポジトリで提供されるプラグインシステムのリスク 開発ツール、例えば、vimやzsh等のプラグインはGitリポジトリで提供する形態がこれまで多くとられてきました。これは、分散型ＳＣＭである点を上手く活かした手法です。Gitを使え</description>
+      <description>30ブックマーク / tl;dr サプライチェーン攻撃が怖いので、vimやzshのプラグインをNix Flakesで管理し、DependabotとAgentic Workflowを使って差分をレビューした上で更新するようにした Gitリポジトリで提供されるプラグインシステムのリスク 開発ツール、例えば、vimやzsh等のプラグインはGitリポジトリで提供する形態がこれまで多くとられてきました。これは、分散型ＳＣＭである点を上手く活かした手法です。Gitを使え</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/44299e8dc7fee036b681d83803413474c20a567d/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fi.gyazo.com%2F1cfe8900d4ccce182cd2c3cf6d769e2c.png" />
     </item>
@@ -65,7 +74,7 @@
       <link>https://www.itmedia.co.jp/aiplus/article/2612/25/2000004385/</link>
       <guid isPermaLink="false">urn:sha256:e555b5f35a52e0e15f5a546c3eb67b1e89230b7cf947a8a019e31fe7b64f1d5c</guid>
       <pubDate>Fri, 25 Dec 2026 13:48:42 +0000</pubDate>
-      <description>11ブックマーク / 米Microsoftが「Copilot+ PC」というブランドを2024年に立ち上げてから早2年。AI PCの中でもAI処理性能が高いことをうたうが、生成AI全盛期の現代において「AI処理」と聞いて人々が真っ先に思い浮かべるのは「ChatGPTのようなLLMを実行できるのか」ということだ。 しかし、実際にCopilot+ PCで実験してみると、LLMはまるで思ったように動かない。スピードが出ないのだ。Copilot+ PCの適合要件の一</description>
+      <description>12ブックマーク / 米Microsoftが「Copilot+ PC」というブランドを2024年に立ち上げてから早2年。AI PCの中でもAI処理性能が高いことをうたうが、生成AI全盛期の現代において「AI処理」と聞いて人々が真っ先に思い浮かべるのは「ChatGPTのようなLLMを実行できるのか」ということだ。 しかし、実際にCopilot+ PCで実験してみると、LLMはまるで思ったように動かない。スピードが出ないのだ。Copilot+ PCの適合要件の一</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/a316ba5a3aa52ed2521cf5c3a6ede5a12cc13912/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.itmedia.co.jp%2Faiplus%2Farticle%2Fogp%2F2612%2F25%2F2000004385%2F10015924%2F2048" />
     </item>
@@ -92,7 +101,7 @@
       <link>https://zenn.dev/aircloset/articles/4456f7ea0a979e</link>
       <guid isPermaLink="false">urn:sha256:f738d8503099feb694fe4b539fe9da0d629ea045d7f6ff5fa50b40f56ac435e7</guid>
       <pubDate>Fri, 25 Dec 2026 06:00:44 +0000</pubDate>
-      <description>86ブックマーク / みなさまこんにちは！エアークローゼットでCTOをしている辻です。 この記事はTiDB Advent Calendar 2026の25日目の記事です。 以前、社内向けのAI開発基盤のハーネスの話で、「ToCのプロダクトや、WMSのように停止が即Criticalになるシステムで同じことはできません。少しでも近づける動きは別途始めているので、それはまた別の機会に書きます。」と書きました。非エンジニアが本番にPRを出す話でも、toCのサービスに</description>
+      <description>89ブックマーク / みなさまこんにちは！エアークローゼットでCTOをしている辻です。 この記事はTiDB Advent Calendar 2026の25日目の記事です。 以前、社内向けのAI開発基盤のハーネスの話で、「ToCのプロダクトや、WMSのように停止が即Criticalになるシステムで同じことはできません。少しでも近づける動きは別途始めているので、それはまた別の機会に書きます。」と書きました。非エンジニアが本番にPRを出す話でも、toCのサービスに</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/f8fae8041bc537eda05b62b3d2355cbfc810ac17/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--6Vl5ST9R--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3AAI%2525E3%252581%2525A7%2525E5%2525AE%25259F%2525E8%2525A3%252585%2525E3%252581%25258C%2525E9%252580%25259F%2525E3%252581%25258F%2525E3%252581%2525AA%2525E3%252582%25258B%2525E3%252581%2525BB%2525E3%252581%2525A9%2525E3%252580%252581%2525E7%2525A2%2525BA%2525E8%2525AA%25258D%2525E3%252581%25258C%2525E8%2525A9%2525B0%2525E3%252581%2525BE%2525E3%252582%25258B%252520%2525E2%252594%252580%2525E2%252594%252580%252520AI%2525E5%252589%25258D%2525E6%25258F%252590%2525E3%252581%2525AE%2525E9%252596%25258B%2525E7%252599%2525BA%2525E7%252592%2525B0%2525E5%2525A2%252583%2525E3%252581%2525ABTiDB%2525E3%252582%252592%2525E9%252581%2525B8%2525E3%252582%252593%2525E3%252581%2525A0%2525E7%252590%252586%2525E7%252594%2525B1%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_34%3A%2525E8%2525BE%2525BB%252520%2525E4%2525BA%2525AE%2525E4%2525BD%252591%252Cx_220%252Cy_108%2Fbo_3px_solid_rgb%3Ad6e3ed%252Cg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzkxZjY1NmYzNDQuanBlZw%3D%3D%252Cr_20%252Cw_90%252Cx_92%252Cy_102%2Fco_rgb%3A6e7b85%252Cg_south_west%252Cl_text%3Anotosansjp-medium.otf_30%3A%2525E3%252582%2525A8%2525E3%252582%2525A2%2525E3%252583%2525BC%2525E3%252582%2525AF%2525E3%252583%2525AD%2525E3%252583%2525BC%2525E3%252582%2525BC%2525E3%252583%252583%2525E3%252583%252588%2525E3%252583%252586%2525E3%252583%252583%2525E3%252582%2525AF%2525E3%252583%252596%2525E3%252583%2525AD%2525E3%252582%2525B0%252Cx_220%252Cy_160%2Fbo_4px_solid_white%252Cg_south_west%252Ch_50%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2EyNzdkMDFjYWQuanBlZw%3D%3D%252Cr_max%252Cw_50%252Cx_139%252Cy_84%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
     </item>
@@ -101,7 +110,7 @@
       <link>https://techblog.whitehealthcare.co.jp/entry/2026/12/24/234802</link>
       <guid isPermaLink="false">urn:sha256:e34673f180e66c3183b86f36d9ef03a30be4df39af31f6a843108136b0043796</guid>
       <pubDate>Thu, 24 Dec 2026 22:56:01 +0000</pubDate>
-      <description>218ブックマーク / こんにちは！ホワイトヘルスケアの石田です。 2026年12月24日、Claude Code を作った Boris Cherny さんが、今の自分の使い方を X に投稿して大バズりしていました。その 1 つ目が、これです。 I do 95% of my work in Projects 作業の 95% は Projects、と。最初に思ったのは「ですよね」でした。 というのも、X で価値のある情報を継続して発信している人たちを追っていると</description>
+      <description>221ブックマーク / こんにちは！ホワイトヘルスケアの石田です。 2026年12月24日、Claude Code を作った Boris Cherny さんが、今の自分の使い方を X に投稿して大バズりしていました。その 1 つ目が、これです。 I do 95% of my work in Projects 作業の 95% は Projects、と。最初に思ったのは「ですよね」でした。 というのも、X で価値のある情報を継続して発信している人たちを追っていると</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/f6ad8eb33ec7725db1c5022d2b39bcabb3218d68/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F762f5431d32f1dfee8b13e51d2fd1578b75ab0ac%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fi%252Fishida_whc%252F20261224%252F20261224213201.png" />
     </item>
@@ -110,7 +119,7 @@
       <link>https://zenn.dev/route06/articles/ada3490bde22a4</link>
       <guid isPermaLink="false">urn:sha256:3e0c08f23b228b0d55d5053593259420db723bd847e399ce99bb3c99870a41e6</guid>
       <pubDate>Thu, 24 Dec 2026 22:56:01 +0000</pubDate>
-      <description>452ブックマーク / 2026年もたくさんのツールを試しました。AI コーディングのワークフローも作っては捨ての繰り返しでした。移り変わりが目まぐるしくて陳腐化も早いのですが、魚拓のつもりで2026年末の自分の AI コーディング環境を残しておきます。 ターミナルは Rex Rex は tmux のようにサーバー上にセッションを残しておける機能をアプリ標準に組み込んでくれています。専用のキーバインドを覚えたり、アタッチやデタッチを意識したりしなくても、普段の</description>
+      <description>456ブックマーク / 2026年もたくさんのツールを試しました。AI コーディングのワークフローも作っては捨ての繰り返しでした。移り変わりが目まぐるしくて陳腐化も早いのですが、魚拓のつもりで2026年末の自分の AI コーディング環境を残しておきます。 ターミナルは Rex Rex は tmux のようにサーバー上にセッションを残しておける機能をアプリ標準に組み込んでくれています。専用のキーバインドを覚えたり、アタッチやデタッチを意識したりしなくても、普段の</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/510349f8244ba1bc5594bd988cd9afe2eda08fb5/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--I1k04RRt--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3A2026%2525E5%2525B9%2525B4%2525E6%25259C%2525AB%2525E3%252580%252581AI%252520%2525E3%252582%2525B3%2525E3%252583%2525BC%2525E3%252583%252587%2525E3%252582%2525A3%2525E3%252583%2525B3%2525E3%252582%2525B0%2525E7%252592%2525B0%2525E5%2525A2%252583%2525E3%252581%2525AE%2525E7%25258F%2525BE%2525E5%25259C%2525A8%2525E5%25259C%2525B0%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_34%3A%2525E3%252582%2525B6%2525E3%252582%2525B6%252Cx_220%252Cy_108%2Fbo_3px_solid_rgb%3Ad6e3ed%252Cg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzlkNTRlMGJjMjguanBlZw%3D%3D%252Cr_20%252Cw_90%252Cx_92%252Cy_102%2Fco_rgb%3A6e7b85%252Cg_south_west%252Cl_text%3Anotosansjp-medium.otf_30%3AROUTE06%252520Tech%252520Blog%252Cx_220%252Cy_160%2Fbo_4px_solid_white%252Cg_south_west%252Ch_50%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzMyMDY5ZWMwZTUuanBlZw%3D%3D%252Cr_max%252Cw_50%252Cx_139%252Cy_84%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
     </item>
@@ -146,7 +155,7 @@
       <link>https://forest.watch.impress.co.jp/docs/news/2167512.html</link>
       <guid isPermaLink="false">urn:sha256:5a92fcd19982bfd1653cd0688b18ef6ce27191661c9541b4196d1abcacac04a3</guid>
       <pubDate>Thu, 24 Dec 2026 22:56:01 +0000</pubDate>
-      <description>28ブックマーク</description>
+      <description>29ブックマーク</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/7161d30f4bea094b1ed8ab8d81aaf3c565738e97/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fforest.watch.impress.co.jp%2Fimg%2Fwf%2Flist%2F2167%2F512%2Fpdf_as.jpg" />
     </item>
@@ -155,7 +164,7 @@
       <link>https://gigazine.net/news/20261224-ai-decodes-handwriting-from-sound/</link>
       <guid isPermaLink="false">urn:sha256:05793ac4f777fc5d0d69c06e2ca957bf905e9ede79a671256305afb79f82c099</guid>
       <pubDate>Thu, 24 Dec 2026 08:52:28 +0000</pubDate>
-      <description>31ブックマーク / OpenAIのGPT-6.3 Astraにスマートフォンで録音した筆記音を分析させ、紙に何と書いたのかを推測させる実験の結果が2026年12月21日に公開されました。GPT-6.3 Astraは無作為に選ばれた英単語20個のうち11個を正しく言い当てたほか、過去に筆記音を聞いたことがない人物が書いた英文も正確に再現できたとのことです。 Can you hear what I wrote? · Strange Models https:/</description>
+      <description>32ブックマーク / OpenAIのGPT-6.3 Astraにスマートフォンで録音した筆記音を分析させ、紙に何と書いたのかを推測させる実験の結果が2026年12月21日に公開されました。GPT-6.3 Astraは無作為に選ばれた英単語20個のうち11個を正しく言い当てたほか、過去に筆記音を聞いたことがない人物が書いた英文も正確に再現できたとのことです。 Can you hear what I wrote? · Strange Models https:/</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/061ee45f4d3b7891435d469d74cd3d56eb73ae9b/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fi.gzn.jp%2Fimg%2F2026%2F12%2F24%2Fai-decodes-handwriting-from-sound%2F00_m.jpg" />
     </item>
@@ -191,7 +200,7 @@
       <link>https://bliki-ja.github.io/ExpertGeneralist</link>
       <guid isPermaLink="false">urn:sha256:0e8f05a8a822395090a202c872d0b877b7d81c37d3548757c9a087a34e769f9e</guid>
       <pubDate>Thu, 24 Dec 2026 08:52:28 +0000</pubDate>
-      <description>73ブックマーク / コンピュータシステムが高度になるにつれて、深い専門性を持つスペシャリストを重んじる傾向が強まってきた。しかし私たちの見るところ、最も成果を上げる同僚たちは、多くの専門分野にまたがる力を持っている。そこで私たちは、この力を「エキスパート・ジェネラリスト」と呼び、専門分野のスキルと同格に扱うべき第一級のスキルとして明示的に認め始めている。このスキルを持つ人の主な特性は見分けることができ、したがってそれに基づいて採用や昇進を決めることもできる</description>
+      <description>74ブックマーク / コンピュータシステムが高度になるにつれて、深い専門性を持つスペシャリストを重んじる傾向が強まってきた。しかし私たちの見るところ、最も成果を上げる同僚たちは、多くの専門分野にまたがる力を持っている。そこで私たちは、この力を「エキスパート・ジェネラリスト」と呼び、専門分野のスキルと同格に扱うべき第一級のスキルとして明示的に認め始めている。このスキルを持つ人の主な特性は見分けることができ、したがってそれに基づいて採用や昇進を決めることもできる</description>
       <category>プログラミング</category>
     </item>
     <item>
@@ -208,7 +217,7 @@
       <link>https://www.itmedia.co.jp/news/article/2612/24/2000004359/</link>
       <guid isPermaLink="false">urn:sha256:1ca960832a71e0cc35c2200ef00b71cf844ac3c4e9fd807a9f93a9b453d24755</guid>
       <pubDate>Thu, 24 Dec 2026 00:22:40 +0000</pubDate>
-      <description>50ブックマーク / バンダイナムコエンターテインメントは12月23日、スマートフォン向けゲームアプリ「アイドルマスター ミリオンライブ！ シアターデイズ」の開発環境が不正アクセスを受け、課金履歴など一部の顧客に関する情報が漏えいしたと発表した。対象のアカウント件数は、現時点で最大約50万件。氏名、住所などの情報は含まない。 漏えいを確認した情報は、バンダイナムコIDのアカウントを管理するための識別番号、ゲームアカウントを管理するための識別番号、課金に関する</description>
+      <description>51ブックマーク / バンダイナムコエンターテインメントは12月23日、スマートフォン向けゲームアプリ「アイドルマスター ミリオンライブ！ シアターデイズ」の開発環境が不正アクセスを受け、課金履歴など一部の顧客に関する情報が漏えいしたと発表した。対象のアカウント件数は、現時点で最大約50万件。氏名、住所などの情報は含まない。 漏えいを確認した情報は、バンダイナムコIDのアカウントを管理するための識別番号、ゲームアカウントを管理するための識別番号、課金に関する</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/3449ba0fffdd3725d5c235096c07826d26851a38/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.itmedia.co.jp%2Fnews%2Farticle%2Fogp%2F2612%2F24%2F2000004359%2F10015831%2F2048" />
     </item>
@@ -244,7 +253,7 @@
       <link>https://blogs.networld.co.jp/entry/2026/12/22/162514</link>
       <guid isPermaLink="false">urn:sha256:e40c8e4efb5b36a232a41c376eb5b7b0864bb9b0d00de675096ba8af9227d3d6</guid>
       <pubDate>Wed, 23 Dec 2026 11:29:37 +0000</pubDate>
-      <description>225ブックマーク / こんにちは、ネットワールドの海野です。 サーバーや仮想化、クラウドサービスを担当してきたインフラエンジニアの視点で、Cloudflare がどのような技術で構成されているかを整理しました。 なお、前提として私自身はネットワークの専門家ではありません。 この記事では、Cloudflare の公式ドキュメントの説明なのか、手元の環境で検証・確認した内容なのかが分かるように記載していきます。 また、本記事は2026年12月22日時点の情報に基</description>
+      <description>226ブックマーク / こんにちは、ネットワールドの海野です。 サーバーや仮想化、クラウドサービスを担当してきたインフラエンジニアの視点で、Cloudflare がどのような技術で構成されているかを整理しました。 なお、前提として私自身はネットワークの専門家ではありません。 この記事では、Cloudflare の公式ドキュメントの説明なのか、手元の環境で検証・確認した内容なのかが分かるように記載していきます。 また、本記事は2026年12月22日時点の情報に基</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/1dc98b4365ae381837006d3d4671f56f0bb8ed71/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F7c45a73021be6b50923d39f1627f6433190c598f%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fn%252Fnetworld-blog%252F20261222%252F20261222162557.png" />
     </item>
@@ -258,20 +267,20 @@
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/e07ae8a2b81e466659f8201da6d562a0bf615216/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fqiita-user-contents.imgix.net%252Fhttps%25253A%25252F%25252Fcdn.qiita.com%25252Fassets%25252Fpublic%25252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%253Fixlib%253Drb-4.1.1%2526w%253D1200%2526blend64%253DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFtYXpvbmF3cy5jb20lMkYwJTJGMjI3NzkxJTJGcHJvZmlsZS1pbWFnZXMlMkYxNTUwNDUzNDEwP2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz0zNDNiYjc4YjNhNjdkNTUyNmJhNzZhNmEyMWUwYjViZg%2526blend-x%253D120%2526blend-y%253D467%2526blend-w%253D82%2526blend-h%253D82%2526blend-mode%253Dnormal%2526s%253D5ecd17431dfeabc4d71180a86f816725%3Fixlib%3Drb-4.1.1%26w%3D1200%26fm%3Djpg%26mark64%3DaHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU2JThBJTgwJUU4JUExJTkzJUU4JTgwJTg1JUU1JTgwJUFCJUU3JTkwJTg2JUUzJTgxJUFFJUUzJTgxJUFBJUUzJTgxJTg0JUUzJTgzJTkwJUUzJTgyJUE0JUUzJTgzJTk2JUUzJTgyJUIzJUUzJTgzJUJDJUUzJTgzJTgwJUUzJTgzJUJDJUU1JUEyJTk3JUUzJTgxJTg4JUUzJTgxJTk5JUUzJTgxJThFJUUzJTgxJTk4JUUzJTgyJTgzJUUzJTgxJUFBJUUzJTgxJTg0JUUzJTgxJUE3JUUzJTgxJTk5JUUzJTgxJThCJUVGJUJDJTlGJUVGJUJDJTlGJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9NzBhNGViYjMwM2Q3OWM3ZWIxOTI1MDc5ZjQwYmYwNWQ%26mark-x%3D120%26mark-y%3D112%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBNaWNoaW5vc3VrZSZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPWVjNDFlNjBkZWNmZmM2OGY2NzhhZWFhZGFmZGUyYzVj%26blend-x%3D242%26blend-y%3D480%26blend-w%3D838%26blend-h%3D46%26blend-fit%3Dcrop%26blend-crop%3Dleft%252Cbottom%26blend-mode%3Dnormal%26s%3D123956ccfa8e2eeba3e9f1186f9a5b5e" />
     </item>
     <item>
-      <title>さてエンジニアというものが吹っ飛んだわけだが｜だいち | GENSHI AI</title>
-      <link>https://note.com/ikora/n/n690011fc49a1</link>
-      <guid isPermaLink="false">urn:sha256:81598d7c341c1b0cf58771a1399151d2e958a52584c57c880c692c11b082aab1</guid>
-      <pubDate>Wed, 23 Dec 2026 11:29:37 +0000</pubDate>
-      <description>417ブックマーク / エンジニアリングそのものが死んだわけではありません。自然言語によるプログラミングは、かつてないほど活発です。 しかし、その一方で、エンジニアという職業を成立させていた様々な前提が、凄まじい勢いで崩壊し始めています。 1. 採用現場の地獄：ハーバードとインド工科大からの「AI Slop」これは何も空想で語ってるわけではありません。 すでに採用市場には、残酷なほど明確に変化が表れています。 米ベンチャーキャピタル・SignalFireの20</description>
+      <title>Meta Muse Gadgets｜ESP32やRaspberry PiでAIエージェント用デバイスを自作できるオープンソースSDK - TALPKEYBOARD BLOG</title>
+      <link>https://www.talpkeyboard.com/entry/meta-muse-gadgets-open-source-esp32-raspberry-pi-ai</link>
+      <guid isPermaLink="false">urn:sha256:204b4914021c8db46d6d8927cd164c69455ab9bf33dff6ba182011bcd8f6803b</guid>
+      <pubDate>Sat, 26 Dec 2026 13:04:47 +0000</pubDate>
+      <description>39ブックマーク / https://gadgets.muse.ai/ Metaが、パーソナルAIエージェント「Muse」と連携するデバイスを自作するためのプロジェクト「Muse Gadgets」を公開しています。 ESP32搭載ボードやRaspberry Piなどの既存ハードウェアを利用し、Museと接続できるAIデバイスを製作するためのSDKとファームウェアが提供されています。 ディスプレイ、マイク、スピーカー、ボタン、センサーなどを組み合わせ、用途に合</description>
       <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/2e857167dab661a48bbe29b0c967c35051e8af2f/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fd2l930y2yx77uc.cloudfront.net%2Fproduction%2Fsocial_images%2F6ceea554bbc19a5188e37db2b12c92457c84047a.png" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/dc0d2908cfcbff93d19690b14d0421a952fb9e59/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F67ad253d10ba745df5340aadabfd56cb08a3c49e%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252FT%252FTALPKEYBOARD%252F20261226%252F20261226123754.png" />
     </item>
     <item>
       <title>俺の飯のタネだったマルウェア解析の仕事はもうAIに奪われた気がする - 切られたしっぽ</title>
       <link>https://migawari-iv.hatenablog.com/entry/2026/12/25/213021</link>
       <guid isPermaLink="false">urn:sha256:9412ca46d9d9d8ec612112a900ca82c0761449358eb40dadcb15af64a7e0f258</guid>
       <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-      <description>209ブックマーク / TL;DR マルウェアアナリストの仕事はフォレンジックをすることではなくAIが安心してフォレンジックできるような環境を作ることになった ハーネスとか頑張って組み立てなくてもお金積んでモデルの力で殴るだけでリバースエンジニアリングは十分できるし、サービス契約することや人件費考えると全然安い TL;DR はじめに Flare-On Challenge ってなんぞ?? Flare-On Challenge 13 Writeup 1. FLAr</description>
+      <description>272ブックマーク / TL;DR マルウェアアナリストの仕事はフォレンジックをすることではなくAIが安心してフォレンジックできるような環境を作ることになった ハーネスとか頑張って組み立てなくてもお金積んでモデルの力で殴るだけでリバースエンジニアリングは十分できるし、サービス契約することや人件費考えると全然安い TL;DR はじめに Flare-On Challenge ってなんぞ?? Flare-On Challenge 13 Writeup 1. FLAr</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/6f48ac6a94eca16963f7192980f04ae7efad5a83/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fogimage.blog.st-hatena.com%2F4207112889909922669%2F14729835035358568368%2F1798201821" />
     </item>
@@ -280,7 +289,7 @@
       <link>https://tech-blog.tabelog.com/entry/advent-calendar-20261225</link>
       <guid isPermaLink="false">urn:sha256:0d2ee8c83686db891facd9efe0b0b30cca69251e61b347d502fcd072c06e8322</guid>
       <pubDate>Fri, 25 Dec 2026 19:50:36 +0000</pubDate>
-      <description>18ブックマーク / はじめに この記事は 食べログ Advent Calendar 2026 の25日目、最終日の記事です。 改めまして、食べログカンパニー 開発本部長の月澤です。今年の1月に入社して、もうすぐ1年になります。 前職では建設系のスタートアップで働いており、CTOとして5年間開発チームを率いてきました。色々一区切りということで一番最初に僕が採用した優秀なエンジニアにCTOをバトンタッチし、昨年12月に役員を退任して食べログに来た経緯があります</description>
+      <description>24ブックマーク / はじめに この記事は 食べログ Advent Calendar 2026 の25日目、最終日の記事です。 改めまして、食べログカンパニー 開発本部長の月澤です。今年の1月に入社して、もうすぐ1年になります。 前職では建設系のスタートアップで働いており、CTOとして5年間開発チームを率いてきました。色々一区切りということで一番最初に僕が採用した優秀なエンジニアにCTOをバトンタッチし、昨年12月に役員を退任して食べログに来た経緯があります</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/3a4bd82972dd2f4c4aa241043a599ebc6800713f/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2Fd1058ed8ee86dca8288793cf5978b530f892a436%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Ft%252Ftabelog_tech_blog%252F20261224%252F20261224150147.jpg" />
     </item>
@@ -289,18 +298,9 @@
       <link>https://piyolog.hatenadiary.jp/entry/2026/12/25/173726</link>
       <guid isPermaLink="false">urn:sha256:4ac7ed83ef4829a63646b2709f4782f8267936b0d2ebcd3802abdd85de12559d</guid>
       <pubDate>Fri, 25 Dec 2026 19:50:36 +0000</pubDate>
-      <description>23ブックマーク / 2026年9月以降、不正アクセスを受けた組織が復旧や対策の後、あるいは対応の途中で改めて被害を公表する事例が相次いでいます。ここでは関連する情報をまとめます。 対策後や対応中にも被害を公表した組織 対象は2026年9月以降に公表された事案で、復旧や対策の後、または対応の途中で改めて不正アクセスが起きたか検知された事例から21組織を取り上げる。*1 当事者が一連の事案と説明するものや不審なアクセスの検知にとどまるものも含むため、21組織の</description>
+      <description>26ブックマーク / 2026年9月以降、不正アクセスを受けた組織が復旧や対策の後、あるいは対応の途中で改めて被害を公表する事例が相次いでいます。ここでは関連する情報をまとめます。 対策後や対応中にも被害を公表した組織 対象は2026年9月以降に公表された事案で、復旧や対策の後、または対応の途中で改めて不正アクセスが起きたか検知された事例から21組織を取り上げる。*1 当事者が一連の事案と説明するものや不審なアクセスの検知にとどまるものも含むため、21組織の</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/aefbf379b01819613f38dc0fa306770eaac57d27/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F241dbeb024caf1cddd7bb4d9b704c2ca720fb6ec%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fp%252Fpiyokango%252F20261225%252F20261225172455.png" />
-    </item>
-    <item>
-      <title>BFFに頼らずセキュアにAccess Tokenを管理したい - クロスマート Tech Blog</title>
-      <link>https://xmart-techblog.hatenablog.com/entry/2026/12/25/110138</link>
-      <guid isPermaLink="false">urn:sha256:27a8186e947c94189a0e821104541da1c660104101a418624f1cc0779aebd2a4</guid>
-      <pubDate>Fri, 25 Dec 2026 13:48:42 +0000</pubDate>
-      <description>76ブックマーク / こんにちは、基盤チームの往蔵です。 基盤チームでは現在、マルチプロダクトでのユーザーのログインの体験を改善すること等を目的として認証基盤の開発を行なっております。 今回、Access Token、Refresh Tokenをどのように管理するかの観点で意思決定を行なったので、それについての紹介をしようと思います。 背景 Access TokenとRefresh Tokenとは Access Token（以下、AT）とRefresh To</description>
-      <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/b0b53b6d6281182bc0d8e5ded22da52d9c80dd9a/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2Fbe82748ae3ce77de063b10da8cffc13c75be3ec9%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fx%252Fxmart_techblog%252F20261225%252F20261225112034.png" />
     </item>
   </channel>
 </rss>
