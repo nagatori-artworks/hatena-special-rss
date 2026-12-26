@@ -11,9 +11,18 @@
       <link>https://zenn.dev/ito/articles/a1631a5b666a67</link>
       <guid isPermaLink="false">urn:sha256:a2e454f5d15b4ecb83637ec21b9886814ef8e5f52ff23e96ce52ff54af51ce3d</guid>
       <pubDate>Sat, 26 Dec 2026 05:54:22 +0000</pubDate>
-      <description>67ブックマーク / ソフトウェアファクトリーというハイプ 今年の後半戦はソフトウェアファクトリーという概念が流行りました。 何をやっているのか詳しくは知らないが、イケてる企業はこぞって自社の独自ファクトリーを作っている、DevinのようなSaaSではダメらしい。 Lauren Tan（通称 poteto）氏が言う事には、導入したら全自動でいい感じのプロダクトが完成する銀の弾丸があるわけじゃない、ソフトウェアエンジニアリングから逃げるな、AIがゴミを吐き出さ</description>
+      <description>71ブックマーク / ソフトウェアファクトリーというハイプ 今年の後半戦はソフトウェアファクトリーという概念が流行りました。 何をやっているのか詳しくは知らないが、イケてる企業はこぞって自社の独自ファクトリーを作っている、DevinのようなSaaSではダメらしい。 Lauren Tan（通称 poteto）氏が言う事には、導入したら全自動でいい感じのプロダクトが完成する銀の弾丸があるわけじゃない、ソフトウェアエンジニアリングから逃げるな、AIがゴミを吐き出さ</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/20a25129a9d5c0ac21666249880d2b5542bbf199/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--fuuC2gG8--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3A%2525E3%252583%252580%2525E3%252583%2525BC%2525E3%252582%2525AF%2525E3%252583%252595%2525E3%252582%2525A1%2525E3%252582%2525AF%2525E3%252583%252588%2525E3%252583%2525AA%2525E3%252583%2525BC%2525E3%252582%252592%2525E4%2525BD%25259C%2525E3%252582%25258B%2525E3%252581%25259F%2525E3%252582%252581%2525E3%252581%2525AE%2525E3%252583%2525A1%2525E3%252583%2525B3%2525E3%252582%2525BF%2525E3%252583%2525AB%2525E3%252583%2525A2%2525E3%252583%252587%2525E3%252583%2525AB%2525E3%252581%2525A8%2525E5%2525AE%25259F%2525E8%2525A3%252585%2525E4%2525BE%25258B%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_37%3Aito%252Cx_203%252Cy_121%2Fg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzkwNDM1OTMzYzMuanBlZw%3D%3D%252Cr_max%252Cw_90%252Cx_87%252Cy_95%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
+    </item>
+    <item>
+      <title>「正しい」parserがほしい！ - SmartHR Tech Blog</title>
+      <link>https://tech.smarthr.jp/entry/2026/12/25/110630</link>
+      <guid isPermaLink="false">urn:sha256:e722cc9ab09d6d181585f35dc916ddd180123004e5eb9c8edcee365ccada91eb</guid>
+      <pubDate>Sat, 26 Dec 2026 05:54:22 +0000</pubDate>
+      <description>22ブックマーク / こんにちは。プロダクト基盤開発本部のかねこです。 この記事はSmartHRのRuby 4.1のリリース記念企画の5日目の記事です。 1日目：SpinelはRustぐらい速い？ —— Rubyは可能性にあふれている 2日目：RubyKaigi Effectで作ったもの41選 —— Ruby 4.1リリース記念！ 3日目：Rubyにも入出力に型がつき、非同期I/Oを前提にしたAPIフレームワークがあるといいだろうか 4日目：もちろんパーサー</description>
+      <category>プログラミング</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/33bc1f92215eb5ad3bab975b89b3aa4b510e5b92/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F7cdbefce6f2a59f8a8786b3c7f30fab781bff393%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fs%252Fsmarthr%252F20261224%252F20261224134545.png" />
     </item>
     <item>
       <title>Exner 日本語入力</title>
@@ -29,18 +38,9 @@
       <link>https://note.com/fukkyy/n/n23f67018410f</link>
       <guid isPermaLink="false">urn:sha256:3a38dcfb3ad8431633ae1720761b12ef7b44ea573ca7113f0f6490035fdf1dbc</guid>
       <pubDate>Sat, 26 Dec 2026 05:54:22 +0000</pubDate>
-      <description>40ブックマーク / どうも、すべての経済活動を、デジタル化したい福島です。 年末恒例になりました、未来予測+来年の意気込みシリーズです。2021年末は「SaaS+Fintech」、2022年末は「コンパウンドスタートアップ」、2023年末は「AX(AI Transformation)」、2024年末は「AI Agent(AIエージェント)」、2025年末は「Ambient Agent」でした。 今年のキーワードは「企業の再帰的自己改善」です。 いまAIの世</description>
+      <description>44ブックマーク / どうも、すべての経済活動を、デジタル化したい福島です。 年末恒例になりました、未来予測+来年の意気込みシリーズです。2021年末は「SaaS+Fintech」、2022年末は「コンパウンドスタートアップ」、2023年末は「AX(AI Transformation)」、2024年末は「AI Agent(AIエージェント)」、2025年末は「Ambient Agent」でした。 今年のキーワードは「企業の再帰的自己改善」です。 いまAIの世</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/acbe3675f1c215140d440be250ab9c462bf7ed79/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fassets.st-note.com%2Fproduction%2Fuploads%2Fimages%2F355385892%2Frectangle_large_type_2_9720d9800ad01681314f52b9e3d79b3c.png%3Ffit%3Dbounds%26quality%3D85%26width%3D1280" />
-    </item>
-    <item>
-      <title>「正しい」parserがほしい！ - SmartHR Tech Blog</title>
-      <link>https://tech.smarthr.jp/entry/2026/12/25/110630</link>
-      <guid isPermaLink="false">urn:sha256:e722cc9ab09d6d181585f35dc916ddd180123004e5eb9c8edcee365ccada91eb</guid>
-      <pubDate>Sat, 26 Dec 2026 05:54:22 +0000</pubDate>
-      <description>22ブックマーク / こんにちは。プロダクト基盤開発本部のかねこです。 この記事はSmartHRのRuby 4.1のリリース記念企画の5日目の記事です。 1日目：SpinelはRustぐらい速い？ —— Rubyは可能性にあふれている 2日目：RubyKaigi Effectで作ったもの41選 —— Ruby 4.1リリース記念！ 3日目：Rubyにも入出力に型がつき、非同期I/Oを前提にしたAPIフレームワークがあるといいだろうか 4日目：もちろんパーサー</description>
-      <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/33bc1f92215eb5ad3bab975b89b3aa4b510e5b92/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F7cdbefce6f2a59f8a8786b3c7f30fab781bff393%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fs%252Fsmarthr%252F20261224%252F20261224134545.png" />
     </item>
     <item>
       <title>客「ソースコードというのは何文字あるんですか？」エンジニア「20万字くらいですかね」客「うちのライター単価は0.5円文字なので、このシステムの適正価格は10万円ですね」</title>
@@ -56,7 +56,7 @@
       <link>https://gamemakers.jp/article/2026_12_25_155332/</link>
       <guid isPermaLink="false">urn:sha256:15ffc91699d6a39dcfdd2d9e3ba6cf4c6886127d8981cd7e5d0db972a90ea259</guid>
       <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-      <description>32ブックマーク / 「OpenCode」の開発元・Anomalyが、新たなプログラミング言語「Blood」のプレアルファ版を公開 Rustと同じく、ガベージコレクションを使わずにメモリを管理。参照の有効期間をコードに明記する必要はない ネイティブコードとWebAssemblyにコンパイル可能。コンパイラや標準ライブラリもBloodで実装 Bloodは、ネイティブコードとWebAssemblyにコンパイルできるシステムプログラミング言語です。コンパイラや標準</description>
+      <description>33ブックマーク / 「OpenCode」の開発元・Anomalyが、新たなプログラミング言語「Blood」のプレアルファ版を公開 Rustと同じく、ガベージコレクションを使わずにメモリを管理。参照の有効期間をコードに明記する必要はない ネイティブコードとWebAssemblyにコンパイル可能。コンパイラや標準ライブラリもBloodで実装 Bloodは、ネイティブコードとWebAssemblyにコンパイルできるシステムプログラミング言語です。コンパイラや標準</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/e0537cfd317c571d2ae1b08a5d58a57824a24b75/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fgamemakers.jp%2Fcms%2Fwp-content%2Fuploads%2F2026%2F12%2F71b7c0d0bc4b3146907f9d08add87d33.png" />
     </item>
@@ -83,7 +83,7 @@
       <link>https://www.itmedia.co.jp/aiplus/article/2612/25/2000004385/</link>
       <guid isPermaLink="false">urn:sha256:e555b5f35a52e0e15f5a546c3eb67b1e89230b7cf947a8a019e31fe7b64f1d5c</guid>
       <pubDate>Fri, 25 Dec 2026 13:48:42 +0000</pubDate>
-      <description>13ブックマーク / 米Microsoftが「Copilot+ PC」というブランドを2024年に立ち上げてから早2年。AI PCの中でもAI処理性能が高いことをうたうが、生成AI全盛期の現代において「AI処理」と聞いて人々が真っ先に思い浮かべるのは「ChatGPTのようなLLMを実行できるのか」ということだ。 しかし、実際にCopilot+ PCで実験してみると、LLMはまるで思ったように動かない。スピードが出ないのだ。Copilot+ PCの適合要件の一</description>
+      <description>14ブックマーク / 米Microsoftが「Copilot+ PC」というブランドを2024年に立ち上げてから早2年。AI PCの中でもAI処理性能が高いことをうたうが、生成AI全盛期の現代において「AI処理」と聞いて人々が真っ先に思い浮かべるのは「ChatGPTのようなLLMを実行できるのか」ということだ。 しかし、実際にCopilot+ PCで実験してみると、LLMはまるで思ったように動かない。スピードが出ないのだ。Copilot+ PCの適合要件の一</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/a316ba5a3aa52ed2521cf5c3a6ede5a12cc13912/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.itmedia.co.jp%2Faiplus%2Farticle%2Fogp%2F2612%2F25%2F2000004385%2F10015924%2F2048" />
     </item>
@@ -128,7 +128,7 @@
       <link>https://zenn.dev/route06/articles/ada3490bde22a4</link>
       <guid isPermaLink="false">urn:sha256:3e0c08f23b228b0d55d5053593259420db723bd847e399ce99bb3c99870a41e6</guid>
       <pubDate>Thu, 24 Dec 2026 22:56:01 +0000</pubDate>
-      <description>460ブックマーク / 2026年もたくさんのツールを試しました。AI コーディングのワークフローも作っては捨ての繰り返しでした。移り変わりが目まぐるしくて陳腐化も早いのですが、魚拓のつもりで2026年末の自分の AI コーディング環境を残しておきます。 ターミナルは Rex Rex は tmux のようにサーバー上にセッションを残しておける機能をアプリ標準に組み込んでくれています。専用のキーバインドを覚えたり、アタッチやデタッチを意識したりしなくても、普段の</description>
+      <description>461ブックマーク / 2026年もたくさんのツールを試しました。AI コーディングのワークフローも作っては捨ての繰り返しでした。移り変わりが目まぐるしくて陳腐化も早いのですが、魚拓のつもりで2026年末の自分の AI コーディング環境を残しておきます。 ターミナルは Rex Rex は tmux のようにサーバー上にセッションを残しておける機能をアプリ標準に組み込んでくれています。専用のキーバインドを覚えたり、アタッチやデタッチを意識したりしなくても、普段の</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/510349f8244ba1bc5594bd988cd9afe2eda08fb5/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--I1k04RRt--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3A2026%2525E5%2525B9%2525B4%2525E6%25259C%2525AB%2525E3%252580%252581AI%252520%2525E3%252582%2525B3%2525E3%252583%2525BC%2525E3%252583%252587%2525E3%252582%2525A3%2525E3%252583%2525B3%2525E3%252582%2525B0%2525E7%252592%2525B0%2525E5%2525A2%252583%2525E3%252581%2525AE%2525E7%25258F%2525BE%2525E5%25259C%2525A8%2525E5%25259C%2525B0%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_34%3A%2525E3%252582%2525B6%2525E3%252582%2525B6%252Cx_220%252Cy_108%2Fbo_3px_solid_rgb%3Ad6e3ed%252Cg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzlkNTRlMGJjMjguanBlZw%3D%3D%252Cr_20%252Cw_90%252Cx_92%252Cy_102%2Fco_rgb%3A6e7b85%252Cg_south_west%252Cl_text%3Anotosansjp-medium.otf_30%3AROUTE06%252520Tech%252520Blog%252Cx_220%252Cy_160%2Fbo_4px_solid_white%252Cg_south_west%252Ch_50%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzMyMDY5ZWMwZTUuanBlZw%3D%3D%252Cr_max%252Cw_50%252Cx_139%252Cy_84%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
     </item>
@@ -262,7 +262,7 @@
       <link>https://blogs.networld.co.jp/entry/2026/12/22/162514</link>
       <guid isPermaLink="false">urn:sha256:e40c8e4efb5b36a232a41c376eb5b7b0864bb9b0d00de675096ba8af9227d3d6</guid>
       <pubDate>Wed, 23 Dec 2026 11:29:37 +0000</pubDate>
-      <description>226ブックマーク / こんにちは、ネットワールドの海野です。 サーバーや仮想化、クラウドサービスを担当してきたインフラエンジニアの視点で、Cloudflare がどのような技術で構成されているかを整理しました。 なお、前提として私自身はネットワークの専門家ではありません。 この記事では、Cloudflare の公式ドキュメントの説明なのか、手元の環境で検証・確認した内容なのかが分かるように記載していきます。 また、本記事は2026年12月22日時点の情報に基</description>
+      <description>227ブックマーク / こんにちは、ネットワールドの海野です。 サーバーや仮想化、クラウドサービスを担当してきたインフラエンジニアの視点で、Cloudflare がどのような技術で構成されているかを整理しました。 なお、前提として私自身はネットワークの専門家ではありません。 この記事では、Cloudflare の公式ドキュメントの説明なのか、手元の環境で検証・確認した内容なのかが分かるように記載していきます。 また、本記事は2026年12月22日時点の情報に基</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/1dc98b4365ae381837006d3d4671f56f0bb8ed71/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F7c45a73021be6b50923d39f1627f6433190c598f%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fn%252Fnetworld-blog%252F20261222%252F20261222162557.png" />
     </item>
@@ -271,7 +271,7 @@
       <link>https://www.talpkeyboard.com/entry/meta-muse-gadgets-open-source-esp32-raspberry-pi-ai</link>
       <guid isPermaLink="false">urn:sha256:204b4914021c8db46d6d8927cd164c69455ab9bf33dff6ba182011bcd8f6803b</guid>
       <pubDate>Sat, 26 Dec 2026 13:04:47 +0000</pubDate>
-      <description>102ブックマーク / https://gadgets.muse.ai/ Metaが、パーソナルAIエージェント「Muse」と連携するデバイスを自作するためのプロジェクト「Muse Gadgets」を公開しています。 ESP32搭載ボードやRaspberry Piなどの既存ハードウェアを利用し、Museと接続できるAIデバイスを製作するためのSDKとファームウェアが提供されています。 ディスプレイ、マイク、スピーカー、ボタン、センサーなどを組み合わせ、用途に合</description>
+      <description>130ブックマーク / https://gadgets.muse.ai/ Metaが、パーソナルAIエージェント「Muse」と連携するデバイスを自作するためのプロジェクト「Muse Gadgets」を公開しています。 ESP32搭載ボードやRaspberry Piなどの既存ハードウェアを利用し、Museと接続できるAIデバイスを製作するためのSDKとファームウェアが提供されています。 ディスプレイ、マイク、スピーカー、ボタン、センサーなどを組み合わせ、用途に合</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/dc0d2908cfcbff93d19690b14d0421a952fb9e59/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F67ad253d10ba745df5340aadabfd56cb08a3c49e%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252FT%252FTALPKEYBOARD%252F20261226%252F20261226123754.png" />
     </item>
@@ -280,7 +280,7 @@
       <link>https://migawari-iv.hatenablog.com/entry/2026/12/25/213021</link>
       <guid isPermaLink="false">urn:sha256:9412ca46d9d9d8ec612112a900ca82c0761449358eb40dadcb15af64a7e0f258</guid>
       <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-      <description>282ブックマーク / TL;DR マルウェアアナリストの仕事はフォレンジックをすることではなくAIが安心してフォレンジックできるような環境を作ることになった ハーネスとか頑張って組み立てなくてもお金積んでモデルの力で殴るだけでリバースエンジニアリングは十分できるし、サービス契約することや人件費考えると全然安い TL;DR はじめに Flare-On Challenge ってなんぞ?? Flare-On Challenge 13 Writeup 1. FLAr</description>
+      <description>283ブックマーク / TL;DR マルウェアアナリストの仕事はフォレンジックをすることではなくAIが安心してフォレンジックできるような環境を作ることになった ハーネスとか頑張って組み立てなくてもお金積んでモデルの力で殴るだけでリバースエンジニアリングは十分できるし、サービス契約することや人件費考えると全然安い TL;DR はじめに Flare-On Challenge ってなんぞ?? Flare-On Challenge 13 Writeup 1. FLAr</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/6f48ac6a94eca16963f7192980f04ae7efad5a83/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fogimage.blog.st-hatena.com%2F4207112889909922669%2F14729835035358568368%2F1798201821" />
     </item>
@@ -289,7 +289,7 @@
       <link>https://piyolog.hatenadiary.jp/entry/2026/12/25/173726</link>
       <guid isPermaLink="false">urn:sha256:4ac7ed83ef4829a63646b2709f4782f8267936b0d2ebcd3802abdd85de12559d</guid>
       <pubDate>Fri, 25 Dec 2026 19:50:36 +0000</pubDate>
-      <description>29ブックマーク / 2026年9月以降、不正アクセスを受けた組織が復旧や対策の後、あるいは対応の途中で改めて被害を公表する事例が相次いでいます。ここでは関連する情報をまとめます。 対策後や対応中にも被害を公表した組織 対象は2026年9月以降に公表された事案で、復旧や対策の後、または対応の途中で改めて不正アクセスが起きたか検知された事例から21組織を取り上げる。*1 当事者が一連の事案と説明するものや不審なアクセスの検知にとどまるものも含むため、21組織の</description>
+      <description>31ブックマーク / 2026年9月以降、不正アクセスを受けた組織が復旧や対策の後、あるいは対応の途中で改めて被害を公表する事例が相次いでいます。ここでは関連する情報をまとめます。 対策後や対応中にも被害を公表した組織 対象は2026年9月以降に公表された事案で、復旧や対策の後、または対応の途中で改めて不正アクセスが起きたか検知された事例から21組織を取り上げる。*1 当事者が一連の事案と説明するものや不審なアクセスの検知にとどまるものも含むため、21組織の</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/aefbf379b01819613f38dc0fa306770eaac57d27/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F241dbeb024caf1cddd7bb4d9b704c2ca720fb6ec%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fp%252Fpiyokango%252F20261225%252F20261225172455.png" />
     </item>
