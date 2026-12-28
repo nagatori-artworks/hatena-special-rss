@@ -7,22 +7,48 @@
     <language>ja</language>
     <generator>PersonalHatenaRSS</generator>
     <item>
+      <title>みんな何かを作っているけど、誰も何も使っていない【個人開発】 - Qiita</title>
+      <link>https://qiita.com/yangon/items/5dee7bc92749e8f714a1?utm_campaign=popular_items&amp;utm_medium=twitter&amp;utm_source=buffer</link>
+      <guid isPermaLink="false">urn:sha256:0c4e98c0e1b46c9232bbcb7b9c1b4c5303dff9eeca8802f4b21285d640e1c7fe</guid>
+      <pubDate>Mon, 28 Dec 2026 19:01:42 +0000</pubDate>
+      <description>93ブックマーク / 週末の2日間、Claude Code やコーディングエージェントと並走して、数年前なら3ヶ月はかかったはずのアプリを作り上げた。UIは整っているし、テストも通る。巷で揶揄されるような使い捨ての生成物（AIスロップ）ではない。 公開ボタンを押す。Xに #個人開発 を付けてデモ動画を流す。QiitaやZennにも「〇〇を作った」と記事を書く。 返ってくるのは、他の個人開発者からの儀礼的な「いいね」が数件と、その後の圧倒的な静寂だ。翌日アクセ</description>
+      <category>プログラミング</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/cfe0b9db93b8bc62a832ec900cead61ae5ff1078/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fqiita-user-contents.imgix.net%252Fhttps%25253A%25252F%25252Fcdn.qiita.com%25252Fassets%25252Fpublic%25252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%253Fixlib%253Drb-4.1.1%2526w%253D1200%2526blend64%253DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0Mjk0NzUyJTJGN2QwNDAyNGE2YWUzZjFkYzJiYzJjNjZhZGZlMjAzMjU0Y2JjMzIyZiUyRnhfbGFyZ2UucG5nJTNGMTc2NTMzNzUyMD9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9ODRkMjMyYWI1OWIwNWI2OGNhZDBjMmZhYWVhMjRkNGM%2526blend-x%253D120%2526blend-y%253D467%2526blend-w%253D82%2526blend-h%253D82%2526blend-mode%253Dnormal%2526s%253D631477ec2ba9ac3ca6da01e96a925f27%3Fixlib%3Drb-4.1.1%26w%3D1200%26fm%3Djpg%26mark64%3DaHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgxJUJGJUUzJTgyJTkzJUUzJTgxJUFBJUU0JUJEJTk1JUUzJTgxJThCJUUzJTgyJTkyJUU0JUJEJTlDJUUzJTgxJUEzJUUzJTgxJUE2JUUzJTgxJTg0JUUzJTgyJThCJUUzJTgxJTkxJUUzJTgxJUE5JUUzJTgwJTgxJUU4JUFBJUIwJUUzJTgyJTgyJUU0JUJEJTk1JUUzJTgyJTgyJUU0JUJEJUJGJUUzJTgxJUEzJUUzJTgxJUE2JUUzJTgxJTg0JUUzJTgxJUFBJUUzJTgxJTg0JUUzJTgwJTkwJUU1JTgwJThCJUU0JUJBJUJBJUU5JTk2JThCJUU3JTk5JUJBJUUzJTgwJTkxJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMzQTNDM0MmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9ZjI2OTg1NzQ3ODk3YzgwYjZjOWE4YTFmNDMxYjU1OTI%26mark-x%3D120%26mark-y%3D112%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDB5YW5nb24mdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz03YzllZGMzNGQ4MmQ4ZDZiZGUyOGEzMmI1ZmMzMWE1MA%26blend-x%3D242%26blend-y%3D480%26blend-w%3D838%26blend-h%3D46%26blend-fit%3Dcrop%26blend-crop%3Dleft%252Cbottom%26blend-mode%3Dnormal%26s%3D7a691de5ad7b9ff4e0cc822846b3eb6b" />
+    </item>
+    <item>
+      <title>あらゆるものを Go にする - Route54</title>
+      <link>https://goccy54.hatenablog.com/entry/2026/12/28/153631</link>
+      <guid isPermaLink="false">urn:sha256:18a67163d184fa1bbc6100c62d2390dc90856f0c2f3bdc306883332d6260a037</guid>
+      <pubDate>Mon, 28 Dec 2026 19:01:42 +0000</pubDate>
+      <description>52ブックマーク / ※ この記事はすべて人間が書いています はじめに 自分は昔から、一般にプログラミング言語の限界と言われているような境界の外側に興味があるタイプで、 「例えば Go だから X ができない」とか、「Perl だから Y ができない」みたいな設計上・構造上の問題として語られていた壁をどうにか突破できないかと考えるのが好きだった。そういうこともあり、FFI (Foreign Function Interface) には昔から興味があった。 F</description>
+      <category>プログラミング</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/becaf57ebdd71e3e355c78cf0196670125e014ab/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fogimage.blog.st-hatena.com%2F11696248318757568416%2F14729835035356700254%2F1798439791" />
+    </item>
+    <item>
+      <title>「Ruby 4.1」が公開、次世代JITコンパイラー「ZJIT」が本番環境でも利用可能に／「YJIT」はWindowsをサポート、「mswin」版の公式バイナリパッケージ（x64/Arm64）も</title>
+      <link>https://forest.watch.impress.co.jp/docs/news/2168356.html</link>
+      <guid isPermaLink="false">urn:sha256:bff256e7cf11f78e71c7a2f2cb16a6883221b628310a098237038e38616bd634</guid>
+      <pubDate>Mon, 28 Dec 2026 19:01:42 +0000</pubDate>
+      <description>17ブックマーク</description>
+      <category>プログラミング</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/9ae4fdee51e0ecedd8e9a03a07b728d20c8e5269/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fforest.watch.impress.co.jp%2Fimg%2Fwf%2Flist%2F2168%2F356%2Fruby.jpg" />
+    </item>
+    <item>
       <title>[スタパ齋藤の「スタパトロニクスMobile」] MetaのAI「Muse」を半月使い込んで月3499円契約へ、先回りアシストの実力とGeminiパイセンとの使い分け</title>
       <link>https://k-tai.watch.impress.co.jp/docs/column/stapa/2168252.html</link>
       <guid isPermaLink="false">urn:sha256:c906865a4e040b2b453e7d069d5994b3f0803bee902a555c2cc3b71e2d2da3fc</guid>
       <pubDate>Mon, 28 Dec 2026 06:36:26 +0000</pubDate>
-      <description>56ブックマーク</description>
+      <description>110ブックマーク</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/53e4ee3e66b9028027dcff75b1f71158ea615f7e/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fk-tai.watch.impress.co.jp%2Fimg%2Fktw%2Flist%2F2168%2F252%2Fthumb.jpg" />
     </item>
     <item>
-      <title>2026年末のマシン・開発環境まとめ | ik-fib's page</title>
-      <link>https://ik-fib.com/posts/dev-env-2026/</link>
-      <guid isPermaLink="false">urn:sha256:d145e92bd1236309f65e7e6194e2ab3680abdc35b1ba52d01ff4904ad43923d2</guid>
-      <pubDate>Sun, 27 Dec 2026 18:53:03 +0000</pubDate>
-      <description>66ブックマーク / 2026年末時点のマシンと開発環境を、備忘録がてらまとめておきます。 ここ最近、古い状態のままで固定されていたターミナル周りや移行先に悩んでいたブラウザを見直し始めました。正直なところ、そのきっかけのほとんどは カワリミ人形（kawarimidoll）さん の勉強会での紹介やブログ記事です。また、AGENTS.md の継続最適化については、はてな匿名ダイアリーの記事を参考にしています。 マシン構成 機種: MacBook Air（13イ</description>
+      <title>Tell HN: Everyone is building something and no one is using anything | Hacker News</title>
+      <link>https://news.ycombinator.com/item?id=51061881</link>
+      <guid isPermaLink="false">urn:sha256:e81b43a442df600cf05b45148f33c2a548289a84bf9041e0630307d2c2877130</guid>
+      <pubDate>Mon, 28 Dec 2026 06:36:26 +0000</pubDate>
+      <description>10ブックマーク / We have a serious supply and demand problem in software right now. There are thousands of amazing non "fire and forget slop" projects being released every single day but no one is actually installing and using any of it.</description>
       <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/2b529f6b286f165054ec4e8ba64ebf9fb1a26ddb/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fik-fib.com%2Fposts%2Fdev-env-2026%2Findex.png" />
     </item>
     <item>
       <title>GitHub - anomalyco/blood: A stupidly fast language for building anything.</title>
@@ -31,16 +57,25 @@
       <pubDate>Mon, 28 Dec 2026 06:36:26 +0000</pubDate>
       <description>12ブックマーク / You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your se</description>
       <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/7e0edfef1b02e728187ded41e4aac13803c3ed51/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fopengraph.githubassets.com%2F4917c2aa94ffa587c97c61a00dfd2b3b533f2ef7b213725348dcd154fa1af0f0%2Fanomalyco%2Fblood" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/de77462dae6a3878be0d69875f5b025b39160ef4/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fopengraph.githubassets.com%2Fbdb0f0512eaf56759edc68fce77dc8b9f1c9631092ee186e6d2b5b9c78e690ba%2Fanomalyco%2Fblood" />
     </item>
     <item>
-      <title>【第6回】3COINSの「スマホ用サブモニター」をお天気モニターにしてみた〜ESP32を使ってiPhone/Mac無しで表示 | Touch Lab - タッチ ラボ</title>
-      <link>https://touchlab.jp/2026/12/3coins-sub-monitor-weather/</link>
-      <guid isPermaLink="false">urn:sha256:96c5634077e0d92ade231909c0c71a45e1db4425a46e0d3b8fa2b00da2f6ccba</guid>
-      <pubDate>Sun, 27 Dec 2026 13:18:37 +0000</pubDate>
-      <description>133ブックマーク / 3COINS(スリコ)の「スマホ用サブモニター」(税込3,850円)を、天気予報を表示する「お天気モニター」にしてみました。 自作の天気予報に許可は必要か 通称「スリコモニター」の、自撮り以外の使い道を探すシリーズの第6回。今回は定番中の定番、天気予報です。 きっかけは、AppleがiPhoneの「天気」で気象庁の許可を取得したという話題。日本では独自に天気を予想して発表し続ける場合、会社や個人・有料無料に関わらず気象庁の許可が必要です</description>
+      <title>GitHub - satoru-net/kome-tts: 音響モデル15.8KBから動く、日本語専用の軽量音声合成（TTS）エンジン（試作版）</title>
+      <link>https://github.com/satoru-net/kome-tts/</link>
+      <guid isPermaLink="false">urn:sha256:063ce7ae6fc9d6036c827c4d0724b64b09300c5526b52a87a6fb90b802c10d75</guid>
+      <pubDate>Sun, 27 Dec 2026 23:55:30 +0000</pubDate>
+      <description>52ブックマーク / You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your se</description>
       <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/aeb94cea0513b298d7e2b2add0e0a4269174b3d0/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Ftouchlab.jp%2Fwp-content%2Fuploads%2F2026%2F12%2F3coins_weather_monitor_eyecatch.jpg" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/c5cc1a618b63d67ecbddbe2721f1c6f708f21825/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fopengraph.githubassets.com%2Fe6b86b1261e2c2e01cdc20fa7935007c735fabc57107761ba30c9b906adb89da%2Fsatoru-net%2Fkome-tts" />
+    </item>
+    <item>
+      <title>2026年末のマシン・開発環境まとめ | ik-fib's page</title>
+      <link>https://ik-fib.com/posts/dev-env-2026/</link>
+      <guid isPermaLink="false">urn:sha256:d145e92bd1236309f65e7e6194e2ab3680abdc35b1ba52d01ff4904ad43923d2</guid>
+      <pubDate>Sun, 27 Dec 2026 18:53:03 +0000</pubDate>
+      <description>71ブックマーク / 2026年末時点のマシンと開発環境を、備忘録がてらまとめておきます。 ここ最近、古い状態のままで固定されていたターミナル周りや移行先に悩んでいたブラウザを見直し始めました。正直なところ、そのきっかけのほとんどは カワリミ人形（kawarimidoll）さん の勉強会での紹介やブログ記事です。また、AGENTS.md の継続最適化については、はてな匿名ダイアリーの記事を参考にしています。 マシン構成 機種: MacBook Air（13イ</description>
+      <category>プログラミング</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/2b529f6b286f165054ec4e8ba64ebf9fb1a26ddb/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fik-fib.com%2Fposts%2Fdev-env-2026%2Findex.png" />
     </item>
     <item>
       <title>Hollyland Lark M2S コンボ（カメラRX / USB-C RX / Lightningケーブル付属）iPhone、カメラ、Android、PCに対応するワイヤレスラベリアマイク、チタニウム仕様のクリップ、ノイズキャンセリング搭載、最大30時間使用可能、Vlog、インタビュー、コンテンツ制作に最適な1台。</title>
@@ -52,11 +87,20 @@
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/72c7a0641200c1b344a3d6536f44692c7a0635b2/backend=imagemagick;height=288;version=1;width=512/http%3A%2F%2Fjp.hollyland.com%2Fcdn%2Fshop%2Ffiles%2FGDP-Main-6302-jp.png%3Fv%3D1774865389" />
     </item>
     <item>
+      <title>【第6回】3COINSの「スマホ用サブモニター」をお天気モニターにしてみた〜ESP32を使ってiPhone/Mac無しで表示 | Touch Lab - タッチ ラボ</title>
+      <link>https://touchlab.jp/2026/12/3coins-sub-monitor-weather/</link>
+      <guid isPermaLink="false">urn:sha256:96c5634077e0d92ade231909c0c71a45e1db4425a46e0d3b8fa2b00da2f6ccba</guid>
+      <pubDate>Sun, 27 Dec 2026 13:18:37 +0000</pubDate>
+      <description>137ブックマーク / 3COINS(スリコ)の「スマホ用サブモニター」(税込3,850円)を、天気予報を表示する「お天気モニター」にしてみました。 自作の天気予報に許可は必要か 通称「スリコモニター」の、自撮り以外の使い道を探すシリーズの第6回。今回は定番中の定番、天気予報です。 きっかけは、AppleがiPhoneの「天気」で気象庁の許可を取得したという話題。日本では独自に天気を予想して発表し続ける場合、会社や個人・有料無料に関わらず気象庁の許可が必要です</description>
+      <category>プログラミング</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/aeb94cea0513b298d7e2b2add0e0a4269174b3d0/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Ftouchlab.jp%2Fwp-content%2Fuploads%2F2026%2F12%2F3coins_weather_monitor_eyecatch.jpg" />
+    </item>
+    <item>
       <title>さよならローカルCLI、Claude Projectsへようこそ</title>
       <link>https://zenn.dev/karamage/articles/0ef44d8437e7b7</link>
       <guid isPermaLink="false">urn:sha256:4be4aacc894c0040cfaa8592fba713614a92b4bed30d00d74ef6571a066ee4ec</guid>
       <pubDate>Sat, 26 Dec 2026 23:40:31 +0000</pubDate>
-      <description>557ブックマーク / Boris氏の現在の開発スタイルが話題 ターミナルでCLIでClaude Codeに指示出すのやめたよ 普段ターミナルでclaudeをCLIで叩いている人ほど「んっ！？」となる 1/ 自分の仕事の95%はProjectsで完結していて、残りの5%はSlackでのメンションにあたるTagだ。 ローカルCLIで複数タブを開く運用も、複数worktreeを並べるやり方もやめたらしい。 起きているのは「単なるCLIからGUIへの乗り換え」ではな</description>
+      <description>562ブックマーク / Boris氏の現在の開発スタイルが話題 ターミナルでCLIでClaude Codeに指示出すのやめたよ 普段ターミナルでclaudeをCLIで叩いている人ほど「んっ！？」となる 1/ 自分の仕事の95%はProjectsで完結していて、残りの5%はSlackでのメンションにあたるTagだ。 ローカルCLIで複数タブを開く運用も、複数worktreeを並べるやり方もやめたらしい。 起きているのは「単なるCLIからGUIへの乗り換え」ではな</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/8e3286d4ba25869c8f5233435682a2dc09dff13f/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--dPXIzhO0--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3A%2525E3%252581%252595%2525E3%252582%252588%2525E3%252581%2525AA%2525E3%252582%252589%2525E3%252583%2525AD%2525E3%252583%2525BC%2525E3%252582%2525AB%2525E3%252583%2525ABCLI%2525E3%252580%252581Claude%252520Projects%2525E3%252581%2525B8%2525E3%252582%252588%2525E3%252581%252586%2525E3%252581%252593%2525E3%252581%25259D%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_37%3Akaramage%252Cx_203%252Cy_121%2Fg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzc0NTAwMmJiMzQuanBlZw%3D%3D%252Cr_max%252Cw_90%252Cx_87%252Cy_95%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
     </item>
@@ -65,7 +109,7 @@
       <link>https://github.com/GoogleCloudPlatform/knowledge-compiler</link>
       <guid isPermaLink="false">urn:sha256:6ca65f4090a675e72dd884b04ae5041389ecd1a2406737af81f03bc5774ddba6</guid>
       <pubDate>Sat, 26 Dec 2026 13:04:47 +0000</pubDate>
-      <description>70ブックマーク / You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your se</description>
+      <description>71ブックマーク / You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your se</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/049c8da5367184a7ed18986ce77b369939446c75/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Frepository-images.githubusercontent.com%2F1445864628%2F837a9dfd-72f3-46e7-9acd-f7015f3dfd8d" />
     </item>
@@ -83,7 +127,7 @@
       <link>https://note.com/fukkyy/n/n23f67018410f</link>
       <guid isPermaLink="false">urn:sha256:3a38dcfb3ad8431633ae1720761b12ef7b44ea573ca7113f0f6490035fdf1dbc</guid>
       <pubDate>Sat, 26 Dec 2026 05:54:22 +0000</pubDate>
-      <description>57ブックマーク / どうも、すべての経済活動を、デジタル化したい福島です。 年末恒例になりました、未来予測+来年の意気込みシリーズです。2021年末は「SaaS+Fintech」、2022年末は「コンパウンドスタートアップ」、2023年末は「AX(AI Transformation)」、2024年末は「AI Agent(AIエージェント)」、2025年末は「Ambient Agent」でした。 今年のキーワードは「企業の再帰的自己改善」です。 いまAIの世</description>
+      <description>58ブックマーク / どうも、すべての経済活動を、デジタル化したい福島です。 年末恒例になりました、未来予測+来年の意気込みシリーズです。2021年末は「SaaS+Fintech」、2022年末は「コンパウンドスタートアップ」、2023年末は「AX(AI Transformation)」、2024年末は「AI Agent(AIエージェント)」、2025年末は「Ambient Agent」でした。 今年のキーワードは「企業の再帰的自己改善」です。 いまAIの世</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/acbe3675f1c215140d440be250ab9c462bf7ed79/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fassets.st-note.com%2Fproduction%2Fuploads%2Fimages%2F355385892%2Frectangle_large_type_2_9720d9800ad01681314f52b9e3d79b3c.png%3Ffit%3Dbounds%26quality%3D85%26width%3D1280" />
     </item>
@@ -164,7 +208,7 @@
       <link>https://zenn.dev/aircloset/articles/4456f7ea0a979e</link>
       <guid isPermaLink="false">urn:sha256:f738d8503099feb694fe4b539fe9da0d629ea045d7f6ff5fa50b40f56ac435e7</guid>
       <pubDate>Fri, 25 Dec 2026 06:00:44 +0000</pubDate>
-      <description>88ブックマーク / みなさまこんにちは！エアークローゼットでCTOをしている辻です。 この記事はTiDB Advent Calendar 2026の25日目の記事です。 以前、社内向けのAI開発基盤のハーネスの話で、「ToCのプロダクトや、WMSのように停止が即Criticalになるシステムで同じことはできません。少しでも近づける動きは別途始めているので、それはまた別の機会に書きます。」と書きました。非エンジニアが本番にPRを出す話でも、toCのサービスに</description>
+      <description>89ブックマーク / みなさまこんにちは！エアークローゼットでCTOをしている辻です。 この記事はTiDB Advent Calendar 2026の25日目の記事です。 以前、社内向けのAI開発基盤のハーネスの話で、「ToCのプロダクトや、WMSのように停止が即Criticalになるシステムで同じことはできません。少しでも近づける動きは別途始めているので、それはまた別の機会に書きます。」と書きました。非エンジニアが本番にPRを出す話でも、toCのサービスに</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/f8fae8041bc537eda05b62b3d2355cbfc810ac17/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--6Vl5ST9R--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3AAI%2525E3%252581%2525A7%2525E5%2525AE%25259F%2525E8%2525A3%252585%2525E3%252581%25258C%2525E9%252580%25259F%2525E3%252581%25258F%2525E3%252581%2525AA%2525E3%252582%25258B%2525E3%252581%2525BB%2525E3%252581%2525A9%2525E3%252580%252581%2525E7%2525A2%2525BA%2525E8%2525AA%25258D%2525E3%252581%25258C%2525E8%2525A9%2525B0%2525E3%252581%2525BE%2525E3%252582%25258B%252520%2525E2%252594%252580%2525E2%252594%252580%252520AI%2525E5%252589%25258D%2525E6%25258F%252590%2525E3%252581%2525AE%2525E9%252596%25258B%2525E7%252599%2525BA%2525E7%252592%2525B0%2525E5%2525A2%252583%2525E3%252581%2525ABTiDB%2525E3%252582%252592%2525E9%252581%2525B8%2525E3%252582%252593%2525E3%252581%2525A0%2525E7%252590%252586%2525E7%252594%2525B1%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_34%3A%2525E8%2525BE%2525BB%252520%2525E4%2525BA%2525AE%2525E4%2525BD%252591%252Cx_220%252Cy_108%2Fbo_3px_solid_rgb%3Ad6e3ed%252Cg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzkxZjY1NmYzNDQuanBlZw%3D%3D%252Cr_20%252Cw_90%252Cx_92%252Cy_102%2Fco_rgb%3A6e7b85%252Cg_south_west%252Cl_text%3Anotosansjp-medium.otf_30%3A%2525E3%252582%2525A8%2525E3%252582%2525A2%2525E3%252583%2525BC%2525E3%252582%2525AF%2525E3%252583%2525AD%2525E3%252583%2525BC%2525E3%252582%2525BC%2525E3%252583%252583%2525E3%252583%252588%2525E3%252583%252586%2525E3%252583%252583%2525E3%252582%2525AF%2525E3%252583%252596%2525E3%252583%2525AD%2525E3%252582%2525B0%252Cx_220%252Cy_160%2Fbo_4px_solid_white%252Cg_south_west%252Ch_50%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2EyNzdkMDFjYWQuanBlZw%3D%3D%252Cr_max%252Cw_50%252Cx_139%252Cy_84%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
     </item>
@@ -182,7 +226,7 @@
       <link>https://zenn.dev/route06/articles/ada3490bde22a4</link>
       <guid isPermaLink="false">urn:sha256:3e0c08f23b228b0d55d5053593259420db723bd847e399ce99bb3c99870a41e6</guid>
       <pubDate>Thu, 24 Dec 2026 22:56:01 +0000</pubDate>
-      <description>463ブックマーク / 2026年もたくさんのツールを試しました。AI コーディングのワークフローも作っては捨ての繰り返しでした。移り変わりが目まぐるしくて陳腐化も早いのですが、魚拓のつもりで2026年末の自分の AI コーディング環境を残しておきます。 ターミナルは Rex Rex は tmux のようにサーバー上にセッションを残しておける機能をアプリ標準に組み込んでくれています。専用のキーバインドを覚えたり、アタッチやデタッチを意識したりしなくても、普段の</description>
+      <description>464ブックマーク / 2026年もたくさんのツールを試しました。AI コーディングのワークフローも作っては捨ての繰り返しでした。移り変わりが目まぐるしくて陳腐化も早いのですが、魚拓のつもりで2026年末の自分の AI コーディング環境を残しておきます。 ターミナルは Rex Rex は tmux のようにサーバー上にセッションを残しておける機能をアプリ標準に組み込んでくれています。専用のキーバインドを覚えたり、アタッチやデタッチを意識したりしなくても、普段の</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/510349f8244ba1bc5594bd988cd9afe2eda08fb5/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--I1k04RRt--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3A2026%2525E5%2525B9%2525B4%2525E6%25259C%2525AB%2525E3%252580%252581AI%252520%2525E3%252582%2525B3%2525E3%252583%2525BC%2525E3%252583%252587%2525E3%252582%2525A3%2525E3%252583%2525B3%2525E3%252582%2525B0%2525E7%252592%2525B0%2525E5%2525A2%252583%2525E3%252581%2525AE%2525E7%25258F%2525BE%2525E5%25259C%2525A8%2525E5%25259C%2525B0%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_34%3A%2525E3%252582%2525B6%2525E3%252582%2525B6%252Cx_220%252Cy_108%2Fbo_3px_solid_rgb%3Ad6e3ed%252Cg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzlkNTRlMGJjMjguanBlZw%3D%3D%252Cr_20%252Cw_90%252Cx_92%252Cy_102%2Fco_rgb%3A6e7b85%252Cg_south_west%252Cl_text%3Anotosansjp-medium.otf_30%3AROUTE06%252520Tech%252520Blog%252Cx_220%252Cy_160%2Fbo_4px_solid_white%252Cg_south_west%252Ch_50%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzMyMDY5ZWMwZTUuanBlZw%3D%3D%252Cr_max%252Cw_50%252Cx_139%252Cy_84%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
     </item>
@@ -223,84 +267,31 @@
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/7161d30f4bea094b1ed8ab8d81aaf3c565738e97/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fforest.watch.impress.co.jp%2Fimg%2Fwf%2Flist%2F2167%2F512%2Fpdf_as.jpg" />
     </item>
     <item>
-      <title>GPT-6.3 Astraが「文字を書く音」だけで何が書かれているのかを聞き取ることに成功</title>
-      <link>https://gigazine.net/news/20261224-ai-decodes-handwriting-from-sound/</link>
-      <guid isPermaLink="false">urn:sha256:05793ac4f777fc5d0d69c06e2ca957bf905e9ede79a671256305afb79f82c099</guid>
-      <pubDate>Thu, 24 Dec 2026 08:52:28 +0000</pubDate>
-      <description>32ブックマーク / OpenAIのGPT-6.3 Astraにスマートフォンで録音した筆記音を分析させ、紙に何と書いたのかを推測させる実験の結果が2026年12月21日に公開されました。GPT-6.3 Astraは無作為に選ばれた英単語20個のうち11個を正しく言い当てたほか、過去に筆記音を聞いたことがない人物が書いた英文も正確に再現できたとのことです。 Can you hear what I wrote? · Strange Models https:/</description>
+      <title>長期アクセスキーからaws ssoへ。設定ファイルの書き方と守り方 - プログラマでありたい</title>
+      <link>https://blog.takuros.net/entry/2026/12/28/101151</link>
+      <guid isPermaLink="false">urn:sha256:6c8b33bf7502db90290d6ad0bfad0c6aec9a598970e34b5b106ae9428fa838ea</guid>
+      <pubDate>Mon, 28 Dec 2026 19:01:42 +0000</pubDate>
+      <description>47ブックマーク / これまで、AWS CLIの入門記事の多くは、アクセスキーを発行し、aws configureで貼り付ける手順から始まっていました。今は、長期アクセスキーの代わりに、サインインして期限つきの一時クレデンシャルを受け取る形が推奨されています。組織でIAM Identity Centerを使っているなら、aws sso loginです。この記事では、~/.awsの設定ファイルがどう変わるのかを見比べて、何をどう守ればいいのかを図で整理します。</description>
       <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/061ee45f4d3b7891435d469d74cd3d56eb73ae9b/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fi.gzn.jp%2Fimg%2F2026%2F12%2F24%2Fai-decodes-handwriting-from-sound%2F00_m.jpg" />
-    </item>
-    <item>
-      <title>360万行規模のコードでも変更チェックが約0.2秒で済む高速プログラミング言語「Blood」</title>
-      <link>https://gigazine.net/news/20261224-blood-language/</link>
-      <guid isPermaLink="false">urn:sha256:1b54791f00822a91caca50ce83ce6f28fdac960cc8ba33bc6929bd6186d1d0c3</guid>
-      <pubDate>Thu, 24 Dec 2026 17:16:36 +0000</pubDate>
-      <description>39ブックマーク / 高速な動作と開発のしやすさを両立させたオープンソースのプログラミング言語「Blood」が公開されています。Bloodはコードの変更チェックやテストを高速に実行できるほか、デスクトップアプリやウェブアプリの開発に必要なライブラリも豊富に備えています。 Blood: a stupidly fast language for building anything https://blood-lang.org/ GitHub - anomalyc</description>
-      <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/1df30640f0068265001c1283fd73b62f6655c778/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fi.gzn.jp%2Fimg%2F2026%2F12%2F24%2Fblood-language%2F00.png" />
-    </item>
-    <item>
-      <title>「アプリもOS機能も自分でバイブコーディング」できる99ドルのスマホViolet Phoneが米国で発売 | テクノエッジ TechnoEdge</title>
-      <link>https://www.techno-edge.net/article/2026/12/24/6128.html</link>
-      <guid isPermaLink="false">urn:sha256:a2932b43839726716d5359ca5387f29be2232d54b1bcc96bc092ad0ca8be8441</guid>
-      <pubDate>Thu, 24 Dec 2026 08:52:28 +0000</pubDate>
-      <description>45ブックマーク / Immortal Protocolsは、オープンソースのスマートフォン「Violet Phone」を米国で発表しました。価格は99ドル（約1万6000円）。 Violet Phoneは、Androidや他のLinuxベースのOSではなく、seL4マイクロカーネル上で動作する独自の「VioletOS」を搭載しています。VioletOSはMITライセンスで公開されており、ドライバーやシステムサービスは、分離されたRustプロセスに分けられて</description>
-      <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/1975b1df5e8debf7137d4a429f8b360b41af8e02/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.techno-edge.net%2Fimgs%2Fogp_f%2F37250.jpg" />
-    </item>
-    <item>
-      <title>じゃんぱら、約78万件の個人情報漏えい 一部は口座番号も 委託先の開発環境経由で不正アクセス</title>
-      <link>https://www.itmedia.co.jp/news/article/2612/24/2000004373/</link>
-      <guid isPermaLink="false">urn:sha256:e75263c009365d9426d4a3b10b67a530d80c304ebb43869bdd312cdf7f066588</guid>
-      <pubDate>Thu, 24 Dec 2026 08:52:28 +0000</pubDate>
-      <description>14ブックマーク / 中古のPCやスマートフォンの売買を手掛けるじゃんぱらは12月23日、Webサイト制作委託先の開発環境を経由してじゃんぱらのサーバが不正アクセスを受け、会員情報と過去の取引情報の一部など計約78万件が漏えいしたと発表した。 一部は本人確認書類番号や銀行口座番号も 対象の会員情報は69万642件で、氏名、住所、メールアドレス、ハッシュ化パスワードが漏えいした。買取会員は生年月日、職業なども含む。15日に全会員のパスワードを無効化し、変更を必</description>
-      <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/f8905cd3598e01fb10f111d3df8b0b8b7d837469/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.itmedia.co.jp%2Fnews%2Farticle%2Fogp%2F2612%2F24%2F2000004373%2F10015872%2F2048" />
-    </item>
-    <item>
-      <title>エキスパート・ジェネラリスト - Martin Fowler's Bliki (ja)</title>
-      <link>https://bliki-ja.github.io/ExpertGeneralist</link>
-      <guid isPermaLink="false">urn:sha256:0e8f05a8a822395090a202c872d0b877b7d81c37d3548757c9a087a34e769f9e</guid>
-      <pubDate>Thu, 24 Dec 2026 08:52:28 +0000</pubDate>
-      <description>75ブックマーク / コンピュータシステムが高度になるにつれて、深い専門性を持つスペシャリストを重んじる傾向が強まってきた。しかし私たちの見るところ、最も成果を上げる同僚たちは、多くの専門分野にまたがる力を持っている。そこで私たちは、この力を「エキスパート・ジェネラリスト」と呼び、専門分野のスキルと同格に扱うべき第一級のスキルとして明示的に認め始めている。このスキルを持つ人の主な特性は見分けることができ、したがってそれに基づいて採用や昇進を決めることもできる</description>
-      <category>プログラミング</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/125321b0a7aa8046e6e1e9500286a1c9dead3211/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F3d91a2b8770e27ede4d2d1664bd7327f76e162f1%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fd%252Fdkfj%252F20261228%252F20261228000003.png" />
     </item>
     <item>
       <title>「擬人化」はいかにわれわれの心をハックするのか？──『擬人化に惑わされるわけ』 - 基本読書</title>
       <link>https://huyukiitoichi.hatenadiary.jp/entry/2026/12/28/064736</link>
       <guid isPermaLink="false">urn:sha256:6e47650319cec1ed745f3ad2f8eb6c82b0b8173a32ab059176fd7413d5ffbd5b</guid>
       <pubDate>Mon, 28 Dec 2026 06:36:26 +0000</pubDate>
-      <description>46ブックマーク / 擬人化に惑わされるわけ 作者:ジャスティン グレッグ柏書房Amazon「擬人化」といえば日本では擬人化ゲームが昔から流行っているのでまず『艦これ』や『ウマ娘』のようなゲームが思い浮かぶが、実際には擬人化は幅広い範囲で行われている現象といえる。たとえばまるで犬や猫が人間の言葉を喋るかのように「◯◯だワン」的にテロップを入れるテレビやYouTubeなどの動画は、人間の言葉を喋らない犬や猫が「もし人間だったら」という形で「擬人化」しているとい</description>
+      <description>117ブックマーク / 擬人化に惑わされるわけ 作者:ジャスティン グレッグ柏書房Amazon「擬人化」といえば日本では擬人化ゲームが昔から流行っているのでまず『艦これ』や『ウマ娘』のようなゲームが思い浮かぶが、実際には擬人化は幅広い範囲で行われている現象といえる。たとえばまるで犬や猫が人間の言葉を喋るかのように「◯◯だワン」的にテロップを入れるテレビやYouTubeなどの動画は、人間の言葉を喋らない犬や猫が「もし人間だったら」という形で「擬人化」しているとい</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/54d2253237786bee66470a9dbf700d681e69bf85/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F6a3f13f738a02d10ccec35a8dd417902f679bd6d%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fm.media-amazon.com%252Fimages%252FI%252F41zbAq0IH6L._SL500_.jpg" />
     </item>
     <item>
-      <title>ベネッセの会員サイトへの不正アクセスについてまとめてみた - piyolog</title>
-      <link>https://piyolog.hatenadiary.jp/entry/2026/12/27/011149</link>
-      <guid isPermaLink="false">urn:sha256:edd0e642cea832dfe5785907c168207320feb081f15b10daa9a4863594dae0c1</guid>
-      <pubDate>Sun, 27 Dec 2026 23:55:30 +0000</pubDate>
-      <description>36ブックマーク / 2026年12月24日、ベネッセは一部の会員サイトで不正なアクセスを検知したとして個人向けと学校向けの全てのデジタルサービスを停止すると公表しました。ここでは関連する情報をまとめます。 個人向けと学校向けの全デジタルサービス停止 ベネッセコーポレーションは12月24日、一部会員サイトで不正なアクセスを検知し、安全確認のため個人向けと学校向けの全てのデジタルサービスを停止すると公表。詳細は調査中としている*1 (出典: 1)。 停止の開始</description>
+      <title>Fujitsu Kozuchi PHOTONの真価と拡張性: Coding性能と既存VLMのPHOTON化 - fltech - 富士通研究所の技術ブログ</title>
+      <link>https://blog.fltech.dev/entry//2026/12/28/fujitsu-kozuchi-photon-coding-vlm-photonization-ja</link>
+      <guid isPermaLink="false">urn:sha256:6de7c0427c5531f6bc0e774e0eed77778114ca2793eb405e6a84b2364dc412af</guid>
+      <pubDate>Mon, 28 Dec 2026 19:01:42 +0000</pubDate>
+      <description>17ブックマーク / こんにちは。富士通で生成AIモデルの開発・圧縮の研究を行っているResearch Directorの市川佑馬です。 今回は、私たちのチームが進めてきた基盤モデルの開発とPHOTONによる視覚情報理解への技術展開について、最新の研究成果と開発の舞台裏を紹介していきます。 限られた計算資源で、AIの能力をどこまで引き出せるのか。この問いに向き合う中で生まれたのが、富士通独自のAIアーキテクチャ「Fujitsu Kozuchi PHOTON（</description>
       <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/ac8354a1d8f358acbc6ad68759c167acb54d24a2/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2Fb91f3b0e1974f4255c87ab6941c5243fd9927615%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fp%252Fpiyokango%252F20261227%252F20261227011224.png" />
-    </item>
-    <item>
-      <title>クリスマスとイスラム教を絡めたデマが散見されるねって - 電脳塵芥</title>
-      <link>https://nou-yunyun.hatenablog.com/entry/2026/12/27/150000</link>
-      <guid isPermaLink="false">urn:sha256:7adff1d1b1cc4871646b1d082de2745bd4ef37da316b9928516909cff873d1a6</guid>
-      <pubDate>Sun, 27 Dec 2026 13:18:37 +0000</pubDate>
-      <description>41ブックマーク / 少し前に「クリスマスCMが少ないのはイスラム教への配慮では」という言説を紹介したけれど、どうにも外国でも同様にクリスマスとイスラム教を関連付けた投稿がされてて、それを輸入する形で日本にも流れていたのでここでいくつか書いておくよ。 クリスマスツリーが燃やされる https://x.com/JapanUnseenJP/status/2136741555700379650 「イスラム」、「ムスリム」などの言葉は使用していないがまあほぼほぼ言及</description>
-      <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/e8efe4f5cc4e0ecc96af14f1ced39c1a6b99c38a/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F60e02d8708dbbfbf6d21604720b3ebe98494d42e%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fn%252Fnou_yunyun%252F20261227%252F20261227140151.png" />
-    </item>
-    <item>
-      <title>テストが上手な開発組織をつくるQAエンジニアへ - freee Developers Hub</title>
-      <link>https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day25</link>
-      <guid isPermaLink="false">urn:sha256:4547aa13324d2b38bbac7bb6728966d72c4adaf8707c03ed831ed694044365d5</guid>
-      <pubDate>Sun, 27 Dec 2026 05:46:16 +0000</pubDate>
-      <description>70ブックマーク / メリークリスマス！ 今日まで毎日QAメンバーによるfreee QA Advent Calendar 2026が続いてますが、最終日の25日目は、freeeの品質企画でマネージャーをしている、ymty（ゆもつよ）が担当します。 adventar.org 今年、freeeのQAでは、これまでQAエンジニアが担ってきたテスト活動を、開発エンジニア自身が担えるようにする取り組みを始めました。 ただ、これは単にQAエンジニアがやっていた仕事を開発</description>
-      <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/b5146214b6c3beeaf3065707a2ba7fe978c32da1/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F513df1810b4850d4c899f1f68f5d8e299cf2e23a%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fy%252Fyumotsuyo_freee%252F20261208%252F20261208091630.png" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/f51f224324f9bfa1fe86dfd84dd3012dfd3a889f/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F3c4ac2493e92873698b7769aaa1be8c5bb45b5f0%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Ff%252Ffltech%252F20261228%252F20261228110331.png" />
     </item>
   </channel>
 </rss>
