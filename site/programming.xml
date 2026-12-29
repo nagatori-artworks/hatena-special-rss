@@ -7,47 +7,56 @@
     <language>ja</language>
     <generator>PersonalHatenaRSS</generator>
     <item>
+      <title>自作 IME に切り替えた</title>
+      <link>https://voluntas.ghost.io/jisaku-ime/</link>
+      <guid isPermaLink="false">urn:sha256:ebf3825ea7bc6630fb14914542d8846e334c6396b7c4e074e462fd5741152192</guid>
+      <pubDate>Mon, 28 Dec 2026 19:01:42 +0000</pubDate>
+      <description>109ブックマーク / まず先に書いておくとこの自作 IME は残念ながら OSS としては公開せず自分専用です。そもそも IME は個々人が好きに作ればいいと思ってるからです。 さて、自分は長年 ATOK ユーザーなのですが、正直に言って変換結果が残念なことが多いなと感じていました。ただ他になにかいいのがあるわけではないので、正直に言うと「仕方なく」 ATOK を使っていました。 ただ昨今は LLM の恩恵を受ければ自分専用の IME が作れるのではないか？</description>
+      <category>プログラミング</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/91746aebee408f20e1d6a5370cba3fd73fb41d3e/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fstatic.ghost.org%2Fv5.0.0%2Fimages%2Fpublication-cover.jpg" />
+    </item>
+    <item>
       <title>みんな何かを作っているけど、誰も何も使っていない【個人開発】 - Qiita</title>
       <link>https://qiita.com/yangon/items/5dee7bc92749e8f714a1?utm_campaign=popular_items&amp;utm_medium=twitter&amp;utm_source=buffer</link>
       <guid isPermaLink="false">urn:sha256:0c4e98c0e1b46c9232bbcb7b9c1b4c5303dff9eeca8802f4b21285d640e1c7fe</guid>
       <pubDate>Mon, 28 Dec 2026 19:01:42 +0000</pubDate>
-      <description>93ブックマーク / 週末の2日間、Claude Code やコーディングエージェントと並走して、数年前なら3ヶ月はかかったはずのアプリを作り上げた。UIは整っているし、テストも通る。巷で揶揄されるような使い捨ての生成物（AIスロップ）ではない。 公開ボタンを押す。Xに #個人開発 を付けてデモ動画を流す。QiitaやZennにも「〇〇を作った」と記事を書く。 返ってくるのは、他の個人開発者からの儀礼的な「いいね」が数件と、その後の圧倒的な静寂だ。翌日アクセ</description>
+      <description>221ブックマーク / 週末の2日間、Claude Code やコーディングエージェントと並走して、数年前なら3ヶ月はかかったはずのアプリを作り上げた。UIは整っているし、テストも通る。巷で揶揄されるような使い捨ての生成物（AIスロップ）ではない。 公開ボタンを押す。Xに #個人開発 を付けてデモ動画を流す。QiitaやZennにも「〇〇を作った」と記事を書く。 返ってくるのは、他の個人開発者からの儀礼的な「いいね」が数件と、その後の圧倒的な静寂だ。翌日アクセ</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/cfe0b9db93b8bc62a832ec900cead61ae5ff1078/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fqiita-user-contents.imgix.net%252Fhttps%25253A%25252F%25252Fcdn.qiita.com%25252Fassets%25252Fpublic%25252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%253Fixlib%253Drb-4.1.1%2526w%253D1200%2526blend64%253DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0Mjk0NzUyJTJGN2QwNDAyNGE2YWUzZjFkYzJiYzJjNjZhZGZlMjAzMjU0Y2JjMzIyZiUyRnhfbGFyZ2UucG5nJTNGMTc2NTMzNzUyMD9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9ODRkMjMyYWI1OWIwNWI2OGNhZDBjMmZhYWVhMjRkNGM%2526blend-x%253D120%2526blend-y%253D467%2526blend-w%253D82%2526blend-h%253D82%2526blend-mode%253Dnormal%2526s%253D631477ec2ba9ac3ca6da01e96a925f27%3Fixlib%3Drb-4.1.1%26w%3D1200%26fm%3Djpg%26mark64%3DaHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgxJUJGJUUzJTgyJTkzJUUzJTgxJUFBJUU0JUJEJTk1JUUzJTgxJThCJUUzJTgyJTkyJUU0JUJEJTlDJUUzJTgxJUEzJUUzJTgxJUE2JUUzJTgxJTg0JUUzJTgyJThCJUUzJTgxJTkxJUUzJTgxJUE5JUUzJTgwJTgxJUU4JUFBJUIwJUUzJTgyJTgyJUU0JUJEJTk1JUUzJTgyJTgyJUU0JUJEJUJGJUUzJTgxJUEzJUUzJTgxJUE2JUUzJTgxJTg0JUUzJTgxJUFBJUUzJTgxJTg0JUUzJTgwJTkwJUU1JTgwJThCJUU0JUJBJUJBJUU5JTk2JThCJUU3JTk5JUJBJUUzJTgwJTkxJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMzQTNDM0MmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9ZjI2OTg1NzQ3ODk3YzgwYjZjOWE4YTFmNDMxYjU1OTI%26mark-x%3D120%26mark-y%3D112%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDB5YW5nb24mdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz03YzllZGMzNGQ4MmQ4ZDZiZGUyOGEzMmI1ZmMzMWE1MA%26blend-x%3D242%26blend-y%3D480%26blend-w%3D838%26blend-h%3D46%26blend-fit%3Dcrop%26blend-crop%3Dleft%252Cbottom%26blend-mode%3Dnormal%26s%3D7a691de5ad7b9ff4e0cc822846b3eb6b" />
     </item>
     <item>
-      <title>あらゆるものを Go にする - Route54</title>
-      <link>https://goccy54.hatenablog.com/entry/2026/12/28/153631</link>
-      <guid isPermaLink="false">urn:sha256:18a67163d184fa1bbc6100c62d2390dc90856f0c2f3bdc306883332d6260a037</guid>
-      <pubDate>Mon, 28 Dec 2026 19:01:42 +0000</pubDate>
-      <description>52ブックマーク / ※ この記事はすべて人間が書いています はじめに 自分は昔から、一般にプログラミング言語の限界と言われているような境界の外側に興味があるタイプで、 「例えば Go だから X ができない」とか、「Perl だから Y ができない」みたいな設計上・構造上の問題として語られていた壁をどうにか突破できないかと考えるのが好きだった。そういうこともあり、FFI (Foreign Function Interface) には昔から興味があった。 F</description>
+      <title>Blood: a stupidly fast language for building anything</title>
+      <link>https://blood-lang.org/</link>
+      <guid isPermaLink="false">urn:sha256:24e438863572decb015bc6dc5014ff1c0cce32c2d8144137f7ae52e3ecfe6751</guid>
+      <pubDate>Tue, 29 Dec 2026 02:58:44 +0000</pubDate>
+      <description>24ブックマーク / Set up Blood from https://github.com/anomalyco/blood and read its skill.copy 2.37× faster than ripgrep at a regex search through a 50 MB log. 2.37× faster than ripgrep at a regex search through a 50 MB log. 15× faster th</description>
       <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/becaf57ebdd71e3e355c78cf0196670125e014ab/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fogimage.blog.st-hatena.com%2F11696248318757568416%2F14729835035356700254%2F1798439791" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/61275c13b235716e9b8aafba6002a1081e83acf8/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fblood-lang.org%2Fcard.png" />
     </item>
     <item>
       <title>「Ruby 4.1」が公開、次世代JITコンパイラー「ZJIT」が本番環境でも利用可能に／「YJIT」はWindowsをサポート、「mswin」版の公式バイナリパッケージ（x64/Arm64）も</title>
       <link>https://forest.watch.impress.co.jp/docs/news/2168356.html</link>
       <guid isPermaLink="false">urn:sha256:bff256e7cf11f78e71c7a2f2cb16a6883221b628310a098237038e38616bd634</guid>
       <pubDate>Mon, 28 Dec 2026 19:01:42 +0000</pubDate>
-      <description>17ブックマーク</description>
+      <description>19ブックマーク</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/9ae4fdee51e0ecedd8e9a03a07b728d20c8e5269/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fforest.watch.impress.co.jp%2Fimg%2Fwf%2Flist%2F2168%2F356%2Fruby.jpg" />
     </item>
     <item>
-      <title>[スタパ齋藤の「スタパトロニクスMobile」] MetaのAI「Muse」を半月使い込んで月3499円契約へ、先回りアシストの実力とGeminiパイセンとの使い分け</title>
-      <link>https://k-tai.watch.impress.co.jp/docs/column/stapa/2168252.html</link>
-      <guid isPermaLink="false">urn:sha256:c906865a4e040b2b453e7d069d5994b3f0803bee902a555c2cc3b71e2d2da3fc</guid>
-      <pubDate>Mon, 28 Dec 2026 06:36:26 +0000</pubDate>
-      <description>110ブックマーク</description>
+      <title>あらゆるものを Go にする - Route54</title>
+      <link>https://goccy54.hatenablog.com/entry/2026/12/28/153631</link>
+      <guid isPermaLink="false">urn:sha256:18a67163d184fa1bbc6100c62d2390dc90856f0c2f3bdc306883332d6260a037</guid>
+      <pubDate>Mon, 28 Dec 2026 19:01:42 +0000</pubDate>
+      <description>64ブックマーク / ※ この記事はすべて人間が書いています はじめに 自分は昔から、一般にプログラミング言語の限界と言われているような境界の外側に興味があるタイプで、 「例えば Go だから X ができない」とか、「Perl だから Y ができない」みたいな設計上・構造上の問題として語られていた壁をどうにか突破できないかと考えるのが好きだった。そういうこともあり、FFI (Foreign Function Interface) には昔から興味があった。 F</description>
       <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/53e4ee3e66b9028027dcff75b1f71158ea615f7e/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fk-tai.watch.impress.co.jp%2Fimg%2Fktw%2Flist%2F2168%2F252%2Fthumb.jpg" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/becaf57ebdd71e3e355c78cf0196670125e014ab/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fogimage.blog.st-hatena.com%2F11696248318757568416%2F14729835035356700254%2F1798439791" />
     </item>
     <item>
       <title>Tell HN: Everyone is building something and no one is using anything | Hacker News</title>
       <link>https://news.ycombinator.com/item?id=51061881</link>
       <guid isPermaLink="false">urn:sha256:e81b43a442df600cf05b45148f33c2a548289a84bf9041e0630307d2c2877130</guid>
       <pubDate>Mon, 28 Dec 2026 06:36:26 +0000</pubDate>
-      <description>10ブックマーク / We have a serious supply and demand problem in software right now. There are thousands of amazing non "fire and forget slop" projects being released every single day but no one is actually installing and using any of it.</description>
+      <description>12ブックマーク / We have a serious supply and demand problem in software right now. There are thousands of amazing non "fire and forget slop" projects being released every single day but no one is actually installing and using any of it.</description>
       <category>プログラミング</category>
     </item>
     <item>
@@ -58,6 +67,15 @@
       <description>12ブックマーク / You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your se</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/de77462dae6a3878be0d69875f5b025b39160ef4/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fopengraph.githubassets.com%2Fbdb0f0512eaf56759edc68fce77dc8b9f1c9631092ee186e6d2b5b9c78e690ba%2Fanomalyco%2Fblood" />
+    </item>
+    <item>
+      <title>[スタパ齋藤の「スタパトロニクスMobile」] MetaのAI「Muse」を半月使い込んで月3499円契約へ、先回りアシストの実力とGeminiパイセンとの使い分け</title>
+      <link>https://k-tai.watch.impress.co.jp/docs/column/stapa/2168252.html</link>
+      <guid isPermaLink="false">urn:sha256:c906865a4e040b2b453e7d069d5994b3f0803bee902a555c2cc3b71e2d2da3fc</guid>
+      <pubDate>Mon, 28 Dec 2026 06:36:26 +0000</pubDate>
+      <description>111ブックマーク</description>
+      <category>プログラミング</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/53e4ee3e66b9028027dcff75b1f71158ea615f7e/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fk-tai.watch.impress.co.jp%2Fimg%2Fktw%2Flist%2F2168%2F252%2Fthumb.jpg" />
     </item>
     <item>
       <title>GitHub - satoru-net/kome-tts: 音響モデル15.8KBから動く、日本語専用の軽量音声合成（TTS）エンジン（試作版）</title>
@@ -73,7 +91,7 @@
       <link>https://ik-fib.com/posts/dev-env-2026/</link>
       <guid isPermaLink="false">urn:sha256:d145e92bd1236309f65e7e6194e2ab3680abdc35b1ba52d01ff4904ad43923d2</guid>
       <pubDate>Sun, 27 Dec 2026 18:53:03 +0000</pubDate>
-      <description>71ブックマーク / 2026年末時点のマシンと開発環境を、備忘録がてらまとめておきます。 ここ最近、古い状態のままで固定されていたターミナル周りや移行先に悩んでいたブラウザを見直し始めました。正直なところ、そのきっかけのほとんどは カワリミ人形（kawarimidoll）さん の勉強会での紹介やブログ記事です。また、AGENTS.md の継続最適化については、はてな匿名ダイアリーの記事を参考にしています。 マシン構成 機種: MacBook Air（13イ</description>
+      <description>72ブックマーク / 2026年末時点のマシンと開発環境を、備忘録がてらまとめておきます。 ここ最近、古い状態のままで固定されていたターミナル周りや移行先に悩んでいたブラウザを見直し始めました。正直なところ、そのきっかけのほとんどは カワリミ人形（kawarimidoll）さん の勉強会での紹介やブログ記事です。また、AGENTS.md の継続最適化については、はてな匿名ダイアリーの記事を参考にしています。 マシン構成 機種: MacBook Air（13イ</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/2b529f6b286f165054ec4e8ba64ebf9fb1a26ddb/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fik-fib.com%2Fposts%2Fdev-env-2026%2Findex.png" />
     </item>
@@ -100,7 +118,7 @@
       <link>https://zenn.dev/karamage/articles/0ef44d8437e7b7</link>
       <guid isPermaLink="false">urn:sha256:4be4aacc894c0040cfaa8592fba713614a92b4bed30d00d74ef6571a066ee4ec</guid>
       <pubDate>Sat, 26 Dec 2026 23:40:31 +0000</pubDate>
-      <description>562ブックマーク / Boris氏の現在の開発スタイルが話題 ターミナルでCLIでClaude Codeに指示出すのやめたよ 普段ターミナルでclaudeをCLIで叩いている人ほど「んっ！？」となる 1/ 自分の仕事の95%はProjectsで完結していて、残りの5%はSlackでのメンションにあたるTagだ。 ローカルCLIで複数タブを開く運用も、複数worktreeを並べるやり方もやめたらしい。 起きているのは「単なるCLIからGUIへの乗り換え」ではな</description>
+      <description>564ブックマーク / Boris氏の現在の開発スタイルが話題 ターミナルでCLIでClaude Codeに指示出すのやめたよ 普段ターミナルでclaudeをCLIで叩いている人ほど「んっ！？」となる 1/ 自分の仕事の95%はProjectsで完結していて、残りの5%はSlackでのメンションにあたるTagだ。 ローカルCLIで複数タブを開く運用も、複数worktreeを並べるやり方もやめたらしい。 起きているのは「単なるCLIからGUIへの乗り換え」ではな</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/8e3286d4ba25869c8f5233435682a2dc09dff13f/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--dPXIzhO0--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3A%2525E3%252581%252595%2525E3%252582%252588%2525E3%252581%2525AA%2525E3%252582%252589%2525E3%252583%2525AD%2525E3%252583%2525BC%2525E3%252582%2525AB%2525E3%252583%2525ABCLI%2525E3%252580%252581Claude%252520Projects%2525E3%252581%2525B8%2525E3%252582%252588%2525E3%252581%252586%2525E3%252581%252593%2525E3%252581%25259D%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_37%3Akaramage%252Cx_203%252Cy_121%2Fg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzc0NTAwMmJiMzQuanBlZw%3D%3D%252Cr_max%252Cw_90%252Cx_87%252Cy_95%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
     </item>
@@ -136,9 +154,9 @@
       <link>https://exner.jp/</link>
       <guid isPermaLink="false">urn:sha256:2d52a731007633e2efd49663d41be35abe5e21d29bc90b7ef68a7f4abb586162</guid>
       <pubDate>Sat, 26 Dec 2026 05:54:22 +0000</pubDate>
-      <description>83ブックマーク / Windows 10 / 11、macOS 13 以降（Apple Silicon）、Linux（Ubuntu / Debian 等） AI変換で、スムーズな日本語入力体験 たとえば「あう」。人と会う約束なのか、服の相性なのか—— その前に書いた言葉を手がかりに、何度も選び直す手間なく自然な変換を一番上に表示します。</description>
+      <description>83ブックマーク / Windows 10 / 11、macOS 13 以降（Apple Silicon）、Linux（64 ビット、IBus） AI変換で、スムーズな日本語入力体験 たとえば「あう」。人と会う約束なのか、服の相性なのか—— その前に書いた言葉を手がかりに、何度も選び直す手間なく自然な変換を一番上に表示します。</description>
       <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/a06f76689faa26db90f43ab74aa477b1df8c7a18/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fexner.jp%2Fog.png%3Fv%3D2" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/ad2326d7eb6ca27db11a55b04992fdb7a7f213c9/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fexner.jp%2Fog.png%3Fv%3D3" />
     </item>
     <item>
       <title>客「ソースコードというのは何文字あるんですか？」エンジニア「20万字くらいですかね」客「うちのライター単価は0.5円文字なので、このシステムの適正価格は10万円ですね」</title>
@@ -199,7 +217,7 @@
       <link>https://kaminashi-developer.hatenablog.jp/entry/2026/12/25/cli-design-for-ai-agents</link>
       <guid isPermaLink="false">urn:sha256:3238fd9bcf21ec2fb1364426ff258dc8b3a1a185a7d1edd2546033e4eec9613b</guid>
       <pubDate>Fri, 25 Dec 2026 06:00:44 +0000</pubDate>
-      <description>76ブックマーク / はじめに こんにちは、ソフトウェアエンジニアの nilpoona です。社内向けプロダクトの運用 CLI ツールを Go で開発したので、その CLI ツールの設計判断の話をします。 最近は人が直接コマンドを打つより、Claude Code のような AI エージェント経由で CLI を叩くことが多いと思います。そこで、このツールでは「人間だけでなく AI エージェントにも使われる」ことを最初から前提に置きました。 設計の基準には Co</description>
+      <description>77ブックマーク / はじめに こんにちは、ソフトウェアエンジニアの nilpoona です。社内向けプロダクトの運用 CLI ツールを Go で開発したので、その CLI ツールの設計判断の話をします。 最近は人が直接コマンドを打つより、Claude Code のような AI エージェント経由で CLI を叩くことが多いと思います。そこで、このツールでは「人間だけでなく AI エージェントにも使われる」ことを最初から前提に置きました。 設計の基準には Co</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/ddcdb16f96ead2117dc6ba7b873a20f5b4e19e81/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F7681a9763ca5f88664076fff2434a394043d33de%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fk%252Fkaminashi-developer%252F20261224%252F20261224143714.png" />
     </item>
@@ -217,7 +235,7 @@
       <link>https://techblog.whitehealthcare.co.jp/entry/2026/12/24/234802</link>
       <guid isPermaLink="false">urn:sha256:e34673f180e66c3183b86f36d9ef03a30be4df39af31f6a843108136b0043796</guid>
       <pubDate>Thu, 24 Dec 2026 22:56:01 +0000</pubDate>
-      <description>224ブックマーク / こんにちは！ホワイトヘルスケアの石田です。 2026年12月24日、Claude Code を作った Boris Cherny さんが、今の自分の使い方を X に投稿して大バズりしていました。その 1 つ目が、これです。 I do 95% of my work in Projects 作業の 95% は Projects、と。最初に思ったのは「ですよね」でした。 というのも、X で価値のある情報を継続して発信している人たちを追っていると</description>
+      <description>225ブックマーク / こんにちは！ホワイトヘルスケアの石田です。 2026年12月24日、Claude Code を作った Boris Cherny さんが、今の自分の使い方を X に投稿して大バズりしていました。その 1 つ目が、これです。 I do 95% of my work in Projects 作業の 95% は Projects、と。最初に思ったのは「ですよね」でした。 というのも、X で価値のある情報を継続して発信している人たちを追っていると</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/f6ad8eb33ec7725db1c5022d2b39bcabb3218d68/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F762f5431d32f1dfee8b13e51d2fd1578b75ab0ac%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fi%252Fishida_whc%252F20261224%252F20261224213201.png" />
     </item>
@@ -226,7 +244,7 @@
       <link>https://zenn.dev/route06/articles/ada3490bde22a4</link>
       <guid isPermaLink="false">urn:sha256:3e0c08f23b228b0d55d5053593259420db723bd847e399ce99bb3c99870a41e6</guid>
       <pubDate>Thu, 24 Dec 2026 22:56:01 +0000</pubDate>
-      <description>464ブックマーク / 2026年もたくさんのツールを試しました。AI コーディングのワークフローも作っては捨ての繰り返しでした。移り変わりが目まぐるしくて陳腐化も早いのですが、魚拓のつもりで2026年末の自分の AI コーディング環境を残しておきます。 ターミナルは Rex Rex は tmux のようにサーバー上にセッションを残しておける機能をアプリ標準に組み込んでくれています。専用のキーバインドを覚えたり、アタッチやデタッチを意識したりしなくても、普段の</description>
+      <description>465ブックマーク / 2026年もたくさんのツールを試しました。AI コーディングのワークフローも作っては捨ての繰り返しでした。移り変わりが目まぐるしくて陳腐化も早いのですが、魚拓のつもりで2026年末の自分の AI コーディング環境を残しておきます。 ターミナルは Rex Rex は tmux のようにサーバー上にセッションを残しておける機能をアプリ標準に組み込んでくれています。専用のキーバインドを覚えたり、アタッチやデタッチを意識したりしなくても、普段の</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/510349f8244ba1bc5594bd988cd9afe2eda08fb5/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--I1k04RRt--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3A2026%2525E5%2525B9%2525B4%2525E6%25259C%2525AB%2525E3%252580%252581AI%252520%2525E3%252582%2525B3%2525E3%252583%2525BC%2525E3%252583%252587%2525E3%252582%2525A3%2525E3%252583%2525B3%2525E3%252582%2525B0%2525E7%252592%2525B0%2525E5%2525A2%252583%2525E3%252581%2525AE%2525E7%25258F%2525BE%2525E5%25259C%2525A8%2525E5%25259C%2525B0%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_34%3A%2525E3%252582%2525B6%2525E3%252582%2525B6%252Cx_220%252Cy_108%2Fbo_3px_solid_rgb%3Ad6e3ed%252Cg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzlkNTRlMGJjMjguanBlZw%3D%3D%252Cr_20%252Cw_90%252Cx_92%252Cy_102%2Fco_rgb%3A6e7b85%252Cg_south_west%252Cl_text%3Anotosansjp-medium.otf_30%3AROUTE06%252520Tech%252520Blog%252Cx_220%252Cy_160%2Fbo_4px_solid_white%252Cg_south_west%252Ch_50%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzMyMDY5ZWMwZTUuanBlZw%3D%3D%252Cr_max%252Cw_50%252Cx_139%252Cy_84%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
     </item>
@@ -249,49 +267,31 @@
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/88ae81b94437b39cc375363ad8632f72d7a9079f/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fai.watch.impress.co.jp%2Fimg%2Faiw%2Flist%2F2167%2F692%2F00.jpg" />
     </item>
     <item>
-      <title>英警察、現場で好評だったAIによる供述書作成ツールの採用を見送り。その理由とは【やじうまWatch】</title>
-      <link>https://internet.watch.impress.co.jp/docs/yajiuma/2167590.html</link>
-      <guid isPermaLink="false">urn:sha256:07af2e3a503e31bb372f0466fd21e10f0cf039d72c10b61d4d90ba9321922890</guid>
-      <pubDate>Thu, 24 Dec 2026 17:16:36 +0000</pubDate>
-      <description>10ブックマーク</description>
+      <title>脆弱性診断AIエージェント「aka」を内製して分かったこと - STORES Product Blog</title>
+      <link>https://product.st.inc/entry/aka-vulnerability-ai-agent</link>
+      <guid isPermaLink="false">urn:sha256:da169e62f624ff01a7cb4f3f52914636c2d9b542840a4d0b62b2e9e1de07dacb</guid>
+      <pubDate>Tue, 29 Dec 2026 02:58:44 +0000</pubDate>
+      <description>24ブックマーク / こんにちは。技術推進本部のsohです。 昨今では、AIにソースコードを読ませて脆弱性を探す取り組みを行っている人が多いかと思います。候補を挙げさせるだけなら難しくありませんが、その候補が本当に攻撃できるものかを確認するには、手間がかかります。 そこでSTORESでは、この確認までを自動で行う脆弱性診断AIエージェント「aka」を開発し、社内で運用しています。akaは、使い捨ての環境でコードを動かし、見つけた候補を実際に攻撃して検証します</description>
       <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/864013ba316493e271b0ff1dd0abc073bb162130/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Finternet.watch.impress.co.jp%2Fimg%2Fiw%2Flist%2F2167%2F590%2Fyajiuma-watch_4.png" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/70aebb9026ae430ea95974ad0bea439e44240612/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F4e71f452577156b710bf19c9b10793be0557da20%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fs%252Fstores-tech%252F20261228%252F20261228175346.png" />
     </item>
     <item>
-      <title>老舗・無償の定番PDF加工ソフト「pdf_as」がメジャー更新、Rust/Tauri 2で全面刷新／OCR、MCPサーバー機能も拡充、デザインもモダンに</title>
-      <link>https://forest.watch.impress.co.jp/docs/news/2167512.html</link>
-      <guid isPermaLink="false">urn:sha256:5a92fcd19982bfd1653cd0688b18ef6ce27191661c9541b4196d1abcacac04a3</guid>
-      <pubDate>Thu, 24 Dec 2026 22:56:01 +0000</pubDate>
-      <description>29ブックマーク</description>
+      <title>AIエージェントと人類の境界と、私の本。AWSのre:Invent 2026のキーノートを聞いた感想 - プログラマでありたい</title>
+      <link>https://blog.takuros.net/entry/2026/12/06/184945</link>
+      <guid isPermaLink="false">urn:sha256:36b2924ecc6f772aacc58922668dca711e49d8e5586a21f67979f50f7a43e7e5</guid>
+      <pubDate>Tue, 29 Dec 2026 02:58:44 +0000</pubDate>
+      <description>4ブックマーク / AWS re:Invent 2026(11月30日〜12月4日、ラスベガス)に現地で参加し、キーノートを5本聞きました。発表の全体はAmazonのニュースまとめにあるので、この記事では、これまで書いてきた本とつながる発表だけを取り上げます。推測や私の受け取り方も混ざるので、登壇者の話と私の解釈は分けて書きます。 「作る」から「本番で運用し、信頼する」へ 今年のキーノートでは、話題が、AIエージェントを作ることから、AIを本番で運用して信</description>
       <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/7161d30f4bea094b1ed8ab8d81aaf3c565738e97/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fforest.watch.impress.co.jp%2Fimg%2Fwf%2Flist%2F2167%2F512%2Fpdf_as.jpg" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/4c4b6e0a9d165d431375828ed582d3e38ec82222/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fogimage.blog.st-hatena.com%2F12921228815720923200%2F14729835035349791826%2F1796746763" />
     </item>
     <item>
-      <title>長期アクセスキーからaws ssoへ。設定ファイルの書き方と守り方 - プログラマでありたい</title>
-      <link>https://blog.takuros.net/entry/2026/12/28/101151</link>
-      <guid isPermaLink="false">urn:sha256:6c8b33bf7502db90290d6ad0bfad0c6aec9a598970e34b5b106ae9428fa838ea</guid>
-      <pubDate>Mon, 28 Dec 2026 19:01:42 +0000</pubDate>
-      <description>47ブックマーク / これまで、AWS CLIの入門記事の多くは、アクセスキーを発行し、aws configureで貼り付ける手順から始まっていました。今は、長期アクセスキーの代わりに、サインインして期限つきの一時クレデンシャルを受け取る形が推奨されています。組織でIAM Identity Centerを使っているなら、aws sso loginです。この記事では、~/.awsの設定ファイルがどう変わるのかを見比べて、何をどう守ればいいのかを図で整理します。</description>
-      <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/125321b0a7aa8046e6e1e9500286a1c9dead3211/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F3d91a2b8770e27ede4d2d1664bd7327f76e162f1%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fd%252Fdkfj%252F20261228%252F20261228000003.png" />
-    </item>
-    <item>
-      <title>「擬人化」はいかにわれわれの心をハックするのか？──『擬人化に惑わされるわけ』 - 基本読書</title>
-      <link>https://huyukiitoichi.hatenadiary.jp/entry/2026/12/28/064736</link>
-      <guid isPermaLink="false">urn:sha256:6e47650319cec1ed745f3ad2f8eb6c82b0b8173a32ab059176fd7413d5ffbd5b</guid>
+      <title>2026年「はてなブックマーク年間ランキング」トップ100 - はてなニュース</title>
+      <link>https://hatenanews.com/articles/hatenabookmark2026</link>
+      <guid isPermaLink="false">urn:sha256:3e3cfad563bec020079432d4c8bb98bb02559d35f62bf4db2c5a61f6fff22a1b</guid>
       <pubDate>Mon, 28 Dec 2026 06:36:26 +0000</pubDate>
-      <description>117ブックマーク / 擬人化に惑わされるわけ 作者:ジャスティン グレッグ柏書房Amazon「擬人化」といえば日本では擬人化ゲームが昔から流行っているのでまず『艦これ』や『ウマ娘』のようなゲームが思い浮かぶが、実際には擬人化は幅広い範囲で行われている現象といえる。たとえばまるで犬や猫が人間の言葉を喋るかのように「◯◯だワン」的にテロップを入れるテレビやYouTubeなどの動画は、人間の言葉を喋らない犬や猫が「もし人間だったら」という形で「擬人化」しているとい</description>
+      <description>328ブックマーク / はてなブックマークのブックマーク数が多い順に記事を紹介する「はてなブックマーク年間ランキング」の2026年版を発表します。上位トップ100の記事をピックアップしました（集計期間：2025年12月11日～2026年12月10日）。 順位 タイトル 1位 離婚してから自分が性格悪いことに気づいた 2位 80億分の1（1in8b 公式）· 人生シミュレーションゲーム · ランダムに生まれ、一度きりの人生を生きる 3位 Claude Codeで</description>
       <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/54d2253237786bee66470a9dbf700d681e69bf85/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F6a3f13f738a02d10ccec35a8dd417902f679bd6d%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fm.media-amazon.com%252Fimages%252FI%252F41zbAq0IH6L._SL500_.jpg" />
-    </item>
-    <item>
-      <title>Fujitsu Kozuchi PHOTONの真価と拡張性: Coding性能と既存VLMのPHOTON化 - fltech - 富士通研究所の技術ブログ</title>
-      <link>https://blog.fltech.dev/entry//2026/12/28/fujitsu-kozuchi-photon-coding-vlm-photonization-ja</link>
-      <guid isPermaLink="false">urn:sha256:6de7c0427c5531f6bc0e774e0eed77778114ca2793eb405e6a84b2364dc412af</guid>
-      <pubDate>Mon, 28 Dec 2026 19:01:42 +0000</pubDate>
-      <description>17ブックマーク / こんにちは。富士通で生成AIモデルの開発・圧縮の研究を行っているResearch Directorの市川佑馬です。 今回は、私たちのチームが進めてきた基盤モデルの開発とPHOTONによる視覚情報理解への技術展開について、最新の研究成果と開発の舞台裏を紹介していきます。 限られた計算資源で、AIの能力をどこまで引き出せるのか。この問いに向き合う中で生まれたのが、富士通独自のAIアーキテクチャ「Fujitsu Kozuchi PHOTON（</description>
-      <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/f51f224324f9bfa1fe86dfd84dd3012dfd3a889f/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F3c4ac2493e92873698b7769aaa1be8c5bb45b5f0%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Ff%252Ffltech%252F20261228%252F20261228110331.png" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/1ef2a7e4b1d7c8bf6f0fd023870da3bda4339b25/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fogimage.blog.st-hatena.com%2F10328749687177674465%2F14729835035353365521%2F1798426819" />
     </item>
   </channel>
 </rss>
