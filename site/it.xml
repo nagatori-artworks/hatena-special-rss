@@ -7,181 +7,226 @@
     <language>ja</language>
     <generator>PersonalHatenaRSS</generator>
     <item>
-      <title>海賊版より厄介？ ファンがAIで先に作る“アニメの続き”に、業界はどう向き合うか</title>
-      <link>https://www.itmedia.co.jp/news/article/2612/30/2000004475/</link>
-      <guid isPermaLink="false">urn:sha256:542763c5c401eb03e626c1d8a39130ceb000d21de1a90ed42a281602aa48a025</guid>
-      <pubDate>Wed, 30 Dec 2026 11:53:52 +0000</pubDate>
-      <description>195ブックマーク / AIアニメの進化が止まらない。12月中旬、中国の動画サービス大手・快手（Kuaishou）が動画生成AI「Kling 4.5 Preview」を公開すると、Xには日本風のアニメ映像が次々に投稿された。米国のAIサービス「Higgsfield」が投稿したデモ映像には1万2000件の「いいね」が付き、「カメラワークがやばい」「AIアニメもここまで来たか」といった声が上がっている。 そのデモ映像で筆者が注目しているのは、動きのリズムだ。日本の</description>
+      <title>私の AGENTS.md を紹介します - Qiita</title>
+      <link>https://qiita.com/magicant/items/bff8b34fe1d9093b020e</link>
+      <guid isPermaLink="false">urn:sha256:d32991d1a9684c3fc75b25bf5b1866b8fbe6e9fc98f08c204e1f74bb06e84e8a</guid>
+      <pubDate>Wed, 30 Dec 2026 23:46:35 +0000</pubDate>
+      <description>203ブックマーク / Deleted articles cannot be recovered. Draft of this article would be also deleted. Are you sure you want to delete this article? レポジトリ内に製品ごとの AGENTS.md があれば個人ごとの AGENTS.md はなくてもやってゆけると私も思ってたのですが、私の好みにあった働きをしてくれた方が仕事が捗るので</description>
       <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/d1de3a76e2504601734c9d4b43e1da32fffc716d/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.itmedia.co.jp%2Fnews%2Farticle%2Fogp%2F2612%2F30%2F2000004475%2F10016204%2F2048" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/446a621c891bc75789d2bed45e06ab4c665aa553/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fqiita-user-contents.imgix.net%252Fhttps%25253A%25252F%25252Fcdn.qiita.com%25252Fassets%25252Fpublic%25252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%253Fixlib%253Drb-4.1.1%2526w%253D1200%2526blend64%253DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFtYXpvbmF3cy5jb20lMkYwJTJGMzgyNDQlMkZwcm9maWxlLWltYWdlcyUyRjE1MDYwOTE4MTg_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPWI0M2NmNzY0NGU0ZWFjZGU3MzljYzY5NjNlOWM4OTNl%2526blend-x%253D120%2526blend-y%253D467%2526blend-w%253D82%2526blend-h%253D82%2526blend-mode%253Dnormal%2526s%253D35a0b24d324c4d772d218dd7b8774152%3Fixlib%3Drb-4.1.1%26w%3D1200%26fm%3Djpg%26mark64%3DaHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU3JUE3JTgxJUUzJTgxJUFFJTIwQUdFTlRTLm1kJTIwJUUzJTgyJTkyJUU3JUI0JUI5JUU0JUJCJThCJUUzJTgxJTk3JUUzJTgxJUJFJUUzJTgxJTk5JnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9ZGVhZWU2NjM3MjEyZTg5OWVkNzk0NGU5Y2M1Yzc3YjY%26mark-x%3D120%26mark-y%3D112%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBtYWdpY2FudCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPWUyYWZiYTQwZDcwY2ZjN2FlN2E5NTFlYmEyZDRlNjJl%26blend-x%3D242%26blend-y%3D480%26blend-w%3D838%26blend-h%3D46%26blend-fit%3Dcrop%26blend-crop%3Dleft%252Cbottom%26blend-mode%3Dnormal%26s%3Dff25845e7d6aa9fe6061bbaf14379ea4" />
     </item>
     <item>
-      <title>ジェネリックアプリの時代｜qanta</title>
-      <link>https://note.com/qantasmz/n/n49dba30f0d92</link>
-      <guid isPermaLink="false">urn:sha256:54ec82f40741cb5abf6dcae0f8718e2a75e99a311c8f8f953f807d6580f6c331</guid>
-      <pubDate>Wed, 30 Dec 2026 11:53:52 +0000</pubDate>
-      <description>323ブックマーク / 来年初に、例によってラスベガス出張があるので、サイコロ代もといギャンブル代を稼ぐ必要があるのだが、今年は去年のようにバイトをせず、「壮行会」をやらせて頂くことにした。 と言いつつ、年末は普段にはない時間もあるし、壮行会の宣伝もしないといけないから例年通りではあるのだが文章を書くことにした。とはいえ壮行会とは特に関係のなさそうなことを書く気がする。 ここのところ重い書き仕事をやっていた関係で、考えていることをそんなに出力していなかったし、</description>
+      <title>Rave Tapes 1988–1995</title>
+      <link>https://ravetapes.bobolink.observer/</link>
+      <guid isPermaLink="false">urn:sha256:e180eca11dd81970fdaeec02e063f295a88955b8ba38e475681084a0557ab04c</guid>
+      <pubDate>Wed, 30 Dec 2026 23:46:35 +0000</pubDate>
+      <description>14ブックマーク / 1,731 live recordings from UK raves, 1988 to 1995. See them all at once, play any of them, and follow the ones that sound alike.</description>
       <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/438f258d6e5995d6849fca677d755fa9b4f72bd4/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fassets.st-note.com%2Fproduction%2Fuploads%2Fimages%2F357794771%2Frectangle_large_type_2_b1a889b97c62b78fb5d8aeca288c55c3.jpeg%3Ffit%3Dbounds%26quality%3D85%26width%3D1280" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/26730372133712d6a1f27fdedc9db5be12b7ea40/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fravetapes.bobolink.observer%2Fog.jpg" />
     </item>
     <item>
-      <title>インターネット激動の30年・300の出来事【全リスト】 創刊30周年「INTERNET Watch」が見た1996-2025 バックナンバーで振り返る</title>
-      <link>https://internet.watch.impress.co.jp/docs/special/2165645.html</link>
-      <guid isPermaLink="false">urn:sha256:26eaf56f94f141a3750ba205f81be75caddff4edc237f5e23503bcbfd0ab9013</guid>
-      <pubDate>Wed, 30 Dec 2026 02:42:12 +0000</pubDate>
-      <description>297ブックマーク</description>
+      <title>開発をAIに任せるための「コードレビュー」の再設計と変遷 | CyberAgent Developers Blog</title>
+      <link>https://developers.cyberagent.co.jp/blog/archives/68357/</link>
+      <guid isPermaLink="false">urn:sha256:79dcbf1fb3d56f309663e4ad86823676ba1b49794e5433a53ef466bd0c193412</guid>
+      <pubDate>Wed, 30 Dec 2026 23:46:35 +0000</pubDate>
+      <description>50ブックマーク / この記事は CyberAgent Developers Advent Calendar 2026 15日目の記事です。 サイバーエージェントでは全社として2028年の「開発プロセス完全自動化」を掲げ、各開発組織のAI活用レベルを可視化する「エンジニア版AI番付」の枠組みを通じて、個人の生産性向上から開発プロセスの再設計へと取り組みを進めています。私が所属する事業部の開発組織でもこの枠組みの中で運用を見直し、直近のエンジニア版AI番付では</description>
       <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/09e945655bb5640893a9dac853b6c61f1a44ff1c/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Finternet.watch.impress.co.jp%2Fimg%2Fiw%2Flist%2F2165%2F645%2Frss.jpg" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/2e1d8c82987a62fbf0e9a17c79487fc383149647/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fdevelopers.cyberagent.co.jp%2Fblog%2Fwp-content%2Fuploads%2F2026%2F12%2F46c1be93188ab298b342d1ae4ccd960f-1.png" />
     </item>
     <item>
-      <title>2026年 AIハーネスの学びをまとめてみた</title>
-      <link>https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc</link>
-      <guid isPermaLink="false">urn:sha256:af527eb9d2d48482515654a12c8e0e14065078b63b5b33bb04a89c9e2b3c95af</guid>
-      <pubDate>Wed, 30 Dec 2026 02:42:12 +0000</pubDate>
-      <description>259ブックマーク / 2026年、AI と開発しまくって学んだハーネスの知見をまとめていきます。 機械に任せる hooks で AI の操作を止める AGENTS.md に決まりを書いても、AI は読んだうえで破ることがあります。 こちらは決まりのつもりでも、AI にとってはお願い程度です。 そこで、お願いをやめて hooks で止めることにしました。 公式ドキュメントも、決まりを確実に守らせたいなら hook を勧めています。 強調しても守られない決まりは</description>
+      <title>AIにE2Eを任せると不具合を見逃すのか？ 20体分の依頼でPlaywrightとe2eを比べた</title>
+      <link>https://zenn.dev/egu777/articles/e2e-analyzer-ai-replay</link>
+      <guid isPermaLink="false">urn:sha256:d5c06e4a5e56524fe561de49ddec51317b74c8159da4fddfd319618edc6de965</guid>
+      <pubDate>Wed, 30 Dec 2026 23:46:35 +0000</pubDate>
+      <description>39ブックマーク / AIは不具合を見逃したのか 今回の実験で、バグを仕込んだテストが誤って成功したケースはゼロだった。ただ、AIに何を任せるかで、テストが止まる理由は変わった。 AIに合否判定を任せた追加実験では、バグあり6件と正常6件をすべて正しく判定した。何を確認するかと、その期待値はAIに明示した。 記録した操作を再生するリプレイでは、バグを仕込んだ12件すべてでテストが失敗した。うち6件は、画面が記録と違ったため、期待値と照合する前に止まった。 拒</description>
       <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/aa06f7511c895288fcb139650ca3679f3eb4fc06/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--lIV9GzWv--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3A2026%2525E5%2525B9%2525B4%252520AI%2525E3%252583%25258F%2525E3%252583%2525BC%2525E3%252583%25258D%2525E3%252582%2525B9%2525E3%252581%2525AE%2525E5%2525AD%2525A6%2525E3%252581%2525B3%2525E3%252582%252592%2525E3%252581%2525BE%2525E3%252581%2525A8%2525E3%252582%252581%2525E3%252581%2525A6%2525E3%252581%2525BF%2525E3%252581%25259F%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_37%3AKamo%252520Tomoki%252Cx_203%252Cy_121%2Fg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUFjSFR0Y0RMNG9mZXNjSXc0TVFoelYyVEN4a3phNkhpbHc5cVg0UkpYSXV3RUJRV0pvPXM5Ni1j%252Cr_max%252Cw_90%252Cx_87%252Cy_95%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/6ba84554739cad5ca51cc876c7dd1a1eaefa6614/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--sxJThjku--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3AAI%2525E3%252581%2525ABE2E%2525E3%252582%252592%2525E4%2525BB%2525BB%2525E3%252581%25259B%2525E3%252582%25258B%2525E3%252581%2525A8%2525E4%2525B8%25258D%2525E5%252585%2525B7%2525E5%252590%252588%2525E3%252582%252592%2525E8%2525A6%25258B%2525E9%252580%252583%2525E3%252581%252599%2525E3%252581%2525AE%2525E3%252581%25258B%2525EF%2525BC%25259F%25252020%2525E4%2525BD%252593%2525E5%252588%252586%2525E3%252581%2525AE%2525E4%2525BE%25259D%2525E9%2525A0%2525BC%2525E3%252581%2525A7Playwright%2525E3%252581%2525A8e2e%2525E3%252582%252592%2525E6%2525AF%252594%2525E3%252581%2525B9%2525E3%252581%25259F%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_37%3A%2525E3%252581%252588%2525E3%252581%252590%2525E3%252581%2525A1%252Cx_203%252Cy_121%2Fg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUVkRlRwNV9sLTN2WWxhaGRBMlJ6X2luM0oyOEYtWngyLXkxcS1rMVVyRU9DUT1zOTYtYw%3D%3D%252Cr_max%252Cw_90%252Cx_87%252Cy_95%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
     </item>
     <item>
-      <title>AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年</title>
-      <link>https://zenn.dev/tenkei/articles/f38419c42e18ab</link>
-      <guid isPermaLink="false">urn:sha256:e2027416480e6004a709228dc9e82b2ba268892c708b65d6833210c0105b8fc8</guid>
-      <pubDate>Wed, 30 Dec 2026 02:42:12 +0000</pubDate>
-      <description>273ブックマーク / 概要 2026年は本当にAIの進化がすごかった。 正直、すごく疲れた。AI前提の開発はしんどい。 AIの大量のアウトプットを捌かないといけない。AI前提の短い納期を守らないといけない。 このままでは生き残っていけない…！と思ったので、色々と工夫してみた。その結果、だいぶ楽になったので、一通り紹介してみる。 Claude Max プランに加入した いきなり身も蓋もない話なんだけど、ClaudeのMaxプランに加入した。要は、課金額を増やし</description>
+      <title>学習済み XGBoost の決定木構造を直接編集：Spaceship Titanic での実験 - u++の備忘録</title>
+      <link>https://upura.hatenablog.com/entry/2026/12/30/114242</link>
+      <guid isPermaLink="false">urn:sha256:852c90c048cb7153bfb13e63feda1e41ba6b4a585052836decd76c2f5fe239b3</guid>
+      <pubDate>Wed, 30 Dec 2026 23:46:35 +0000</pubDate>
+      <description>10ブックマーク / 2026 年 11 月、MIT CSAIL の研究チームが公開した記事「LLMs can natively read &amp; write neural network weights」が話題になりました。 勾配降下法による追加学習ではなく、LLM が別のニューラルネットワークの重みパラメータをプログラムのように直接読み解いて修正するという取り組みで、著者らはこれを Weight-Space Programming と呼んでいます。 実験結果</description>
       <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/a62415937d11b43083578c426aa4d8249cb2c7c8/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--ILDHX6R7--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3AAI%2525E5%252589%25258D%2525E6%25258F%252590%2525E3%252581%2525AE%2525E9%252596%25258B%2525E7%252599%2525BA%2525E3%252581%25258C%2525E8%2525BE%25259B%2525E3%252581%252599%2525E3%252581%25258E%2525E3%252582%25258B%2525E3%252581%2525AE%2525E3%252581%2525A7%2525E3%252580%252581%2525E7%252594%25259F%2525E3%252581%25258D%2525E6%2525AE%25258B%2525E3%252582%25258B%2525E3%252581%25259F%2525E3%252582%252581%2525E3%252581%2525AB%2525E8%252589%2525B2%2525E3%252580%252585%2525E3%252581%2525A8%2525E5%2525B7%2525A5%2525E5%2525A4%2525AB%2525E3%252581%252597%2525E3%252581%25259F2026%2525E5%2525B9%2525B4%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_37%3ATakashi%252520Yoneyama%252Cx_203%252Cy_121%2Fg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2FjOGQ2ZDA5MjQuanBlZw%3D%3D%252Cr_max%252Cw_90%252Cx_87%252Cy_95%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/5c7fc1ffeee7ba91d73e950fc9270f00b572ad9b/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fogimage.blog.st-hatena.com%2F10328749687186005561%2F14729835035352079575%2F1798609662" />
+    </item>
+    <item>
+      <title>GitHub - gitkb/meta: Meta makes multi-repo architectures feel like monorepos — without the downsides of monorepos.</title>
+      <link>https://github.com/gitkb/meta</link>
+      <guid isPermaLink="false">urn:sha256:19f15f06a369d7f337d34dfc5624a77d5b2bd65d6533a279326b09b7a772ab10</guid>
+      <pubDate>Wed, 30 Dec 2026 23:46:35 +0000</pubDate>
+      <description>13ブックマーク / Meta makes multi-repo architectures feel like monorepos — without the downsides of monorepos. Keep your repositories independent (their own git history, CI, ownership boundaries), but operate on them as a cohesive unit. </description>
+      <category>IT</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/de359b9f11094edf965b5c5ff9bef0ed8e2fdc81/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fopengraph.githubassets.com%2F5819ee5d9affc4372287ad92f908a24fd19c4e7e7d99eda8bb48cfc627afceb6%2Fgitkb%2Fmeta" />
+    </item>
+    <item>
+      <title>Claudeデスクトップアプリ、同意を得ずにシステム情報収集 批判受け削除（Impress Watch） - Yahoo!ニュース</title>
+      <link>https://news.yahoo.co.jp/articles/383157042efe8ac8ee72865af8ff8644144e6bfa</link>
+      <guid isPermaLink="false">urn:sha256:b7b5c81cc9dc2d1d498d8720e3c4a14e4104b17d39eda7bfece569409196f6ff</guid>
+      <pubDate>Wed, 30 Dec 2026 23:46:35 +0000</pubDate>
+      <description>6ブックマーク / 写真：Impress Watch（株式会社インプレス）Anthropicは28日(米国時間)、「Claude Desktop」アプリにおいて、不正利用対策のためにユーザーに事前説明無くテストを行なっていたことについて経緯を説明した。テストを終了し、収集したデータは削除するとしている。 【この記事に関する別の画像を見る】 この問題は、Claudeデスクトップアプリにおいて、ユーザーに事前に説明すること無く、デバイス識別子やプロセッサ、メモ</description>
+      <category>IT</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/6106277d1b846e2974ebdb7a13b7415516d90989/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fnewsatcl-pctr.c.yimg.jp%2Ft%2Famd-img%2F20261229-00000003-impress-000-1-view.jpg%3Fexp%3D10800" />
+    </item>
+    <item>
+      <title>AWS Ops Agentで本番インシデントの自律調査をやってみた - サーバーワークスエンジニアブログ</title>
+      <link>https://blog.serverworks.co.jp/ops-agent-insident-investigation</link>
+      <guid isPermaLink="false">urn:sha256:a40aa1275043db9d83aaebf82dc60f79b75392adc0fc83439fecd7190c85f562</guid>
+      <pubDate>Wed, 30 Dec 2026 23:46:35 +0000</pubDate>
+      <description>6ブックマーク / 注記(2026年12月追記): 本記事で検証した「AWS DevOps Agent」は、2026年12月2日に「AWS Ops Agent」へ名称変更されました。API・AWS CLIコマンド・IAMアクション・機能自体に変更はなく、名称のみの変更です。本記事では現行名称である「AWS Ops Agent」に統一して表記しています。 こんにちは、サーバーワークスの遠藤です。AWSが提供するエージェント型のインシデント調査サービス「AWS</description>
+      <category>IT</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/acceda28dea162e583a4ec197f4cfb00a26c6023/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F5af85ee66bfaf954e0da3a3ed4d8c54b2ea5dd52%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fs%252Fswx-hiroya-endo%252F20261229%252F20261229161219.png" />
+    </item>
+    <item>
+      <title>メタのAI責任者が謝罪、人間とAIの比較で侮蔑的表現用いる</title>
+      <link>https://www.cnn.co.jp/business/35257154.html</link>
+      <guid isPermaLink="false">urn:sha256:c8a55cde906c9376bf725511b9ab3512c578d9d30c1844342ff4e0de0fae4ce6</guid>
+      <pubDate>Wed, 30 Dec 2026 23:46:35 +0000</pubDate>
+      <description>5ブックマーク / 9月23日、米加州メンローパークで開催されたメタのカンファレンスで登壇する同社最高AI責任者（CAO）のアレクサンドル・ワン氏/Jeff Chiu/AP （CNN） 米メタの人工知能（AI）部門トップが29日、非公開のイベントで行った発言について謝罪した。報道によると、同トップは発言の中で、AIと比較して人間の知性を貶めるために侮蔑的な言葉を用いたという。 メタの最高AI責任者（CAO）を務めるアレクサンドル・ワン氏は、X（旧ツイッター</description>
+      <category>IT</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/e515982cbb7d6c7066818c0490250309f6bb5b10/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.cnn.co.jp%2Fstorage%2F2026%2F12%2F30%2F04db4a92800c179c9d60cc0bbe00b0a9%2Fap26361049027042.jpg" />
+    </item>
+    <item>
+      <title>EVで長距離帰省、普段は意識しない「帰省先の充電」 横浜⇔岡山の往復で実感した自宅充電の価値</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/30/2000004476/</link>
+      <guid isPermaLink="false">urn:sha256:01bde8011ef9a67ba63e4afe0a73773497cbcd7cfaea5a8df40317c13a8e17a6</guid>
+      <pubDate>Wed, 30 Dec 2026 23:46:35 +0000</pubDate>
+      <description>52ブックマーク / 「iPhoneにタイヤをつけたようなクルマ」と表現される米Tesla。IT・ビジネス分野のライターである山崎潤一郎が、デジタルガジェットとして、そしてときには、ファミリーカーとしての視点で、このクルマを連載形式でレポートします。 2026年10月、「Model 3」で横浜〜岡山の往復約1300kmの道のりを旅日記風につづります。経路途中での充電は往路・復路とも1回ずつ。つまり、1300kmを2回の充電で乗り切ったことになります。ただ、本</description>
+      <category>IT</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/ed4dc913a913e29cffffcf3af057048917d53af9/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.itmedia.co.jp%2Fnews%2Farticle%2Fogp%2F2612%2F30%2F2000004476%2F10016205%2F2048" />
+    </item>
+    <item>
+      <title>メタのAI責任者が謝罪、人間とAIの比較で侮蔑的表現用いる（CNN.co.jp） - Yahoo!ニュース</title>
+      <link>https://news.yahoo.co.jp/articles/1ecf1eab4e21802a8b6b4025bb15b0c3d8630f7e</link>
+      <guid isPermaLink="false">urn:sha256:80d17ef3c594c9e8e317833cd412c7910f143c6952ab396bf533cc32aefde961</guid>
+      <pubDate>Wed, 30 Dec 2026 23:46:35 +0000</pubDate>
+      <description>18ブックマーク / 9月23日、米加州メンローパークで開催されたメタのカンファレンスで登壇する同社最高AI責任者（CAO）のアレクサンドル・ワン氏（Jeff Chiu/AP）（CNN） 米メタの人工知能（AI）部門トップが29日、非公開のイベントで行った発言について謝罪した。報道によると、同トップは発言の中で、AIと比較して人間の知性を貶めるために侮蔑的な言葉を用いたという。 メタの最高AI責任者（CAO）を務めるアレクサンドル・ワン氏は、X（旧ツイッター</description>
+      <category>IT</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/6b38d319096f7cea44f1613e863b9aa8c3734641/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fnewsatcl-pctr.c.yimg.jp%2Ft%2Famd-img%2F20261230-35257154-cnn-000-1-view.jpg%3Fexp%3D10800" />
     </item>
     <item>
       <title>アンソロピック、Claudeの「隠しユーザー追跡機能」を停止 サブスク解約が相次ぐ事態 | Forbes JAPAN 公式サイト（フォーブス ジャパン）</title>
       <link>https://forbesjapan.com/articles/detail/110249</link>
       <guid isPermaLink="false">urn:sha256:18c86365f9ff4d64090e4e6dcda04923f876808490112c9a1cefa849f38ae5e5</guid>
       <pubDate>Wed, 30 Dec 2026 11:53:52 +0000</pubDate>
-      <description>33ブックマーク / AI「Claude」を手がけるAnthropic（アンソロピック）は、利用者のコンピューターをスキャンできる追跡用プログラムを、Claudeのデスクトップアプリから削除した。プライバシーの侵害だとする反発と、サブスクリプションの解約を受けた措置だ。 削除されたのは、「Umber Finch」という名のバイナリーコード（コンピューターが直接実行できる形式のプログラム）である。独立系開発者らが米国時間12月26〜27日の週末にオフラインで検</description>
+      <description>100ブックマーク / AI「Claude」を手がけるAnthropic（アンソロピック）は、利用者のコンピューターをスキャンできる追跡用プログラムを、Claudeのデスクトップアプリから削除した。プライバシーの侵害だとする反発と、サブスクリプションの解約を受けた措置だ。 削除されたのは、「Umber Finch」という名のバイナリーコード（コンピューターが直接実行できる形式のプログラム）である。独立系開発者らが米国時間12月26〜27日の週末にオフラインで検</description>
       <category>IT</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/2b1b8eee1fc20ad946f53947ea00f88891ac9a73/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fimages.forbesjapan.com%2Fmedia%2Farticle%2F110249%2Fimages%2Fmain_image_f6582530e7535ed96bb3017a83e2a6c21c76a132.jpg" />
     </item>
     <item>
-      <title>印刷業界で「入稿データはAIで作ってますけど大丈夫ですか？」という質問に、「AIってイラレのことですよね？」とAdobe IllustratorかAIなのかを確認するのが面倒くさい</title>
-      <link>https://togetter.com/li/2791883</link>
-      <guid isPermaLink="false">urn:sha256:5763dbdd74394387dcfbaeabf4a3b981c9198ce021dad35036338f5f5af54d50</guid>
-      <pubDate>Wed, 30 Dec 2026 02:42:12 +0000</pubDate>
-      <description>107ブックマーク / MIYABI the Drummer @MS16_MIYABI まあそんなことより、印刷会社としては Adobe Illustrator（アドビ イラストレーター）で制作されたデータを扱うことがほとんどなため、 「入稿データはAIで作ってますけど大丈夫ですか？」 という質問に、 「AIってイラレのことですよね？」 という確認が必要になったのが非常に面倒くさい(笑) 2026-12-29 14:26:47 Illustratorとは？アイ</description>
+      <title>GitHub - Cloto-dev/CPersona: CPersona — local memory for AI agents over MCP. It never calls a generative model to store or recall, and reconstruct quotes the stored records behind each answer. One SQLite file you own. MIT licensed.</title>
+      <link>https://github.com/Cloto-dev/CPersona</link>
+      <guid isPermaLink="false">urn:sha256:a7fcc6971807b0470831ad27216d9495102e7164bfe9a472255c62e91aaab54b</guid>
+      <pubDate>Wed, 30 Dec 2026 23:46:35 +0000</pubDate>
+      <description>10ブックマーク / Long-term memory for AI agents, in one SQLite file you own. CPersona is an MCP server that lets Claude Code, Codex, Claude Desktop, Cursor, VS Code or any other MCP client remember what you decided, why, and what happene</description>
       <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/792bc32dca5772834bdf6b3d904391e339c08d0f/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fs.tgstc.com%2Fogp3%2F26840cada59af2bb85d0a301a4552625-1200x630.jpeg" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/0b81d5e3f5bc25a0a6770bd433ed1dc3ad177b0e/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fopengraph.githubassets.com%2F25d53cdd1662ce5e64e1dba3ddb33389844c758a4f9988de75f56e649fd6651d%2FCloto-dev%2FCPersona" />
     </item>
     <item>
-      <title>先日、ふと衣類のサイズ表記について考えていて、どうにも納得がいかなく..</title>
-      <link>https://anond.hatelabo.jp/20261230144428</link>
-      <guid isPermaLink="false">urn:sha256:66cb8f717f3bd3149202b16eb6f733ac87e5ff5668d2f6ada7e051ab52549655</guid>
+      <title>Inside the Mind of a DeepSeek Engineer</title>
+      <link>https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer</link>
+      <guid isPermaLink="false">urn:sha256:098daeb30475237df4602884fb9f0d66de04a45d9a6f025fe0f87a7fadbfd354</guid>
+      <pubDate>Wed, 30 Dec 2026 23:46:35 +0000</pubDate>
+      <description>19ブックマーク / Today, I came across a year-end reflection by Liu Shengyu (刘胜与), a researcher at DeepSeek specializing in kernel development and optimization. I thought it would be worth sharing with readers as a window into how a Chine</description>
+      <category>IT</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/3a3e9d72153bde08e179581fcac461cba295b212/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21hnek%21%2Cw_1200%2Ch_675%2Cc_fill%2Cf_jpg%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Cg_auto%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F9dcc0f43-e1dc-4c39-a4ba-023c3bf7cc59_1354x676.png" />
+    </item>
+    <item>
+      <title>海賊版より厄介？ ファンがAIで先に作る“アニメの続き”に、業界はどう向き合うか</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/30/2000004475/</link>
+      <guid isPermaLink="false">urn:sha256:542763c5c401eb03e626c1d8a39130ceb000d21de1a90ed42a281602aa48a025</guid>
       <pubDate>Wed, 30 Dec 2026 11:53:52 +0000</pubDate>
-      <description>31ブックマーク / 先日、ふと衣類のサイズ表記について考えていて、どうにも納得がいかなくなった。 女性用のブラジャーのサイズ表記を思い出してほしい。 A65、B70、C75、D80……。 アルファベット（カップ容量）と数字（アンダーバスト）による、精密な二次元マトリクスだ。 わずか5cm刻みのアンダーと数センチ刻みのトップの差で人類の胸囲を極限まで細分化して受け止めようとするアパレル界の狂気じみたエンジニアリングがそこにある。 翻って、俺たち男の服はどうだ</description>
+      <description>273ブックマーク / AIアニメの進化が止まらない。12月中旬、中国の動画サービス大手・快手（Kuaishou）が動画生成AI「Kling 4.5 Preview」を公開すると、Xには日本風のアニメ映像が次々に投稿された。米国のAIサービス「Higgsfield」が投稿したデモ映像には1万2000件の「いいね」が付き、「カメラワークがやばい」「AIアニメもここまで来たか」といった声が上がっている。 そのデモ映像で筆者が注目しているのは、動きのリズムだ。日本の</description>
       <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/38578e6dc5f6cd90f048513aa029b01995f10a11/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fanond.hatelabo.jp%2Fassets%2Fimages%2Fog-image-1500.gif" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/d1de3a76e2504601734c9d4b43e1da32fffc716d/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.itmedia.co.jp%2Fnews%2Farticle%2Fogp%2F2612%2F30%2F2000004475%2F10016204%2F2048" />
     </item>
     <item>
-      <title>24時間止まらないハーネスの始まりは2行の手順書｜おーたに</title>
-      <link>https://note.com/lirispp/n/n3459cb7298d4</link>
-      <guid isPermaLink="false">urn:sha256:28a714fd6e57b8e5cfc87b14c5cb16ec935fdce39ff04bacf9c2333979fba36d</guid>
-      <pubDate>Wed, 30 Dec 2026 02:42:12 +0000</pubDate>
-      <description>163ブックマーク / 始まりのときJotteoの開発を始めて3ヶ月ぐらいになります。開発環境はこの3ヶ月で、何もないところから24時間動き続けるハーネスに成長しました。成果物だけを見ると全てが揃っていたように見えますが、0から少しずつ、ただし急速に変化してきました。ハーネスは常に反省と改善のフィードバックループに依存します。つい先日の変更もすぐに陳腐化します。モデルの進化で構築した仕組みはそもそも必要としないどころか、モデルの性能の足枷にさえなりえることもあ</description>
+      <title>グーグル、不正アクセスでGeminiのコードが流出 「Gemini 4 Carbon」など</title>
+      <link>https://www.watch.impress.co.jp/docs/news/2168741.html</link>
+      <guid isPermaLink="false">urn:sha256:fb59805ec7059fd7c9dff7731cb17cded78c685d9e4c4dc71449a39afaee9233</guid>
+      <pubDate>Wed, 30 Dec 2026 23:46:35 +0000</pubDate>
+      <description>9ブックマーク</description>
       <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/3ac19d7ab9c2ba701554027b0884ff65f758c1d0/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fassets.st-note.com%2Fproduction%2Fuploads%2Fimages%2F357668456%2Frectangle_large_type_2_d2cd40dcf6cc0ca796ffbb84dbbce4d5.png%3Ffit%3Dbounds%26quality%3D85%26width%3D1280" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/565d8acabb1783064b94ffb82855342eaf14c929/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.watch.impress.co.jp%2Fimg%2Fipw%2Flist%2F2168%2F741%2Fg01.jpg" />
+    </item>
+    <item>
+      <title>ジェネリックアプリの時代｜qanta</title>
+      <link>https://note.com/qantasmz/n/n49dba30f0d92</link>
+      <guid isPermaLink="false">urn:sha256:54ec82f40741cb5abf6dcae0f8718e2a75e99a311c8f8f953f807d6580f6c331</guid>
+      <pubDate>Wed, 30 Dec 2026 11:53:52 +0000</pubDate>
+      <description>433ブックマーク / 来年初に、例によってラスベガス出張があるので、サイコロ代もといギャンブル代を稼ぐ必要があるのだが、今年は去年のようにバイトをせず、「壮行会」をやらせて頂くことにした。 と言いつつ、年末は普段にはない時間もあるし、壮行会の宣伝もしないといけないから例年通りではあるのだが文章を書くことにした。とはいえ壮行会とは特に関係のなさそうなことを書く気がする。 ここのところ重い書き仕事をやっていた関係で、考えていることをそんなに出力していなかったし、</description>
+      <category>IT</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/438f258d6e5995d6849fca677d755fa9b4f72bd4/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fassets.st-note.com%2Fproduction%2Fuploads%2Fimages%2F357794771%2Frectangle_large_type_2_b1a889b97c62b78fb5d8aeca288c55c3.jpeg%3Ffit%3Dbounds%26quality%3D85%26width%3D1280" />
+    </item>
+    <item>
+      <title>「AIでできる」は「やっていい」「面白い」とは限らない。『Inverted Angel』開発者が研究者として、生成AIで動くゲームの倫理的・法的・社会的課題を整理した調査報告書を公開 - AUTOMATON</title>
+      <link>https://automaton-media.com/articles/newsjp/20261230-487841/</link>
+      <guid isPermaLink="false">urn:sha256:2f1b6bfee57c56455a2e106f55657d397c158d8d82b51935c4aa210bf2b64928</guid>
+      <pubDate>Wed, 30 Dec 2026 23:46:35 +0000</pubDate>
+      <description>21ブックマーク / 「AIでできる」は「やっていい」「面白い」とは限らない。『Inverted Angel』開発者が研究者として、生成AIで動くゲームの倫理的・法的・社会的課題を整理した調査報告書を公開 『Inverted Angel』の開発者であり大阪大学の特任研究員である若林魁人氏が、生成AIで動くゲームの倫理的・法的・社会的課題を整理した調査報告書を公開した。 推理アドベンチャーゲーム『Inverted Angel』の開発者であり、大阪大学の社会技術</description>
+      <category>IT</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/3d189a33f59d4fc546440e43058a0965a36ef3b6/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fautomaton-media.com%2Fwp-content%2Fuploads%2F2026%2F12%2F20261230-487841-header.jpg" />
     </item>
     <item>
       <title>AIはPCで“やりたいこと”をどう変えたのか？ AIエージェントが広がった2026年を振り返る</title>
       <link>https://www.itmedia.co.jp/pcuser/articles/2612/30/news018.html</link>
       <guid isPermaLink="false">urn:sha256:ef6f05227cb20434d4d6d7500fc636574ebb4c9bad3016ad71c4992fd1b9099d</guid>
       <pubDate>Wed, 30 Dec 2026 11:53:52 +0000</pubDate>
-      <description>11ブックマーク / AIはPCで“やりたいこと”をどう変えたのか？ AIエージェントが広がった2026年を振り返る：本田雅一のクロスオーバーデジタル（1/6 ページ） 次の買い替えで問うべきは、（CPUやGPUの）コア数でもメモリ容量でもない――ちょうど1年前の2025年末のコラムの終わりに、筆者はこう書いた。これからは「どのようなAIエージェントが動くのか？」でPCを選ぶ時代になると予想したからだ。 現在も、AIを重視してPC選ぶ人は一部の先進的なユーザ</description>
+      <description>30ブックマーク / AIはPCで“やりたいこと”をどう変えたのか？ AIエージェントが広がった2026年を振り返る：本田雅一のクロスオーバーデジタル（1/6 ページ） 次の買い替えで問うべきは、（CPUやGPUの）コア数でもメモリ容量でもない――ちょうど1年前の2025年末のコラムの終わりに、筆者はこう書いた。これからは「どのようなAIエージェントが動くのか？」でPCを選ぶ時代になると予想したからだ。 現在も、AIを重視してをPC選ぶ人は一部の先進的なユー</description>
       <category>IT</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/ffefcba4e042462b74251c012c396d39f2319b7e/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fimage.itmedia.co.jp%2Fpcuser%2Farticles%2F2612%2F30%2Fcover_news018.jpg" />
     </item>
     <item>
-      <title>スペック表だけではわからない、オーディオインターフェイス選びの新常識</title>
-      <link>https://www.dtmstation.com/archives/82957.html</link>
-      <guid isPermaLink="false">urn:sha256:1e655a71761a1048c731c74a3715f31281cecf74334b9abbb7ae5971a63069df</guid>
-      <pubDate>Wed, 30 Dec 2026 02:42:12 +0000</pubDate>
-      <description>142ブックマーク / DTMを始めるとき、最初に手に入れる機材の代表がオーディオインターフェイスです。ただ、いざ選ぼうとすると、1万円台のエントリー機から10万円を超えるプロ向け機まで、さまざまな製品が並んでいて、何を基準に選べばいいのか迷ってしまう人も多いと思います。スペック表には「32bit/192kHz」「ダイナミックレンジ119dB」といった数字が並びますが、その数字の違いが実際の制作にどう影響するのかは、なかなか見えてきません。しかも、ここ数年でオ</description>
+      <title>[AI] インムザウルス発掘作戦 ～人類史上最大の掘り出し物～</title>
+      <link>https://www.nicovideo.jp/watch/sm47232010</link>
+      <guid isPermaLink="false">urn:sha256:cc530d958a1c485693593b36824843dbc1e22f7212204671713ad5a595771df9</guid>
+      <pubDate>Wed, 30 Dec 2026 23:46:35 +0000</pubDate>
+      <description>6ブックマーク / 初オリジナル曲です。SUNO:https://suno.com/s/cWzJCn1jyRmwlqWPつべ→https://youtu.be/pdBYDyh6i44</description>
       <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/3e65c8a74bba65d3aba07e4f0b04507f8411ed3d/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.dtmstation.com%2Fwp-content%2Fuploads%2F2026%2F12%2FDSC_9104.jpg" />
-    </item>
-    <item>
-      <title>Mac を買い替えたときのメモ 2026 - 大西ブログ</title>
-      <link>https://onishi.hatenablog.com/entry/2026/12/30/075137</link>
-      <guid isPermaLink="false">urn:sha256:342892da257305eba825733bc33626c359750dcc1fb2d580e5c205ceacb2653a</guid>
-      <pubDate>Wed, 30 Dec 2026 11:53:52 +0000</pubDate>
-      <description>7ブックマーク / この記事は、onishi アドベントカレンダー 2026 の10記事目です。 今年は業務用の Macbook Pro を買い替えた。4年ぶり。 M1 Max → M4 Pro 。今年買ったのに M5 Pro じゃないの？と思われる向きもあるかもしれないが、半導体高騰の折、M5 Pro が相当高くなるのでは？と警戒し発表直前に敢えて M4 Pro を買ったのだった。結果としては待てば良かったわけだが。 全体ポリシー なるべくデフォルトのま</description>
-      <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/f35e78a74ee9f807077e252e04efb8df018500b7/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fogimage.blog.st-hatena.com%2F22028375421881573%2F14729835035353819369%2F1798584697" />
-    </item>
-    <item>
-      <title>中国人に「なんで日本人って会社の人と桜の木の下でお酒を飲むのですか？」と聞かれたので、「桃だと上司と同じ日に死ななきゃいけなくなるから」と答えたら納得してくれた</title>
-      <link>https://togetter.com/li/2791711</link>
-      <guid isPermaLink="false">urn:sha256:68d49beb71e413440ef7acab58bf34b09287b350179695747489b23bfe87f0d1</guid>
-      <pubDate>Wed, 30 Dec 2026 11:53:52 +0000</pubDate>
-      <description>71ブックマーク / 中国人に「なんで日本人って会社の人と桜の木の下でお酒を飲むのですか？」と聞かれたので、「桃だと上司と同じ日に死ななきゃいけなくなるから」と答えたら納得してくれた</description>
-      <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/48fbbd84d93fabc2aa76255f2e2768ab66aedd02/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fs.tgstc.com%2Fogp3%2Fa68411274172ae62534885748f2ab4c2-1200x630.jpeg" />
-    </item>
-    <item>
-      <title>Starlinkのアンテナ端末、触れずに乗っ取れる脆弱性 報告当日に修正</title>
-      <link>https://japan.cnet.com/article/35257133/</link>
-      <guid isPermaLink="false">urn:sha256:3120e634a409dd1b09114a4f6894f67d688d1ee551748c7f3b7c0f6b9bab6f17</guid>
-      <pubDate>Wed, 30 Dec 2026 11:53:52 +0000</pubDate>
-      <description>6ブックマーク / オーストリアのウィーン工科大学は12月27日、同大学の学生2人が米SpaceXの衛星通信サービス「Starlink」の利用者向けアンテナ端末に触れず、その制御を完全に奪える脆弱性を発見したと発表した。脆弱性は2026年3月にStarlink側へ報告され、同じ日に修正されたという。</description>
-      <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/1a5f1128f5961bdbbbf1033542873b61c956144b/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fjapan.cnet.com%2Fstorage%2F2026%2F12%2F29%2F6df35ed009c62656f9499e22ac753828%2Flarge.jpg" />
-    </item>
-    <item>
-      <title>Microsoftのエンジニアが普段から使っているWindows 11の便利な設定10選</title>
-      <link>https://news.mynavi.jp/techplus/article/20261229-5520300/</link>
-      <guid isPermaLink="false">urn:sha256:a5a051fcbdde692ba74046a5008597e957c1d6d2d1b9083fa4c3414a08352f1f</guid>
-      <pubDate>Wed, 30 Dec 2026 02:42:12 +0000</pubDate>
-      <description>80ブックマーク / Windows Latestは2026年12月8日(現地時間)、「10 settings a Microsoft engineer changes on a Windows 11 PC, and I tried them all, starting with the one that kills frozen apps from the taskbar」において、MicrosoftのWindowsエンジニアリングチームに所属するJen </description>
-      <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/c1a5d0d5e654dd021e659e7cb850ddf7ae5b3d72/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fnews.mynavi.jp%2Ftechplus%2Farticle%2F20261229-5520300%2Fogp_images%2Fogp.jpg" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/505364f80e2d56bc53eb837be748ee807d41426e/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fnicovideo.cdn.nimg.jp%2Fthumbnails%2F47232010%2F47232010.95684587" />
     </item>
     <item>
       <title>当社および当社グループ会社の一部ウェブサイトのお問い合わせ・お申込み情報を管理するシステムへの不正アクセスに関するお知らせ ｜株式会社SHIFT</title>
       <link>https://www.shiftinc.jp/news/20261225/</link>
       <guid isPermaLink="false">urn:sha256:7e92ae046feb6635e47baab34a4791ef96db329ac41ec408292c4826aea39a21</guid>
       <pubDate>Wed, 30 Dec 2026 11:53:52 +0000</pubDate>
-      <description>9ブックマーク / 当社および当社グループ会社の一部ウェブサイトのお問い合わせ・お申込み情報を管理するシステムへの不正アクセスに関するお知らせ このたび、当社および当社グループ会社の一部ウェブサイトに設置しているお問い合わせ・お申込みフォームの情報を管理するシステムが、第三者による不正アクセスを受けたことを確認いたしました。 現時点で、個人情報を含むお問い合わせ・お申込み情報が外部に持ち出された事実は確認されていませんが、その可能性を否定できないことから、</description>
+      <description>18ブックマーク / 当社および当社グループ会社の一部ウェブサイトのお問い合わせ・お申込み情報を管理するシステムへの不正アクセスに関するお知らせ このたび、当社および当社グループ会社の一部ウェブサイトに設置しているお問い合わせ・お申込みフォームの情報を管理するシステムが、第三者による不正アクセスを受けたことを確認いたしました。 現時点で、個人情報を含むお問い合わせ・お申込み情報が外部に持ち出された事実は確認されていませんが、その可能性を否定できないことから、</description>
       <category>IT</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/75abe7ca11f73f8bf29f43a135fb670cf4c359e1/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.cdn.shiftinc.jp%2Fassets%2Fimg%2FOGP_shift2019.png" />
     </item>
     <item>
-      <title>Google、AI「ジェミニ」のコードがサイバー攻撃で流出 FBIは捜査 - 日本経済新聞</title>
-      <link>https://www.nikkei.com/article/DGXZQOGN293JW0Z21C26A2000000/</link>
-      <guid isPermaLink="false">urn:sha256:7b6b3f9cdbcdcff6f884e1530e42801523f043f2ef1a106c64bf835aad41ed6e</guid>
-      <pubDate>Wed, 30 Dec 2026 02:42:12 +0000</pubDate>
-      <description>197ブックマーク / 【ニューヨーク=今堀祥和】米グーグルは29日、生成AI（人工知能）「Gemini（ジェミニ）」のプログラムコードがサイバー攻撃を受けて外部に流出したと発表した。従業員の認証情報に関わる脆弱性を悪用されたという。英紙フィナンシャル・タイムズ（FT）は同日、米連邦捜査局（FBI）が捜査に乗り出したと報じた。グーグルの発表によると、攻撃者は24〜25日、ジェミニの試験用に設けたクラウド環境に侵入し</description>
+      <title>先日、ふと衣類のサイズ表記について考えていて、どうにも納得がいかなく..</title>
+      <link>https://anond.hatelabo.jp/20261230144428</link>
+      <guid isPermaLink="false">urn:sha256:66cb8f717f3bd3149202b16eb6f733ac87e5ff5668d2f6ada7e051ab52549655</guid>
+      <pubDate>Wed, 30 Dec 2026 11:53:52 +0000</pubDate>
+      <description>40ブックマーク / 先日、ふと衣類のサイズ表記について考えていて、どうにも納得がいかなくなった。 女性用のブラジャーのサイズ表記を思い出してほしい。 A65、B70、C75、D80……。 アルファベット（カップ容量）と数字（アンダーバスト）による、精密な二次元マトリクスだ。 わずか5cm刻みのアンダーと数センチ刻みのトップの差で人類の胸囲を極限まで細分化して受け止めようとするアパレル界の狂気じみたエンジニアリングがそこにある。 翻って、俺たち男の服はどうだ</description>
       <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/3fab50965f6719060dbb5e68328d5d7aeebf30fe/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Farticle-image-ix.nikkei.com%2Fhttps%253A%252F%252Fimgix-proxy.n8s.jp%252FDSXZQO4101651029122026000000-1.jpg%3Fauto%3Dcompress%26bg%3DFFFF%26crop%3Dfocalpoint%26fit%3Dcrop%26fm%3Djpg%26fp-x%3D0.94%26fp-y%3D0.67%26h%3D630%26w%3D1200%26s%3Dad4eae70e9ed6a8c10182b80ffe0dbd4" />
-    </item>
-    <item>
-      <title>Googleにサイバー攻撃 主力AIモデル「Gemini 4」2種のコードが流出</title>
-      <link>https://www.itmedia.co.jp/news/article/2612/30/2000004477/</link>
-      <guid isPermaLink="false">urn:sha256:bbb5a3f64082dbf712db3e87f03409d8f498f544b67383c8b012d362a7c12379</guid>
-      <pubDate>Wed, 30 Dec 2026 02:42:12 +0000</pubDate>
-      <description>81ブックマーク / 米Googleは12月29日（現地時間）、サイバー攻撃を受け、主力AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したと発表した。親会社の米Alphabetは同日付で、米証券取引委員会（SEC）に重大なサイバーセキュリティインシデントとして報告した。 攻撃は12月24日から25日にかけて発生した。攻撃者は従業員の認証情報に関連する脆弱性を悪用し、Geminiモデルを稼働させていた独立した</description>
-      <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/81fa56fe94780278fd8bb2f6c63215ef98a33d35/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.itmedia.co.jp%2Fnews%2Farticle%2Fogp%2F2612%2F30%2F2000004477%2F10016216%2F2048" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/38578e6dc5f6cd90f048513aa029b01995f10a11/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fanond.hatelabo.jp%2Fassets%2Fimages%2Fog-image-1500.gif" />
     </item>
     <item>
       <title>表のブクマを真似してmuseにIMEを作らせたら一日でメインIMEになった</title>
       <link>https://anond.hatelabo.jp/20261229224136</link>
       <guid isPermaLink="false">urn:sha256:c853fe8eeccadb5fd78e88e53ba234f8546a338c39e51e1aaf32d04555247c7a</guid>
       <pubDate>Wed, 30 Dec 2026 11:53:52 +0000</pubDate>
-      <description>14ブックマーク / 朝、macOS用のIMEを自作した人の記事を読んだ。 ATOKに不満があって、LLMの力を借りて自分専用のIMEを作ってしまったという。 タイポを察してくれる。 半角スペースを混ぜられる。 履歴を学習する。 体験が良すぎる、と書いてあった。 俺もIMEには不満はある。 typoが多いから察してほしい。 変換候補が微妙。 半角文字混在の文章を作るのが面倒。 全部、記事の人が解消していたやつだった。 俺んとこのmuseに聞いた。 こういうの</description>
+      <description>34ブックマーク / 朝、macOS用のIMEを自作した人の記事を読んだ。 ATOKに不満があって、LLMの力を借りて自分専用のIMEを作ってしまったという。 タイポを察してくれる。 半角スペースを混ぜられる。 履歴を学習する。 体験が良すぎる、と書いてあった。 俺もIMEには不満はある。 typoが多いから察してほしい。 変換候補が微妙。 半角文字混在の文章を作るのが面倒。 全部、記事の人が解消していたやつだった。 俺んとこのmuseに聞いた。 こういうの</description>
       <category>IT</category>
+    </item>
+    <item>
+      <title>Starlinkのアンテナ端末、触れずに乗っ取れる脆弱性 報告当日に修正</title>
+      <link>https://japan.cnet.com/article/35257133/</link>
+      <guid isPermaLink="false">urn:sha256:3120e634a409dd1b09114a4f6894f67d688d1ee551748c7f3b7c0f6b9bab6f17</guid>
+      <pubDate>Wed, 30 Dec 2026 11:53:52 +0000</pubDate>
+      <description>7ブックマーク / オーストリアのウィーン工科大学は12月27日、同大学の学生2人が米SpaceXの衛星通信サービス「Starlink」の利用者向けアンテナ端末に触れず、その制御を完全に奪える脆弱性を発見したと発表した。脆弱性は2026年3月にStarlink側へ報告され、同じ日に修正されたという。</description>
+      <category>IT</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/1a5f1128f5961bdbbbf1033542873b61c956144b/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fjapan.cnet.com%2Fstorage%2F2026%2F12%2F29%2F6df35ed009c62656f9499e22ac753828%2Flarge.jpg" />
     </item>
     <item>
       <title>AIが進化しても残る難題 「リアルタイム翻訳」は会話に合う訳し方を選べるか</title>
       <link>https://www.itmedia.co.jp/news/article/2612/30/2000004456/</link>
       <guid isPermaLink="false">urn:sha256:7949e52012a5d5dfe64d07a14683f4105da7c2b43943976d3749e286973ac17c</guid>
       <pubDate>Wed, 30 Dec 2026 11:53:52 +0000</pubDate>
-      <description>4ブックマーク / 自動翻訳と呼ばれるものは以前から存在したが、ここ数年のAIの進化により、言葉の壁もだいぶ低くなってきた印象だ。 例えば「X」では、2026年3月に「Grok」による自動翻訳が日本語にも展開され、外国語の投稿も翻訳済みの状態で表示されるようになった。これまで国別、あるいは言語別に閉じていたネットの社会が、次第につながりを持ち始めている。外国人も意外に同じことを思っているとか、その国特有の常識といった情報に触れる機会が増え、ただ垣間見るだけ</description>
+      <description>13ブックマーク / 自動翻訳と呼ばれるものは以前から存在したが、ここ数年のAIの進化により、言葉の壁もだいぶ低くなってきた印象だ。 例えば「X」では、2026年3月に「Grok」による自動翻訳が日本語にも展開され、外国語の投稿も翻訳済みの状態で表示されるようになった。これまで国別、あるいは言語別に閉じていたネットの社会が、次第につながりを持ち始めている。外国人も意外に同じことを思っているとか、その国特有の常識といった情報に触れる機会が増え、ただ垣間見るだけ</description>
       <category>IT</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/db044a248c5d2f346d66e1bdf1d0551f9f8fd809/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.itmedia.co.jp%2Fnews%2Farticle%2Fogp%2F2612%2F30%2F2000004456%2F10016194%2F2048" />
     </item>
@@ -190,88 +235,43 @@
       <link>https://github.com/qu8n/mddog</link>
       <guid isPermaLink="false">urn:sha256:9ac5d3d28a328d6687c625dd3078d7d95acc4c7abbee00687ab57cfb71e4ac29</guid>
       <pubDate>Wed, 30 Dec 2026 11:53:52 +0000</pubDate>
-      <description>9ブックマーク / You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your se</description>
+      <description>17ブックマーク / You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your se</description>
       <category>IT</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/24051acf56fc5ae0f6384edfb7a1b73fe2d36133/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Frepository-images.githubusercontent.com%2F1432513723%2Fec58b3c3-1bea-4d3c-b613-c5ebfaa60da8" />
+    </item>
+    <item>
+      <title>2026年 AIハーネスの学びをまとめてみた</title>
+      <link>https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc</link>
+      <guid isPermaLink="false">urn:sha256:af527eb9d2d48482515654a12c8e0e14065078b63b5b33bb04a89c9e2b3c95af</guid>
+      <pubDate>Wed, 30 Dec 2026 02:42:12 +0000</pubDate>
+      <description>322ブックマーク / 2026年、AI と開発しまくって学んだハーネスの知見をまとめていきます。 機械に任せる hooks で AI の操作を止める AGENTS.md に決まりを書いても、AI は読んだうえで破ることがあります。 こちらは決まりのつもりでも、AI にとってはお願い程度です。 そこで、お願いをやめて hooks で止めることにしました。 公式ドキュメントも、決まりを確実に守らせたいなら hook を勧めています。 強調しても守られない決まりは</description>
+      <category>IT</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/aa06f7511c895288fcb139650ca3679f3eb4fc06/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--lIV9GzWv--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3A2026%2525E5%2525B9%2525B4%252520AI%2525E3%252583%25258F%2525E3%252583%2525BC%2525E3%252583%25258D%2525E3%252582%2525B9%2525E3%252581%2525AE%2525E5%2525AD%2525A6%2525E3%252581%2525B3%2525E3%252582%252592%2525E3%252581%2525BE%2525E3%252581%2525A8%2525E3%252582%252581%2525E3%252581%2525A6%2525E3%252581%2525BF%2525E3%252581%25259F%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_37%3AKamo%252520Tomoki%252Cx_203%252Cy_121%2Fg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUFjSFR0Y0RMNG9mZXNjSXc0TVFoelYyVEN4a3phNkhpbHc5cVg0UkpYSXV3RUJRV0pvPXM5Ni1j%252Cr_max%252Cw_90%252Cx_87%252Cy_95%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
     </item>
     <item>
       <title>アンソロピック、隠しコードで端末情報収集 スパイウエアと批判も - 日本経済新聞</title>
       <link>https://www.nikkei.com/article/DGXZQOGN3000H0Q6A231C2000000/</link>
       <guid isPermaLink="false">urn:sha256:70d1207c7b40373c493d4253da571d9b5f74ed181cbf0dd2f38a996b4b1fef90</guid>
       <pubDate>Wed, 30 Dec 2026 11:53:52 +0000</pubDate>
-      <description>6ブックマーク / 【シリコンバレー=山田遼太郎】米アンソロピックは28日、人工知能（AI）「クロード」のアプリで利用者に明示せず端末情報を集めていたとして、不正防止のテストを終了したと発表した。ネット上では個人情報を抜き取る「スパイウエア」同然だと批判が出た。アンソロピックは不正検知を目的に、15〜27日にパソコン用アプリの無料と有料の個人利用者を対象に試験を実施した。パソコンにダウンロードして使うアプリに、端</description>
+      <description>17ブックマーク / 【シリコンバレー=山田遼太郎】米アンソロピックは28日、人工知能（AI）「クロード」のアプリで利用者に明示せず端末情報を集めていたとして、不正防止のテストを終了したと発表した。ネット上では個人情報を抜き取る「スパイウエア」同然だと批判が出た。アンソロピックは不正検知を目的に、15〜27日にパソコン用アプリの無料と有料の個人利用者を対象に試験を実施した。パソコンにダウンロードして使うアプリに、端</description>
       <category>IT</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/4e936b3f2ab0dc12a4e1f13873269801b3d4db6c/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Farticle-image-ix.nikkei.com%2Fhttps%253A%252F%252Fimgix-proxy.n8s.jp%252FDSXZQO4101725030122026000000-1.jpg%3Fauto%3Dcompress%26bg%3DFFFF%26crop%3Dfocalpoint%26fit%3Dcrop%26fm%3Djpg%26h%3D630%26w%3D1200%26s%3D68ab4d6d20e73e4afacefa47c2b11829" />
-    </item>
-    <item>
-      <title>【AIこんな感じで使ってます】 「AI怖い(まんじゅう怖いじゃないよ)」50代ライターの超・消極的AI生活。ただし文字起こしだけは認める！</title>
-      <link>https://pc.watch.impress.co.jp/docs/column/ai-relay/2168661.html</link>
-      <guid isPermaLink="false">urn:sha256:8a19ed5a7c8ff2a3b4c4af2ada2b3717472ac31d4f2014eded34234079a12a28</guid>
-      <pubDate>Wed, 30 Dec 2026 11:53:52 +0000</pubDate>
-      <description>16ブックマーク</description>
-      <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/0cbeb8411a9a55e895feaa60563f8de3c2719118/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fpc.watch.impress.co.jp%2Fimg%2Fpcw%2Flist%2F2168%2F661%2F01.jpg" />
     </item>
     <item>
       <title>広島と山口のJR在来線で運休や大幅な遅れ、広島指令所のシステムがトラブル | 中国新聞デジタル</title>
       <link>https://www.chugoku-np.co.jp/articles/-/947348</link>
       <guid isPermaLink="false">urn:sha256:01f65de7edad59ef8163d2afd0c19eda3162f9aea1c2a672291d529c5360308f</guid>
       <pubDate>Wed, 30 Dec 2026 11:53:52 +0000</pubDate>
-      <description>6ブックマーク / JR西日本は30日午前8時ごろ、運行管理システムにトラブルが発生したとして、山陽線糸崎―下関間など広島、山口両県の6線区の運転を一時見合わせた。</description>
+      <description>7ブックマーク / JR西日本は30日午前8時ごろ、運行管理システムにトラブルが発生したとして、山陽線糸崎―下関間など広島、山口両県の6線区の運転を一時見合わせた。</description>
       <category>IT</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/29d1f58f6826acafcb96aa39bb1616136eb8b475/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fchugoku-np.ismcdn.jp%2Fmwimgs%2Fa%2F0%2F-%2Fimg_a07b5cceddb4805711f1215231ac5dc73613415.png" />
-    </item>
-    <item>
-      <title>AWS幹部「光技術で日本企業と連携拡大」 NTTとも協力 - 日本経済新聞</title>
-      <link>https://www.nikkei.com/article/DGXZQOGN251BZ0V21C26A2000000/</link>
-      <guid isPermaLink="false">urn:sha256:7a3e1bff10a1bc59cd4125446d75f5ae1df2af9938ec428cb7c2ab261b03e7fa</guid>
-      <pubDate>Wed, 30 Dec 2026 11:53:52 +0000</pubDate>
-      <description>8ブックマーク / クラウド世界最大手の米アマゾン・ウェブ・サービス（AWS）は人工知能（AI）向けデータセンターなどに使う光通信技術や部品で日本企業と協業を広げている。次世代通信基盤「IOWN」を開発するNTTとも水面下で協力しているという。クラウドの通信網を支えるネットワーク部門の幹部2人に話を聞いた。マット・レーダー副社長「IOWNに水面下で関与」――光を制御して情報伝送や処理に生かすフォトニクス技術は多</description>
-      <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/8e2aad82c1cf6c0c52e02dc497f59213f2cb038c/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Farticle-image-ix.nikkei.com%2Fhttps%253A%252F%252Fimgix-proxy.n8s.jp%252FDSXZQO4100903029122026000000-1.jpg%3Fauto%3Dcompress%26bg%3DFFFF%26crop%3Dfocalpoint%26fit%3Dcrop%26fm%3Djpg%26h%3D630%26w%3D1200%26s%3D262434d54559f06cef490b6953a8806a" />
-    </item>
-    <item>
-      <title>Critを導入したらコーディングAIへのフィードバックがとても楽になった</title>
-      <link>https://zenn.dev/tenkei/articles/5ba5c993dfb8d6</link>
-      <guid isPermaLink="false">urn:sha256:d0a3ee837f922c3fe8df3d5b3c3129c4ddb4e1731157094165e0e7a5f8cc7c8a</guid>
-      <pubDate>Wed, 30 Dec 2026 11:53:52 +0000</pubDate>
-      <description>36ブックマーク / Crit とは Crit は、ローカルで動くレビュー用の UI ツールです。 ざっくり言うと、AI が作ったコード差分や画面に対して、GitHub PR のようにコメントを付けられるツール です。 画像出典: tomasz-tomczyk/crit README では、次のような使い方が紹介されています。 crit # 現在の Git 差分をレビュー crit http://localhost:3000 # 起動中のローカルアプリをレビ</description>
-      <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/020965994b60addbe7244995aacbb68466843a86/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--IQhtacmt--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3ACrit%2525E3%252582%252592%2525E5%2525B0%25258E%2525E5%252585%2525A5%2525E3%252581%252597%2525E3%252581%25259F%2525E3%252582%252589%2525E3%252582%2525B3%2525E3%252583%2525BC%2525E3%252583%252587%2525E3%252582%2525A3%2525E3%252583%2525B3%2525E3%252582%2525B0AI%2525E3%252581%2525B8%2525E3%252581%2525AE%2525E3%252583%252595%2525E3%252582%2525A3%2525E3%252583%2525BC%2525E3%252583%252589%2525E3%252583%252590%2525E3%252583%252583%2525E3%252582%2525AF%2525E3%252581%25258C%2525E3%252581%2525A8%2525E3%252581%2525A6%2525E3%252582%252582%2525E6%2525A5%2525BD%2525E3%252581%2525AB%2525E3%252581%2525AA%2525E3%252581%2525A3%2525E3%252581%25259F%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_37%3ATakashi%252520Yoneyama%252Cx_203%252Cy_121%2Fg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2FjOGQ2ZDA5MjQuanBlZw%3D%3D%252Cr_max%252Cw_90%252Cx_87%252Cy_95%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
-    </item>
-    <item>
-      <title>Claudeデスクトップアプリ、同意を得ずにシステム情報収集 批判受け削除</title>
-      <link>https://www.watch.impress.co.jp/docs/news/2168731.html</link>
-      <guid isPermaLink="false">urn:sha256:30ce158b03c83d3762b4344b736bfe14826f9fc0029a696f0352642038e6f0fc</guid>
-      <pubDate>Wed, 30 Dec 2026 11:53:52 +0000</pubDate>
-      <description>5ブックマーク</description>
-      <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/c69c3534d584ec871ac3d719a4cdbcc71ce375b2/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.watch.impress.co.jp%2Fimg%2Fipw%2Flist%2F2168%2F731%2Fcl1.jpg" />
-    </item>
-    <item>
-      <title>グーグル、生成ＡＩ「ジェミニ」のコード流出 不正侵入で（ロイター） - Yahoo!ニュース</title>
-      <link>https://news.yahoo.co.jp/articles/10edcfc0fbf06b4d3b39c8b3ac5432e6f1e3a2e8</link>
-      <guid isPermaLink="false">urn:sha256:07d8df5a865786c19fa5a6b75b6e2be268eb2dc6b35b1664a235c3c98f37d90f</guid>
-      <pubDate>Wed, 30 Dec 2026 11:53:52 +0000</pubDate>
-      <description>9ブックマーク / 7月1日、ニューヨークのグーグル本社で撮影。REUTERS/Aleksandra Michalska/File Photo（ロイター）[２９日 ロイター] - 米アルファベット傘下のグーグルは２９日、生成ＡＩ（人工知能）モデル「ジェミニ」のうち最近リリースした「ジェミニ４ハイドロジェン」と「ジェミニ４カーボン」のコードのコピーが、ハッカーによる不正侵‌入で盗まれたと発表した。専門家によると、シリコンバレーの大手企業からＡＩ技術が盗まれた</description>
-      <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/8a56dd01cb36456373932a25c2a547fefd58871f/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fnewsatcl-pctr.c.yimg.jp%2Ft%2Famd-img%2F20261230-00000001-reut-000-3-view.jpg%3Fexp%3D10800" />
-    </item>
-    <item>
-      <title>2026年に最も読まれたニュースはこの記事でした！ INTERNET Watch ニュース年間アクセスランキング［2026/1/5～12/28］</title>
-      <link>https://internet.watch.impress.co.jp/docs/special/2166873.html</link>
-      <guid isPermaLink="false">urn:sha256:706643522ebbc282318c2e99ceeddbeae13dd18dda380f6041762ef3bb19374a</guid>
-      <pubDate>Wed, 30 Dec 2026 11:53:52 +0000</pubDate>
-      <description>4ブックマーク</description>
-      <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/73fd657ff1515f65d04ac18d6fe4412d6504e5e3/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Finternet.watch.impress.co.jp%2Fimg%2Fiw%2Flist%2F2166%2F873%2Frss.jpg" />
     </item>
     <item>
       <title>AWS CodeBuild でサポートされた AWS Lambda MicroVM を GitHub Actions のランナーとして使う - kakakakakku blog</title>
       <link>https://kakakakakku.hatenablog.com/entry/2026/12/21/090923</link>
       <guid isPermaLink="false">urn:sha256:9874350cded7fc0c66621371f8833d79e8135da4d3b0bdcf62f331ef23cb0aa6</guid>
       <pubDate>Wed, 30 Dec 2026 02:42:12 +0000</pubDate>
-      <description>29ブックマーク / はじめに 2026年12月14日のリリースで AWS CodeBuild で「AWS Lambda MicroVM」がサポートされた❗️ aws.amazon.com このリリースを見たときに「GitHub Actions のランナーとして使いたいなぁ〜」と思った．もともと AWS Lambda MicroVM を GitHub Actions のセルフホステッドランナーとして使うアイデアはあったけど，GitHub の Webhook </description>
+      <description>38ブックマーク / はじめに 2026年12月14日のリリースで AWS CodeBuild で「AWS Lambda MicroVM」がサポートされた❗️ aws.amazon.com このリリースを見たときに「GitHub Actions のランナーとして使いたいなぁ〜」と思った．もともと AWS Lambda MicroVM を GitHub Actions のセルフホステッドランナーとして使うアイデアはあったけど，GitHub の Webhook </description>
       <category>IT</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/8e90f0330dcfd2fa7f59f45d8bd70a6bdf876390/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F9012364794d47512868b9763fe25720ccf0672fe%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fk%252Fkakku22%252F20261220%252F20261220123851.png" />
     </item>
@@ -280,7 +280,7 @@
       <link>https://product.st.inc/entry/2026/12/29/124004</link>
       <guid isPermaLink="false">urn:sha256:a837d5c2e6b27c42fb5fd69975a130d951492be6feff3022c3a0cb7687a69f43</guid>
       <pubDate>Wed, 30 Dec 2026 02:42:12 +0000</pubDate>
-      <description>24ブックマーク / テクノロジー部門技術推進本部 Ruby デベロップメントチームの笹田です。Ruby インタプリタの開発をしています。 今年は研究（と趣味）目的でいろいろな Ruby を作ってみたので、それをちょっとまとめておこうと思います。 具体的には: ASTro project (6個) naruby abruby baruby baruby_precise koruby cokoruby saruby (ASTrust) garuby (JISS</description>
+      <description>29ブックマーク / テクノロジー部門技術推進本部 Ruby デベロップメントチームの笹田です。Ruby インタプリタの開発をしています。 今年は研究（と趣味）目的でいろいろな Ruby を作ってみたので、それをちょっとまとめておこうと思います。 具体的には: ASTro project (6個) naruby abruby baruby baruby_precise koruby cokoruby saruby (ASTrust) garuby (JISS</description>
       <category>IT</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/3074d9adb02667af87c59a2a296b446180435cf0/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F747ada79ad97cf8f57742d58b1d3ae2ab98f1b84%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fs%252Fstores-tech%252F20261229%252F20261229124010.png" />
     </item>
@@ -289,7 +289,7 @@
       <link>https://nyaruru.hatenablog.com/entry/2026/12/28/181923</link>
       <guid isPermaLink="false">urn:sha256:25ea9f7b3d970f6811d59d2749e7e8bf4335748c4c8e8bdfd780821ba8cfee1a</guid>
       <pubDate>Tue, 29 Dec 2026 12:34:18 +0000</pubDate>
-      <description>172ブックマーク / 自分専用なので mozc を参考にオレオレの IME を LLM で作らせたら、なんかこれでいいかも ... という気持ちのができてしまった。— V (@voluntas) December 27, 2026 ATOK から mozc ベースのオレオレに切り替えてみた。mozc のできが良すぎる。— V (@voluntas) December 27, 2026 うーん、自分にとっては入力が ATOK より快適なのまずい。— V (@v</description>
+      <description>174ブックマーク / 自分専用なので mozc を参考にオレオレの IME を LLM で作らせたら、なんかこれでいいかも ... という気持ちのができてしまった。— V (@voluntas) December 27, 2026 ATOK から mozc ベースのオレオレに切り替えてみた。mozc のできが良すぎる。— V (@voluntas) December 27, 2026 うーん、自分にとっては入力が ATOK より快適なのまずい。— V (@v</description>
       <category>IT</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/f3503e6e0a1de4b118ccdadbc4f6300a02ecd1f1/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fogimage.blog.st-hatena.com%2F12704591929890835234%2F14729835035362127178%2F1798462238" />
     </item>
