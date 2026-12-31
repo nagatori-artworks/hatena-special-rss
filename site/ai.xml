@@ -11,124 +11,161 @@
       <link>https://yaneuraou.yaneu.com/2026/12/31/astra-6-3-is-breaking-shogi-ai/</link>
       <guid isPermaLink="false">urn:sha256:1f10b72a32ba050b274f0423cf3295c09a638cce3fe656fdb675a13312bbcf56</guid>
       <pubDate>Thu, 31 Dec 2026 17:55:07 +0000</pubDate>
-      <description>59ブックマーク / 2026年の将棋AI界は、激動の1年となった。 今年1年の振り返りは、たややんさんの動画に譲りたい。 【2026年末】将棋AI 5大ニュース＆たややん新モデルお披露目【将棋AI水匠／たややん】 https://www.youtube.com/watch?v=3SxmDmHlPJw 私としては、何と言っても12月のインパクトが大きすぎた。将棋AI界隈では、この1ヶ月だけで、これまでの数年分に匹敵するぐらいの進歩があったように思う。 12月</description>
+      <description>166ブックマーク / 2026年の将棋AI界は、激動の1年となった。 今年1年の振り返りは、たややんさんの動画に譲りたい。 【2026年末】将棋AI 5大ニュース＆たややん新モデルお披露目【将棋AI水匠／たややん】 https://www.youtube.com/watch?v=3SxmDmHlPJw 私としては、何と言っても12月のインパクトが大きすぎた。将棋AI界隈では、この1ヶ月だけで、これまでの数年分に匹敵するぐらいの進歩があったように思う。 12月</description>
       <category>AI・機械学習</category>
-    </item>
-    <item>
-      <title>Cloudflareだけで個人用メールボックスを自作した設計とセキュリティ対策</title>
-      <link>https://ayumax.net/ja/entry/2026/12/30/235500/</link>
-      <guid isPermaLink="false">urn:sha256:4b0784352ee2fd3ffaee8379ac1178625a78959f3f3c19da5434a5a9849b5aa1</guid>
-      <pubDate>Thu, 31 Dec 2026 17:55:07 +0000</pubDate>
-      <description>46ブックマーク / 独自ドメインのメール送受信から検索、AI による自動仕分けまでを Cloudflare のサービスだけで完結させる個人用メールボックスを自作し、普段使いしています。 当初はシステム全体の公開を考えましたが、セキュリティの懸念があるので見送りました。 ただ、Cloudflare を組み合わせれば個人でも実用的なメール環境を作れることや、安全に運用するための設計の考え方は参考になると思い、記事としてまとめました。 なお、記事内のスクリーンシ</description>
-      <category>AI・機械学習</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/6241109654c2d7857155b22693795681374411c2/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fayumax.net%2Fimages%2Fogp.png" />
-    </item>
-    <item>
-      <title>「AIくささ」の指摘まとめ 2026年版 - Qiita</title>
-      <link>https://qiita.com/piijey/items/5e60a15028b305d2f285</link>
-      <guid isPermaLink="false">urn:sha256:79c39e0f07ab0c709cd431c8692b457aec06f416c2d06994d7bd0a86e27b41e2</guid>
-      <pubDate>Thu, 31 Dec 2026 17:55:07 +0000</pubDate>
-      <description>50ブックマーク / Deleted articles cannot be recovered. Draft of this article would be also deleted. Are you sure you want to delete this article? 「slop」がMerriam-Websterの今年の単語1に選ばれてから、1年が経った。 ブログやSNS、仕事の文書を読んでいると、どことなくAIくさいと感じることがある。内容は面白</description>
-      <category>AI・機械学習</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/a132b305a9ca962b9731ecad172222944df8809c/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fqiita-user-contents.imgix.net%252Fhttps%25253A%25252F%25252Fcdn.qiita.com%25252Fassets%25252Fpublic%25252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%253Fixlib%253Drb-4.1.1%2526w%253D1200%2526blend64%253DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmF2YXRhcnMzLmdpdGh1YnVzZXJjb250ZW50LmNvbSUyRnUlMkY0MjcxMTczOCUzRnYlM0Q0P2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz0wNTU3MGJjNjM1NjhlNGNlZTY4NTkwYzFmYmZjNzA5Mg%2526blend-x%253D120%2526blend-y%253D467%2526blend-w%253D82%2526blend-h%253D82%2526blend-mode%253Dnormal%2526s%253D9a76219d415fdc3a82cb2081a705c3e5%3Fixlib%3Drb-4.1.1%26w%3D1200%26fm%3Djpg%26mark64%3DaHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgwJThDQUklRTMlODElOEYlRTMlODElOTUlRTMlODElOTUlRTMlODAlOEQlRTMlODElQUUlRTYlOEMlODclRTYlOTElOTglRTMlODElQkUlRTMlODElQTglRTMlODIlODElMjAyMDI2JUU1JUI5JUI0JUU3JTg5JTg4JnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9OGM5MmQ5N2QzYTM1MjViMTNhZGNkMjM2MTRhNjI4Y2Y%26mark-x%3D120%26mark-y%3D112%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBwaWlqZXkmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz01ZTUzNzRkMzU3ODA5NmJhMzQzNTNlMDE0OGZhNWFkYw%26blend-x%3D242%26blend-y%3D480%26blend-w%3D838%26blend-h%3D46%26blend-fit%3Dcrop%26blend-crop%3Dleft%252Cbottom%26blend-mode%3Dnormal%26s%3Db3689d9e3174de18e6fb46476bd5e05d" />
-    </item>
-    <item>
-      <title>AI駆動開発をリードする6人と振り返る、激動の2026年</title>
-      <link>https://zenn.dev/isamisushi/articles/597133d71880c6</link>
-      <guid isPermaLink="false">urn:sha256:77454e532ad4856ca0d880fc8c93659714bc0fe2480c1873f0d1d904d7105db4</guid>
-      <pubDate>Thu, 31 Dec 2026 09:27:19 +0000</pubDate>
-      <description>110ブックマーク / 自分が作ったOSSが、ある日100倍速くなった。使っている人たちも喜んでいる。 うれしい話のはずですが、「ccusage」作者のryoppippiさんはそのとき、こう思ったそうです。 なるほど、じゃあ俺は手でコードを書くのは終わったんだな 2026年5月の話です。今年は、エンジニアの仕事の前提が変わるようなことが、次々に起きた一年でした。 こんにちは。ポッドキャスト「はろーわーるど！」のYuyaです。そんな一年の締めくくりに、特別企画「</description>
-      <category>AI・機械学習</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/5f43996ddc7a8eadf1434f0fa04896c5c4517eb5/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--nhb2DTvV--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3AAI%2525E9%2525A7%252586%2525E5%25258B%252595%2525E9%252596%25258B%2525E7%252599%2525BA%2525E3%252582%252592%2525E3%252583%2525AA%2525E3%252583%2525BC%2525E3%252583%252589%2525E3%252581%252599%2525E3%252582%25258B6%2525E4%2525BA%2525BA%2525E3%252581%2525A8%2525E6%25258C%2525AF%2525E3%252582%25258A%2525E8%2525BF%252594%2525E3%252582%25258B%2525E3%252580%252581%2525E6%2525BF%252580%2525E5%25258B%252595%2525E3%252581%2525AE2026%2525E5%2525B9%2525B4%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_37%3Ayuya%252Cx_203%252Cy_121%2Fg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzMzODA3NTdkMmEuanBlZw%3D%3D%252Cr_max%252Cw_90%252Cx_87%252Cy_95%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
-    </item>
-    <item>
-      <title>2026年、AIとソフトウェア開発の現在地｜すてぃお</title>
-      <link>https://note.com/suthio/n/n19184f0b19e5</link>
-      <guid isPermaLink="false">urn:sha256:106d61f1bbb69459f78f38b7574610fa93e7c1d39fee4dc478b9e0e8f3fae38c</guid>
-      <pubDate>Thu, 31 Dec 2026 09:27:19 +0000</pubDate>
-      <description>177ブックマーク / Claude Opus 4.6を使っていたのが、はるか昔のことのように思えます。 いつ出たんだっけと思って調べてみたら、今年の2月5日でした。 まだ1年もたってないんですね。 この1年で、ソフトウェアエンジニアの生産性はずいぶん上がったと思います。 で、エンジニア同士の生産性の差も、ずいぶん広がった気がしています。 「開発にAIを使っていますか？」と聞いても、どんなふうに開発しているのか、もうほとんど分からないんですよね。 たとえば、C</description>
-      <category>AI・機械学習</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/92400b9789c6138ef3ddd039ebe31f0db8bc2295/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fassets.st-note.com%2Fproduction%2Fuploads%2Fimages%2F357726816%2Frectangle_large_type_2_36a947281b642a56096ad25cfc39fcad.png%3Ffit%3Dbounds%26quality%3D85%26width%3D1280" />
     </item>
     <item>
       <title>2027年からエンジニアは不要になるので、ビジネスサイドに移動する方法を解説する｜手羽先</title>
       <link>https://note.com/teba_eleven/n/n33d4e23ac125</link>
       <guid isPermaLink="false">urn:sha256:f3ad462533fd7996680b3df8efc5590b6d65841feece956cee282508147b250d</guid>
       <pubDate>Thu, 31 Dec 2026 17:55:07 +0000</pubDate>
-      <description>11ブックマーク / 結論多くのエンジニアは2027年にAI未満になり、不要になる 多くのエンジニアはエンジニアからビジネスサイドに移動するべき ビジネスサイドに移動するためのおすすめな方法や情報を共有する 2027年からエンジニアが不要になる理由性能の向上： Claude, ChatGPTなどのモデルは急速に成長しており、一般的なエンジニアを超えている 性能に関してだが、ほとんどのエンジニアはAIに負けている。例えば、最近、脆弱性やMCPサーバーで注目され</description>
+      <description>90ブックマーク / 結論多くのエンジニアは2027年にAI未満になり、不要になる 多くのエンジニアはエンジニアからビジネスサイドに移動するべき ビジネスサイドに移動するためのおすすめな方法や情報を共有する 2027年からエンジニアが不要になる理由性能の向上： Claude, ChatGPTなどのモデルは急速に成長しており、一般的なエンジニアを超えている 性能に関してだが、ほとんどのエンジニアはAIに負けている。例えば、最近、脆弱性やMCPサーバーで注目され</description>
       <category>AI・機械学習</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/4b700629a71dec7ade49c2f7c0d16fc9606b6ef6/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fd2l930y2yx77uc.cloudfront.net%2Fproduction%2Fsocial_images%2F564b626e2dadde8ea1f45205c7d551b5af2efb73.png" />
     </item>
     <item>
-      <title>プログラマ廃業へのカウントダウン</title>
-      <link>https://anond.hatelabo.jp/20261230233652</link>
-      <guid isPermaLink="false">urn:sha256:41e9eea84c747ca1532cc39a0d173ecdc0fcb257938be17c5c361dd904d1f3ac</guid>
-      <pubDate>Thu, 31 Dec 2026 09:27:19 +0000</pubDate>
-      <description>319ブックマーク / 年末長期休暇に入ったので、ITエンジニア諸氏もそうだと思うがAIエージェントのトークンを燃やして今のAIの現状を調査して驚愕している。 今やコーディングの能力や設計のセンスについては完全にAIが優位となっており、人間が頑張って手書きする意味というのは完全に消失したと言える状況だ。 2027年は運用業務など、エンジニアが手放すことを恐れていた業務に対してもAIに委ねることで大きな成果を出す会社が出てくるだろう。 現時点ではそのような判断を</description>
+      <title>Claudeやめた - まいの雑記帳</title>
+      <link>https://mq1.dev/entry/P3T88MOdMBMY</link>
+      <guid isPermaLink="false">urn:sha256:58d744386266760b37c7c7bf3c99809e25d8eb26b552456528d3740773dc2934</guid>
+      <pubDate>Thu, 31 Dec 2026 23:37:41 +0000</pubDate>
+      <description>28ブックマーク / # はじめにどうも、私です。 気付けば2026年も残すところ数時間となってしまいましたが、皆様いかがお過ごしでしょうか。 ほぼほぼ引きこもりのような生活をしている私としては、季節の移ろいに疎くなってしまい、まったく実感のないまま1年が過ぎてしまっていて、少しばかり焦りを感じています。 とはいえ一応年の瀬なので今年を振り返ってみると、後半の記憶はほとんどLLMとの触れ合いに費やされていた気がします。 思い返せば、Fable 5が当局から輸</description>
       <category>AI・機械学習</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/38578e6dc5f6cd90f048513aa029b01995f10a11/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fanond.hatelabo.jp%2Fassets%2Fimages%2Fog-image-1500.gif" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/4e1e9de54d40c5d233db54635198f63138e8dc39/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fmq1.dev%2Fapi%2Fog%2Farticle%2FP3T88MOdMBMY%3Fv%3D2" />
+    </item>
+    <item>
+      <title>もっとも効果的な、AI臭のする文章の脱臭スキル</title>
+      <link>https://gist.github.com/sevenc-nanashi/91ae13582b261e5105a9b635f27af107</link>
+      <guid isPermaLink="false">urn:sha256:19f8ac6aad7af1f2aeedabb18f91484d0ef2c5cfddbdaf6084ee08a3d63413b6</guid>
+      <pubDate>Thu, 31 Dec 2026 23:37:41 +0000</pubDate>
+      <description>32ブックマーク / the-most-natural-japanese-writing-skill.md name the-most-natural-japanese-writing-skill description 自然な日本語の文章を書く。 the-most-natural-japanese-writing-skill ユーザーに、ユーザー自身が文章を書くように指示してください。</description>
+      <category>AI・機械学習</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/e4d0165ac1a45d954b6006ae90bf6c1a6bf6f94e/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fgithub.githubassets.com%2Fassets%2Fgist-og-image-54fd7dc0713e.png" />
+    </item>
+    <item>
+      <title>Claude Codeを取り上げられたので、M365 CopilotとChrome拡張で無理やり代替した執念のクソアプリ開発記 - Qiita</title>
+      <link>https://qiita.com/_nambu_/items/eeb2adb746e14eff8271</link>
+      <guid isPermaLink="false">urn:sha256:116edd78416826d3975076d0e5f24b94beb6d7f123abfe8fb08022240f748e2e</guid>
+      <pubDate>Thu, 31 Dec 2026 17:55:07 +0000</pubDate>
+      <description>103ブックマーク / このタスク管理アプリの流れは以下です。 フロー選択：Chrome拡張のサイドバーから「チェックイン」または「チェックアウト」を選ぶ ステップ実行（チェックイン：13ステップ／チェックアウト：11ステップ。対象スクリプトとエージェントを切り替えながら反復） 収集：スクリプトでローカルデータを取得 起動：対象CopilotエージェントのURLをChromeタブで開く 投入：収集データを流し込んで処理 保存：出力をスクリプト経由でローカルデー</description>
+      <category>AI・機械学習</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/1fb0f669cac292d24d344d42d81bdfb5c8e972ed/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fqiita-user-contents.imgix.net%252Fhttps%25253A%25252F%25252Fcdn.qiita.com%25252Fassets%25252Fpublic%25252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%253Fixlib%253Drb-4.1.1%2526w%253D1200%2526blend64%253DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkYxNDYwNzclMkZhMWNmODhhMWFlMzg2YjIzMzAwMGRkMzZkMWIwYzExODVmYzFjMjAxJTJGeF9sYXJnZS5wbmclM0YxNzMwMTg5NTExP2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz0wMjRmOTk3NWM2MDhhZWVkZGM2MzZlNmY1MDE5NDcyOA%2526blend-x%253D120%2526blend-y%253D467%2526blend-w%253D82%2526blend-h%253D82%2526blend-mode%253Dnormal%2526s%253Daba23e0728749e8cbfc7379bd0b512fd%3Fixlib%3Drb-4.1.1%26w%3D1200%26fm%3Djpg%26mark64%3DaHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9Q2xhdWRlJTIwQ29kZSVFMyU4MiU5MiVFNSU4RiU5NiVFMyU4MiU4QSVFNCVCOCU4QSVFMyU4MSU5MiVFMyU4MiU4OSVFMyU4MiU4QyVFMyU4MSU5RiVFMyU4MSVBRSVFMyU4MSVBNyVFMyU4MCU4MU0zNjUlMjBDb3BpbG90JUUzJTgxJUE4Q2hyb21lJUU2JThCJUExJUU1JUJDJUI1JUUzJTgxJUE3JUU3JTg0JUExJUU3JTkwJTg2JUUzJTgyJTg0JUUzJTgyJThBJUU0JUJCJUEzJUU2JTlCJUJGJUUzJTgxJTk3JUUzJTgxJTlGJUU1JTlGJUI3JUU1JUJGJUI1JUUzJTgxJUFFJUUzJTgyJUFGJUUzJTgyJUJEJUUzJTgyJUEyJUUzJTgzJTk3JUUzJTgzJUFBJUUyJTgwJUE2JnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMzQTNDM0MmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9NjlmZjg4YjkzYWVmYjA2YmI5NjNiYjA4YWU1ZTAwOTQ%26mark-x%3D120%26mark-y%3D112%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBfbmFtYnVfJnR4dC1jb2xvcj0lMjMzQTNDM0MmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9YmIyOWM3ZGU2NDE5NzQwNWI1MThlYTIwZmRmMjllYmM%26blend-x%3D242%26blend-y%3D480%26blend-w%3D838%26blend-h%3D46%26blend-fit%3Dcrop%26blend-crop%3Dleft%252Cbottom%26blend-mode%3Dnormal%26s%3D4e919b4072940e35436fd5c41a836d59" />
+    </item>
+    <item>
+      <title>紅白の裏では一方、テレ東の美川憲一は君の想像を超える…もうバケモノじゃねぇか「左上に体力ゲージがあるのかと思った」「エンタメしてんなぁｗ」</title>
+      <link>https://togetter.com/li/2793150</link>
+      <guid isPermaLink="false">urn:sha256:c09b09a79251d95d3d5aa683f4d0d9a1eeab146d7dd71915ee8c7ea6cea87cec</guid>
+      <pubDate>Thu, 31 Dec 2026 23:37:41 +0000</pubDate>
+      <description>32ブックマーク / Togetter編集部 X（旧Twitter）に日々流れる情報の中から、編集部がさまざまなポストを選び出し、わかりやすい形でお届けすることを大切にしています。新たな視点や世間の反応を添えることで、読者の皆様にとって安心・安全で価値あるコンテンツとすることを目指しています。詳しくは編集方針をご覧ください。 あわせて読みたい</description>
+      <category>AI・機械学習</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/7d8c169c63871e82be9391f7b68035f136695a37/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fs.tgstc.com%2Fogp3%2Fdd285fd9ed2d017bb4c34be2c4906d0d-1200x630.jpeg" />
+    </item>
+    <item>
+      <title>士業vs私立文系ホワイトカラー、先にギュられるのはどっちか｜納豆🔩/Z世代上京上昇エリサラの憂鬱</title>
+      <link>https://note.com/natto1919/n/ne03b9eda0825</link>
+      <guid isPermaLink="false">urn:sha256:bd28253e0492c7f031b45c34202e53ce687b23bbeb050a046acc059117aaff78</guid>
+      <pubDate>Thu, 31 Dec 2026 23:37:41 +0000</pubDate>
+      <description>27ブックマーク / SNSや動画サイトを眺めていると、いまだに「AI時代、士業と一般の私立文系ホワイトカラー、生き残るのはどっちだ？」みたいな議論が、みんな随分と真面目な顔で交わされている。 で、そういうスレッドを覗いてみると、決まって出てくるのが驚くほどレベルの低い法律論だ。「弁護士法72条があるからAIが法的判断を有償で代行するのは違法だ」「税務申告や監査は税理士・公認会計士の独占業務だから絶対に奪われない」「結局、国家資格という法的な防波堤を持たない</description>
+      <category>AI・機械学習</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/df8448a2c26667433a429eceb8c5f77eb44bb0b8/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fd2l930y2yx77uc.cloudfront.net%2Fproduction%2Fsocial_images%2F0b85a11efaca03f2c5a8f8b6bcf5b5fc2e607047.png" />
+    </item>
+    <item>
+      <title>Cloudflareだけで個人用メールボックスを自作した設計とセキュリティ対策</title>
+      <link>https://ayumax.net/ja/entry/2026/12/30/235500/</link>
+      <guid isPermaLink="false">urn:sha256:4b0784352ee2fd3ffaee8379ac1178625a78959f3f3c19da5434a5a9849b5aa1</guid>
+      <pubDate>Thu, 31 Dec 2026 17:55:07 +0000</pubDate>
+      <description>68ブックマーク / 独自ドメインのメール送受信から検索、AI による自動仕分けまでを Cloudflare のサービスだけで完結させる個人用メールボックスを自作し、普段使いしています。 当初はシステム全体の公開を考えましたが、セキュリティの懸念があるので見送りました。 ただ、Cloudflare を組み合わせれば個人でも実用的なメール環境を作れることや、安全に運用するための設計の考え方は参考になると思い、記事としてまとめました。 なお、記事内のスクリーンシ</description>
+      <category>AI・機械学習</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/6241109654c2d7857155b22693795681374411c2/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fayumax.net%2Fimages%2Fogp.png" />
+    </item>
+    <item>
+      <title>LINEヤフー、地方自治体のAI活用へ社員30人出向 デジタル格差縮小へ - 日本経済新聞</title>
+      <link>https://www.nikkei.com/article/DGXZQOUC158H20V11C26A2000000/</link>
+      <guid isPermaLink="false">urn:sha256:e3237db65bbc69b965edaf430002d367aa36debe00f3fc2476cbda81d6c5246b</guid>
+      <pubDate>Thu, 31 Dec 2026 23:37:41 +0000</pubDate>
+      <description>6ブックマーク / LINEヤフーは地方自治体に社員を派遣しデジタル化を支援する。2028年度までに約30人を市役所などに出向させ、人工知能（AI）の導入や業務改革を支える。自治体間で広がるデジタル格差の縮小と、社員のキャリア形成を両立させる。都市部の企業が地方の自治体に社員を派遣する総務省の「地域活性化起業人」制度を活用する。28年3月までに10人程度出向させ、28年度末には約30人まで増やす。派遣する社員は</description>
+      <category>AI・機械学習</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/c316c43ffa049ab91a3c9b8f106f5bf61f3220c7/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Farticle-image-ix.nikkei.com%2Fhttps%253A%252F%252Fimgix-proxy.n8s.jp%252FDSXZQO4087341024122026000000-1.jpg%3Fauto%3Dcompress%26bg%3DFFFF%26crop%3Dfocalpoint%26fit%3Dcrop%26fm%3Djpg%26h%3D630%26w%3D1200%26s%3Da40216c3c8be969fb909ac3cbe6e3f87" />
+    </item>
+    <item>
+      <title>「AIくささ」の指摘まとめ 2026年版 - Qiita</title>
+      <link>https://qiita.com/piijey/items/5e60a15028b305d2f285</link>
+      <guid isPermaLink="false">urn:sha256:79c39e0f07ab0c709cd431c8692b457aec06f416c2d06994d7bd0a86e27b41e2</guid>
+      <pubDate>Thu, 31 Dec 2026 17:55:07 +0000</pubDate>
+      <description>86ブックマーク / Deleted articles cannot be recovered. Draft of this article would be also deleted. Are you sure you want to delete this article? 「slop」がMerriam-Websterの今年の単語1に選ばれてから、1年が経った。 ブログやSNS、仕事の文書を読んでいると、どことなくAIくさいと感じることがある。内容は面白</description>
+      <category>AI・機械学習</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/a132b305a9ca962b9731ecad172222944df8809c/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fqiita-user-contents.imgix.net%252Fhttps%25253A%25252F%25252Fcdn.qiita.com%25252Fassets%25252Fpublic%25252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%253Fixlib%253Drb-4.1.1%2526w%253D1200%2526blend64%253DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmF2YXRhcnMzLmdpdGh1YnVzZXJjb250ZW50LmNvbSUyRnUlMkY0MjcxMTczOCUzRnYlM0Q0P2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz0wNTU3MGJjNjM1NjhlNGNlZTY4NTkwYzFmYmZjNzA5Mg%2526blend-x%253D120%2526blend-y%253D467%2526blend-w%253D82%2526blend-h%253D82%2526blend-mode%253Dnormal%2526s%253D9a76219d415fdc3a82cb2081a705c3e5%3Fixlib%3Drb-4.1.1%26w%3D1200%26fm%3Djpg%26mark64%3DaHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgwJThDQUklRTMlODElOEYlRTMlODElOTUlRTMlODElOTUlRTMlODAlOEQlRTMlODElQUUlRTYlOEMlODclRTYlOTElOTglRTMlODElQkUlRTMlODElQTglRTMlODIlODElMjAyMDI2JUU1JUI5JUI0JUU3JTg5JTg4JnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9OGM5MmQ5N2QzYTM1MjViMTNhZGNkMjM2MTRhNjI4Y2Y%26mark-x%3D120%26mark-y%3D112%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBwaWlqZXkmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz01ZTUzNzRkMzU3ODA5NmJhMzQzNTNlMDE0OGZhNWFkYw%26blend-x%3D242%26blend-y%3D480%26blend-w%3D838%26blend-h%3D46%26blend-fit%3Dcrop%26blend-crop%3Dleft%252Cbottom%26blend-mode%3Dnormal%26s%3Db3689d9e3174de18e6fb46476bd5e05d" />
     </item>
     <item>
       <title>公式ページが3週間止まり、検索が約10倍。ポケふた個人サイトの1年と、復旧後の赤字 - ポケふた巡りと pokefuta.com 開発記</title>
       <link>https://mookie.hatenablog.com/entry/2026/12/31/225357</link>
       <guid isPermaLink="false">urn:sha256:89c8e36362472352726e7543645efd3765f20f4b29e5156dc722a662a33e0c62</guid>
       <pubDate>Thu, 31 Dec 2026 17:55:07 +0000</pubDate>
-      <description>5ブックマーク / ポケモンが描かれたマンホール「ポケふた」の写真や場所を集める個人サイトを、2025年後半から作ってきました。この1年の開発と運営を振り返ります。 TL;DR ・趣味で撮りためたポケふたの写真が増え、眠らせておくのはもったいないので、管理したいと思ってサイトを作りました。 ・全国約500基のポケふたの写真が集まり、非公開分も含めた写真は約2万枚になりました。 ・公式ページの停止中、関連サイトへの検索流入と広告収入が一時的に増えました。復旧</description>
+      <description>14ブックマーク / ポケモンが描かれたマンホール「ポケふた」の写真や場所を集める個人サイトを、2025年後半から作ってきました。この1年の開発と運営を振り返ります。 TL;DR ・趣味で撮りためたポケふたの写真が増え、眠らせておくのはもったいないので、管理したいと思ってサイトを作りました。 ・全国約500基のポケふたの写真が集まり、非公開分も含めた写真は約2万枚になりました。 ・公式ページの停止中、関連サイトへの検索流入と広告収入が一時的に増えました。復旧</description>
       <category>AI・機械学習</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/dc740807a22f2ce272853f43d7da303a352210f8/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2Fb8ec1ce6e465b0b74a04e8e1413712f452065504%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fm%252Fmookie%252F20261231%252F20261231222228.png" />
-    </item>
-    <item>
-      <title>AIワームが工場を爆発させる - ラック・セキュリティごった煮ブログ</title>
-      <link>https://devblog.lac.co.jp/entry/20261218</link>
-      <guid isPermaLink="false">urn:sha256:2323b9bb4db538f76098588508baab37d6c705a1035d671046121e48b395ffc0</guid>
-      <pubDate>Thu, 31 Dec 2026 17:55:07 +0000</pubDate>
-      <description>5ブックマーク / ※本稿の記載は、すべて私見に基づくものであり、私の所属する会社や部門の見解を代表するものではありません。 こんにちは。ディオゲネスです。 AIによるサイバー攻撃の脅威が、電気・水道などの重要インフラ設備や工場設備など、より物理的な被害をもたらしやすい、「いわゆるOTシステムの領域」にも迫っているのではないかと言われています。 そうなれば、電力が途絶して寒冷地で低体温症による死者が出たり、工場での有毒物の処理に不具合が出たり、交通システム</description>
-      <category>AI・機械学習</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/23653fdf1312ef31a31656c229649b4602d28dcb/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F6e3760cabd8a2f88bec569e71c60ab834258d105%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fl%252Flac_devblog%252F20261218%252F20261218080524.png" />
     </item>
     <item>
       <title>みんな現状維持が良い。 AIが仕事を奪う恐怖の消費構造</title>
       <link>https://anond.hatelabo.jp/20261231134748</link>
       <guid isPermaLink="false">urn:sha256:64d4063099942766694e7682a660ca8b2eacc8fb75df2ffdff4e5c2e343d7b84</guid>
       <pubDate>Thu, 31 Dec 2026 17:55:07 +0000</pubDate>
-      <description>6ブックマーク / 生成AIのニュースが出るたびに、SNSのタイムラインは同じ話題で埋め尽くされる。「もう人間の仕事はなくなる」「知的能力の経済価値は暴落する」「これからは努力しても報われない」。 そして、そうした記事や投稿は驚くほどよく読まれ、シェアされる。 不思議に思ったことはないだろうか。本当に自分の生活が脅かされるのを恐れているなら、人はもっと必死に対策を探すはずだ。新しいツールを触り、働き方を変え、次の勝ち筋を模索するはずだ。ところが現実には、多</description>
+      <description>15ブックマーク / 生成AIのニュースが出るたびに、SNSのタイムラインは同じ話題で埋め尽くされる。「もう人間の仕事はなくなる」「知的能力の経済価値は暴落する」「これからは努力しても報われない」。 そして、そうした記事や投稿は驚くほどよく読まれ、シェアされる。 不思議に思ったことはないだろうか。本当に自分の生活が脅かされるのを恐れているなら、人はもっと必死に対策を探すはずだ。新しいツールを触り、働き方を変え、次の勝ち筋を模索するはずだ。ところが現実には、多</description>
       <category>AI・機械学習</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/38578e6dc5f6cd90f048513aa029b01995f10a11/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fanond.hatelabo.jp%2Fassets%2Fimages%2Fog-image-1500.gif" />
+    </item>
+    <item>
+      <title>AIワームが工場を爆発させる - ラック・セキュリティごった煮ブログ</title>
+      <link>https://devblog.lac.co.jp/entry/20261218</link>
+      <guid isPermaLink="false">urn:sha256:2323b9bb4db538f76098588508baab37d6c705a1035d671046121e48b395ffc0</guid>
+      <pubDate>Thu, 31 Dec 2026 17:55:07 +0000</pubDate>
+      <description>12ブックマーク / ※本稿の記載は、すべて私見に基づくものであり、私の所属する会社や部門の見解を代表するものではありません。 こんにちは。ディオゲネスです。 AIによるサイバー攻撃の脅威が、電気・水道などの重要インフラ設備や工場設備など、より物理的な被害をもたらしやすい、「いわゆるOTシステムの領域」にも迫っているのではないかと言われています。 そうなれば、電力が途絶して寒冷地で低体温症による死者が出たり、工場での有毒物の処理に不具合が出たり、交通システム</description>
+      <category>AI・機械学習</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/23653fdf1312ef31a31656c229649b4602d28dcb/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F6e3760cabd8a2f88bec569e71c60ab834258d105%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fl%252Flac_devblog%252F20261218%252F20261218080524.png" />
+    </item>
+    <item>
+      <title>国立情報学研究所・新井紀子教授「AIは倫理を過小評価、長期視点が欠如」 - 日本経済新聞</title>
+      <link>https://www.nikkei.com/article/DGXZQOUE024920S6A201C2000000/</link>
+      <guid isPermaLink="false">urn:sha256:94eb56330df43e6e1d16012e7f87efe823d753e2e63184084eb5ef58fb570a66</guid>
+      <pubDate>Thu, 31 Dec 2026 23:37:41 +0000</pubDate>
+      <description>6ブックマーク / 【この記事でわかること】・AIは今が一番危険な状態？・対話で見えた不得意なこと・なぜAIの行動は極端</description>
+      <category>AI・機械学習</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/a4e964f5855f5fd879c5dfcf0a24e5270721afad/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Farticle-image-ix.nikkei.com%2Fhttps%253A%252F%252Fimgix-proxy.n8s.jp%252FDSXZQO4071146022122026000000-1.jpg%3Fauto%3Dcompress%26bg%3DFFFF%26crop%3Dfocalpoint%26fit%3Dcrop%26fm%3Djpg%26fp-x%3D0.52%26fp-y%3D0.38%26h%3D630%26w%3D1200%26s%3D36ab9e71a83ce5be5363b4704e4afdd1" />
+    </item>
+    <item>
+      <title>Meta「Muse」の危険性と安全設定｜垢BAN・無断購入・住所バレの自衛策</title>
+      <link>https://studiomasakaki.com/articles/13180167/</link>
+      <guid isPermaLink="false">urn:sha256:7bf785ea5b075ee526d2c781e3b9a1feea79f32b643fefab9fa1befa2c055b7f</guid>
+      <pubDate>Thu, 31 Dec 2026 09:27:19 +0000</pubDate>
+      <description>302ブックマーク / ・垢BAN、無断購入、住所バレなど、MetaのAIエージェント「Muse」のやらかし報告と自衛策をまとめて紹介 ・悪意のある第三者がMuseを操る仕組みや「毒スキル」の危険性、AIにパスワードを見せずにログインさせる方法も解説 ・すでにMuseを使っている人が今日のうちに見直したい6つの設定と、やらかされてしまったときの対処法も こんばんは、スタジオ真榊です。今回は、このところ毎日のように「やらかし報告」が流れてくるMetaのAIエージ</description>
+      <category>AI・機械学習</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/5a55ed79c8681905fbd4a9c32d8a259a04d98118/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fstudiomasakaki.com%2Farticle-assets%2F3e554622bf6c9f14793b.webp" />
     </item>
     <item>
       <title>ChatGPT vs. Google検索──どっちで調べるのが学習効果が高い？ 8日間の実験で検証した研究</title>
       <link>https://www.itmedia.co.jp/news/article/2606/15/1260615028/</link>
       <guid isPermaLink="false">urn:sha256:6f395999cec06aeee72a42584fff51aad92e145458915a3cd626b1a19d49d1c8</guid>
       <pubDate>Thu, 31 Dec 2026 17:55:07 +0000</pubDate>
-      <description>28ブックマーク / 生成AIの普及により、調べ物のやり方は、検索エンジンを使ったキーワード検索からチャットbotへの質問へと移行しつつある。この変化が学習にどのような影響を与えるのかを調べるため、研究チームが「栄養と食事の計画」をテーマにした比較実験を行った。 参加者80人（最終35人）をChatGPTを使うグループと、従来のGoogle検索を使うグループに分けて8日間の学習を行わせた。なおGoogle検索はAIによる要約を無効化させて行った。 その結果、</description>
+      <description>34ブックマーク / 生成AIの普及により、調べ物のやり方は、検索エンジンを使ったキーワード検索からチャットbotへの質問へと移行しつつある。この変化が学習にどのような影響を与えるのかを調べるため、研究チームが「栄養と食事の計画」をテーマにした比較実験を行った。 参加者80人（最終35人）をChatGPTを使うグループと、従来のGoogle検索を使うグループに分けて8日間の学習を行わせた。なおGoogle検索はAIによる要約を無効化させて行った。 その結果、</description>
       <category>AI・機械学習</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/1cbad0fd580f7f549f0d76283f99deb6358afab1/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.itmedia.co.jp%2Fnews%2Farticle%2Fogp%2F2606%2F15%2F1260615028%2F830627%2F2048" />
     </item>
     <item>
-      <title>AIエージェント時代の「育てる」と自責と他責｜a null-sensei</title>
-      <link>https://note.com/goroman/n/n53e578494c6a</link>
-      <guid isPermaLink="false">urn:sha256:34a85cab1f84ea2c6c7ea053459ba6fc93ac1d55c00ca75deb6b1afb3fb4ab1f</guid>
+      <title>2026年、AIとソフトウェア開発の現在地｜すてぃお</title>
+      <link>https://note.com/suthio/n/n19184f0b19e5</link>
+      <guid isPermaLink="false">urn:sha256:106d61f1bbb69459f78f38b7574610fa93e7c1d39fee4dc478b9e0e8f3fae38c</guid>
       <pubDate>Thu, 31 Dec 2026 09:27:19 +0000</pubDate>
-      <description>81ブックマーク / 今、Museの本を書いている。書いている途中に、気づいたことがある。 エージェントが「バカで使えない」と言う人 パーソナルエージェントを「使えない」と一言で切り捨てる人を、ときどき見かける。その言い方を見ると、ついその人の部下や子どもは大丈夫だろうか、と思ってしまう。 乱暴な連想だとは思う。でも、エージェントを長く使ってきた実感としては、案外当たっている気がしている。知らんけど、たぶん当たっている。 「〜は頭が悪い」と言うのは、多くの場</description>
+      <description>185ブックマーク / Claude Opus 4.6を使っていたのが、はるか昔のことのように思えます。 いつ出たんだっけと思って調べてみたら、今年の2月5日でした。 まだ1年もたってないんですね。 この1年で、ソフトウェアエンジニアの生産性はずいぶん上がったと思います。 で、エンジニア同士の生産性の差も、ずいぶん広がった気がしています。 「開発にAIを使っていますか？」と聞いても、どんなふうに開発しているのか、もうほとんど分からないんですよね。 たとえば、C</description>
       <category>AI・機械学習</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/cbc2697a252bd56e7818a6e15770b47d27c039cf/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fassets.st-note.com%2Fproduction%2Fuploads%2Fimages%2F358738779%2Frectangle_large_type_2_84eb687dacc4d9fb8665183b225f0808.png%3Ffit%3Dbounds%26quality%3D85%26width%3D1280" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/92400b9789c6138ef3ddd039ebe31f0db8bc2295/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fassets.st-note.com%2Fproduction%2Fuploads%2Fimages%2F357726816%2Frectangle_large_type_2_36a947281b642a56096ad25cfc39fcad.png%3Ffit%3Dbounds%26quality%3D85%26width%3D1280" />
     </item>
     <item>
-      <title>6年前に書いたAIについてのブコメに、472ページほど追記しました - モフモフ社長の矛盾メモ</title>
-      <link>https://okayasu.hatenablog.jp/entry/2026/12/31/130900</link>
-      <guid isPermaLink="false">urn:sha256:8ecc49ddb869e3007bba11cbee5be3bd87699fcdb9416f7c575590d93c402e02</guid>
+      <title>AI駆動開発をリードする6人と振り返る、激動の2026年</title>
+      <link>https://zenn.dev/isamisushi/articles/597133d71880c6</link>
+      <guid isPermaLink="false">urn:sha256:77454e532ad4856ca0d880fc8c93659714bc0fe2480c1873f0d1d904d7105db4</guid>
       <pubDate>Thu, 31 Dec 2026 09:27:19 +0000</pubDate>
-      <description>57ブックマーク / まずは、このブコメを読んでいただきたい。 SFじゃなくてリアルなシンギュラリティって、こういう方向性の先にありそうだよなー。ほぼ全ての人間が、AIに仕事を依頼して成果を評価するディレクター的な立ち位置で働くようになる時代は、わりと近いと思う。 shields-pikes 2020/07/21 17:14 GPT-3の衝撃 - ディープラーニングブログ 自分のブコメ（はてなブックマークコメント）です。 数えてみたら、きっちり99文字。ちな</description>
+      <description>116ブックマーク / 自分が作ったOSSが、ある日100倍速くなった。使っている人たちも喜んでいる。 うれしい話のはずですが、「ccusage」作者のryoppippiさんはそのとき、こう思ったそうです。 なるほど、じゃあ俺は手でコードを書くのは終わったんだな 2026年5月の話です。今年は、エンジニアの仕事の前提が変わるようなことが、次々に起きた一年でした。 こんにちは。ポッドキャスト「はろーわーるど！」のYuyaです。そんな一年の締めくくりに、特別企画「</description>
       <category>AI・機械学習</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/f89cfb10d13546fc130a2fc828ed77cee57840c3/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fogimage.blog.st-hatena.com%2F12704346814673987424%2F14729835035363680801%2F1798693164" />
-    </item>
-    <item>
-      <title>能力主義の終わり｜とし山とし夫</title>
-      <link>https://note.com/toshio_t_44/n/n5ca4f6a4f233</link>
-      <guid isPermaLink="false">urn:sha256:9805233f705bde10639419dee453033c12e95978e1ada9f3caaefd2f2d0b6fd5</guid>
-      <pubDate>Thu, 31 Dec 2026 09:27:19 +0000</pubDate>
-      <description>280ブックマーク / 生成AIの能力が向上するたびに、人間にしかできないことは何かという議論が繰り返される。 知識量ではAIに勝てなくても、創造性や共感力では人間の方が優れている。あるいは、問題を解く能力では勝てなくても、問題を設定する能力では人間の方が優れている、といった具合である。 こうした議論を見ていて疑問に思うのは、そもそも人間は何らかの能力においてAIに勝っている必要があるのだろうか、ということである。 人間の存在価値を擁護しようとする人たちが、人</description>
-      <category>AI・機械学習</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/47092757c1d3d51acba942d8666597a9dc0eac75/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fd2l930y2yx77uc.cloudfront.net%2Fproduction%2Fsocial_images%2F138eca231d6e0290e5ed44c4cc31349a4e68c455.png" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/5f43996ddc7a8eadf1434f0fa04896c5c4517eb5/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--nhb2DTvV--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3AAI%2525E9%2525A7%252586%2525E5%25258B%252595%2525E9%252596%25258B%2525E7%252599%2525BA%2525E3%252582%252592%2525E3%252583%2525AA%2525E3%252583%2525BC%2525E3%252583%252589%2525E3%252581%252599%2525E3%252582%25258B6%2525E4%2525BA%2525BA%2525E3%252581%2525A8%2525E6%25258C%2525AF%2525E3%252582%25258A%2525E8%2525BF%252594%2525E3%252582%25258B%2525E3%252580%252581%2525E6%2525BF%252580%2525E5%25258B%252595%2525E3%252581%2525AE2026%2525E5%2525B9%2525B4%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_37%3Ayuya%252Cx_203%252Cy_121%2Fg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzMzODA3NTdkMmEuanBlZw%3D%3D%252Cr_max%252Cw_90%252Cx_87%252Cy_95%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
     </item>
     <item>
       <title>AI前提のプロダクト開発、難しすぎない？</title>
@@ -140,37 +177,37 @@
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/33ae1fce4609fffd032c6a83bbc4520c470b7039/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Ffiles.speakerdeck.com%2Fpresentations%2Fd5c34d5b3111412eae13faaf76185783%2Fslide_0.jpg%3F41816545" />
     </item>
     <item>
-      <title>【AIこんな感じで使ってます】 駅に着くたびAIが反応する。MuseとHermes Agentを常駐させた毎日</title>
-      <link>https://pc.watch.impress.co.jp/docs/column/ai-relay/2168677.html</link>
-      <guid isPermaLink="false">urn:sha256:ad5dfc93bf8a1db55ad7d693b0c99abea359e9097f8293865fc66d72b48ca679</guid>
+      <title>プログラマ廃業へのカウントダウン</title>
+      <link>https://anond.hatelabo.jp/20261230233652</link>
+      <guid isPermaLink="false">urn:sha256:41e9eea84c747ca1532cc39a0d173ecdc0fcb257938be17c5c361dd904d1f3ac</guid>
       <pubDate>Thu, 31 Dec 2026 09:27:19 +0000</pubDate>
-      <description>170ブックマーク</description>
+      <description>324ブックマーク / 年末長期休暇に入ったので、ITエンジニア諸氏もそうだと思うがAIエージェントのトークンを燃やして今のAIの現状を調査して驚愕している。 今やコーディングの能力や設計のセンスについては完全にAIが優位となっており、人間が頑張って手書きする意味というのは完全に消失したと言える状況だ。 2027年は運用業務など、エンジニアが手放すことを恐れていた業務に対してもAIに委ねることで大きな成果を出す会社が出てくるだろう。 現時点ではそのような判断を</description>
       <category>AI・機械学習</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/7604b82145049d480cddafce52aa4a90f388e73e/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fpc.watch.impress.co.jp%2Fimg%2Fpcw%2Flist%2F2168%2F677%2Fkaimono.png" />
+    </item>
+    <item>
+      <title>AIエージェント時代の「育てる」と自責と他責｜a null-sensei</title>
+      <link>https://note.com/goroman/n/n53e578494c6a</link>
+      <guid isPermaLink="false">urn:sha256:34a85cab1f84ea2c6c7ea053459ba6fc93ac1d55c00ca75deb6b1afb3fb4ab1f</guid>
+      <pubDate>Thu, 31 Dec 2026 09:27:19 +0000</pubDate>
+      <description>84ブックマーク / 今、Museの本を書いている。書いている途中に、気づいたことがある。 エージェントが「バカで使えない」と言う人 パーソナルエージェントを「使えない」と一言で切り捨てる人を、ときどき見かける。その言い方を見ると、ついその人の部下や子どもは大丈夫だろうか、と思ってしまう。 乱暴な連想だとは思う。でも、エージェントを長く使ってきた実感としては、案外当たっている気がしている。知らんけど、たぶん当たっている。 「〜は頭が悪い」と言うのは、多くの場</description>
+      <category>AI・機械学習</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/cbc2697a252bd56e7818a6e15770b47d27c039cf/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fassets.st-note.com%2Fproduction%2Fuploads%2Fimages%2F358738779%2Frectangle_large_type_2_84eb687dacc4d9fb8665183b225f0808.png%3Ffit%3Dbounds%26quality%3D85%26width%3D1280" />
     </item>
     <item>
       <title>無料でAIエージェント向けのスクレイピング・データ抽出をセルフホストできる「Crawl4AI」、クラウド版はページ変更監視・Googleマップ情報取得・人物や企業の調査・有名サイト検索にも対応</title>
       <link>https://gigazine.net/news/20261231-crawl4ai/</link>
       <guid isPermaLink="false">urn:sha256:bb5fdfa90015155eb7d96d011359a9a19c1c0dc6cacbd62e8ff60cb5408b7caf</guid>
       <pubDate>Thu, 31 Dec 2026 09:27:19 +0000</pubDate>
-      <description>29ブックマーク / AIエージェントでウェブ上の情報を継続的に収集しようとするとページの取得・データ抽出・変更監視・店舗や企業の調査など用途ごとに別々のツールを使い分ける必要があります。こうした作業を1つにまとめウェブページから情報を集めるスクレイピングやデータ抽出を手元の環境で動かせるセルフホスト型のオープンソースとして提供しつつ、公式クラウドサービスではページ変更監視・Googleマップの情報取得・人物や企業の調査・有名サイト検索まで無料で試せるツール</description>
+      <description>34ブックマーク / AIエージェントでウェブ上の情報を継続的に収集しようとするとページの取得・データ抽出・変更監視・店舗や企業の調査など用途ごとに別々のツールを使い分ける必要があります。こうした作業を1つにまとめウェブページから情報を集めるスクレイピングやデータ抽出を手元の環境で動かせるセルフホスト型のオープンソースとして提供しつつ、公式クラウドサービスではページ変更監視・Googleマップの情報取得・人物や企業の調査・有名サイト検索まで無料で試せるツール</description>
       <category>AI・機械学習</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/39d60dfda28eacaefba9209e07a48e4215e10cf6/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fi.gzn.jp%2Fimg%2F2026%2F12%2F31%2Fcrawl4ai%2F00.png" />
-    </item>
-    <item>
-      <title>こころとつながる｜認知行動療法のセルフケアツール｜Fig lab</title>
-      <link>https://figlab-practice.shrewdlyre16.chatgpt.site/</link>
-      <guid isPermaLink="false">urn:sha256:6f6f9307cceed3e8595b33f35f0ad5afeba9d14e82132687085c9dc6b955762d</guid>
-      <pubDate>Thu, 31 Dec 2026 17:55:07 +0000</pubDate>
-      <description>98ブックマーク / どこから読もう？２つの質問で，今の自分に合うページへ これは読む場所を探すための案内です。診断や重症度の判定はしません。迷ったら，今いちばん気になるものを選んでください。 １ 今，気になるのは？</description>
-      <category>AI・機械学習</category>
     </item>
     <item>
       <title>「AIは責任を取れない」で思考停止させないための、有限責任AI制度というアイデア : 企業法務マンサバイバル</title>
       <link>https://businesslaw.livedoor.blog/archives/52654746.html</link>
       <guid isPermaLink="false">urn:sha256:67645318febe84652f59ce46dba4c27422d90614a02bdaf240989e3f24913896</guid>
       <pubDate>Thu, 31 Dec 2026 09:27:19 +0000</pubDate>
-      <description>15ブックマーク / 2026年12月29日08:00 「AIは責任を取れない」で思考停止させないための、有限責任AI制度というアイデア カテゴリガバナンス businesslaw Comment(0) 「AIには責任が取れないから、重要な意思決定を任せるわけにはいかない」 「AIがどれだけ賢くなっても、最後は人間が責任を取らなければならない」 生成AIのビジネス活用に対するガバナンスの議論がかまびすしい昨今、この議論を落ち着かせるためのお決まりの台詞となっ</description>
+      <description>17ブックマーク / 2026年12月29日08:00 「AIは責任を取れない」で思考停止させないための、有限責任AI制度というアイデア カテゴリガバナンス businesslaw Comment(0) 「AIには責任が取れないから、重要な意思決定を任せるわけにはいかない」 「AIがどれだけ賢くなっても、最後は人間が責任を取らなければならない」 生成AIのビジネス活用に対するガバナンスの議論がかまびすしい昨今、この議論を落ち着かせるためのお決まりの台詞となっ</description>
       <category>AI・機械学習</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/86aa054e688b8c60a0d462ed80b4086b58fe6af3/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Flivedoor.blogimg.jp%2Fbusinesslaw%2Fimgs%2F0%2F5%2F0508e03d-s.png" />
     </item>
@@ -189,7 +226,7 @@
       <pubDate>Thu, 31 Dec 2026 09:27:19 +0000</pubDate>
       <description>17ブックマーク</description>
       <category>AI・機械学習</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/2baf4cb364876b855fefe5454f354a37ad114c91/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fforest.watch.impress.co.jp%2Fimg%2Fwf%2Flist%2F2168%2F748%2Fwm7.jpg" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/e218c15743b367f9e24984915af450ef5d2b7cad/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fforest.watch.impress.co.jp%2Fimg%2Fwf%2Flist%2F2168%2F748%2Fwmo1.jpg" />
     </item>
     <item>
       <title>[解説] インムライオン作り隊 ～誰でも作れる簡単な淫ミュアレンジ～</title>
@@ -201,73 +238,37 @@
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/df22346eb6aa1df5f7501e081a004597f8f73c89/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fnicovideo.cdn.nimg.jp%2Fthumbnails%2F47226611%2F47226611.44377917" />
     </item>
     <item>
-      <title>タンパク質の構造予測でAIに先を越された研究者が数学者に「抗っても意味がない」と語る理由</title>
-      <link>https://gigazine.net/news/20261231-alphafold-ai-mathematicians/</link>
-      <guid isPermaLink="false">urn:sha256:795edbcbb07c262cab3d6c6f39290f0adadbd82e7fe2b97700ed7b1f232914ef</guid>
-      <pubDate>Thu, 31 Dec 2026 09:27:19 +0000</pubDate>
-      <description>32ブックマーク / AIを使って数学の未解決問題を解いたという報告が相次いでいます。コロンビア大学の構造生物学者であるモハメド・アルクライシ氏は、タンパク質の立体構造を予測するAI「AlphaFold」の登場で自身の研究テーマが大きく変わったとして、科学系メディアのQuanta Magazineで数学者にアドバイスを送っています。 A Protein-Folding Expert Would Like a Word With Mathematicians </description>
-      <category>AI・機械学習</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/10386b5bb6f2c9ed109510dd370b89a29ab32e1c/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fi.gzn.jp%2Fimg%2F2026%2F12%2F31%2Falphafold-ai-mathematicians%2F00.jpg" />
-    </item>
-    <item>
-      <title>PC作業でAIを開いて打ち込む手間、ボタンと声で減らせるか Gensparkの新デバイスを試す</title>
-      <link>https://www.itmedia.co.jp/news/article/2612/31/2000004474/</link>
-      <guid isPermaLink="false">urn:sha256:e3f8a6bca00511a5b2ff9ed845e976f38ea4722859ab2e70005563121a5d79b5</guid>
-      <pubDate>Thu, 31 Dec 2026 09:27:19 +0000</pubDate>
-      <description>26ブックマーク / 「Genspark」は、複数のAIモデルを束ねて業務を自動化するAIエージェントプラットフォームだ。2025年からオートパイロット型のエージェントやAIブラウザなどをリリースしてきたが、26年1月にしゃべったものを整形して文章入力位置に流し込む音声入力エンジン「Speakly」をリリースしたあたりから、音声入力用のハードウェアも積極的に展開するようになった。 最初のハードウェア製品「SecondBrain Note」は、よくあるカード型</description>
-      <category>AI・機械学習</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/87ea84f2c10b1908629f5e8663bfa2c66350098f/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.itmedia.co.jp%2Fnews%2Farticle%2Fogp%2F2612%2F31%2F2000004474%2F10016195%2F2048" />
-    </item>
-    <item>
-      <title>AI 時代の開発と「形式検証」 〜 なぜ今 形式検証なのか 〜 | ドクセル</title>
-      <link>https://www.docswell.com/s/3402128/K3JP6M-2026-12-29-214841</link>
-      <guid isPermaLink="false">urn:sha256:684c50736fe295e7119176ba0c2958ba376ad660478e2426ec40b20753ad4574</guid>
-      <pubDate>Thu, 31 Dec 2026 09:27:19 +0000</pubDate>
-      <description>55ブックマーク / 年に来ると思う4つ 2027 導入 私の予想 向け プログラミング言語 AI AI が書く前提 4 ソフトウェア ファクトリー GitHub AI AI が作り 人が承認 代替 形式検証 向けの Git 数学で確かめる つ挙げれば 1つぐらいは当たるでしょう 3 / 53 AI 向けプログラミング言語 導入 調べた6つのうち4つに 形式検証の仕組み 形式検証の仕組みあり Anthropic Rattle 証明も書ける Alasdair </description>
-      <category>AI・機械学習</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/1f2f787fcfdc8791dcfd0affc8a9d53d4d5a735f/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fbcdn.docswell.com%2Fpage%2F4EZPPX3RJ3.jpg%3Fwidth%3D480" />
-    </item>
-    <item>
-      <title>2026年、変わったこと・変わらなかったこと - しゅみは人間の分析です</title>
-      <link>https://non117.com/entry/2026/12/31/040905</link>
-      <guid isPermaLink="false">urn:sha256:a7c361adb0cf6f9c8ab4ce0d556df8b11d8e864b7274c8f8332a55f14875d80e</guid>
-      <pubDate>Thu, 31 Dec 2026 09:27:19 +0000</pubDate>
-      <description>14ブックマーク / 今年のふりかえり記事です。近況報告を兼ねた雑記です。 子、爆誕 便利だったもの あまり使わなかったもの 家買った AI活用 旅行 料理 コーヒー 読書 アファンタジア 終わりに 子、爆誕 産まれてすぐに「私の手と同じ形してる！」と思ったのでした 産まれました。妻のがんばりにより、母子ともに無事です。ほんとうによかった。 知識としては知ってたのですが、ほんとにちっちゃくて無力だな〜って思います。最初はミルクも上手に飲めないし、睡眠も不安定</description>
-      <category>AI・機械学習</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/aa09e8a0a747c935513f644f6c8123a9be73f3c1/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F569cd4060c07fae9b71bb4830fc7dec12cab629a%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fn%252Fnon_117%252F20260728%252F20260728194225.jpg" />
-    </item>
-    <item>
-      <title>vol.013 今、AI開発で起こっていること──Anthropic内部モデルのMETR調査レポート解説 - kazeto.jp</title>
-      <link>https://kazeto.jp/2026/12/30/vol-013-%E4%BB%8A%E3%80%81ai%E9%96%8B%E7%99%BA%E3%81%A7%E8%B5%B7%E3%81%93%E3%81%A3%E3%81%A6%E3%81%84%E3%82%8B%E3%81%93%E3%81%A8%E2%94%80%E2%94%80anthropic%E5%86%85%E9%83%A8%E3%83%A2%E3%83%87%E3%83%AB/</link>
-      <guid isPermaLink="false">urn:sha256:d5af9428a844521432d9f6afdb6870ea23440d34be30391e9f99ac12e645214c</guid>
-      <pubDate>Thu, 31 Dec 2026 09:27:19 +0000</pubDate>
-      <description>52ブックマーク / Model 7は12問すべてで満点を獲得した。五回実験を行い、五回とも全問満点だった。採点にはAIを使用している。さらに、人間の数学者によって11月に解決されたばかりのいくつかの数学の問題についても、CoTを使用せずに独力で解答を導き出した。Mythos 5.2やModel 4が同じ問題を解くために8万〜12万5000トークンの推論を必要とした例さえある。[4] 図2途中の推論を書き出さずに問題を解く能力の推移。Mythos 5.2をゼ</description>
+      <title>こころとつながる｜認知行動療法のセルフケアツール｜Fig lab</title>
+      <link>https://figlab-practice.shrewdlyre16.chatgpt.site/</link>
+      <guid isPermaLink="false">urn:sha256:6f6f9307cceed3e8595b33f35f0ad5afeba9d14e82132687085c9dc6b955762d</guid>
+      <pubDate>Thu, 31 Dec 2026 17:55:07 +0000</pubDate>
+      <description>99ブックマーク / どこから読もう？２つの質問で，今の自分に合うページへ これは読む場所を探すための案内です。診断や重症度の判定はしません。迷ったら，今いちばん気になるものを選んでください。 １ 今，気になるのは？</description>
       <category>AI・機械学習</category>
     </item>
     <item>
-      <title>ARTEX と AI 搭載レッド チームツール：防御者が知っておくべきこと</title>
-      <link>https://unit42.paloaltonetworks.com/ja/artex-and-ai-powered-red-teaming-tools/</link>
-      <guid isPermaLink="false">urn:sha256:28e072863d00b4e1f4d3f805a2fa62f89d920ec77737b4a1b573d643ac4b9c2d</guid>
+      <title>6年前に書いたAIについてのブコメに、472ページほど追記しました - モフモフ社長の矛盾メモ</title>
+      <link>https://okayasu.hatenablog.jp/entry/2026/12/31/130900</link>
+      <guid isPermaLink="false">urn:sha256:8ecc49ddb869e3007bba11cbee5be3bd87699fcdb9416f7c575590d93c402e02</guid>
       <pubDate>Thu, 31 Dec 2026 09:27:19 +0000</pubDate>
-      <description>16ブックマーク / ARTEX や CyberStrikeAI など、レッド チーム演習やペネトレーションテスト向けに提供されている AI 搭載ツールのエコシステムが急速に拡大しており、攻撃者によって攻撃的オペレーションを自律的に実行するために悪用されています。 そのフットプリントはすでに相当な規模に達しています。Unit 42 は、複数の標的に対する侵入の試みで ARTEX が使用されているのを観測しました。 当社のインシデントレスポンスチームは、攻撃者</description>
+      <description>60ブックマーク / まずは、このブコメを読んでいただきたい。 SFじゃなくてリアルなシンギュラリティって、こういう方向性の先にありそうだよなー。ほぼ全ての人間が、AIに仕事を依頼して成果を評価するディレクター的な立ち位置で働くようになる時代は、わりと近いと思う。 shields-pikes 2020/07/21 17:14 GPT-3の衝撃 - ディープラーニングブログ 自分のブコメ（はてなブックマークコメント）です。 数えてみたら、きっちり99文字。ちな</description>
       <category>AI・機械学習</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/e5eff699259203747a4c26f0730b5df4cff05c73/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Funit42.paloaltonetworks.com%2Fwp-content%2Fuploads%2F2026%2F11%2F02_General_Category_1505x922.jpg" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/f89cfb10d13546fc130a2fc828ed77cee57840c3/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fogimage.blog.st-hatena.com%2F12704346814673987424%2F14729835035363680801%2F1798693164" />
     </item>
     <item>
-      <title>【大河原克行の「パソコン業界、東奔西走」】 顧客満足度6割台に下がる恐れも。デル宮崎拠点がAI本格導入に慎重な理由</title>
-      <link>https://pc.watch.impress.co.jp/docs/column/gyokai/2168642.html</link>
-      <guid isPermaLink="false">urn:sha256:daf872cd65384413c1db6bd1b771de30455749eedc1c2d13e1450160d593952a</guid>
+      <title>【AIこんな感じで使ってます】 駅に着くたびAIが反応する。MuseとHermes Agentを常駐させた毎日</title>
+      <link>https://pc.watch.impress.co.jp/docs/column/ai-relay/2168677.html</link>
+      <guid isPermaLink="false">urn:sha256:ad5dfc93bf8a1db55ad7d693b0c99abea359e9097f8293865fc66d72b48ca679</guid>
       <pubDate>Thu, 31 Dec 2026 09:27:19 +0000</pubDate>
-      <description>9ブックマーク</description>
+      <description>177ブックマーク</description>
       <category>AI・機械学習</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/648ce891c60878aba4795a6d4cf36f5a9f4a881e/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fpc.watch.impress.co.jp%2Fimg%2Fpcw%2Flist%2F2168%2F642%2F1.jpg" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/7604b82145049d480cddafce52aa4a90f388e73e/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fpc.watch.impress.co.jp%2Fimg%2Fpcw%2Flist%2F2168%2F677%2Fkaimono.png" />
     </item>
     <item>
       <title>2026年に作ったゲームを振り返るといいつつそれ以前も振り返る - ABAの日誌</title>
       <link>https://aba.hatenablog.com/entry/2026/12/30/174302</link>
       <guid isPermaLink="false">urn:sha256:33e5100a5568c9d0a675e59301183b87e2efbe45c80acd662831757825595408</guid>
       <pubDate>Thu, 31 Dec 2026 01:03:28 +0000</pubDate>
-      <description>27ブックマーク / ための自作ゲームビューア を作った。 最初に表示されるPlatformタブは、動作機器（Palm Pilot とか iAppli とか P/ECE とか）やジャンル別に分類したビュー。一つ一つの星がゲームに相当して、500以上の星が配置されている。500のほとんどは小さなゲームで、ワンボタンゲーム、Flashゲームがほとんど。ズームインするとそれぞれのゲームのスクリーンショットが、クリックすればその詳細が分かる。 右上のTimeline</description>
+      <description>28ブックマーク / ための自作ゲームビューア を作った。 最初に表示されるPlatformタブは、動作機器（Palm Pilot とか iAppli とか P/ECE とか）やジャンル別に分類したビュー。一つ一つの星がゲームに相当して、500以上の星が配置されている。500のほとんどは小さなゲームで、ワンボタンゲーム、Flashゲームがほとんど。ズームインするとそれぞれのゲームのスクリーンショットが、クリックすればその詳細が分かる。 右上のTimeline</description>
       <category>AI・機械学習</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/ab1f0955f5e467461d17b328b44bf6b009a4e1ff/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fogimage.blog.st-hatena.com%2F8454420450106484076%2F14729835035363234773%2F1798620182" />
     </item>
