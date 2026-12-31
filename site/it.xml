@@ -7,83 +7,172 @@
     <language>ja</language>
     <generator>PersonalHatenaRSS</generator>
     <item>
-      <title>Macが使い続けるほど重くなる不具合、外観モード「自動」が原因の1つ 見えないウィンドウが20日で4104個</title>
-      <link>https://joho-todai.com/mac-slows-down-appearance-auto-mode-hidden-windows-4104/</link>
-      <guid isPermaLink="false">urn:sha256:303cc400f7b3b3eb690873079156824da2a6e722d4dc944c6620a0d9d2abeba0</guid>
-      <pubDate>Thu, 31 Dec 2026 01:03:28 +0000</pubDate>
-      <description>280ブックマーク / システムの音声を取り込む別のデスクトップアプリも、12月下旬に同じ対策を入れた。このアプリでの計測はなく、macrdpなどの数字を根拠にしている。画面共有や画面収録のように全ウィンドウの一覧を求めるアプリでは、同じ遅れが出る可能性がある。 ただし、このMac Studioで外観が「自動」になっていたかは確認されていない。ウィンドウの名前と、スリープからの復帰で増える点は一致する。一方で、1回に8個、すべて1×1という増え方はノート型の報</description>
+      <title>Claude Codeを取り上げられたので、M365 CopilotとChrome拡張で無理やり代替した執念のクソアプリ開発記 - Qiita</title>
+      <link>https://qiita.com/_nambu_/items/eeb2adb746e14eff8271</link>
+      <guid isPermaLink="false">urn:sha256:116edd78416826d3975076d0e5f24b94beb6d7f123abfe8fb08022240f748e2e</guid>
+      <pubDate>Thu, 31 Dec 2026 17:55:07 +0000</pubDate>
+      <description>72ブックマーク / このタスク管理アプリの流れは以下です。 フロー選択：Chrome拡張のサイドバーから「チェックイン」または「チェックアウト」を選ぶ ステップ実行（チェックイン：13ステップ／チェックアウト：11ステップ。対象スクリプトとエージェントを切り替えながら反復） 収集：スクリプトでローカルデータを取得 起動：対象CopilotエージェントのURLをChromeタブで開く 投入：収集データを流し込んで処理 保存：出力をスクリプト経由でローカルデー</description>
       <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/3d3d62c5882cab796ac2c15cad4e5ea37cbbf101/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fjoho-todai.com%2Fcontent%2Fimages%2Fsize%2Fw1200%2Fformat%2Fjpeg%2F2026%2F12%2Fa73a5922c6e7a7c45495599ab-20261230-133332-5j1s.avif" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/1fb0f669cac292d24d344d42d81bdfb5c8e972ed/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fqiita-user-contents.imgix.net%252Fhttps%25253A%25252F%25252Fcdn.qiita.com%25252Fassets%25252Fpublic%25252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%253Fixlib%253Drb-4.1.1%2526w%253D1200%2526blend64%253DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkYxNDYwNzclMkZhMWNmODhhMWFlMzg2YjIzMzAwMGRkMzZkMWIwYzExODVmYzFjMjAxJTJGeF9sYXJnZS5wbmclM0YxNzMwMTg5NTExP2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz0wMjRmOTk3NWM2MDhhZWVkZGM2MzZlNmY1MDE5NDcyOA%2526blend-x%253D120%2526blend-y%253D467%2526blend-w%253D82%2526blend-h%253D82%2526blend-mode%253Dnormal%2526s%253Daba23e0728749e8cbfc7379bd0b512fd%3Fixlib%3Drb-4.1.1%26w%3D1200%26fm%3Djpg%26mark64%3DaHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9Q2xhdWRlJTIwQ29kZSVFMyU4MiU5MiVFNSU4RiU5NiVFMyU4MiU4QSVFNCVCOCU4QSVFMyU4MSU5MiVFMyU4MiU4OSVFMyU4MiU4QyVFMyU4MSU5RiVFMyU4MSVBRSVFMyU4MSVBNyVFMyU4MCU4MU0zNjUlMjBDb3BpbG90JUUzJTgxJUE4Q2hyb21lJUU2JThCJUExJUU1JUJDJUI1JUUzJTgxJUE3JUU3JTg0JUExJUU3JTkwJTg2JUUzJTgyJTg0JUUzJTgyJThBJUU0JUJCJUEzJUU2JTlCJUJGJUUzJTgxJTk3JUUzJTgxJTlGJUU1JTlGJUI3JUU1JUJGJUI1JUUzJTgxJUFFJUUzJTgyJUFGJUUzJTgyJUJEJUUzJTgyJUEyJUUzJTgzJTk3JUUzJTgzJUFBJUUyJTgwJUE2JnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMzQTNDM0MmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9NjlmZjg4YjkzYWVmYjA2YmI5NjNiYjA4YWU1ZTAwOTQ%26mark-x%3D120%26mark-y%3D112%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBfbmFtYnVfJnR4dC1jb2xvcj0lMjMzQTNDM0MmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9YmIyOWM3ZGU2NDE5NzQwNWI1MThlYTIwZmRmMjllYmM%26blend-x%3D242%26blend-y%3D480%26blend-w%3D838%26blend-h%3D46%26blend-fit%3Dcrop%26blend-crop%3Dleft%252Cbottom%26blend-mode%3Dnormal%26s%3D4e919b4072940e35436fd5c41a836d59" />
     </item>
     <item>
-      <title>プログラマ廃業へのカウントダウン</title>
-      <link>https://anond.hatelabo.jp/20261230233652</link>
-      <guid isPermaLink="false">urn:sha256:41e9eea84c747ca1532cc39a0d173ecdc0fcb257938be17c5c361dd904d1f3ac</guid>
-      <pubDate>Thu, 31 Dec 2026 09:27:19 +0000</pubDate>
-      <description>201ブックマーク / 年末長期休暇に入ったので、ITエンジニア諸氏もそうだと思うがAIエージェントのトークンを燃やして今のAIの現状を調査して驚愕している。 今やコーディングの能力や設計のセンスについては完全にAIが優位となっており、人間が頑張って手書きする意味というのは完全に消失したと言える状況だ。 2027年は運用業務など、エンジニアが手放すことを恐れていた業務に対してもAIに委ねることで大きな成果を出す会社が出てくるだろう。 現時点ではそのような判断を</description>
+      <title>ニフティ解約時、たらい回しが酷いので消費生活センターに連絡する日を伝える→解約を唯一受け付けるメルアドからBANされ、当日になっても解約できたかすら確認できない</title>
+      <link>https://togetter.com/li/2792970</link>
+      <guid isPermaLink="false">urn:sha256:3a896ff8db651746d7d58228540559faf53e3a8dffd22de5fd5154375a2a34fc</guid>
+      <pubDate>Thu, 31 Dec 2026 17:55:07 +0000</pubDate>
+      <description>82ブックマーク / ジロウ @jiro6663 ニフティ解約チャレンジ。「この日を過ぎても解約を引き延ばすようなら消費生活センターに連絡する」と通告した29日を過ぎたので解約できたか確認しようと、「うちはニフティのメールアドレスとしか連絡を取りません」と言われていたニフティのメールアドレスにアクセスしようとしたら「お客様は都合により本サービスをご利用いただけません」とBANされており、解約できたかどうか確認さえできない。もちろん電話や他のメアドへの連絡は一</description>
       <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/38578e6dc5f6cd90f048513aa029b01995f10a11/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fanond.hatelabo.jp%2Fassets%2Fimages%2Fog-image-1500.gif" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/5557570fa48039362cb55ba282903ba9ce1d6973/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fs.tgstc.com%2Fogp3%2F6ef9f9a5a4fed6f1f43cbc5b0d5a642f-1200x630.jpeg" />
     </item>
     <item>
-      <title>Meta「Muse」の危険性と安全設定｜垢BAN・無断購入・住所バレの自衛策</title>
-      <link>https://studiomasakaki.com/articles/13180167/</link>
-      <guid isPermaLink="false">urn:sha256:7bf785ea5b075ee526d2c781e3b9a1feea79f32b643fefab9fa1befa2c055b7f</guid>
-      <pubDate>Thu, 31 Dec 2026 09:27:19 +0000</pubDate>
-      <description>102ブックマーク / ・垢BAN、無断購入、住所バレなど、MetaのAIエージェント「Muse」のやらかし報告と自衛策をまとめて紹介 ・悪意のある第三者がMuseを操る仕組みや「毒スキル」の危険性、AIにパスワードを見せずにログインさせる方法も解説 ・すでにMuseを使っている人が今日のうちに見直したい6つの設定と、やらかされてしまったときの対処法も こんばんは、スタジオ真榊です。今回は、このところ毎日のように「やらかし報告」が流れてくるMetaのAIエージ</description>
+      <title>Cloudflareだけで個人用メールボックスを自作した設計とセキュリティ対策</title>
+      <link>https://ayumax.net/ja/entry/2026/12/30/235500/</link>
+      <guid isPermaLink="false">urn:sha256:4b0784352ee2fd3ffaee8379ac1178625a78959f3f3c19da5434a5a9849b5aa1</guid>
+      <pubDate>Thu, 31 Dec 2026 17:55:07 +0000</pubDate>
+      <description>46ブックマーク / 独自ドメインのメール送受信から検索、AI による自動仕分けまでを Cloudflare のサービスだけで完結させる個人用メールボックスを自作し、普段使いしています。 当初はシステム全体の公開を考えましたが、セキュリティの懸念があるので見送りました。 ただ、Cloudflare を組み合わせれば個人でも実用的なメール環境を作れることや、安全に運用するための設計の考え方は参考になると思い、記事としてまとめました。 なお、記事内のスクリーンシ</description>
       <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/5a55ed79c8681905fbd4a9c32d8a259a04d98118/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fstudiomasakaki.com%2Farticle-assets%2F3e554622bf6c9f14793b.webp" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/6241109654c2d7857155b22693795681374411c2/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fayumax.net%2Fimages%2Fogp.png" />
     </item>
     <item>
-      <title>【速報】トップ選手の生体情報管理構想浮上</title>
-      <link>https://www.47news.jp/15456259.html</link>
-      <guid isPermaLink="false">urn:sha256:51a597fc8630ff86070baa7297322c77d3e204bbe28fb35642a1124dc248e4cb</guid>
-      <pubDate>Thu, 31 Dec 2026 09:27:19 +0000</pubDate>
-      <description>60ブックマーク / 国や民間企業、研究機関が合同で、トップアスリートの血液やゲノム（全遺伝情報）を含む生体情報を管理する「バイオバンク」構築の構想が浮上していることが31日、関係者への取材で分かった。</description>
+      <title>「AIくささ」の指摘まとめ 2026年版 - Qiita</title>
+      <link>https://qiita.com/piijey/items/5e60a15028b305d2f285</link>
+      <guid isPermaLink="false">urn:sha256:79c39e0f07ab0c709cd431c8692b457aec06f416c2d06994d7bd0a86e27b41e2</guid>
+      <pubDate>Thu, 31 Dec 2026 17:55:07 +0000</pubDate>
+      <description>50ブックマーク / Deleted articles cannot be recovered. Draft of this article would be also deleted. Are you sure you want to delete this article? 「slop」がMerriam-Websterの今年の単語1に選ばれてから、1年が経った。 ブログやSNS、仕事の文書を読んでいると、どことなくAIくさいと感じることがある。内容は面白</description>
       <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/20b811ffa039aa61cb44354c10365e2dced5401b/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fimg.cf.47news.jp%2Fstatic%2Frenewal%2Fcommon%2Fimg%2Fthumb_large.png" />
-    </item>
-    <item>
-      <title>2026年、AIとソフトウェア開発の現在地｜すてぃお</title>
-      <link>https://note.com/suthio/n/n19184f0b19e5</link>
-      <guid isPermaLink="false">urn:sha256:106d61f1bbb69459f78f38b7574610fa93e7c1d39fee4dc478b9e0e8f3fae38c</guid>
-      <pubDate>Thu, 31 Dec 2026 09:27:19 +0000</pubDate>
-      <description>85ブックマーク / Claude Opus 4.6を使っていたのが、はるか昔のことのように思えます。 いつ出たんだっけと思って調べてみたら、今年の2月5日でした。 まだ1年もたってないんですね。 この1年で、ソフトウェアエンジニアの生産性はずいぶん上がったと思います。 で、エンジニア同士の生産性の差も、ずいぶん広がった気がしています。 「開発にAIを使っていますか？」と聞いても、どんなふうに開発しているのか、もうほとんど分からないんですよね。 たとえば、C</description>
-      <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/92400b9789c6138ef3ddd039ebe31f0db8bc2295/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fassets.st-note.com%2Fproduction%2Fuploads%2Fimages%2F357726816%2Frectangle_large_type_2_36a947281b642a56096ad25cfc39fcad.png%3Ffit%3Dbounds%26quality%3D85%26width%3D1280" />
-    </item>
-    <item>
-      <title>能力主義の終わり｜とし山とし夫</title>
-      <link>https://note.com/toshio_t_44/n/n5ca4f6a4f233</link>
-      <guid isPermaLink="false">urn:sha256:9805233f705bde10639419dee453033c12e95978e1ada9f3caaefd2f2d0b6fd5</guid>
-      <pubDate>Thu, 31 Dec 2026 09:27:19 +0000</pubDate>
-      <description>226ブックマーク / 生成AIの能力が向上するたびに、人間にしかできないことは何かという議論が繰り返される。 知識量ではAIに勝てなくても、創造性や共感力では人間の方が優れている。あるいは、問題を解く能力では勝てなくても、問題を設定する能力では人間の方が優れている、といった具合である。 こうした議論を見ていて疑問に思うのは、そもそも人間は何らかの能力においてAIに勝っている必要があるのだろうか、ということである。 人間の存在価値を擁護しようとする人たちが、人</description>
-      <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/47092757c1d3d51acba942d8666597a9dc0eac75/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fd2l930y2yx77uc.cloudfront.net%2Fproduction%2Fsocial_images%2F138eca231d6e0290e5ed44c4cc31349a4e68c455.png" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/a132b305a9ca962b9731ecad172222944df8809c/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fqiita-user-contents.imgix.net%252Fhttps%25253A%25252F%25252Fcdn.qiita.com%25252Fassets%25252Fpublic%25252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%253Fixlib%253Drb-4.1.1%2526w%253D1200%2526blend64%253DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmF2YXRhcnMzLmdpdGh1YnVzZXJjb250ZW50LmNvbSUyRnUlMkY0MjcxMTczOCUzRnYlM0Q0P2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz0wNTU3MGJjNjM1NjhlNGNlZTY4NTkwYzFmYmZjNzA5Mg%2526blend-x%253D120%2526blend-y%253D467%2526blend-w%253D82%2526blend-h%253D82%2526blend-mode%253Dnormal%2526s%253D9a76219d415fdc3a82cb2081a705c3e5%3Fixlib%3Drb-4.1.1%26w%3D1200%26fm%3Djpg%26mark64%3DaHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgwJThDQUklRTMlODElOEYlRTMlODElOTUlRTMlODElOTUlRTMlODAlOEQlRTMlODElQUUlRTYlOEMlODclRTYlOTElOTglRTMlODElQkUlRTMlODElQTglRTMlODIlODElMjAyMDI2JUU1JUI5JUI0JUU3JTg5JTg4JnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9OGM5MmQ5N2QzYTM1MjViMTNhZGNkMjM2MTRhNjI4Y2Y%26mark-x%3D120%26mark-y%3D112%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBwaWlqZXkmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz01ZTUzNzRkMzU3ODA5NmJhMzQzNTNlMDE0OGZhNWFkYw%26blend-x%3D242%26blend-y%3D480%26blend-w%3D838%26blend-h%3D46%26blend-fit%3Dcrop%26blend-crop%3Dleft%252Cbottom%26blend-mode%3Dnormal%26s%3Db3689d9e3174de18e6fb46476bd5e05d" />
     </item>
     <item>
       <title>AI駆動開発をリードする6人と振り返る、激動の2026年</title>
       <link>https://zenn.dev/isamisushi/articles/597133d71880c6</link>
       <guid isPermaLink="false">urn:sha256:77454e532ad4856ca0d880fc8c93659714bc0fe2480c1873f0d1d904d7105db4</guid>
       <pubDate>Thu, 31 Dec 2026 09:27:19 +0000</pubDate>
-      <description>47ブックマーク / 自分が作ったOSSが、ある日100倍速くなった。使っている人たちも喜んでいる。 うれしい話のはずですが、「ccusage」作者のryoppippiさんはそのとき、こう思ったそうです。 なるほど、じゃあ俺は手でコードを書くのは終わったんだな 2026年5月の話です。今年は、エンジニアの仕事の前提が変わるようなことが、次々に起きた一年でした。 こんにちは。ポッドキャスト「はろーわーるど！」のYuyaです。そんな一年の締めくくりに、特別企画「</description>
+      <description>110ブックマーク / 自分が作ったOSSが、ある日100倍速くなった。使っている人たちも喜んでいる。 うれしい話のはずですが、「ccusage」作者のryoppippiさんはそのとき、こう思ったそうです。 なるほど、じゃあ俺は手でコードを書くのは終わったんだな 2026年5月の話です。今年は、エンジニアの仕事の前提が変わるようなことが、次々に起きた一年でした。 こんにちは。ポッドキャスト「はろーわーるど！」のYuyaです。そんな一年の締めくくりに、特別企画「</description>
       <category>IT</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/5f43996ddc7a8eadf1434f0fa04896c5c4517eb5/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--nhb2DTvV--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3AAI%2525E9%2525A7%252586%2525E5%25258B%252595%2525E9%252596%25258B%2525E7%252599%2525BA%2525E3%252582%252592%2525E3%252583%2525AA%2525E3%252583%2525BC%2525E3%252583%252589%2525E3%252581%252599%2525E3%252582%25258B6%2525E4%2525BA%2525BA%2525E3%252581%2525A8%2525E6%25258C%2525AF%2525E3%252582%25258A%2525E8%2525BF%252594%2525E3%252582%25258B%2525E3%252580%252581%2525E6%2525BF%252580%2525E5%25258B%252595%2525E3%252581%2525AE2026%2525E5%2525B9%2525B4%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_37%3Ayuya%252Cx_203%252Cy_121%2Fg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzMzODA3NTdkMmEuanBlZw%3D%3D%252Cr_max%252Cw_90%252Cx_87%252Cy_95%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
     </item>
     <item>
-      <title>Rave Tapes 1988–1995</title>
-      <link>https://ravetapes.bobolink.observer/</link>
-      <guid isPermaLink="false">urn:sha256:e180eca11dd81970fdaeec02e063f295a88955b8ba38e475681084a0557ab04c</guid>
-      <pubDate>Wed, 30 Dec 2026 23:46:35 +0000</pubDate>
-      <description>167ブックマーク / 1,731 live recordings from UK raves, 1988 to 1995. See them all at once, play any of them, and follow the ones that sound alike.</description>
+      <title>2026年、AIとソフトウェア開発の現在地｜すてぃお</title>
+      <link>https://note.com/suthio/n/n19184f0b19e5</link>
+      <guid isPermaLink="false">urn:sha256:106d61f1bbb69459f78f38b7574610fa93e7c1d39fee4dc478b9e0e8f3fae38c</guid>
+      <pubDate>Thu, 31 Dec 2026 09:27:19 +0000</pubDate>
+      <description>177ブックマーク / Claude Opus 4.6を使っていたのが、はるか昔のことのように思えます。 いつ出たんだっけと思って調べてみたら、今年の2月5日でした。 まだ1年もたってないんですね。 この1年で、ソフトウェアエンジニアの生産性はずいぶん上がったと思います。 で、エンジニア同士の生産性の差も、ずいぶん広がった気がしています。 「開発にAIを使っていますか？」と聞いても、どんなふうに開発しているのか、もうほとんど分からないんですよね。 たとえば、C</description>
       <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/26730372133712d6a1f27fdedc9db5be12b7ea40/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fravetapes.bobolink.observer%2Fog.jpg" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/92400b9789c6138ef3ddd039ebe31f0db8bc2295/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fassets.st-note.com%2Fproduction%2Fuploads%2Fimages%2F357726816%2Frectangle_large_type_2_36a947281b642a56096ad25cfc39fcad.png%3Ffit%3Dbounds%26quality%3D85%26width%3D1280" />
+    </item>
+    <item>
+      <title>2027年からエンジニアは不要になるので、ビジネスサイドに移動する方法を解説する｜手羽先</title>
+      <link>https://note.com/teba_eleven/n/n33d4e23ac125</link>
+      <guid isPermaLink="false">urn:sha256:f3ad462533fd7996680b3df8efc5590b6d65841feece956cee282508147b250d</guid>
+      <pubDate>Thu, 31 Dec 2026 17:55:07 +0000</pubDate>
+      <description>11ブックマーク / 結論多くのエンジニアは2027年にAI未満になり、不要になる 多くのエンジニアはエンジニアからビジネスサイドに移動するべき ビジネスサイドに移動するためのおすすめな方法や情報を共有する 2027年からエンジニアが不要になる理由性能の向上： Claude, ChatGPTなどのモデルは急速に成長しており、一般的なエンジニアを超えている 性能に関してだが、ほとんどのエンジニアはAIに負けている。例えば、最近、脆弱性やMCPサーバーで注目され</description>
+      <category>IT</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/4b700629a71dec7ade49c2f7c0d16fc9606b6ef6/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fd2l930y2yx77uc.cloudfront.net%2Fproduction%2Fsocial_images%2F564b626e2dadde8ea1f45205c7d551b5af2efb73.png" />
+    </item>
+    <item>
+      <title>プログラマ廃業へのカウントダウン</title>
+      <link>https://anond.hatelabo.jp/20261230233652</link>
+      <guid isPermaLink="false">urn:sha256:41e9eea84c747ca1532cc39a0d173ecdc0fcb257938be17c5c361dd904d1f3ac</guid>
+      <pubDate>Thu, 31 Dec 2026 09:27:19 +0000</pubDate>
+      <description>319ブックマーク / 年末長期休暇に入ったので、ITエンジニア諸氏もそうだと思うがAIエージェントのトークンを燃やして今のAIの現状を調査して驚愕している。 今やコーディングの能力や設計のセンスについては完全にAIが優位となっており、人間が頑張って手書きする意味というのは完全に消失したと言える状況だ。 2027年は運用業務など、エンジニアが手放すことを恐れていた業務に対してもAIに委ねることで大きな成果を出す会社が出てくるだろう。 現時点ではそのような判断を</description>
+      <category>IT</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/38578e6dc5f6cd90f048513aa029b01995f10a11/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fanond.hatelabo.jp%2Fassets%2Fimages%2Fog-image-1500.gif" />
+    </item>
+    <item>
+      <title>AIワームが工場を爆発させる - ラック・セキュリティごった煮ブログ</title>
+      <link>https://devblog.lac.co.jp/entry/20261218</link>
+      <guid isPermaLink="false">urn:sha256:2323b9bb4db538f76098588508baab37d6c705a1035d671046121e48b395ffc0</guid>
+      <pubDate>Thu, 31 Dec 2026 17:55:07 +0000</pubDate>
+      <description>5ブックマーク / ※本稿の記載は、すべて私見に基づくものであり、私の所属する会社や部門の見解を代表するものではありません。 こんにちは。ディオゲネスです。 AIによるサイバー攻撃の脅威が、電気・水道などの重要インフラ設備や工場設備など、より物理的な被害をもたらしやすい、「いわゆるOTシステムの領域」にも迫っているのではないかと言われています。 そうなれば、電力が途絶して寒冷地で低体温症による死者が出たり、工場での有毒物の処理に不具合が出たり、交通システム</description>
+      <category>IT</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/23653fdf1312ef31a31656c229649b4602d28dcb/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F6e3760cabd8a2f88bec569e71c60ab834258d105%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fl%252Flac_devblog%252F20261218%252F20261218080524.png" />
+    </item>
+    <item>
+      <title>みんな現状維持が良い。 AIが仕事を奪う恐怖の消費構造</title>
+      <link>https://anond.hatelabo.jp/20261231134748</link>
+      <guid isPermaLink="false">urn:sha256:64d4063099942766694e7682a660ca8b2eacc8fb75df2ffdff4e5c2e343d7b84</guid>
+      <pubDate>Thu, 31 Dec 2026 17:55:07 +0000</pubDate>
+      <description>6ブックマーク / 生成AIのニュースが出るたびに、SNSのタイムラインは同じ話題で埋め尽くされる。「もう人間の仕事はなくなる」「知的能力の経済価値は暴落する」「これからは努力しても報われない」。 そして、そうした記事や投稿は驚くほどよく読まれ、シェアされる。 不思議に思ったことはないだろうか。本当に自分の生活が脅かされるのを恐れているなら、人はもっと必死に対策を探すはずだ。新しいツールを触り、働き方を変え、次の勝ち筋を模索するはずだ。ところが現実には、多</description>
+      <category>IT</category>
+    </item>
+    <item>
+      <title>ChatGPT vs. Google検索──どっちで調べるのが学習効果が高い？ 8日間の実験で検証した研究</title>
+      <link>https://www.itmedia.co.jp/news/article/2606/15/1260615028/</link>
+      <guid isPermaLink="false">urn:sha256:6f395999cec06aeee72a42584fff51aad92e145458915a3cd626b1a19d49d1c8</guid>
+      <pubDate>Thu, 31 Dec 2026 17:55:07 +0000</pubDate>
+      <description>28ブックマーク / 生成AIの普及により、調べ物のやり方は、検索エンジンを使ったキーワード検索からチャットbotへの質問へと移行しつつある。この変化が学習にどのような影響を与えるのかを調べるため、研究チームが「栄養と食事の計画」をテーマにした比較実験を行った。 参加者80人（最終35人）をChatGPTを使うグループと、従来のGoogle検索を使うグループに分けて8日間の学習を行わせた。なおGoogle検索はAIによる要約を無効化させて行った。 その結果、</description>
+      <category>IT</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/1cbad0fd580f7f549f0d76283f99deb6358afab1/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.itmedia.co.jp%2Fnews%2Farticle%2Fogp%2F2606%2F15%2F1260615028%2F830627%2F2048" />
+    </item>
+    <item>
+      <title>AIエージェント時代の「育てる」と自責と他責｜a null-sensei</title>
+      <link>https://note.com/goroman/n/n53e578494c6a</link>
+      <guid isPermaLink="false">urn:sha256:34a85cab1f84ea2c6c7ea053459ba6fc93ac1d55c00ca75deb6b1afb3fb4ab1f</guid>
+      <pubDate>Thu, 31 Dec 2026 09:27:19 +0000</pubDate>
+      <description>81ブックマーク / 今、Museの本を書いている。書いている途中に、気づいたことがある。 エージェントが「バカで使えない」と言う人 パーソナルエージェントを「使えない」と一言で切り捨てる人を、ときどき見かける。その言い方を見ると、ついその人の部下や子どもは大丈夫だろうか、と思ってしまう。 乱暴な連想だとは思う。でも、エージェントを長く使ってきた実感としては、案外当たっている気がしている。知らんけど、たぶん当たっている。 「〜は頭が悪い」と言うのは、多くの場</description>
+      <category>IT</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/cbc2697a252bd56e7818a6e15770b47d27c039cf/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fassets.st-note.com%2Fproduction%2Fuploads%2Fimages%2F358738779%2Frectangle_large_type_2_84eb687dacc4d9fb8665183b225f0808.png%3Ffit%3Dbounds%26quality%3D85%26width%3D1280" />
+    </item>
+    <item>
+      <title>Excelのガントチャートも高額SaaSもやめた。現役PMPが「HTMLファイル1枚」のPMツールを20日間でv2.4まで育てた記録｜LEE ｜ PMP × 現役インフラエンジニア</title>
+      <link>https://note.com/joyful_toucan209/n/na2961dee9c61</link>
+      <guid isPermaLink="false">urn:sha256:f60b902953376a9c7a0b7e155aa1c58fc4ca942673e40bdfb4ca453fee1a49b9</guid>
+      <pubDate>Thu, 31 Dec 2026 17:55:07 +0000</pubDate>
+      <description>12ブックマーク / Excelのガントチャートも高額SaaSもやめた。現役PMPが「HTMLファイル1枚」のPMツールを20日間でv2.4まで育てた記録 こんにちは、LEEです。 普段は現役のインフラエンジニアとしてネットワークやクラウド基盤のプロジェクトマネジメント（PM）を担当しています。PMP®や情報処理安全確保支援士の知見をもとに、自社ブログ『LEEの自宅サーバ運用記』の運営や業務ツールの個人開発も続けています。 プロジェクト管理の現場に身を置いて</description>
+      <category>IT</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/28a4916d5145d96ca9f486d2469878a78949085e/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fassets.st-note.com%2Fproduction%2Fuploads%2Fimages%2F357418952%2Frectangle_large_type_2_d185ff9b093d0dcc81b1e4bcab3764fd.jpeg%3Ffit%3Dbounds%26quality%3D85%26width%3D1280" />
+    </item>
+    <item>
+      <title>ChromeにもFirefoxにも依存しないブラウザ「Ladybird」のWindows版がついに登場したので使ってみた、BlinkでもGeckoでもない独自エンジン採用ブラウザ</title>
+      <link>https://gigazine.net/news/20261231-ladybird-windows/</link>
+      <guid isPermaLink="false">urn:sha256:61a52e44faabea29715dc953094fe87966b6a4628fd263c65ba66c4cf2cd3a42</guid>
+      <pubDate>Thu, 31 Dec 2026 17:55:07 +0000</pubDate>
+      <description>16ブックマーク / LadybirdはChromeやFirefoxとは異なるエンジンを採用したウェブブラウザです。現地時間の2026年12月30日にWindows用のアルファテスト版が登場したので実際にインストールして使ってみました。 Ladybird is now available for Windows - Ladybird https://ladybird.org/posts/windows-alpha/ Ladybird is now avail</description>
+      <category>IT</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/b2dd8fb96d2705ed25d2b82570b04b360f6c716d/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fi.gzn.jp%2Fimg%2F2026%2F12%2F31%2Fladybird-windows%2F00.png" />
+    </item>
+    <item>
+      <title>Macが使い続けるほど重くなる不具合、外観モード「自動」が原因の1つ 見えないウィンドウが20日で4104個</title>
+      <link>https://joho-todai.com/mac-slows-down-appearance-auto-mode-hidden-windows-4104/</link>
+      <guid isPermaLink="false">urn:sha256:303cc400f7b3b3eb690873079156824da2a6e722d4dc944c6620a0d9d2abeba0</guid>
+      <pubDate>Thu, 31 Dec 2026 01:03:28 +0000</pubDate>
+      <description>352ブックマーク / システムの音声を取り込む別のデスクトップアプリも、12月下旬に同じ対策を入れた。このアプリでの計測はなく、macrdpなどの数字を根拠にしている。画面共有や画面収録のように全ウィンドウの一覧を求めるアプリでは、同じ遅れが出る可能性がある。 ただし、このMac Studioで外観が「自動」になっていたかは確認されていない。ウィンドウの名前と、スリープからの復帰で増える点は一致する。一方で、1回に8個、すべて1×1という増え方はノート型の報</description>
+      <category>IT</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/3d3d62c5882cab796ac2c15cad4e5ea37cbbf101/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fjoho-todai.com%2Fcontent%2Fimages%2Fsize%2Fw1200%2Fformat%2Fjpeg%2F2026%2F12%2Fa73a5922c6e7a7c45495599ab-20261230-133332-5j1s.avif" />
+    </item>
+    <item>
+      <title>6年前に書いたAIについてのブコメに、472ページほど追記しました - モフモフ社長の矛盾メモ</title>
+      <link>https://okayasu.hatenablog.jp/entry/2026/12/31/130900</link>
+      <guid isPermaLink="false">urn:sha256:8ecc49ddb869e3007bba11cbee5be3bd87699fcdb9416f7c575590d93c402e02</guid>
+      <pubDate>Thu, 31 Dec 2026 09:27:19 +0000</pubDate>
+      <description>57ブックマーク / まずは、このブコメを読んでいただきたい。 SFじゃなくてリアルなシンギュラリティって、こういう方向性の先にありそうだよなー。ほぼ全ての人間が、AIに仕事を依頼して成果を評価するディレクター的な立ち位置で働くようになる時代は、わりと近いと思う。 shields-pikes 2020/07/21 17:14 GPT-3の衝撃 - ディープラーニングブログ 自分のブコメ（はてなブックマークコメント）です。 数えてみたら、きっちり99文字。ちな</description>
+      <category>IT</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/f89cfb10d13546fc130a2fc828ed77cee57840c3/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fogimage.blog.st-hatena.com%2F12704346814673987424%2F14729835035363680801%2F1798693164" />
+    </item>
+    <item>
+      <title>能力主義の終わり｜とし山とし夫</title>
+      <link>https://note.com/toshio_t_44/n/n5ca4f6a4f233</link>
+      <guid isPermaLink="false">urn:sha256:9805233f705bde10639419dee453033c12e95978e1ada9f3caaefd2f2d0b6fd5</guid>
+      <pubDate>Thu, 31 Dec 2026 09:27:19 +0000</pubDate>
+      <description>280ブックマーク / 生成AIの能力が向上するたびに、人間にしかできないことは何かという議論が繰り返される。 知識量ではAIに勝てなくても、創造性や共感力では人間の方が優れている。あるいは、問題を解く能力では勝てなくても、問題を設定する能力では人間の方が優れている、といった具合である。 こうした議論を見ていて疑問に思うのは、そもそも人間は何らかの能力においてAIに勝っている必要があるのだろうか、ということである。 人間の存在価値を擁護しようとする人たちが、人</description>
+      <category>IT</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/47092757c1d3d51acba942d8666597a9dc0eac75/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fd2l930y2yx77uc.cloudfront.net%2Fproduction%2Fsocial_images%2F138eca231d6e0290e5ed44c4cc31349a4e68c455.png" />
+    </item>
+    <item>
+      <title>AI前提のプロダクト開発、難しすぎない？</title>
+      <link>https://speakerdeck.com/hayatoyana/pmconf2026-slides-yana</link>
+      <guid isPermaLink="false">urn:sha256:de0614f606bbee7045438031a230a2f2f1c495fa1e33861aebd13d0408023e36</guid>
+      <pubDate>Thu, 31 Dec 2026 17:55:07 +0000</pubDate>
+      <description>19ブックマーク / AI native なプロダクト作りをするときに感じた難しさと取り組んだことからの気づきを記載しています。</description>
+      <category>IT</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/33ae1fce4609fffd032c6a83bbc4520c470b7039/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Ffiles.speakerdeck.com%2Fpresentations%2Fd5c34d5b3111412eae13faaf76185783%2Fslide_0.jpg%3F41816545" />
     </item>
     <item>
       <title>【AIこんな感じで使ってます】 駅に着くたびAIが反応する。MuseとHermes Agentを常駐させた毎日</title>
       <link>https://pc.watch.impress.co.jp/docs/column/ai-relay/2168677.html</link>
       <guid isPermaLink="false">urn:sha256:ad5dfc93bf8a1db55ad7d693b0c99abea359e9097f8293865fc66d72b48ca679</guid>
       <pubDate>Thu, 31 Dec 2026 09:27:19 +0000</pubDate>
-      <description>120ブックマーク</description>
+      <description>170ブックマーク</description>
       <category>IT</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/7604b82145049d480cddafce52aa4a90f388e73e/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fpc.watch.impress.co.jp%2Fimg%2Fpcw%2Flist%2F2168%2F677%2Fkaimono.png" />
     </item>
@@ -92,205 +181,106 @@
       <link>https://zenn.dev/smartcamp/articles/ee8b50090c294b</link>
       <guid isPermaLink="false">urn:sha256:2621cd4e98796700ea2f1bb578f334457c41f78eec285a9577d8edf071221d3a</guid>
       <pubDate>Thu, 31 Dec 2026 09:27:19 +0000</pubDate>
-      <description>57ブックマーク / はじめに 2026年も終わろうとしているので開発環境を振り返ってみたいと思います。 2026年3月時点の記事はこちら GUI周り エディタ Zed を使っていましたが Neovim に乗り換えました。 シンプルで軽量なのが魅力で Zed を使っていたのですが色々な機能が追加されて動作も重くなってきたので Neovim に移行しました。 設定・プラグイン周りは AI で簡単に整備できるようになったのでありがたいです。 いい感じにカスタムし</description>
+      <description>91ブックマーク / はじめに 2026年も終わろうとしているので開発環境を振り返ってみたいと思います。 2026年3月時点の記事はこちら GUI周り エディタ Zed を使っていましたが Neovim に乗り換えました。 シンプルで軽量なのが魅力で Zed を使っていたのですが色々な機能が追加されて動作も重くなってきたので Neovim に移行しました。 設定・プラグイン周りは AI で簡単に整備できるようになったのでありがたいです。 いい感じにカスタムし</description>
       <category>IT</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/c3012bc4fa4757bfc73eb51a09e0fa4540b618c2/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--5sMbmNK5--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3A%2525E9%252596%25258B%2525E7%252599%2525BA%2525E7%252592%2525B0%2525E5%2525A2%252583%2525E7%25258F%2525BE%2525E7%25258A%2525B6%2525E7%2525A2%2525BA%2525E8%2525AA%25258D%2525202026%25252F12%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_34%3Aluvpame%252Cx_220%252Cy_108%2Fbo_3px_solid_rgb%3Ad6e3ed%252Cg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2Q1Nzg2MDExZDQuanBlZw%3D%3D%252Cr_20%252Cw_90%252Cx_92%252Cy_102%2Fco_rgb%3A6e7b85%252Cg_south_west%252Cl_text%3Anotosansjp-medium.otf_30%3ASMARTCAMP%252520Engineer%252520Blog%252Cx_220%252Cy_160%2Fbo_4px_solid_white%252Cg_south_west%252Ch_50%252Cl_fetch%3AaHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EtL0FPaDE0R2hCRXRzOTYwTHZiRnpjamotQ2ZjLUZlQjRKNy1QaTZPc0FhZVZsPXM5Ni1j%252Cr_max%252Cw_50%252Cx_139%252Cy_84%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
-    </item>
-    <item>
-      <title>6年前に書いたAIについてのブコメに、472ページほど追記しました - モフモフ社長の矛盾メモ</title>
-      <link>https://okayasu.hatenablog.jp/entry/2026/12/31/130900</link>
-      <guid isPermaLink="false">urn:sha256:8ecc49ddb869e3007bba11cbee5be3bd87699fcdb9416f7c575590d93c402e02</guid>
-      <pubDate>Thu, 31 Dec 2026 09:27:19 +0000</pubDate>
-      <description>37ブックマーク / まずは、このブコメを読んでいただきたい。 SFじゃなくてリアルなシンギュラリティって、こういう方向性の先にありそうだよなー。ほぼ全ての人間が、AIに仕事を依頼して成果を評価するディレクター的な立ち位置で働くようになる時代は、わりと近いと思う。 shields-pikes 2020/07/21 17:14 GPT-3の衝撃 - ディープラーニングブログ 自分のブコメ（はてなブックマークコメント）です。 数えてみたら、きっちり99文字。ちな</description>
-      <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/f89cfb10d13546fc130a2fc828ed77cee57840c3/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fogimage.blog.st-hatena.com%2F12704346814673987424%2F14729835035363680801%2F1798693164" />
-    </item>
-    <item>
-      <title>AIエージェント時代の「育てる」と自責と他責｜a null-sensei</title>
-      <link>https://note.com/goroman/n/n53e578494c6a</link>
-      <guid isPermaLink="false">urn:sha256:34a85cab1f84ea2c6c7ea053459ba6fc93ac1d55c00ca75deb6b1afb3fb4ab1f</guid>
-      <pubDate>Thu, 31 Dec 2026 09:27:19 +0000</pubDate>
-      <description>33ブックマーク / 今、Museの本を書いている。書いている途中に、気づいたことがある。 エージェントが「バカで使えない」と言う人 パーソナルエージェントを「使えない」と一言で切り捨てる人を、ときどき見かける。その言い方を見ると、ついその人の部下や子どもは大丈夫だろうか、と思ってしまう。 乱暴な連想だとは思う。でも、エージェントを長く使ってきた実感としては、案外当たっている気がしている。知らんけど、たぶん当たっている。 「〜は頭が悪い」と言うのは、多くの場</description>
-      <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/cbc2697a252bd56e7818a6e15770b47d27c039cf/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fassets.st-note.com%2Fproduction%2Fuploads%2Fimages%2F358738779%2Frectangle_large_type_2_84eb687dacc4d9fb8665183b225f0808.png%3Ffit%3Dbounds%26quality%3D85%26width%3D1280" />
-    </item>
-    <item>
-      <title>大きめの地震の時、大人しめのエンジニアが咄嗟に背後のロッカーを支えて手前のデスクにいた女性を下に隠れるように誘導、後にその女性と付き合った話がキュンとくる</title>
-      <link>https://togetter.com/li/2792584</link>
-      <guid isPermaLink="false">urn:sha256:0833fcbdc0a32b98aea090e3c0def391ca9df3d8f4d1a2fa768a71ab96d6e2c7</guid>
-      <pubDate>Thu, 31 Dec 2026 09:27:19 +0000</pubDate>
-      <description>55ブックマーク / かか @teslaofstella 大きめの地震の時咄嗟に後ろのロッカーを支えて手前のデスクにいた女性を下に隠れるように誘導した大人しめなエンジニアがその後その子と付き合ったの思い出した。女の子からしたらキュンですわな。めちゃくちゃ可愛い子だったしあれもマチアプなら起きない現象だな。 x.com/pkpkpkkpkpkk/s… 2026-12-30 07:49:21 ぷりっつ❤️‍🩹 @pkpkpkkpkpkk 職場にすっっごい太ってる</description>
-      <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/7b473517fda0161ba9dd8f2aa2ba848619ff4ccf/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fs.tgstc.com%2Fogp3%2Fc3630524d136f1719a579d8cc25d4c59-1200x630.jpeg" />
-    </item>
-    <item>
-      <title>AI 時代の開発と「形式検証」 〜 なぜ今 形式検証なのか 〜 | ドクセル</title>
-      <link>https://www.docswell.com/s/3402128/K3JP6M-2026-12-29-214841</link>
-      <guid isPermaLink="false">urn:sha256:684c50736fe295e7119176ba0c2958ba376ad660478e2426ec40b20753ad4574</guid>
-      <pubDate>Thu, 31 Dec 2026 09:27:19 +0000</pubDate>
-      <description>47ブックマーク / 年に来ると思う4つ 2027 導入 私の予想 向け プログラミング言語 AI AI が書く前提 4 ソフトウェア ファクトリー GitHub AI AI が作り 人が承認 代替 形式検証 向けの Git 数学で確かめる つ挙げれば 1つぐらいは当たるでしょう 3 / 53 AI 向けプログラミング言語 導入 調べた6つのうち4つに 形式検証の仕組み 形式検証の仕組みあり Anthropic Rattle 証明も書ける Alasdair </description>
-      <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/1f2f787fcfdc8791dcfd0affc8a9d53d4d5a735f/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fbcdn.docswell.com%2Fpage%2F4EZPPX3RJ3.jpg%3Fwidth%3D480" />
-    </item>
-    <item>
-      <title>無料でGemini NotebookLM風のノート環境を好きなAIモデルでローカルに構築できるオープンソースツール「Open Notebook」</title>
-      <link>https://gigazine.net/news/20261230-open-notebook/</link>
-      <guid isPermaLink="false">urn:sha256:cfc1a41529ff2128e15dce60ef6471065061e37b55547c23e33c307db7602c80</guid>
-      <pubDate>Thu, 31 Dec 2026 01:03:28 +0000</pubDate>
-      <description>80ブックマーク / 2026年7月に「Gemini Notebook」に改名されたGoogleの「NotebookLM」は資料の要約やポッドキャスト生成に便利ですが、クラウド上でのみ動作するためローカル環境で好きなAIモデルと組み合わせて使えません。そこで自前のPCやサーバー上で動かせるセルフホスト型で、手元の端末で大規模言語モデルを実行できるOllamaなど20以上のAIプロバイダーに対応した無料のオープンソース代替ツール「Open Notebook」を</description>
-      <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/cdfd3e95803f5e8c66a5119578ea5290fd88889d/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fi.gzn.jp%2Fimg%2F2026%2F12%2F30%2Fopen-notebook%2F00.png" />
-    </item>
-    <item>
-      <title>vol.013 今、AI開発で起こっていること──Anthropic内部モデルのMETR調査レポート解説 - kazeto.jp</title>
-      <link>https://kazeto.jp/2026/12/30/vol-013-%E4%BB%8A%E3%80%81ai%E9%96%8B%E7%99%BA%E3%81%A7%E8%B5%B7%E3%81%93%E3%81%A3%E3%81%A6%E3%81%84%E3%82%8B%E3%81%93%E3%81%A8%E2%94%80%E2%94%80anthropic%E5%86%85%E9%83%A8%E3%83%A2%E3%83%87%E3%83%AB/</link>
-      <guid isPermaLink="false">urn:sha256:d5af9428a844521432d9f6afdb6870ea23440d34be30391e9f99ac12e645214c</guid>
-      <pubDate>Thu, 31 Dec 2026 09:27:19 +0000</pubDate>
-      <description>48ブックマーク / Model 7は12問すべてで満点を獲得した。五回実験を行い、五回とも全問満点だった。採点にはAIを使用している。さらに、人間の数学者によって11月に解決されたばかりのいくつかの数学の問題についても、CoTを使用せずに独力で解答を導き出した。Mythos 5.2やModel 4が同じ問題を解くために8万〜12万5000トークンの推論を必要とした例さえある。[4] 図2途中の推論を書き出さずに問題を解く能力の推移。Mythos 5.2をゼ</description>
-      <category>IT</category>
-    </item>
-    <item>
-      <title>「AIは責任を取れない」で思考停止させないための、有限責任AI制度というアイデア : 企業法務マンサバイバル</title>
-      <link>https://businesslaw.livedoor.blog/archives/52654746.html</link>
-      <guid isPermaLink="false">urn:sha256:67645318febe84652f59ce46dba4c27422d90614a02bdaf240989e3f24913896</guid>
-      <pubDate>Thu, 31 Dec 2026 09:27:19 +0000</pubDate>
-      <description>8ブックマーク / 2026年12月29日08:00 「AIは責任を取れない」で思考停止させないための、有限責任AI制度というアイデア カテゴリガバナンス businesslaw Comment(0) 「AIには責任が取れないから、重要な意思決定を任せるわけにはいかない」 「AIがどれだけ賢くなっても、最後は人間が責任を取らなければならない」 生成AIのビジネス活用に対するガバナンスの議論がかまびすしい昨今、この議論を落ち着かせるためのお決まりの台詞となっ</description>
-      <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/86aa054e688b8c60a0d462ed80b4086b58fe6af3/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Flivedoor.blogimg.jp%2Fbusinesslaw%2Fimgs%2F0%2F5%2F0508e03d-s.png" />
     </item>
     <item>
       <title>無料でAIエージェント向けのスクレイピング・データ抽出をセルフホストできる「Crawl4AI」、クラウド版はページ変更監視・Googleマップ情報取得・人物や企業の調査・有名サイト検索にも対応</title>
       <link>https://gigazine.net/news/20261231-crawl4ai/</link>
       <guid isPermaLink="false">urn:sha256:bb5fdfa90015155eb7d96d011359a9a19c1c0dc6cacbd62e8ff60cb5408b7caf</guid>
       <pubDate>Thu, 31 Dec 2026 09:27:19 +0000</pubDate>
-      <description>12ブックマーク / AIエージェントでウェブ上の情報を継続的に収集しようとするとページの取得・データ抽出・変更監視・店舗や企業の調査など用途ごとに別々のツールを使い分ける必要があります。こうした作業を1つにまとめウェブページから情報を集めるスクレイピングやデータ抽出を手元の環境で動かせるセルフホスト型のオープンソースとして提供しつつ、公式クラウドサービスではページ変更監視・Googleマップの情報取得・人物や企業の調査・有名サイト検索まで無料で試せるツール</description>
+      <description>29ブックマーク / AIエージェントでウェブ上の情報を継続的に収集しようとするとページの取得・データ抽出・変更監視・店舗や企業の調査など用途ごとに別々のツールを使い分ける必要があります。こうした作業を1つにまとめウェブページから情報を集めるスクレイピングやデータ抽出を手元の環境で動かせるセルフホスト型のオープンソースとして提供しつつ、公式クラウドサービスではページ変更監視・Googleマップの情報取得・人物や企業の調査・有名サイト検索まで無料で試せるツール</description>
       <category>IT</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/39d60dfda28eacaefba9209e07a48e4215e10cf6/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fi.gzn.jp%2Fimg%2F2026%2F12%2F31%2Fcrawl4ai%2F00.png" />
     </item>
     <item>
-      <title>タンパク質の構造予測でAIに先を越された研究者が数学者に「抗っても意味がない」と語る理由</title>
-      <link>https://gigazine.net/news/20261231-alphafold-ai-mathematicians/</link>
-      <guid isPermaLink="false">urn:sha256:795edbcbb07c262cab3d6c6f39290f0adadbd82e7fe2b97700ed7b1f232914ef</guid>
-      <pubDate>Thu, 31 Dec 2026 09:27:19 +0000</pubDate>
-      <description>24ブックマーク / AIを使って数学の未解決問題を解いたという報告が相次いでいます。コロンビア大学の構造生物学者であるモハメド・アルクライシ氏は、タンパク質の立体構造を予測するAI「AlphaFold」の登場で自身の研究テーマが大きく変わったとして、科学系メディアのQuanta Magazineで数学者にアドバイスを送っています。 A Protein-Folding Expert Would Like a Word With Mathematicians </description>
+      <title>こころとつながる｜認知行動療法のセルフケアツール｜Fig lab</title>
+      <link>https://figlab-practice.shrewdlyre16.chatgpt.site/</link>
+      <guid isPermaLink="false">urn:sha256:6f6f9307cceed3e8595b33f35f0ad5afeba9d14e82132687085c9dc6b955762d</guid>
+      <pubDate>Thu, 31 Dec 2026 17:55:07 +0000</pubDate>
+      <description>98ブックマーク / どこから読もう？２つの質問で，今の自分に合うページへ これは読む場所を探すための案内です。診断や重症度の判定はしません。迷ったら，今いちばん気になるものを選んでください。 １ 今，気になるのは？</description>
       <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/10386b5bb6f2c9ed109510dd370b89a29ab32e1c/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fi.gzn.jp%2Fimg%2F2026%2F12%2F31%2Falphafold-ai-mathematicians%2F00.jpg" />
     </item>
     <item>
-      <title>PC作業でAIを開いて打ち込む手間、ボタンと声で減らせるか Gensparkの新デバイスを試す</title>
-      <link>https://www.itmedia.co.jp/news/article/2612/31/2000004474/</link>
-      <guid isPermaLink="false">urn:sha256:e3f8a6bca00511a5b2ff9ed845e976f38ea4722859ab2e70005563121a5d79b5</guid>
-      <pubDate>Thu, 31 Dec 2026 09:27:19 +0000</pubDate>
-      <description>19ブックマーク / 「Genspark」は、複数のAIモデルを束ねて業務を自動化するAIエージェントプラットフォームだ。2025年からオートパイロット型のエージェントやAIブラウザなどをリリースしてきたが、26年1月にしゃべったものを整形して文章入力位置に流し込む音声入力エンジン「Speakly」をリリースしたあたりから、音声入力用のハードウェアも積極的に展開するようになった。 最初のハードウェア製品「SecondBrain Note」は、よくあるカード型</description>
+      <title>Galaxy Z Fold8が2連覇、価格据え置きのarrows Alpha2が快挙 「スマホ・オブ・ザ・イヤー2026」全配点と講評</title>
+      <link>https://www.itmedia.co.jp/mobile/articles/2612/31/news011.html</link>
+      <guid isPermaLink="false">urn:sha256:7ace9796cf608d11cef8a146b5c663671e4f8d1caacef8156a42736a062d1cec</guid>
+      <pubDate>Thu, 31 Dec 2026 17:55:07 +0000</pubDate>
+      <description>8ブックマーク / ハイエンド部門 ・Galaxy Z Fold8：10点 Leitz Phone powered by Xiaomi：9点 iPhone Duo：2点 Xiaomi 17 Ultra：2点 Xiaomi 18 Pro Max：2点 コスパ部門 ・MIVEケースマ：10点 Nothing Phone (4a)：9点 arrows Alpha2：2点 AQUOS sense11：2点 Pixel 10a：2点 ハイエンド部門の「Galaxy </description>
       <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/87ea84f2c10b1908629f5e8663bfa2c66350098f/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.itmedia.co.jp%2Fnews%2Farticle%2Fogp%2F2612%2F31%2F2000004474%2F10016195%2F2048" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/40b55b2ec0b80ecdf1a0af944a8ed67570c71791/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fimage.itmedia.co.jp%2Fmobile%2Farticles%2F2612%2F31%2Fcover_news011.jpg" />
     </item>
     <item>
-      <title>[解説] インムライオン作り隊 ～誰でも作れる簡単な淫ミュアレンジ～</title>
-      <link>https://www.nicovideo.jp/watch/sm47226611</link>
-      <guid isPermaLink="false">urn:sha256:3703655c871b89849baef92e3e93da30a9a981c4427f82c935b4eb09a593c1cd</guid>
+      <title>「AIは責任を取れない」で思考停止させないための、有限責任AI制度というアイデア : 企業法務マンサバイバル</title>
+      <link>https://businesslaw.livedoor.blog/archives/52654746.html</link>
+      <guid isPermaLink="false">urn:sha256:67645318febe84652f59ce46dba4c27422d90614a02bdaf240989e3f24913896</guid>
       <pubDate>Thu, 31 Dec 2026 09:27:19 +0000</pubDate>
-      <description>4ブックマーク / Sunoに尻込みしてた1週間前の自分に向けて作った間違ってたらコメントでインムフィードバックをください使っているのはAviutl2で、歌詞はこれ↓で入れてます Webで使えるのがホバッチ、グー！だね！https://eternallways.com/lyric-sync-for-aviutl-2えと、最後に宣伝なんですけどもhttps://www.nicovideo.jp/watch/sm47222524[追記]歌詞入れは編集ソフトの使</description>
+      <description>15ブックマーク / 2026年12月29日08:00 「AIは責任を取れない」で思考停止させないための、有限責任AI制度というアイデア カテゴリガバナンス businesslaw Comment(0) 「AIには責任が取れないから、重要な意思決定を任せるわけにはいかない」 「AIがどれだけ賢くなっても、最後は人間が責任を取らなければならない」 生成AIのビジネス活用に対するガバナンスの議論がかまびすしい昨今、この議論を落ち着かせるためのお決まりの台詞となっ</description>
       <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/df22346eb6aa1df5f7501e081a004597f8f73c89/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fnicovideo.cdn.nimg.jp%2Fthumbnails%2F47226611%2F47226611.44377917" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/86aa054e688b8c60a0d462ed80b4086b58fe6af3/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Flivedoor.blogimg.jp%2Fbusinesslaw%2Fimgs%2F0%2F5%2F0508e03d-s.png" />
+    </item>
+    <item>
+      <title>How LLMs work · Jonathan Huang</title>
+      <link>https://www.jonathanlhuang.com/llms/</link>
+      <guid isPermaLink="false">urn:sha256:28164b2aad8fdf2cef762bf87ce7224c5669df0184643652611573d162eb72b6</guid>
+      <pubDate>Thu, 31 Dec 2026 09:27:19 +0000</pubDate>
+      <description>19ブックマーク / One of the simplest ways to predict the next word is through the bigram language model. It works by constructing a table where every row represents the probability of the next word given the current word. With this table</description>
+      <category>IT</category>
     </item>
     <item>
       <title>高校生が作った自作スマートウォッチが登場、「誰でも機能を拡張できる」AI時代の拡張ビジョンとは？／ESP32マイコンでソフトも基板も自作、経済産業大臣賞も受賞</title>
       <link>https://forest.watch.impress.co.jp/docs/news/2168748.html</link>
       <guid isPermaLink="false">urn:sha256:4e46c32d2e6a7d2e81f6c16231f139e71fb9bfcc03db060b024d73d8f8ce1a0e</guid>
       <pubDate>Thu, 31 Dec 2026 09:27:19 +0000</pubDate>
-      <description>8ブックマーク</description>
+      <description>17ブックマーク</description>
       <category>IT</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/2baf4cb364876b855fefe5454f354a37ad114c91/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fforest.watch.impress.co.jp%2Fimg%2Fwf%2Flist%2F2168%2F748%2Fwm7.jpg" />
     </item>
     <item>
-      <title>12個のキーにショートカットや文字入力を割り当てられるサンワサプライの片手デバイス「プログラマブルキーボード」レビュー</title>
-      <link>https://gigazine.net/news/20261229-programmable-key-400-skb085/</link>
-      <guid isPermaLink="false">urn:sha256:a87a2a3132931431f655e7fd69a84acf601eaf464db4d4d6e1681cbe2f607d87</guid>
-      <pubDate>Thu, 31 Dec 2026 09:27:19 +0000</pubDate>
-      <description>10ブックマーク / サンワサプライの「プログラマブルキーボード(400-SKB085)」は12キーの青軸メカニカルキースイッチを搭載した小型キーボードで、各キーにキーボードショートカットやマウス操作、文字入力、アプリ起動などを割り当てることで、片手デバイスとして活用することができます。そんなプログラマブルキーボードをGIGAZINEのプレゼント企画用に提供してもらえたので、実際に使ってみました。 400-SKB085 プログラマブルキーボード 12キー 左</description>
-      <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/4ec26ee6a26b814fbf670987af679cd147590d78/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fi.gzn.jp%2Fimg%2F2026%2F12%2F29%2Fprogrammable-key-400-skb085%2F00.jpg" />
-    </item>
-    <item>
-      <title>GitHub - cleverlang/cleverlang: The fast systems programming language with formal verification built-in</title>
-      <link>https://github.com/cleverlang/cleverlang</link>
-      <guid isPermaLink="false">urn:sha256:51efef8720df0b8a0293f8e9dd44a5bc1ac5be83af4578b3f3e0758a3b37eddd</guid>
-      <pubDate>Thu, 31 Dec 2026 09:27:19 +0000</pubDate>
-      <description>10ブックマーク / Website · Book · Playground · Benchmarks · Why CleverLang Agents write code faster than anyone can review. CleverLang is a fast systems language with formal verification and a self-hosted zero-LLVM compiler built in. Nex</description>
-      <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/d746e04b4844792a4dcea30825f5c6734db16d90/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fopengraph.githubassets.com%2Fe0b549a4b8894e318a2cd33e7d3211c6a25156ff471efdb362ed84e31c0476f2%2Fcleverlang%2Fcleverlang" />
-    </item>
-    <item>
-      <title>USG Follow-Up Joint Statement on Post-Quantum Cryptography</title>
-      <link>https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/</link>
-      <guid isPermaLink="false">urn:sha256:d8445d4493de016076030f42154e948a68c5080366608f0e5a44a5493689cda0</guid>
-      <pubDate>Thu, 31 Dec 2026 01:03:28 +0000</pubDate>
-      <description>28ブックマーク / OFFICE OF THE DIRECTOR OF NATIONAL INTELLIGENCE OFFICE OF THE NATIONAL CYBER DIRECTOR NATIONAL SECURITY AGENCY CYBERSECURITY AND INFRASTRUCTURE SECURITY AGENCY NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY USG Follow-Up</description>
-      <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/1604c6778baa653b27fa49cd38af77650f937bcc/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fmedia.defense.gov%2F2023%2FJan%2F24%2F2003149190%2F1920%2F1080%2F0%2F230124-D-IM742-1235.PNG" />
-    </item>
-    <item>
-      <title>実家に帰ったら、ゲームをしない親なのになぜかPS5がある…？ 事情を聞いたらまさかのAmazon誤配送で「そんな事ある！？オブザイヤー」</title>
-      <link>https://togetter.com/li/2792412</link>
-      <guid isPermaLink="false">urn:sha256:5cd6b969e13c3578e6d65e7841c45e6d812840a825472b8f9a244050c1d51df9</guid>
-      <pubDate>Thu, 31 Dec 2026 09:27:19 +0000</pubDate>
-      <description>21ブックマーク / 兎仮 ゆま【LUVRiX】 @yuma_luvrix 実家来たら何故かps5あって（親70歳だしゲームしない）なにこれ？て聞いたら「Amazonから誤配達で届いて、邪魔だからいらないって言ったけど返品受け付けてないって言われた」とか言って貰った、どんな棚ぼた pic.x.com/QqMTFwe5Nu 2026-12-30 19:00:20</description>
-      <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/e16c69b89798b336cb667fb55ac73f011bd26650/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fs.tgstc.com%2Fogp3%2Fa5e8f1600f511f4ee43c9ddefeae805e-1200x630.jpeg" />
-    </item>
-    <item>
-      <title>グーグル、最新AI「Gemini 4」のコード流出 マスクらAI企業トップ5人が2月に米議会の公聴会へ | Forbes JAPAN 公式サイト（フォーブス ジャパン）</title>
-      <link>https://forbesjapan.com/articles/detail/110247</link>
-      <guid isPermaLink="false">urn:sha256:6f08e08ea439874be207fa9ed307d665c41d629c5dee07a682eebb315f5a6087</guid>
-      <pubDate>Thu, 31 Dec 2026 09:27:19 +0000</pubDate>
-      <description>8ブックマーク / グーグルは米国時間12月29日、ハッカーが同社のAIモデルのコードにアクセスしたと公表した。同日には、巨大テック企業のトップが2027年2月に議会の公聴会に出席すると、議員らが発表しており、AIに向けられる視線は、いっそう厳しくなっている。この公聴会は、米民主党が米国時間2027年1月3日に主導権を握る新議会で、最初に開かれる大規模な公聴会の1つとなる。 米下院エネルギー・商業委員会は、米国時間2月9日に公聴会を開く。出席するのは、An</description>
-      <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/384cba38142ecf3c7c28c36d5428df9b47d67e03/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fimages.forbesjapan.com%2Fmedia%2Farticle%2F110247%2Fimages%2Fmain_image_48937ec8d17edbcbcad8f10ce237605f33450948.jpg" />
-    </item>
-    <item>
-      <title>ウクライナにF-16を送り返すため必要なもの、入手困難なエンジン部品</title>
-      <link>https://grandfleet.info/war-situation-in-ukraine/what-is-needed-to-send-f-16s-to-ukraine-hard-to-obtain-engine-parts/</link>
-      <guid isPermaLink="false">urn:sha256:a68ec55b40321071e46cae99168e3f484f2ab42ae8931d692a8842267c4a502c</guid>
-      <pubDate>Thu, 31 Dec 2026 01:03:28 +0000</pubDate>
-      <description>29ブックマーク / ウクライナ空軍が運用するF-16AMの約半数が交換用エンジン待ちで、フランケン国防相は27日「米アリゾナ州にある航空機の墓場に眠るF-16やF-15からエンジンを回収してウクライナに供給したい」と提案したが、デイビスモンサン空軍基地に保管されている予備機材の大部分からは部品が抜き取られている。 参考：Theo Francken 参考：US Air Force sending ‘boneyard’ F-16s to Ukraine for</description>
-      <category>IT</category>
-    </item>
-    <item>
-      <title>開発をAIに任せるための「コードレビュー」の再設計と変遷 | CyberAgent Developers Blog</title>
-      <link>https://developers.cyberagent.co.jp/blog/archives/68357/</link>
-      <guid isPermaLink="false">urn:sha256:79dcbf1fb3d56f309663e4ad86823676ba1b49794e5433a53ef466bd0c193412</guid>
+      <title>Rave Tapes 1988–1995</title>
+      <link>https://ravetapes.bobolink.observer/</link>
+      <guid isPermaLink="false">urn:sha256:e180eca11dd81970fdaeec02e063f295a88955b8ba38e475681084a0557ab04c</guid>
       <pubDate>Wed, 30 Dec 2026 23:46:35 +0000</pubDate>
-      <description>128ブックマーク / この記事は CyberAgent Developers Advent Calendar 2026 15日目の記事です。 サイバーエージェントでは全社として2028年の「開発プロセス完全自動化」を掲げ、各開発組織のAI活用レベルを可視化する「エンジニア版AI番付」の枠組みを通じて、個人の生産性向上から開発プロセスの再設計へと取り組みを進めています。私が所属する事業部の開発組織でもこの枠組みの中で運用を見直し、直近のエンジニア版AI番付では</description>
+      <description>183ブックマーク / 1,731 live recordings from UK raves, 1988 to 1995. See them all at once, play any of them, and follow the ones that sound alike.</description>
       <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/2e1d8c82987a62fbf0e9a17c79487fc383149647/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fdevelopers.cyberagent.co.jp%2Fblog%2Fwp-content%2Fuploads%2F2026%2F12%2F46c1be93188ab298b342d1ae4ccd960f-1.png" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/26730372133712d6a1f27fdedc9db5be12b7ea40/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fravetapes.bobolink.observer%2Fog.jpg" />
+    </item>
+    <item>
+      <title>[解説] インムライオン作り隊 ～誰でも作れる簡単な淫ミュアレンジ～</title>
+      <link>https://www.nicovideo.jp/watch/sm47226611</link>
+      <guid isPermaLink="false">urn:sha256:3703655c871b89849baef92e3e93da30a9a981c4427f82c935b4eb09a593c1cd</guid>
+      <pubDate>Thu, 31 Dec 2026 09:27:19 +0000</pubDate>
+      <description>8ブックマーク / Sunoに尻込みしてた1週間前の自分に向けて作った間違ってたらコメントでインムフィードバックをください使っているのはAviutl2で、歌詞はこれ↓で入れてます Webで使えるのがホバッチ、グー！だね！https://eternallways.com/lyric-sync-for-aviutl-2えと、最後に宣伝なんですけどもhttps://sp.nicovideo.jp/watch/sm47222524https://sp.nicovi</description>
+      <category>IT</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/df22346eb6aa1df5f7501e081a004597f8f73c89/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fnicovideo.cdn.nimg.jp%2Fthumbnails%2F47226611%2F47226611.44377917" />
+    </item>
+    <item>
+      <title>タンパク質の構造予測でAIに先を越された研究者が数学者に「抗っても意味がない」と語る理由</title>
+      <link>https://gigazine.net/news/20261231-alphafold-ai-mathematicians/</link>
+      <guid isPermaLink="false">urn:sha256:795edbcbb07c262cab3d6c6f39290f0adadbd82e7fe2b97700ed7b1f232914ef</guid>
+      <pubDate>Thu, 31 Dec 2026 09:27:19 +0000</pubDate>
+      <description>32ブックマーク / AIを使って数学の未解決問題を解いたという報告が相次いでいます。コロンビア大学の構造生物学者であるモハメド・アルクライシ氏は、タンパク質の立体構造を予測するAI「AlphaFold」の登場で自身の研究テーマが大きく変わったとして、科学系メディアのQuanta Magazineで数学者にアドバイスを送っています。 A Protein-Folding Expert Would Like a Word With Mathematicians </description>
+      <category>IT</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/10386b5bb6f2c9ed109510dd370b89a29ab32e1c/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fi.gzn.jp%2Fimg%2F2026%2F12%2F31%2Falphafold-ai-mathematicians%2F00.jpg" />
     </item>
     <item>
       <title>2026年に作ったゲームを振り返るといいつつそれ以前も振り返る - ABAの日誌</title>
       <link>https://aba.hatenablog.com/entry/2026/12/30/174302</link>
       <guid isPermaLink="false">urn:sha256:33e5100a5568c9d0a675e59301183b87e2efbe45c80acd662831757825595408</guid>
       <pubDate>Thu, 31 Dec 2026 01:03:28 +0000</pubDate>
-      <description>24ブックマーク / ための自作ゲームビューア を作った。 最初に表示されるPlatformタブは、動作機器（Palm Pilot とか iAppli とか P/ECE とか）やジャンル別に分類したビュー。一つ一つの星がゲームに相当して、500以上の星が配置されている。500のほとんどは小さなゲームで、ワンボタンゲーム、Flashゲームがほとんど。ズームインするとそれぞれのゲームのスクリーンショットが、クリックすればその詳細が分かる。 右上のTimeline</description>
+      <description>27ブックマーク / ための自作ゲームビューア を作った。 最初に表示されるPlatformタブは、動作機器（Palm Pilot とか iAppli とか P/ECE とか）やジャンル別に分類したビュー。一つ一つの星がゲームに相当して、500以上の星が配置されている。500のほとんどは小さなゲームで、ワンボタンゲーム、Flashゲームがほとんど。ズームインするとそれぞれのゲームのスクリーンショットが、クリックすればその詳細が分かる。 右上のTimeline</description>
       <category>IT</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/ab1f0955f5e467461d17b328b44bf6b009a4e1ff/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fogimage.blog.st-hatena.com%2F8454420450106484076%2F14729835035363234773%2F1798620182" />
     </item>
     <item>
-      <title>AWS CodeBuild でサポートされた AWS Lambda MicroVM を GitHub Actions のランナーとして使う - kakakakakku blog</title>
-      <link>https://kakakakakku.hatenablog.com/entry/2026/12/21/090923</link>
-      <guid isPermaLink="false">urn:sha256:9874350cded7fc0c66621371f8833d79e8135da4d3b0bdcf62f331ef23cb0aa6</guid>
-      <pubDate>Wed, 30 Dec 2026 02:42:12 +0000</pubDate>
-      <description>38ブックマーク / はじめに 2026年12月14日のリリースで AWS CodeBuild で「AWS Lambda MicroVM」がサポートされた❗️ aws.amazon.com このリリースを見たときに「GitHub Actions のランナーとして使いたいなぁ〜」と思った．もともと AWS Lambda MicroVM を GitHub Actions のセルフホステッドランナーとして使うアイデアはあったけど，GitHub の Webhook </description>
+      <title>Mac を買い替えたときのメモ 2026 - 大西ブログ</title>
+      <link>https://onishi.hatenablog.com/entry/2026/12/30/075137</link>
+      <guid isPermaLink="false">urn:sha256:342892da257305eba825733bc33626c359750dcc1fb2d580e5c205ceacb2653a</guid>
+      <pubDate>Wed, 30 Dec 2026 11:53:52 +0000</pubDate>
+      <description>125ブックマーク / この記事は、onishi アドベントカレンダー 2026 の10記事目です。 今年は業務用の Macbook Pro を買い替えた。4年ぶり。 M1 Max → M4 Pro 。今年買ったのに M5 Pro じゃないの？と思われる向きもあるかもしれないが、半導体高騰の折、M5 Pro が相当高くなるのでは？と警戒し発表直前に敢えて M4 Pro を買ったのだった。結果としては待てば良かったわけだが。 全体ポリシー なるべくデフォルトのま</description>
       <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/8e90f0330dcfd2fa7f59f45d8bd70a6bdf876390/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F9012364794d47512868b9763fe25720ccf0672fe%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fk%252Fkakku22%252F20261220%252F20261220123851.png" />
-    </item>
-    <item>
-      <title>AI Coding agent は Ruby 処理系を作れるのか？（2026） - STORES Product Blog</title>
-      <link>https://product.st.inc/entry/2026/12/29/124004</link>
-      <guid isPermaLink="false">urn:sha256:a837d5c2e6b27c42fb5fd69975a130d951492be6feff3022c3a0cb7687a69f43</guid>
-      <pubDate>Wed, 30 Dec 2026 02:42:12 +0000</pubDate>
-      <description>29ブックマーク / テクノロジー部門技術推進本部 Ruby デベロップメントチームの笹田です。Ruby インタプリタの開発をしています。 今年は研究（と趣味）目的でいろいろな Ruby を作ってみたので、それをちょっとまとめておこうと思います。 具体的には: ASTro project (6個) naruby abruby baruby baruby_precise koruby cokoruby saruby (ASTrust) garuby (JISS</description>
-      <category>IT</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/3074d9adb02667af87c59a2a296b446180435cf0/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F747ada79ad97cf8f57742d58b1d3ae2ab98f1b84%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fs%252Fstores-tech%252F20261229%252F20261229124010.png" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/f35e78a74ee9f807077e252e04efb8df018500b7/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fogimage.blog.st-hatena.com%2F22028375421881573%2F14729835035353819369%2F1798584697" />
     </item>
   </channel>
 </rss>
