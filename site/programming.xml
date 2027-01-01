@@ -7,55 +7,55 @@
     <language>ja</language>
     <generator>PersonalHatenaRSS</generator>
     <item>
-      <title>Claude Codeと組み合わせるおすすめツール6選 | Docker</title>
-      <link>https://www.docker.com/ja-jp/blog/best-tools-claude-code/</link>
-      <guid isPermaLink="false">urn:sha256:db5267d7ada5664f683090e8e1183e6319506390cbb5580663f84b1f390a4f23</guid>
-      <pubDate>Fri, 01 Jan 2027 16:42:28 +0000</pubDate>
-      <description>284ブックマーク / Claude Codeと組み合わせるのに最適なツールは、分離環境としてのDocker Sandboxes、最新のライブラリドキュメントを取得するContext7、編集のたびに型エラーを検出する公式言語サーバープラグイン、ブラウザーでの確認に使うPlaywright MCP、プルリクエスト用のGitHub CLI、コスト管理用のccusageです。どれも、Claude Code単体での動作にある特定の不足を補うもので、追加するにはそれぞれ</description>
-      <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/6cad59fe9217902e7b7f7bf8195d05018ff5b678/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.docker.com%2Fja-jp%2Fapp%2Fuploads%2Fbrand%2Fsocial%2Fdocker-og-default.png" />
-    </item>
-    <item>
       <title>2027年、新言語Bloodで変わるAI駆動開発</title>
       <link>https://zenn.dev/karamage/articles/49662933e2b0ae</link>
       <guid isPermaLink="false">urn:sha256:33c1eaab864d5c34098191cf38fd09fb8336b7663847c58c877cf3d338cd165e</guid>
       <pubDate>Fri, 01 Jan 2027 16:42:28 +0000</pubDate>
-      <description>77ブックマーク / AIが人間より速くコードを書く時代になって開発のボトルネックは完全に移りました。 2027年はもう 生成されたコードの正しさを人間の目視に頼らずどれだけ速く機械的に検証できるか が勝負の分かれ目 そこに綺羅星のごとく現れたのが、新言語Bloodです。 BloodがAI駆動開発のやり方をガラッと変えてしまいそうな感じがしています。 BloodはAI駆動開発の人間の目視と待ち時間を消します ・勝手なI/O呼び出し禁止 ・モック地獄消滅 ・A</description>
+      <description>122ブックマーク / AIが人間より速くコードを書く時代になって開発のボトルネックは完全に移りました。 2027年はもう 生成されたコードの正しさを人間の目視に頼らずどれだけ速く機械的に検証できるか が勝負の分かれ目 そこに綺羅星のごとく現れたのが、新言語Bloodです。 BloodがAI駆動開発のやり方をガラッと変えてしまいそうな感じがしています。 BloodはAI駆動開発の人間の目視と待ち時間を消します ・勝手なI/O呼び出し禁止 ・モック地獄消滅 ・A</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/b915b5005bbafcfd2512526f13a1b44fb58d965c/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--58GrwGz4--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3A2027%2525E5%2525B9%2525B4%2525E3%252580%252581%2525E6%252596%2525B0%2525E8%2525A8%252580%2525E8%2525AA%25259EBlood%2525E3%252581%2525A7%2525E5%2525A4%252589%2525E3%252582%25258F%2525E3%252582%25258BAI%2525E9%2525A7%252586%2525E5%25258B%252595%2525E9%252596%25258B%2525E7%252599%2525BA%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_37%3Akaramage%252Cx_203%252Cy_121%2Fg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzc0NTAwMmJiMzQuanBlZw%3D%3D%252Cr_max%252Cw_90%252Cx_87%252Cy_95%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
     </item>
     <item>
-      <title>普段使ってる開発環境 2027 年初 - tokuhirom's blog</title>
-      <link>https://blog.64p.org/entry/2027/01/01/101550</link>
-      <guid isPermaLink="false">urn:sha256:0b2c268eaf59cd36b694f8af2ca24d19338e4bc024c660d6e633f3a073c24f76</guid>
+      <title>Claude Codeと組み合わせるおすすめツール6選 | Docker</title>
+      <link>https://www.docker.com/ja-jp/blog/best-tools-claude-code/</link>
+      <guid isPermaLink="false">urn:sha256:db5267d7ada5664f683090e8e1183e6319506390cbb5580663f84b1f390a4f23</guid>
       <pubDate>Fri, 01 Jan 2027 16:42:28 +0000</pubDate>
-      <description>101ブックマーク / 普段使ってる Mac OSX アプリのリスト 2025 年初 から2年たって、だいぶ変わった。 一番大きいのは、コードを書くのが AI になったこと。エディタや IDE の話だったのが、ターミナルの話になってしまった。 IDE とエディタ 前回「結局 Goland 使うことにしたので、また使うぞ!!!!!!」と書いたのだが、IDE はもう使ってない。JetBrains Toolbox も消した。 Visual Studio Code は</description>
+      <description>343ブックマーク / Claude Codeと組み合わせるのに最適なツールは、分離環境としてのDocker Sandboxes、最新のライブラリドキュメントを取得するContext7、編集のたびに型エラーを検出する公式言語サーバープラグイン、ブラウザーでの確認に使うPlaywright MCP、プルリクエスト用のGitHub CLI、コスト管理用のccusageです。どれも、Claude Code単体での動作にある特定の不足を補うもので、追加するにはそれぞれ</description>
       <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/ea85906e11045c6fb6523941d4d9ef00ef3ce109/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fblog-attachments.64p.org%2Fog-images%2F2027%2F01%2F01%2F022241.114.png" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/6cad59fe9217902e7b7f7bf8195d05018ff5b678/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.docker.com%2Fja-jp%2Fapp%2Fuploads%2Fbrand%2Fsocial%2Fdocker-og-default.png" />
     </item>
     <item>
       <title>目次 — AI駆動型セキュア設計・開発</title>
       <link>https://sorane.dev/books/security/ja/toc</link>
       <guid isPermaLink="false">urn:sha256:81c9348413f9c9386bac3dc633844bc82ce0aeb6ad9643aff3506e44bcdf81eb</guid>
       <pubDate>Fri, 01 Jan 2027 16:42:28 +0000</pubDate>
-      <description>23ブックマーク</description>
+      <description>50ブックマーク</description>
       <category>プログラミング</category>
+    </item>
+    <item>
+      <title>普段使ってる開発環境 2027 年初 - tokuhirom's blog</title>
+      <link>https://blog.64p.org/entry/2027/01/01/101550</link>
+      <guid isPermaLink="false">urn:sha256:0b2c268eaf59cd36b694f8af2ca24d19338e4bc024c660d6e633f3a073c24f76</guid>
+      <pubDate>Fri, 01 Jan 2027 16:42:28 +0000</pubDate>
+      <description>119ブックマーク / 普段使ってる Mac OSX アプリのリスト 2025 年初 から2年たって、だいぶ変わった。 一番大きいのは、コードを書くのが AI になったこと。エディタや IDE の話だったのが、ターミナルの話になってしまった。 IDE とエディタ 前回「結局 Goland 使うことにしたので、また使うぞ!!!!!!」と書いたのだが、IDE はもう使ってない。JetBrains Toolbox も消した。 Visual Studio Code は</description>
+      <category>プログラミング</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/ea85906e11045c6fb6523941d4d9ef00ef3ce109/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fblog-attachments.64p.org%2Fog-images%2F2027%2F01%2F01%2F022241.114.png" />
     </item>
     <item>
       <title>GitHub - OWASP/cve-lite-cli: Fast, developer-friendly dependency vulnerability scanner for JavaScript, TypeScript and Python: local lockfile and requirements scanning, OSV matching, direct vs transitive visibility, --fix, SBOMs, and practical remediation</title>
       <link>https://github.com/OWASP/CVE-Lite-CLI</link>
       <guid isPermaLink="false">urn:sha256:f8c7c064858c8cbd030754c489995d9214e9cff2dcc946602fb91a1806daa5dd</guid>
       <pubDate>Thu, 31 Dec 2026 23:37:41 +0000</pubDate>
-      <description>71ブックマーク / You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your se</description>
+      <description>72ブックマーク / You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your se</description>
       <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/e29625850b13306fa4796d4f308a3d03b35a8a21/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fopengraph.githubassets.com%2Fa0b35967762898140ea5d1d103de2ae797b4a8df54b19922bac7fc04fef16ae5%2FOWASP%2Fcve-lite-cli" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/5b3a734003bbe8cc1f6b47723a855f7f95a92c44/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fopengraph.githubassets.com%2F093a6c7392d0bdb124f85fbb0e1327c1901d67fd352c760674376c92f4218acf%2FOWASP%2Fcve-lite-cli" />
     </item>
     <item>
       <title>神の存在証明に学ぶLeanの活用と限界について</title>
       <link>https://zenn.dev/uzuraming/articles/22b705a5d94195</link>
       <guid isPermaLink="false">urn:sha256:56452e74c18e556be0b82ff53af3da7d663785eb17add068cd860cd0a957ea40</guid>
       <pubDate>Thu, 31 Dec 2026 17:55:07 +0000</pubDate>
-      <description>49ブックマーク / ※哲学の専門家でもLeanの専門家でもないです、ほんわかレス推奨です はじめに 昨今Leanという言語をよく耳にします。 何やら論理的に矛盾がないかを型の判定で機械が調べてくれる言語らしく、興味を持っております。 というのも現在、お仕事ではAI駆動開発とBDDを組み合わせています。Gherkinを使って振る舞いを自然言語で定義し、それと対になる実装と試験を書く進め方です。 品質は担保しやすくなりましたが、自然言語は曖昧だし、論理構造に矛</description>
+      <description>50ブックマーク / ※哲学の専門家でもLeanの専門家でもないです、ほんわかレス推奨です はじめに 昨今Leanという言語をよく耳にします。 何やら論理的に矛盾がないかを型の判定で機械が調べてくれる言語らしく、興味を持っております。 というのも現在、お仕事ではAI駆動開発とBDDを組み合わせています。Gherkinを使って振る舞いを自然言語で定義し、それと対になる実装と試験を書く進め方です。 品質は担保しやすくなりましたが、自然言語は曖昧だし、論理構造に矛</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/3cfa96a8847322d25779ece894bcb3ecc0c2791c/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--8CG_31O2--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3A%2525E7%2525A5%25259E%2525E3%252581%2525AE%2525E5%2525AD%252598%2525E5%25259C%2525A8%2525E8%2525A8%2525BC%2525E6%252598%25258E%2525E3%252581%2525AB%2525E5%2525AD%2525A6%2525E3%252581%2525B6Lean%2525E3%252581%2525AE%2525E6%2525B4%2525BB%2525E7%252594%2525A8%2525E3%252581%2525A8%2525E9%252599%252590%2525E7%252595%25258C%2525E3%252581%2525AB%2525E3%252581%2525A4%2525E3%252581%252584%2525E3%252581%2525A6%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_37%3Auzuraming%252Cx_203%252Cy_121%2Fg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzBjYzBlZmZjMzIuanBlZw%3D%3D%252Cr_max%252Cw_90%252Cx_87%252Cy_95%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
     </item>
@@ -78,15 +78,6 @@
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/64ee1a9abcfed790eec512c0cc744d583e4933fe/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fogimage.blog.st-hatena.com%2F6802418398370581189%2F14729835035362846452%2F1798682292" />
     </item>
     <item>
-      <title>プログラマ廃業へのカウントダウン</title>
-      <link>https://anond.hatelabo.jp/20261230233652</link>
-      <guid isPermaLink="false">urn:sha256:41e9eea84c747ca1532cc39a0d173ecdc0fcb257938be17c5c361dd904d1f3ac</guid>
-      <pubDate>Thu, 31 Dec 2026 09:27:19 +0000</pubDate>
-      <description>334ブックマーク / 年末長期休暇に入ったので、ITエンジニア諸氏もそうだと思うがAIエージェントのトークンを燃やして今のAIの現状を調査して驚愕している。 今やコーディングの能力や設計のセンスについては完全にAIが優位となっており、人間が頑張って手書きする意味というのは完全に消失したと言える状況だ。 2027年は運用業務など、エンジニアが手放すことを恐れていた業務に対してもAIに委ねることで大きな成果を出す会社が出てくるだろう。 現時点ではそのような判断を</description>
-      <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/38578e6dc5f6cd90f048513aa029b01995f10a11/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fanond.hatelabo.jp%2Fassets%2Fimages%2Fog-image-1500.gif" />
-    </item>
-    <item>
       <title>AI 時代の開発と「形式検証」 〜 なぜ今 形式検証なのか 〜 | ドクセル</title>
       <link>https://www.docswell.com/s/3402128/K3JP6M-2026-12-29-214841</link>
       <guid isPermaLink="false">urn:sha256:684c50736fe295e7119176ba0c2958ba376ad660478e2426ec40b20753ad4574</guid>
@@ -100,9 +91,18 @@
       <link>https://zenn.dev/smartcamp/articles/ee8b50090c294b</link>
       <guid isPermaLink="false">urn:sha256:2621cd4e98796700ea2f1bb578f334457c41f78eec285a9577d8edf071221d3a</guid>
       <pubDate>Thu, 31 Dec 2026 09:27:19 +0000</pubDate>
-      <description>96ブックマーク / はじめに 2026年も終わろうとしているので開発環境を振り返ってみたいと思います。 2026年3月時点の記事はこちら GUI周り エディタ Zed を使っていましたが Neovim に乗り換えました。 シンプルで軽量なのが魅力で Zed を使っていたのですが色々な機能が追加されて動作も重くなってきたので Neovim に移行しました。 設定・プラグイン周りは AI で簡単に整備できるようになったのでありがたいです。 いい感じにカスタムし</description>
+      <description>97ブックマーク / はじめに 2026年も終わろうとしているので開発環境を振り返ってみたいと思います。 2026年3月時点の記事はこちら GUI周り エディタ Zed を使っていましたが Neovim に乗り換えました。 シンプルで軽量なのが魅力で Zed を使っていたのですが色々な機能が追加されて動作も重くなってきたので Neovim に移行しました。 設定・プラグイン周りは AI で簡単に整備できるようになったのでありがたいです。 いい感じにカスタムし</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/c3012bc4fa4757bfc73eb51a09e0fa4540b618c2/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--5sMbmNK5--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3A%2525E9%252596%25258B%2525E7%252599%2525BA%2525E7%252592%2525B0%2525E5%2525A2%252583%2525E7%25258F%2525BE%2525E7%25258A%2525B6%2525E7%2525A2%2525BA%2525E8%2525AA%25258D%2525202026%25252F12%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_34%3Aluvpame%252Cx_220%252Cy_108%2Fbo_3px_solid_rgb%3Ad6e3ed%252Cg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2Q1Nzg2MDExZDQuanBlZw%3D%3D%252Cr_20%252Cw_90%252Cx_92%252Cy_102%2Fco_rgb%3A6e7b85%252Cg_south_west%252Cl_text%3Anotosansjp-medium.otf_30%3ASMARTCAMP%252520Engineer%252520Blog%252Cx_220%252Cy_160%2Fbo_4px_solid_white%252Cg_south_west%252Ch_50%252Cl_fetch%3AaHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EtL0FPaDE0R2hCRXRzOTYwTHZiRnpjamotQ2ZjLUZlQjRKNy1QaTZPc0FhZVZsPXM5Ni1j%252Cr_max%252Cw_50%252Cx_139%252Cy_84%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
+    </item>
+    <item>
+      <title>プログラマ廃業へのカウントダウン</title>
+      <link>https://anond.hatelabo.jp/20261230233652</link>
+      <guid isPermaLink="false">urn:sha256:41e9eea84c747ca1532cc39a0d173ecdc0fcb257938be17c5c361dd904d1f3ac</guid>
+      <pubDate>Thu, 31 Dec 2026 09:27:19 +0000</pubDate>
+      <description>334ブックマーク / 年末長期休暇に入ったので、ITエンジニア諸氏もそうだと思うがAIエージェントのトークンを燃やして今のAIの現状を調査して驚愕している。 今やコーディングの能力や設計のセンスについては完全にAIが優位となっており、人間が頑張って手書きする意味というのは完全に消失したと言える状況だ。 2027年は運用業務など、エンジニアが手放すことを恐れていた業務に対してもAIに委ねることで大きな成果を出す会社が出てくるだろう。 現時点ではそのような判断を</description>
+      <category>プログラミング</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/38578e6dc5f6cd90f048513aa029b01995f10a11/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fanond.hatelabo.jp%2Fassets%2Fimages%2Fog-image-1500.gif" />
     </item>
     <item>
       <title>Claudeデスクトップアプリ、同意を得ずにシステム情報収集 批判受け削除（Impress Watch） - Yahoo!ニュース</title>
@@ -118,7 +118,7 @@
       <link>https://www.4gamer.net/games/512/G051239/20261226003/</link>
       <guid isPermaLink="false">urn:sha256:bfae3ca94898a69d33ea428d3c288c8f52c88d9b5cd1b2880a406fcd80d02ee7</guid>
       <pubDate>Thu, 31 Dec 2026 09:27:19 +0000</pubDate>
-      <description>41ブックマーク / 2026年のゲームグラフィックスは「パストレーシング」の時代に。カプコン独自エンジン「RE ENGINE」における実装について ライター：西川善司 2026年のゲームグラフィックスにおける大きな見どころは，パストレーシングが実用化段階に入ったことだ。 たとえば「GDC 2026」では，商業タイトルに採用されたパストレーシングベースのグラフィックスに関するセッションが数多く開かれた。 さらに，パストレーシングに関連するゲームエンジンやマテ</description>
+      <description>42ブックマーク / 2026年のゲームグラフィックスは「パストレーシング」の時代に。カプコン独自エンジン「RE ENGINE」における実装について ライター：西川善司 2026年のゲームグラフィックスにおける大きな見どころは，パストレーシングが実用化段階に入ったことだ。 たとえば「GDC 2026」では，商業タイトルに採用されたパストレーシングベースのグラフィックスに関するセッションが数多く開かれた。 さらに，パストレーシングに関連するゲームエンジンやマテ</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/aa8d1499e84cfbb96a45bf947a8443f03cbdd3a5/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.4gamer.net%2Fgames%2F512%2FG051239%2F20261226003%2FSS%2F006.png" />
     </item>
@@ -172,7 +172,7 @@
       <link>https://www.itmedia.co.jp/news/article/2612/30/2000004477/</link>
       <guid isPermaLink="false">urn:sha256:bbb5a3f64082dbf712db3e87f03409d8f498f544b67383c8b012d362a7c12379</guid>
       <pubDate>Wed, 30 Dec 2026 02:42:12 +0000</pubDate>
-      <description>88ブックマーク / 米Googleは12月29日（現地時間）、サイバー攻撃を受け、主力AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したと発表した。親会社の米Alphabetは同日付で、米証券取引委員会（SEC）に重大なサイバーセキュリティインシデントとして報告した。 攻撃は12月24日から25日にかけて発生した。攻撃者は従業員の認証情報に関連する脆弱性を悪用し、Geminiモデルを稼働させていた独立した</description>
+      <description>89ブックマーク / 米Googleは12月29日（現地時間）、サイバー攻撃を受け、主力AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したと発表した。親会社の米Alphabetは同日付で、米証券取引委員会（SEC）に重大なサイバーセキュリティインシデントとして報告した。 攻撃は12月24日から25日にかけて発生した。攻撃者は従業員の認証情報に関連する脆弱性を悪用し、Geminiモデルを稼働させていた独立した</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/81fa56fe94780278fd8bb2f6c63215ef98a33d35/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.itmedia.co.jp%2Fnews%2Farticle%2Fogp%2F2612%2F30%2F2000004477%2F10016216%2F2048" />
     </item>
@@ -271,7 +271,7 @@
       <link>https://proxia.hateblo.jp/entry/2027/01/01/084545</link>
       <guid isPermaLink="false">urn:sha256:29fa74d14298efa0104d831f0434c5ba92b9f0349c6c9c4e6c2d6b0b734b61a9</guid>
       <pubDate>Fri, 01 Jan 2027 16:42:28 +0000</pubDate>
-      <description>15ブックマーク / 彼女には能力がなかった。人生を送る能力が。うまくやっていく力がなかった。自分のなかに自分がいないことについて、ぼんやりとしか気づいていなかった。自分の考えを述べることができたのなら、こう言っていただろう—世界はわたしの外にあるし、わたしはわたしの外にいる。 ――クラリッセ・リスペクトル『星の時』福嶋伸洋・訳 あけましておめでとうございます。 新年なのでなにか新年っぽいお話をしたいところですが、わたしの脳みそにはあなたにあげられるものが何</description>
+      <description>16ブックマーク / 彼女には能力がなかった。人生を送る能力が。うまくやっていく力がなかった。自分のなかに自分がいないことについて、ぼんやりとしか気づいていなかった。自分の考えを述べることができたのなら、こう言っていただろう—世界はわたしの外にあるし、わたしはわたしの外にいる。 ――クラリッセ・リスペクトル『星の時』福嶋伸洋・訳 あけましておめでとうございます。 新年なのでなにか新年っぽいお話をしたいところですが、わたしの脳みそにはあなたにあげられるものが何</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/9f081facca214a584cf1e3556574f1e6020c1f59/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F998ce45bcd4f74bf36a39de6586fd7fa8647e7c8%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252FM%252FMonomane%252F20270101%252F20270101083858.jpg" />
     </item>
@@ -289,7 +289,7 @@
       <link>https://blog.yuuk.io/entry/2026/retrospective2026</link>
       <guid isPermaLink="false">urn:sha256:4d7a37e293c0f7ee0f39b61d6f2842215ac34bad8611b1df2b31da85863cb9c0</guid>
       <pubDate>Fri, 01 Jan 2027 06:56:04 +0000</pubDate>
-      <description>20ブックマーク / ※ この記事は人間の手によって書かれ、AIによって推敲された。 書きかけの昨年の振り返りの記事をだせていないまま、今年の年末を迎えてしまって呆然としていたが、この記事と同時に2025年の振り返りもなんとか公開することができた。いくらでも時間はあったはずだが、時期を逸するとなかなか終わらせ切ることができない。今年はそれだけが理由ではなく、AIエージェントを使って完了しきれないタスクに取り掛かることが少し億劫になってきている。毎日様々な種類</description>
+      <description>21ブックマーク / ※ この記事は人間の手によって書かれ、AIによって推敲された。 書きかけの昨年の振り返りの記事をだせていないまま、今年の年末を迎えてしまって呆然としていたが、この記事と同時に2025年の振り返りもなんとか公開することができた。いくらでも時間はあったはずだが、時期を逸するとなかなか終わらせ切ることができない。今年はそれだけが理由ではなく、AIエージェントを使って完了しきれないタスクに取り掛かることが少し億劫になってきている。毎日様々な種類</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/1eec61f8ae63a752fe50c1bc371e3c64a359d097/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F5197405fcc35297d97eeecea71f98eaab67c8412%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fgithub.com%252Fyuuki%252Fgrafana-slurm-app%252Fraw%252Fmain%252Fdocs%252Fimages%252Fjob-timeline.png" />
     </item>
