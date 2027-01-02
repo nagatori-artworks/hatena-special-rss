@@ -11,16 +11,25 @@
       <link>https://zenn.dev/naokimat/articles/a8226c5a1ddc9f</link>
       <guid isPermaLink="false">urn:sha256:34064ec1868cc438ada296b688c0ba730ab3ba781b3b11c950b38bb619a4ae3e</guid>
       <pubDate>Sat, 02 Jan 2027 06:17:51 +0000</pubDate>
-      <description>30ブックマーク / 登場人物 ワイ: エンジニア。横文字を使いがち 妻: 離乳食アプリの開発者。横文字は使わないが、たとえがうまい ある日のこと 妻「離乳食を管理するアプリ、作ったよ」 ワイ「え、作った？」 妻「Geminiに話しかけてたらできた」 ワイ「ほう、バイブコーディングってやつやな」 ワイ「まあ最初やし、メモ帳に毛が生えたくらいの・・・」 妻がGeminiで作った「もぐもぐシェア」の献立画面。主食の目標量やアレルゲン食材の予定を見ながら、在庫から</description>
+      <description>388ブックマーク / 登場人物 ワイ: エンジニア。横文字を使いがち 妻: 離乳食アプリの開発者。横文字は使わないが、たとえがうまい ある日のこと 妻「離乳食を管理するアプリ、作ったよ」 ワイ「え、作った？」 妻「Geminiに話しかけてたらできた」 ワイ「ほう、バイブコーディングってやつやな」 ワイ「まあ最初やし、メモ帳に毛が生えたくらいの・・・」 妻がGeminiで作った「もぐもぐシェア」の献立画面。主食の目標量やアレルゲン食材の予定を見ながら、在庫から</description>
       <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/506868b0be30aa3f5b38ef9cdd00100cfe9f1ff8/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--OU2WoEuy--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3A%2525E5%2525A6%2525BB%2525E3%252580%25258C%2525E9%25259B%2525A2%2525E4%2525B9%2525B3%2525E9%2525A3%25259F%2525E3%252582%2525A2%2525E3%252583%252597%2525E3%252583%2525AA%2525E4%2525BD%25259C%2525E3%252581%2525A3%2525E3%252581%25259F%2525E3%252582%252588%2525E3%252580%25258D%2525E3%252583%2525AF%2525E3%252582%2525A4%2525E3%252580%25258CHTML1%2525E6%25259E%25259A%2525EF%2525BC%252581%2525EF%2525BC%25259F%2525E3%252580%25258D%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_37%3ANaoki%252520Matumoto%252Cx_203%252Cy_121%2Fg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzYwY2YwYjExMzIuanBlZw%3D%3D%252Cr_max%252Cw_90%252Cx_87%252Cy_95%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/ab4aef52dfc0f6913a28b1243a8f8aac49934132/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--DKVwfop5--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3A%2525E5%2525A6%2525BB%2525E3%252580%25258C%2525E9%25259B%2525A2%2525E4%2525B9%2525B3%2525E9%2525A3%25259F%2525E3%252582%2525A2%2525E3%252583%252597%2525E3%252583%2525AA%2525E4%2525BD%25259C%2525E3%252581%2525A3%2525E3%252581%25259F%2525E3%252582%252588%2525E3%252580%25258D%2525E3%252583%2525AF%2525E3%252582%2525A4%2525E3%252580%25258CHTML1%2525E6%25259E%25259A%2525EF%2525BC%252581%2525EF%2525BC%25259F%2525E3%252580%25258D%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_37%3ANaoki%252520Matsumoto%252Cx_203%252Cy_121%2Fg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzYwY2YwYjExMzIuanBlZw%3D%3D%252Cr_max%252Cw_90%252Cx_87%252Cy_95%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
+    </item>
+    <item>
+      <title>GitHub - dffydev/dffy: A fast terminal diff viewer and code review tool for git, with the coding agent you already use</title>
+      <link>https://github.com/dffydev/dffy</link>
+      <guid isPermaLink="false">urn:sha256:ec4199d4cc53f918ab8c0adc83f2ca56c6311f701c74d4a7852e4c63eb3454c8</guid>
+      <pubDate>Sat, 02 Jan 2027 15:20:39 +0000</pubDate>
+      <description>54ブックマーク / You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your se</description>
+      <category>プログラミング</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/e037b824da650b6745123f8b758b8cbef2fe2441/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Frepository-images.githubusercontent.com%2F1458283244%2F78cbf087-4ce4-4fa6-9741-78963b17dbde" />
     </item>
     <item>
       <title>開発・情報収集・記憶共有まで、T3 CodeとVPSで作る個人用AI環境</title>
       <link>https://zenn.dev/pagoragi/articles/t3-code-vps-ai-workspace</link>
       <guid isPermaLink="false">urn:sha256:30e004e46c4bc69de6a10533119249925675d128257bf632c8270dd18f9dcd68</guid>
       <pubDate>Sat, 02 Jan 2027 06:17:51 +0000</pubDate>
-      <description>51ブックマーク / T3 Codeと1台のVPSを中心に、開発・情報収集・知識管理を行う個人用AI環境を構築しました。 スマホからCodexに開発を依頼し、Claude Codeにレビューしてもらえます。AIエージェント間で過去の会話や判断理由を共有し、日々の情報収集の結果やプロジェクトの進捗は、自分専用のWebサイトで確認できます。 複数のAIエージェントに作業を依頼し、会話や差分を確認するのがT3 Codeです。Linux VPSにT3 Codeサーバ</description>
+      <description>84ブックマーク / T3 Codeと1台のVPSを中心に、開発・情報収集・知識管理を行う個人用AI環境を構築しました。 スマホからCodexに開発を依頼し、Claude Codeにレビューしてもらえます。AIエージェント間で過去の会話や判断理由を共有し、日々の情報収集の結果やプロジェクトの進捗は、自分専用のWebサイトで確認できます。 複数のAIエージェントに作業を依頼し、会話や差分を確認するのがT3 Codeです。Linux VPSにT3 Codeサーバ</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/830a08a1c679f5bad89417128ce9bb29b399133d/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--3ugeGCpa--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3A%2525E9%252596%25258B%2525E7%252599%2525BA%2525E3%252583%2525BB%2525E6%252583%252585%2525E5%2525A0%2525B1%2525E5%25258F%25258E%2525E9%25259B%252586%2525E3%252583%2525BB%2525E8%2525A8%252598%2525E6%252586%2525B6%2525E5%252585%2525B1%2525E6%25259C%252589%2525E3%252581%2525BE%2525E3%252581%2525A7%2525E3%252580%252581T3%252520Code%2525E3%252581%2525A8VPS%2525E3%252581%2525A7%2525E4%2525BD%25259C%2525E3%252582%25258B%2525E5%252580%25258B%2525E4%2525BA%2525BA%2525E7%252594%2525A8AI%2525E7%252592%2525B0%2525E5%2525A2%252583%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_37%3A%2525E3%252581%2525B1%2525E3%252581%252594%252Cx_203%252Cy_121%2Fg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzkwOTIxYTU2NTIuanBlZw%3D%3D%252Cr_max%252Cw_90%252Cx_87%252Cy_95%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
     </item>
@@ -29,7 +38,7 @@
       <link>https://zenn.dev/polyco/articles/cd1c9f6991aa7d</link>
       <guid isPermaLink="false">urn:sha256:05685ace05f540869a1afe096a17599ba95beb69ff8e5a985ef937eb738e940d</guid>
       <pubDate>Sat, 02 Jan 2027 06:17:51 +0000</pubDate>
-      <description>39ブックマーク / この関数型ドメインモデリングを教わって約 2 年 いろんなプロジェクトで採用したけど、今の AI 駆動の時代でさらに良いというか流れが来ているなと感じている 1 年半前くらいに社内で「CLINE と関数型ドメインモデリングはたぶん相性がいい」という LT をしたが、それが今確信に変わりつつあるのでゆるく布教していきたい。 最近「ドキュメントはすぐ腐るから、コードベースを唯一の正（Single Source of Truth）にしよう」と</description>
+      <description>60ブックマーク / この関数型ドメインモデリングを教わって約 2 年 いろんなプロジェクトで採用したけど、今の AI 駆動の時代でさらに良いというか流れが来ているなと感じている 1 年半前くらいに社内で「CLINE と関数型ドメインモデリングはたぶん相性がいい」という LT をしたが、それが今確信に変わりつつあるのでゆるく布教していきたい。 最近「ドキュメントはすぐ腐るから、コードベースを唯一の正（Single Source of Truth）にしよう」と</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/59a4d0b14d664917904010f9f493fc73ffee6d5e/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--XMWDAqP6--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3A%2525E3%252582%2525B3%2525E3%252583%2525BC%2525E3%252583%252589%2525E3%252583%252599%2525E3%252583%2525BC%2525E3%252582%2525B9%2525E3%252581%25258C%2525E5%252594%2525AF%2525E4%2525B8%252580%2525E3%252581%2525AE%2525E6%2525AD%2525A3%2525E3%252581%2525AA%2525E3%252582%252589%2525E9%252596%2525A2%2525E6%252595%2525B0%2525E5%25259E%25258B%2525E3%252583%252589%2525E3%252583%2525A1%2525E3%252582%2525A4%2525E3%252583%2525B3%2525E3%252583%2525A2%2525E3%252583%252587%2525E3%252583%2525AA%2525E3%252583%2525B3%2525E3%252582%2525B0%2525E3%252582%252592%2525E6%25258E%2525A1%2525E7%252594%2525A8%2525E3%252581%252597%2525E3%252581%25259F%2525E3%252581%252584%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_34%3ATatsunori%252520Nakano%252Cx_220%252Cy_108%2Fbo_3px_solid_rgb%3Ad6e3ed%252Cg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzlkY2VhNDgwYWUuanBlZw%3D%3D%252Cr_20%252Cw_90%252Cx_92%252Cy_102%2Fco_rgb%3A6e7b85%252Cg_south_west%252Cl_text%3Anotosansjp-medium.otf_30%3A%2525E6%2525A0%2525AA%2525E5%2525BC%25258F%2525E4%2525BC%25259A%2525E7%2525A4%2525BE%2525E3%252583%25259D%2525E3%252583%2525AA%2525E3%252582%2525B3%252Cx_220%252Cy_160%2Fbo_4px_solid_white%252Cg_south_west%252Ch_50%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzhhNDg0ZDExOTguanBlZw%3D%3D%252Cr_max%252Cw_50%252Cx_139%252Cy_84%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
     </item>
@@ -38,16 +47,25 @@
       <link>https://github.com/RoanBrand/espix</link>
       <guid isPermaLink="false">urn:sha256:1e97812e0e4876b80417f4175facab75a8f05b44b207510cfb38b4c0ecf7ac99</guid>
       <pubDate>Sat, 02 Jan 2027 06:17:51 +0000</pubDate>
-      <description>18ブックマーク / You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your se</description>
+      <description>20ブックマーク / You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your se</description>
       <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/832be83731911573d821ffbf251a09e5e79f093c/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fopengraph.githubassets.com%2F4e87e460f7f1df131a62da97d79723edfa4c7560c0a7877ba0b725db37c443f3%2FRoanBrand%2Fespix" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/8999d8f0a1951e9a147421f6b5b924a3ea52b145/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fopengraph.githubassets.com%2F8c4bd3b107eba4f9e248fd3afb71990cf6b88a91292f4a7fe7a0710921b19fb3%2FRoanBrand%2Fespix" />
+    </item>
+    <item>
+      <title>「C#がWindowsアプリ開発を衰退させた」Microsoft元幹部がWin32への回帰を提言 | ソフトアンテナ</title>
+      <link>https://softantenna.com/blog/microsoft-exec-win32-csharp-windows-apps/</link>
+      <guid isPermaLink="false">urn:sha256:15524e800619ffabc400cc684dec4b1671ec9b06d5d702aa220f6534390eab13</guid>
+      <pubDate>Fri, 01 Jan 2027 23:38:58 +0000</pubDate>
+      <description>81ブックマーク / Microsoftの元ゼネラルマネージャーで、WindowsやInternet Explorer、Visual Basicの開発に携わったDavid Sobeski氏が、Windowsアプリ開発のあり方について興味深い意見を示したことがわかりました。 同氏は、Microsoftが長年使われてきた「Win32」から離れ、C#や新しい開発フレームワークへ移行してきたことが、Windowsアプリ開発の衰退につながったと述べています。 One </description>
+      <category>プログラミング</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/698f26103ac634bf1cf6c8521f95f5adb25ef261/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fsoftantenna.com%2Fblog%2Fwp-content%2Fuploads%2F2027%2F01%2Fwin32-return-blog-16x10-1.webp" />
     </item>
     <item>
       <title>2027年、新言語Bloodで変わるAI駆動開発</title>
       <link>https://zenn.dev/karamage/articles/49662933e2b0ae</link>
       <guid isPermaLink="false">urn:sha256:33c1eaab864d5c34098191cf38fd09fb8336b7663847c58c877cf3d338cd165e</guid>
       <pubDate>Fri, 01 Jan 2027 16:42:28 +0000</pubDate>
-      <description>153ブックマーク / AIが人間より速くコードを書く時代になって開発のボトルネックは完全に移りました。 2027年はもう 生成されたコードの正しさを人間の目視に頼らずどれだけ速く機械的に検証できるか が勝負の分かれ目 そこに綺羅星のごとく現れたのが、新言語Bloodです。 BloodがAI駆動開発のやり方をガラッと変えてしまいそうな感じがしています。 BloodはAI駆動開発の人間の目視と待ち時間を消します ・勝手なI/O呼び出し禁止 ・モック地獄消滅 ・A</description>
+      <description>166ブックマーク / AIが人間より速くコードを書く時代になって開発のボトルネックは完全に移りました。 2027年はもう 生成されたコードの正しさを人間の目視に頼らずどれだけ速く機械的に検証できるか が勝負の分かれ目 そこに綺羅星のごとく現れたのが、新言語Bloodです。 BloodがAI駆動開発のやり方をガラッと変えてしまいそうな感じがしています。 BloodはAI駆動開発の人間の目視と待ち時間を消します ・勝手なI/O呼び出し禁止 ・モック地獄消滅 ・A</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/b915b5005bbafcfd2512526f13a1b44fb58d965c/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--58GrwGz4--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3A2027%2525E5%2525B9%2525B4%2525E3%252580%252581%2525E6%252596%2525B0%2525E8%2525A8%252580%2525E8%2525AA%25259EBlood%2525E3%252581%2525A7%2525E5%2525A4%252589%2525E3%252582%25258F%2525E3%252582%25258BAI%2525E9%2525A7%252586%2525E5%25258B%252595%2525E9%252596%25258B%2525E7%252599%2525BA%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_37%3Akaramage%252Cx_203%252Cy_121%2Fg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzc0NTAwMmJiMzQuanBlZw%3D%3D%252Cr_max%252Cw_90%252Cx_87%252Cy_95%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
     </item>
@@ -56,24 +74,15 @@
       <link>https://sorane.dev/books/security/ja/toc</link>
       <guid isPermaLink="false">urn:sha256:81c9348413f9c9386bac3dc633844bc82ce0aeb6ad9643aff3506e44bcdf81eb</guid>
       <pubDate>Fri, 01 Jan 2027 16:42:28 +0000</pubDate>
-      <description>68ブックマーク</description>
+      <description>81ブックマーク</description>
       <category>プログラミング</category>
-    </item>
-    <item>
-      <title>Claude Codeと組み合わせるおすすめツール6選 | Docker</title>
-      <link>https://www.docker.com/ja-jp/blog/best-tools-claude-code/</link>
-      <guid isPermaLink="false">urn:sha256:db5267d7ada5664f683090e8e1183e6319506390cbb5580663f84b1f390a4f23</guid>
-      <pubDate>Fri, 01 Jan 2027 16:42:28 +0000</pubDate>
-      <description>366ブックマーク / Claude Codeと組み合わせるのに最適なツールは、分離環境としてのDocker Sandboxes、最新のライブラリドキュメントを取得するContext7、編集のたびに型エラーを検出する公式言語サーバープラグイン、ブラウザーでの確認に使うPlaywright MCP、プルリクエスト用のGitHub CLI、コスト管理用のccusageです。どれも、Claude Code単体での動作にある特定の不足を補うもので、追加するにはそれぞれ</description>
-      <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/6cad59fe9217902e7b7f7bf8195d05018ff5b678/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.docker.com%2Fja-jp%2Fapp%2Fuploads%2Fbrand%2Fsocial%2Fdocker-og-default.png" />
     </item>
     <item>
       <title>2027年のエンジニアの生き残り戦略を考えてみた</title>
       <link>https://zenn.dev/polysoft/articles/9ac1c3b647c6c3</link>
       <guid isPermaLink="false">urn:sha256:e806d68e925404e0e4db21f04ad6c9045878a33a005a6c61200be48c73c4ef8b</guid>
       <pubDate>Fri, 01 Jan 2027 16:42:28 +0000</pubDate>
-      <description>48ブックマーク / はじめに こんにちは。雑食系エンジニアの勝又です。 今回は、2026年のフリーランス市場の大幅な縮小と、AIによる開発業務の変化を踏まえて、2027年にエンジニアが生き残っていくための戦略について書いてみたいと思います。 先に結論から述べてしまうと、人間によるレビューが省略できないバックエンドやインフラの高度な専門性を持った上で、フルスタックに上流工程を担当できるエンジニアになっていくことが、AI時代に生き残りやすいエンジニアの具体像と</description>
+      <description>56ブックマーク / はじめに こんにちは。雑食系エンジニアの勝又です。 今回は、2026年のフリーランス市場の大幅な縮小と、AIによる開発業務の変化を踏まえて、2027年にエンジニアが生き残っていくための戦略について書いてみたいと思います。 先に結論から述べてしまうと、人間によるレビューが省略できないバックエンドやインフラの高度な専門性を持った上で、フルスタックに上流工程を担当できるエンジニアになっていくことが、AI時代に生き残りやすいエンジニアの具体像と</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/f020aceaf216c813d10e64ade30692803c4fde82/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--abcA4pfc--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3A2027%2525E5%2525B9%2525B4%2525E3%252581%2525AE%2525E3%252582%2525A8%2525E3%252583%2525B3%2525E3%252582%2525B8%2525E3%252583%25258B%2525E3%252582%2525A2%2525E3%252581%2525AE%2525E7%252594%25259F%2525E3%252581%25258D%2525E6%2525AE%25258B%2525E3%252582%25258A%2525E6%252588%2525A6%2525E7%252595%2525A5%2525E3%252582%252592%2525E8%252580%252583%2525E3%252581%252588%2525E3%252581%2525A6%2525E3%252581%2525BF%2525E3%252581%25259F%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_37%3Apoly_soft%252Cx_203%252Cy_121%2Fg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2MwMjkwYzY0OGQuanBlZw%3D%3D%252Cr_max%252Cw_90%252Cx_87%252Cy_95%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
     </item>
@@ -82,16 +91,25 @@
       <link>https://blog.64p.org/entry/2027/01/01/101550</link>
       <guid isPermaLink="false">urn:sha256:0b2c268eaf59cd36b694f8af2ca24d19338e4bc024c660d6e633f3a073c24f76</guid>
       <pubDate>Fri, 01 Jan 2027 16:42:28 +0000</pubDate>
-      <description>131ブックマーク / 普段使ってる Mac OSX アプリのリスト 2025 年初 から2年たって、だいぶ変わった。 一番大きいのは、コードを書くのが AI になったこと。エディタや IDE の話だったのが、ターミナルの話になってしまった。 IDE とエディタ 前回「結局 Goland 使うことにしたので、また使うぞ!!!!!!」と書いたのだが、IDE はもう使ってない。JetBrains Toolbox も消した。 Visual Studio Code は</description>
+      <description>138ブックマーク / 普段使ってる Mac OSX アプリのリスト 2025 年初 から2年たって、だいぶ変わった。 一番大きいのは、コードを書くのが AI になったこと。エディタや IDE の話だったのが、ターミナルの話になってしまった。 IDE とエディタ 前回「結局 Goland 使うことにしたので、また使うぞ!!!!!!」と書いたのだが、IDE はもう使ってない。JetBrains Toolbox も消した。 Visual Studio Code は</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/ea85906e11045c6fb6523941d4d9ef00ef3ce109/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fblog-attachments.64p.org%2Fog-images%2F2027%2F01%2F01%2F022241.114.png" />
+    </item>
+    <item>
+      <title>Claude Codeと組み合わせるおすすめツール6選 | Docker</title>
+      <link>https://www.docker.com/ja-jp/blog/best-tools-claude-code/</link>
+      <guid isPermaLink="false">urn:sha256:db5267d7ada5664f683090e8e1183e6319506390cbb5580663f84b1f390a4f23</guid>
+      <pubDate>Fri, 01 Jan 2027 16:42:28 +0000</pubDate>
+      <description>376ブックマーク / Claude Codeと組み合わせるのに最適なツールは、分離環境としてのDocker Sandboxes、最新のライブラリドキュメントを取得するContext7、編集のたびに型エラーを検出する公式言語サーバープラグイン、ブラウザーでの確認に使うPlaywright MCP、プルリクエスト用のGitHub CLI、コスト管理用のccusageです。どれも、Claude Code単体での動作にある特定の不足を補うもので、追加するにはそれぞれ</description>
+      <category>プログラミング</category>
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/6cad59fe9217902e7b7f7bf8195d05018ff5b678/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.docker.com%2Fja-jp%2Fapp%2Fuploads%2Fbrand%2Fsocial%2Fdocker-og-default.png" />
     </item>
     <item>
       <title>「手を動かすこと」自体に価値があった時代の終わり｜Keiichiro Ono</title>
       <link>https://note.com/viz2k/n/naa78d24ee1a5</link>
       <guid isPermaLink="false">urn:sha256:b8b0a914bfc1eb0f5b9b13b5f6057af876abd2f4fdeda55a88d13fa1647435be</guid>
       <pubDate>Fri, 01 Jan 2027 06:56:04 +0000</pubDate>
-      <description>535ブックマーク / はじめにお久しぶりです。米国西海岸時間でも今年はそろそろ終わりですが、2026年は技術史（あるいは人類史？）に残る年だと思ったので、主に自分のための記録として少し書いてみます。 ここでは在米邦人の生活関連の話題を中心に書いてきましたが、今回は私の本業のソフトウェア開発の話です。私は学生時代から四半世紀以上にわたって、研究者、特に生物学者が使うソフトウェアを作ってきました。その中でも、私が専門としてきたのは、研究者が遺伝子やタンパク質とい</description>
+      <description>537ブックマーク / はじめにお久しぶりです。米国西海岸時間でも今年はそろそろ終わりですが、2026年は技術史（あるいは人類史？）に残る年だと思ったので、主に自分のための記録として少し書いてみます。 ここでは在米邦人の生活関連の話題を中心に書いてきましたが、今回は私の本業のソフトウェア開発の話です。私は学生時代から四半世紀以上にわたって、研究者、特に生物学者が使うソフトウェアを作ってきました。その中でも、私が専門としてきたのは、研究者が遺伝子やタンパク質とい</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/55522d09049249958c2757cd97e4cfad51d802d1/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fassets.st-note.com%2Fproduction%2Fuploads%2Fimages%2F359240938%2Frectangle_large_type_2_c0cb96e8f72579319105461c28ad7f36.jpeg%3Ffit%3Dbounds%26quality%3D85%26width%3D1280" />
     </item>
@@ -100,16 +118,16 @@
       <link>https://github.com/OWASP/CVE-Lite-CLI</link>
       <guid isPermaLink="false">urn:sha256:f8c7c064858c8cbd030754c489995d9214e9cff2dcc946602fb91a1806daa5dd</guid>
       <pubDate>Thu, 31 Dec 2026 23:37:41 +0000</pubDate>
-      <description>73ブックマーク / You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your se</description>
+      <description>74ブックマーク / You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your se</description>
       <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/5b3a734003bbe8cc1f6b47723a855f7f95a92c44/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fopengraph.githubassets.com%2F093a6c7392d0bdb124f85fbb0e1327c1901d67fd352c760674376c92f4218acf%2FOWASP%2Fcve-lite-cli" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/884149278d4325f5a5114b945c5e83f85759c8b5/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fopengraph.githubassets.com%2F3ba2a8947fa83b4ab7dd328bb4be6aaaa376c442a30710093c548d637af58acd%2FOWASP%2Fcve-lite-cli" />
     </item>
     <item>
       <title>2027年からエンジニアは不要になるので、ビジネスサイドに移動する方法を解説する｜手羽先</title>
       <link>https://note.com/teba_eleven/n/n33d4e23ac125</link>
       <guid isPermaLink="false">urn:sha256:f3ad462533fd7996680b3df8efc5590b6d65841feece956cee282508147b250d</guid>
       <pubDate>Thu, 31 Dec 2026 17:55:07 +0000</pubDate>
-      <description>281ブックマーク / 結論多くのエンジニアは2027年にAI未満になり、不要になる 多くのエンジニアはエンジニアからビジネスサイドに移動するべき ビジネスサイドに移動するためのおすすめな方法や情報を共有する 2027年からエンジニアが不要になる理由性能の向上： Claude, ChatGPTなどのモデルは急速に成長しており、一般的なエンジニアを超えている 性能に関してだが、ほとんどのエンジニアはAIに負けている。例えば、最近、脆弱性やMCPサーバーで注目され</description>
+      <description>287ブックマーク / 結論多くのエンジニアは2027年にAI未満になり、不要になる 多くのエンジニアはエンジニアからビジネスサイドに移動するべき ビジネスサイドに移動するためのおすすめな方法や情報を共有する 2027年からエンジニアが不要になる理由性能の向上： Claude, ChatGPTなどのモデルは急速に成長しており、一般的なエンジニアを超えている 性能に関してだが、ほとんどのエンジニアはAIに負けている。例えば、最近、脆弱性やMCPサーバーで注目され</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/4b700629a71dec7ade49c2f7c0d16fc9606b6ef6/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fd2l930y2yx77uc.cloudfront.net%2Fproduction%2Fsocial_images%2F564b626e2dadde8ea1f45205c7d551b5af2efb73.png" />
     </item>
@@ -118,7 +136,7 @@
       <link>https://zenn.dev/uzuraming/articles/22b705a5d94195</link>
       <guid isPermaLink="false">urn:sha256:56452e74c18e556be0b82ff53af3da7d663785eb17add068cd860cd0a957ea40</guid>
       <pubDate>Thu, 31 Dec 2026 17:55:07 +0000</pubDate>
-      <description>51ブックマーク / ※哲学の専門家でもLeanの専門家でもないです、ほんわかレス推奨です はじめに 昨今Leanという言語をよく耳にします。 何やら論理的に矛盾がないかを型の判定で機械が調べてくれる言語らしく、興味を持っております。 というのも現在、お仕事ではAI駆動開発とBDDを組み合わせています。Gherkinを使って振る舞いを自然言語で定義し、それと対になる実装と試験を書く進め方です。 品質は担保しやすくなりましたが、自然言語は曖昧だし、論理構造に矛</description>
+      <description>54ブックマーク / ※哲学の専門家でもLeanの専門家でもないです、ほんわかレス推奨です はじめに 昨今Leanという言語をよく耳にします。 何やら論理的に矛盾がないかを型の判定で機械が調べてくれる言語らしく、興味を持っております。 というのも現在、お仕事ではAI駆動開発とBDDを組み合わせています。Gherkinを使って振る舞いを自然言語で定義し、それと対になる実装と試験を書く進め方です。 品質は担保しやすくなりましたが、自然言語は曖昧だし、論理構造に矛</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/3cfa96a8847322d25779ece894bcb3ecc0c2791c/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--8CG_31O2--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3A%2525E7%2525A5%25259E%2525E3%252581%2525AE%2525E5%2525AD%252598%2525E5%25259C%2525A8%2525E8%2525A8%2525BC%2525E6%252598%25258E%2525E3%252581%2525AB%2525E5%2525AD%2525A6%2525E3%252581%2525B6Lean%2525E3%252581%2525AE%2525E6%2525B4%2525BB%2525E7%252594%2525A8%2525E3%252581%2525A8%2525E9%252599%252590%2525E7%252595%25258C%2525E3%252581%2525AB%2525E3%252581%2525A4%2525E3%252581%252584%2525E3%252581%2525A6%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_37%3Auzuraming%252Cx_203%252Cy_121%2Fg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzBjYzBlZmZjMzIuanBlZw%3D%3D%252Cr_max%252Cw_90%252Cx_87%252Cy_95%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
     </item>
@@ -129,7 +147,7 @@
       <pubDate>Thu, 31 Dec 2026 09:27:19 +0000</pubDate>
       <description>12ブックマーク / Website · Book · Playground · Benchmarks · Why CleverLang Agents write code faster than anyone can review. CleverLang is a fast systems language with formal verification and a self-hosted zero-LLVM compiler built in. Nex</description>
       <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/eab161cda05e75da0753f3da6e7973f04c7695d1/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fopengraph.githubassets.com%2F126917e2012edb74d1dc1d60c680011d7ec648b226258f349c591691df6ba7ed%2Fcleverlang%2Fcleverlang" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/7b30a4c3a0678cb83f55ca15c1420c4648cd488c/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fopengraph.githubassets.com%2F1e9628343ca1e5a5beacc32cb2507a35622a5549d258f45f899e654d20a41439%2Fcleverlang%2Fcleverlang" />
     </item>
     <item>
       <title>今後やっていきたいこと / プログラミングについて - 解釈をするために手を動かす</title>
@@ -163,7 +181,7 @@
       <link>https://anond.hatelabo.jp/20261230233652</link>
       <guid isPermaLink="false">urn:sha256:41e9eea84c747ca1532cc39a0d173ecdc0fcb257938be17c5c361dd904d1f3ac</guid>
       <pubDate>Thu, 31 Dec 2026 09:27:19 +0000</pubDate>
-      <description>335ブックマーク / 年末長期休暇に入ったので、ITエンジニア諸氏もそうだと思うがAIエージェントのトークンを燃やして今のAIの現状を調査して驚愕している。 今やコーディングの能力や設計のセンスについては完全にAIが優位となっており、人間が頑張って手書きする意味というのは完全に消失したと言える状況だ。 2027年は運用業務など、エンジニアが手放すことを恐れていた業務に対してもAIに委ねることで大きな成果を出す会社が出てくるだろう。 現時点ではそのような判断を</description>
+      <description>338ブックマーク / 年末長期休暇に入ったので、ITエンジニア諸氏もそうだと思うがAIエージェントのトークンを燃やして今のAIの現状を調査して驚愕している。 今やコーディングの能力や設計のセンスについては完全にAIが優位となっており、人間が頑張って手書きする意味というのは完全に消失したと言える状況だ。 2027年は運用業務など、エンジニアが手放すことを恐れていた業務に対してもAIに委ねることで大きな成果を出す会社が出てくるだろう。 現時点ではそのような判断を</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/38578e6dc5f6cd90f048513aa029b01995f10a11/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fanond.hatelabo.jp%2Fassets%2Fimages%2Fog-image-1500.gif" />
     </item>
@@ -217,7 +235,7 @@
       <link>https://note.com/qantasmz/n/n49dba30f0d92</link>
       <guid isPermaLink="false">urn:sha256:54ec82f40741cb5abf6dcae0f8718e2a75e99a311c8f8f953f807d6580f6c331</guid>
       <pubDate>Wed, 30 Dec 2026 11:53:52 +0000</pubDate>
-      <description>447ブックマーク / 来年初に、例によってラスベガス出張があるので、サイコロ代もといギャンブル代を稼ぐ必要があるのだが、今年は去年のようにバイトをせず、「壮行会」をやらせて頂くことにした。 と言いつつ、年末は普段にはない時間もあるし、壮行会の宣伝もしないといけないから例年通りではあるのだが文章を書くことにした。とはいえ壮行会とは特に関係のなさそうなことを書く気がする。 ここのところ重い書き仕事をやっていた関係で、考えていることをそんなに出力していなかったし、</description>
+      <description>450ブックマーク / 来年初に、例によってラスベガス出張があるので、サイコロ代もといギャンブル代を稼ぐ必要があるのだが、今年は去年のようにバイトをせず、「壮行会」をやらせて頂くことにした。 と言いつつ、年末は普段にはない時間もあるし、壮行会の宣伝もしないといけないから例年通りではあるのだが文章を書くことにした。とはいえ壮行会とは特に関係のなさそうなことを書く気がする。 ここのところ重い書き仕事をやっていた関係で、考えていることをそんなに出力していなかったし、</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/438f258d6e5995d6849fca677d755fa9b4f72bd4/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fassets.st-note.com%2Fproduction%2Fuploads%2Fimages%2F357794771%2Frectangle_large_type_2_b1a889b97c62b78fb5d8aeca288c55c3.jpeg%3Ffit%3Dbounds%26quality%3D85%26width%3D1280" />
     </item>
@@ -226,7 +244,7 @@
       <link>https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc</link>
       <guid isPermaLink="false">urn:sha256:af527eb9d2d48482515654a12c8e0e14065078b63b5b33bb04a89c9e2b3c95af</guid>
       <pubDate>Wed, 30 Dec 2026 02:42:12 +0000</pubDate>
-      <description>344ブックマーク / 2026年、AI と開発しまくって学んだハーネスの知見をまとめていきます。 機械に任せる hooks で AI の操作を止める AGENTS.md に決まりを書いても、AI は読んだうえで破ることがあります。 こちらは決まりのつもりでも、AI にとってはお願い程度です。 そこで、お願いをやめて hooks で止めることにしました。 公式ドキュメントも、決まりを確実に守らせたいなら hook を勧めています。 強調しても守られない決まりは</description>
+      <description>346ブックマーク / 2026年、AI と開発しまくって学んだハーネスの知見をまとめていきます。 機械に任せる hooks で AI の操作を止める AGENTS.md に決まりを書いても、AI は読んだうえで破ることがあります。 こちらは決まりのつもりでも、AI にとってはお願い程度です。 そこで、お願いをやめて hooks で止めることにしました。 公式ドキュメントも、決まりを確実に守らせたいなら hook を勧めています。 強調しても守られない決まりは</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/aa06f7511c895288fcb139650ca3679f3eb4fc06/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fres.cloudinary.com%2Fzenn%2Fimage%2Fupload%2Fs--lIV9GzWv--%2Fc_fit%252Cg_north_west%252Cl_text%3Anotosansjp-medium.otf_55%3A2026%2525E5%2525B9%2525B4%252520AI%2525E3%252583%25258F%2525E3%252583%2525BC%2525E3%252583%25258D%2525E3%252582%2525B9%2525E3%252581%2525AE%2525E5%2525AD%2525A6%2525E3%252581%2525B3%2525E3%252582%252592%2525E3%252581%2525BE%2525E3%252581%2525A8%2525E3%252582%252581%2525E3%252581%2525A6%2525E3%252581%2525BF%2525E3%252581%25259F%252Cw_1010%252Cx_90%252Cy_100%2Fg_south_west%252Cl_text%3Anotosansjp-medium.otf_37%3AKamo%252520Tomoki%252Cx_203%252Cy_121%2Fg_south_west%252Ch_90%252Cl_fetch%3AaHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUFjSFR0Y0RMNG9mZXNjSXc0TVFoelYyVEN4a3phNkhpbHc5cVg0UkpYSXV3RUJRV0pvPXM5Ni1j%252Cr_max%252Cw_90%252Cx_87%252Cy_95%2Fv1627283836%2Fdefault%2Fog-base-w1200-v2.png%3F_a%3DBACMTiAE" />
     </item>
@@ -249,58 +267,40 @@
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/363986db2505614c0bb53f354479c98eea40765f/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.techno-edge.net%2Fimgs%2Fogp_f%2F37523.jpg" />
     </item>
     <item>
-      <title>2026年のLinuxを振り返る | gihyo.jp</title>
-      <link>https://gihyo.jp/article/2026/12/daily-linux-261229</link>
-      <guid isPermaLink="false">urn:sha256:14186c3b9bf55e38a3f83f0819805a5d92a0b448ce4c265e7203f0722b2ab969</guid>
-      <pubDate>Tue, 29 Dec 2026 21:13:13 +0000</pubDate>
-      <description>36ブックマーク / 「個人的に注目しているのが、Linux/オープンソース開発におけるAIの統合だ。先日、Firefoxの新CEOがFirefoxへのAI機能実装を宣言したところ、少なくない数のユーザから強い批判を受けたことは記憶に新しいが、おそらくLinuxカーネルやディストリビューションにおいても今後、同様のトピックが議論される機会が増えることが予想されるだけに、動向を注視していきたい」 2025年のLinux界隈をまとめた記事の最後をこう締めくくって</description>
+      <title>AIによる人間同士の価値観の断絶、その先にあるもの - 丁寧な暮らしをしたいブログ</title>
+      <link>https://fuyu.hatenablog.com/entry/2027/01/01/003549</link>
+      <guid isPermaLink="false">urn:sha256:36bc3a3d2ffc06b244c79b256568bfaff3906adcc4268275b8adec2dcbb18dff</guid>
+      <pubDate>Sat, 02 Jan 2027 15:20:39 +0000</pubDate>
+      <description>12ブックマーク / 2026年。この一年は、ソフトウェアエンジニアとして、AI活用による働き方の変化に苦しみ続けた一年だった。 何が苦しかったか、そして今後どうするかについて、考えをまとめておきたい。 AIによる働き方の変化 4月に転職した私の勤務先は、自社開発のSaaSを売るベンチャー企業だ。生産性の向上をロジカルに妥協なく追求する社風で、Claudeを中心としたAIツールの活用を全職種でラディカルに推進している。実際に開発スピードの向上にはめざましいも</description>
       <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/f6a2a2f9e19db64a856b2ed849c43b341cad82a1/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fgihyo.jp%2Fassets%2Fimages%2FICON%2F2022%2F1897_linux_daily_new.png" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/5cb7c079bc813883e74e127f47a1ff49ece9a5e4/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fogimage.blog.st-hatena.com%2F8454420450081398527%2F14729835035363905069%2F1798731873" />
     </item>
     <item>
-      <title>mise がすごい進化していた</title>
-      <link>https://tellme.tokyo/post/2026/12/28/mise-evolution/</link>
-      <guid isPermaLink="false">urn:sha256:1594fae6cafeed48c56d82b36cf239559f01a436ecf80cc0efa756d50fc3a74e</guid>
-      <pubDate>Tue, 29 Dec 2026 12:34:18 +0000</pubDate>
-      <description>144ブックマーク / top 5 software releases this year: 1. mise bootstrap (replace ansible, homebrew, setup scripts) 2. mise dot (replace chezmoi/stow) 3. mise x --flake (replace nix) 4. mise deps upgrade (replace renovate/dependabot) 5. arb</description>
+      <title>AIがあれば、PhDは要らなくなるのか？ - ニューロサイエンスとマーケティングの間 - Between Neuroscience and Marketing</title>
+      <link>https://kaz-ataka.hatenablog.com/entry/2027/01/02/004426</link>
+      <guid isPermaLink="false">urn:sha256:afbe10cd3aca65154d31f6a0ca37154953ecf6c64078580710cf8c2b42d690be</guid>
+      <pubDate>Sat, 02 Jan 2027 15:20:39 +0000</pubDate>
+      <description>9ブックマーク / Kumano, Kii Peninsula, Japan. "AI 革命と人類の未来、博士人材への期待"という少々たじろぐようなお題で話す機会が2026年12月19日にあった。九州大学が担い、文科省も開会と閉会の挨拶に立つ、日本の主たる研究大学の関係者が集まる場だ。*1 「前年度が落合陽一さんであり、今年は安宅さんに是非」ということで、「えええ？！*2」といいつつ受けたのは昨年の2月。10ヶ月たってみると本当にAIによる歴史的で劇的な進</description>
       <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/f93f32fe43e8368fafd1823198bd73867dc831fb/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Ftellme.tokyo%2Fog.png" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/fde542b623b1a95fda3061c7107ccf11b5931710/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F9a83aa785cfd0f39faf3cd15c3544eb1eefbaf97%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fk%252Fkaz_ataka%252F20270102%252F20270102002658.jpg" />
     </item>
     <item>
-      <title>読者の皆さまへの年賀状2027 - しいたげられた🍄‍🟫しいたけ</title>
-      <link>https://www.watto.nagoya/entry/2027/01/01/003000</link>
-      <guid isPermaLink="false">urn:sha256:6ef312d6769687e0f0545c3968f78b12783d14c2d8ac2ea667ee99a2bf073729</guid>
-      <pubDate>Fri, 01 Jan 2027 06:56:04 +0000</pubDate>
-      <description>35ブックマーク / 年賀状は片手で数えられるほどの枚数しか届いてなかったが、去年 (2026年) はそのうち何枚かに「年賀状じまい」が混じっていた。 2024年に郵便料金の値上げがあったから、その影響だったかも知れない。 むしろ私は、年賀状作成の主力がプリンターに移行したことにも一因があるんじゃないかと思っている。 プリンターは本体価格を抑えてインクカートリッジで元を取っていると言われるが、価格を安くしているだけあって本体のハードもチャチいので、年に1度使</description>
+      <title>Cloudflare Email RoutingとWorkers AIを使って問合せを自動triageしてissueに起票する - プププなテクブ</title>
+      <link>https://blog.inorinrinrin.com/entry/5abbf9d4-2717-a784-6c6e-2613f5ce6e10</link>
+      <guid isPermaLink="false">urn:sha256:5f4c68bebd173cb8262b8ca38cc9c16b86c461f289a4f658a1089307f70bc311</guid>
+      <pubDate>Sat, 02 Jan 2027 15:20:39 +0000</pubDate>
+      <description>20ブックマーク / Cloudflare Email Routing をご存知でしょうか。 www.cloudflare.com Cloudflare Email Routing は、Cloudflare で管理している独自ドメインでメールアドレスを作り、届いたメールを普段使いの受信箱へ転送できるサービスです。 さらに、転送するだけではなく、届いたメールを Cloudflare Workers に渡してプログラムで処理することもできます。ルーティングルール</description>
       <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/fce9e7e7589382bc0cd0dac9598cc665214a8601/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2Fede6e90df585677a48aec1aa2ff1c6d3b3bf2ee7%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fw%252Fwatto%252F20261231%252F20261231235606.jpg" />
+      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/0623e3603689080dea5cf7bdbf1c508b4f9942e2/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fogimage.blog.st-hatena.com%2F6802418398318546029%2F14729835035364804676%2F1798812712" />
     </item>
     <item>
       <title>AIスロップな世界でゲームをあそぶっていうこと。 - 名馬であれば馬のうち</title>
       <link>https://proxia.hateblo.jp/entry/2027/01/01/084545</link>
       <guid isPermaLink="false">urn:sha256:29fa74d14298efa0104d831f0434c5ba92b9f0349c6c9c4e6c2d6b0b734b61a9</guid>
       <pubDate>Fri, 01 Jan 2027 16:42:28 +0000</pubDate>
-      <description>19ブックマーク / 彼女には能力がなかった。人生を送る能力が。うまくやっていく力がなかった。自分のなかに自分がいないことについて、ぼんやりとしか気づいていなかった。自分の考えを述べることができたのなら、こう言っていただろう—世界はわたしの外にあるし、わたしはわたしの外にいる。 ――クラリッセ・リスペクトル『星の時』福嶋伸洋・訳 あけましておめでとうございます。 新年なのでなにか新年っぽいお話をしたいところですが、わたしの脳みそにはあなたにあげられるものが何</description>
+      <description>22ブックマーク / 彼女には能力がなかった。人生を送る能力が。うまくやっていく力がなかった。自分のなかに自分がいないことについて、ぼんやりとしか気づいていなかった。自分の考えを述べることができたのなら、こう言っていただろう—世界はわたしの外にあるし、わたしはわたしの外にいる。 ――クラリッセ・リスペクトル『星の時』福嶋伸洋・訳 あけましておめでとうございます。 新年なのでなにか新年っぽいお話をしたいところですが、わたしの脳みそにはあなたにあげられるものが何</description>
       <category>プログラミング</category>
       <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/9f081facca214a584cf1e3556574f1e6020c1f59/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F998ce45bcd4f74bf36a39de6586fd7fa8647e7c8%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252FM%252FMonomane%252F20270101%252F20270101083858.jpg" />
-    </item>
-    <item>
-      <title>2026年振り返り —ハッカーと画家とマタギ - ゆううきブログ</title>
-      <link>https://blog.yuuk.io/entry/2026/retrospective2026</link>
-      <guid isPermaLink="false">urn:sha256:4d7a37e293c0f7ee0f39b61d6f2842215ac34bad8611b1df2b31da85863cb9c0</guid>
-      <pubDate>Fri, 01 Jan 2027 06:56:04 +0000</pubDate>
-      <description>22ブックマーク / ※ この記事は人間の手によって書かれ、AIによって推敲された。 書きかけの昨年の振り返りの記事をだせていないまま、今年の年末を迎えてしまって呆然としていたが、この記事と同時に2025年の振り返りもなんとか公開することができた。いくらでも時間はあったはずだが、時期を逸するとなかなか終わらせ切ることができない。今年はそれだけが理由ではなく、AIエージェントを使って完了しきれないタスクに取り掛かることが少し億劫になってきている。毎日様々な種類</description>
-      <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/1eec61f8ae63a752fe50c1bc371e3c64a359d097/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F5197405fcc35297d97eeecea71f98eaab67c8412%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fgithub.com%252Fyuuki%252Fgrafana-slurm-app%252Fraw%252Fmain%252Fdocs%252Fimages%252Fjob-timeline.png" />
-    </item>
-    <item>
-      <title>AIワームが工場を爆発させる - ラック・セキュリティごった煮ブログ</title>
-      <link>https://devblog.lac.co.jp/entry/20261218</link>
-      <guid isPermaLink="false">urn:sha256:2323b9bb4db538f76098588508baab37d6c705a1035d671046121e48b395ffc0</guid>
-      <pubDate>Thu, 31 Dec 2026 17:55:07 +0000</pubDate>
-      <description>13ブックマーク / ※本稿の記載は、すべて私見に基づくものであり、私の所属する会社や部門の見解を代表するものではありません。 こんにちは。ディオゲネスです。 AIによるサイバー攻撃の脅威が、電気・水道などの重要インフラ設備や工場設備など、より物理的な被害をもたらしやすい、「いわゆるOTシステムの領域」にも迫っているのではないかと言われています。 そうなれば、電力が途絶して寒冷地で低体温症による死者が出たり、工場での有毒物の処理に不具合が出たり、交通システム</description>
-      <category>プログラミング</category>
-      <media:thumbnail url="https://cdn-ak-scissors.b.st-hatena.com/image/square/23653fdf1312ef31a31656c229649b4602d28dcb/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fcdn.image.st-hatena.com%2Fimage%2Fscale%2F6e3760cabd8a2f88bec569e71c60ab834258d105%2Fbackend%3Dimagemagick%3Bversion%3D1%3Bwidth%3D1300%2Fhttps%253A%252F%252Fcdn-ak.f.st-hatena.com%252Fimages%252Ffotolife%252Fl%252Flac_devblog%252F20261218%252F20261218080524.png" />
     </item>
   </channel>
 </rss>
